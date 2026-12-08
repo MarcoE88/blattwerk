@@ -34,6 +34,9 @@ const SUGGESTIONS = [
   { title: 'Unlimited Hangout', url: 'https://unlimitedhangout.com/feed/', note: 'Whitney Webb · englisch' },
   { title: 'OffGuardian', url: 'https://off-guardian.org/feed/', note: 'englisch' },
   { title: 'Antiwar.com', url: 'https://original.antiwar.com/feed/', note: 'Kommentare & Analysen · englisch' },
+  { title: "Freedom's Phoenix", url: 'https://www.freedomsphoenix.com/', note: 'Ernest Hancock · englisch' },
+  { title: 'Larken Rose', url: 'https://larkenrose.com/', note: 'englisch' },
+  { title: 'Media Monarchy', url: 'https://mediamonarchy.com/feed/', note: 'englisch' },
   { title: 'Antiwar.com News', url: 'https://news.antiwar.com/feed/', note: 'Nachrichten · englisch' },
   { title: 'Consortium News', url: 'https://consortiumnews.com/feed/', note: 'englisch' },
   { title: 'The Grayzone', url: 'https://thegrayzone.com/feed/', note: 'englisch' },
@@ -46,22 +49,29 @@ const SUGGESTIONS = [
   { title: 'Overton Magazin', url: 'https://overton-magazin.de/feed/', note: 'deutsch' },
   { title: 'Telepolis', url: 'https://www.telepolis.de/news-atom.xml', note: 'deutsch' },
 ];
-const DEFAULT_FEEDS = [0, 1, 2, 3];
+const DEFAULT_FEEDS = [0, 1, 2, 3, 4, 5, 6];
 
 let feeds = JSON.parse(localStorage.getItem('bw.feeds') || 'null');
 if (!feeds) {
   feeds = DEFAULT_FEEDS.map((i) => ({ id: hash(SUGGESTIONS[i].url), url: SUGGESTIONS[i].url, title: SUGGESTIONS[i].title }));
   localStorage.setItem('bw.feeds', JSON.stringify(feeds));
-  localStorage.setItem('bw.migr', '2');
+  localStorage.setItem('bw.migr', '3');
 }
 const saveFeeds = () => localStorage.setItem('bw.feeds', JSON.stringify(feeds));
+// Nachtrag: weitere Wunschquellen einmalig abonnieren
+if (localStorage.getItem('bw.migr') === '2') {
+  DEFAULT_FEEDS.forEach((i) => { const s = SUGGESTIONS[i]; if (!feeds.some((f) => f.url === s.url)) feeds.push({ id: hash(s.url), url: s.url, title: s.title }); });
+  localStorage.setItem('bw.feeds', JSON.stringify(feeds));
+  localStorage.setItem('bw.migr', '3');
+  localStorage.removeItem('bw.lastRefresh');
+}
 // Einmalige Umstellung: alte Standardquellen gegen die neuen tauschen
-if (localStorage.getItem('bw.migr') !== '2') {
+if (!['2', '3'].includes(localStorage.getItem('bw.migr'))) {
   const OLD = ['https://www.tagesschau.de/infoservices/alle-meldungen-100~rss2.xml', 'https://www.heise.de/rss/heise-atom.xml', 'https://rss.golem.de/rss.php?feed=ATOM1.0'];
   feeds = feeds.filter((f) => !OLD.includes(f.url));
   DEFAULT_FEEDS.forEach((i) => { const s = SUGGESTIONS[i]; if (!feeds.some((f) => f.url === s.url)) feeds.push({ id: hash(s.url), url: s.url, title: s.title }); });
   localStorage.setItem('bw.feeds', JSON.stringify(feeds));
-  localStorage.setItem('bw.migr', '2');
+  localStorage.setItem('bw.migr', '3');
   localStorage.removeItem('bw.lastRefresh');
 }
 const feedById = (id) => feeds.find((f) => f.id === id);
