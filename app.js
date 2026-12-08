@@ -28,7 +28,7 @@ const DEFAULT_SETTINGS = {
 const settings = Object.assign({}, DEFAULT_SETTINGS, JSON.parse(localStorage.getItem('bw.settings') || '{}'));
 const saveSettings = () => localStorage.setItem('bw.settings', JSON.stringify(settings));
 // Neue Version: Schrift etwas größer, Feeds sofort neu laden
-const APP_VERSION = '13';
+const APP_VERSION = '14';
 if (localStorage.getItem('bw.ver') !== APP_VERSION) {
   if (!localStorage.getItem('bw.fs22') && settings.fontSize <= 21) settings.fontSize += 2;
   localStorage.setItem('bw.fs22', '1');
@@ -259,6 +259,7 @@ function parseFeed(text, feedUrl) {
         title: stripTags(txt(e, 'title')), date: txt(e, 'published', 'updated', 'issued', 'modified'),
         content, summary, author: author ? txt(author, 'name') : '',
         image: (encl && encl.getAttribute('href')) || mediaImage(e),
+        audio: (links.find((x) => x.getAttribute('rel') === 'enclosure' && (/^audio/.test(x.getAttribute('type') || '') || AUDIO_RE.test(x.getAttribute('href') || ''))) || { getAttribute: () => '' }).getAttribute('href'),
       });
     }
   } else {
@@ -276,6 +277,7 @@ function parseFeed(text, feedUrl) {
         content: txt(e, 'encoded'), summary: txt(e, 'description'),
         author: txt(e, 'creator', 'author'),
         image: (encl && encl.getAttribute('url')) || mediaImage(e),
+        audio: ((kids(e, 'enclosure').find((x) => /^audio/.test(x.getAttribute('type') || '') || AUDIO_RE.test(x.getAttribute('url') || ''))) || { getAttribute: () => '' }).getAttribute('url'),
       });
     }
   }
@@ -304,7 +306,8 @@ function discoverFeedLink(html, pageUrl) {
 
 /* ---------------- HTML säubern ---------------- */
 const DROP = 'script,style,link,meta,noscript,form,input,button,select,textarea,object,embed,svg,canvas,template,iframe[src*="ads"],[aria-hidden="true"]';
-const ALLOWED_ATTR = { a: ['href', 'title'], img: ['src', 'alt', 'title', 'srcset'], td: ['colspan', 'rowspan'], th: ['colspan', 'rowspan'], ol: ['start'], video: ['src', 'poster', 'controls'], source: ['src', 'type'] };
+const AUDIO_RE = /\.(mp3|m4a|aac|ogg|oga|opus|wav)(\?|#|$)/i;
+const ALLOWED_ATTR = { audio: ['src', 'controls'], a: ['href', 'title'], img: ['src', 'alt', 'title', 'srcset'], td: ['colspan', 'rowspan'], th: ['colspan', 'rowspan'], ol: ['start'], video: ['src', 'poster', 'controls'], source: ['src', 'type'] };
 
 function sanitize(html, baseUrl) {
   const doc = new DOMParser().parseFromString('<body>' + (html || '') + '</body>', 'text/html');
@@ -341,7 +344,7 @@ function sanitize(html, baseUrl) {
         if (!/^(https?|mailto):/i.test(href)) child.removeAttribute('href');
         else { child.setAttribute('href', href); child.setAttribute('target', '_blank'); child.setAttribute('rel', 'noopener noreferrer'); }
       }
-      if (tag === 'img' || tag === 'video' || tag === 'source') {
+      if (tag === 'img' || tag === 'video' || tag === 'source' || tag === 'audio') {
         const src = abs(child.getAttribute('src') || '');
         if (!/^https?:/i.test(src)) { if (tag === 'img') { child.remove(); continue; } child.removeAttribute('src'); }
         else child.setAttribute('src', src);
@@ -350,8 +353,8 @@ function sanitize(html, baseUrl) {
             const [u, d] = p.trim().split(/\s+/); return abs(u) + (d ? ' ' + d : '');
           }).join(', '));
         }
-        if (tag === 'img') { child.setAttribute('loading', 'lazy'); child.setAttribute('decoding', 'async'); }
-        if (tag === 'video') child.setAttribute('controls', '');
+        if (tag === 'img') child.setAttribute('decoding', 'async');
+        if (tag === 'video' || tag === 'audio') { child.setAttribute('controls', ''); child.setAttribute('preload', 'none'); }
       }
       walk(child);
     }
@@ -418,6 +421,7 @@ function makeItem(feed, raw) {
     content: raw.content || raw.summary || '',
     summary: stripTags(raw.summary || raw.content || '').slice(0, 300),
     image: raw.image || '',
+    audio: raw.audio || '',
     read: false, starred: false, fetchedAt: Date.now(),
   };
 }
@@ -442,7 +446,7 @@ async function refreshFeed(feed) {
       const old = items.get(fresh.id);
       if (old) {
         if (old.content !== fresh.content || old.title !== fresh.title) {
-          Object.assign(old, { title: fresh.title, content: fresh.content, summary: fresh.summary, image: fresh.image || old.image });
+          Object.assign(old, { title: fresh.title, content: fresh.content, summary: fresh.summary, image: fresh.image || old.image, audio: fresh.audio || old.audio });
           changed.push(old);
         }
       } else {
@@ -683,6 +687,48 @@ function articleBodyHtml(it) {
   return it._clean;
 }
 
+function audioUrl(it, body) {
+  if (it.audio) return it.audio;
+  const m = (body || '').match(/(?:href|src)="([^"]+\.(?:mp3|m4a|aac|ogg|oga|opus|wav)(?:\?[^"]*)?)"/i);
+  return m ? m[1].replace(/&amp;/g, '&') : '';
+}
+function audioBox(it, body) {
+  const url = audioUrl(it, body);
+  if (!url) return '';
+  return `<div class="audio-box">
+    <audio controls preload="none" src="${esc(url)}"></audio>
+    <div class="audio-actions">
+      <button data-act="save-audio" data-url="${esc(url)}">⤓ Auf Gerät speichern</button>
+      <a class="btn" href="${esc(url)}" target="_blank" rel="noopener noreferrer" download>Datei öffnen</a>
+    </div>
+  </div>`;
+}
+
+async function saveAudio(url, btn) {
+  const name = decodeURIComponent(new URL(url).pathname.split('/').pop() || 'audio.mp3');
+  const label = btn.textContent;
+  btn.disabled = true; btn.textContent = 'Lädt …';
+  try {
+    const r = await fetch(url, { mode: 'cors' });
+    if (!r.ok) throw new Error('HTTP ' + r.status);
+    const blob = await r.blob();
+    const file = new File([blob], name, { type: blob.type || 'audio/mpeg' });
+    if (navigator.canShare && navigator.canShare({ files: [file] })) {
+      await navigator.share({ files: [file], title: name });   // iOS: „In Dateien sichern“ wählen
+    } else {
+      const a = document.createElement('a'); a.href = URL.createObjectURL(blob); a.download = name; a.click();
+      setTimeout(() => URL.revokeObjectURL(a.href), 5000);
+    }
+  } catch (e) {
+    if (e && e.name === 'AbortError') { /* Teilen abgebrochen */ }
+    else {
+      // Server erlaubt keinen Direktabruf: Datei in Safari öffnen, dort Teilen → „In Dateien sichern“
+      window.open(url, '_blank', 'noopener');
+      toast('In Safari: Teilen → „In Dateien sichern“');
+    }
+  } finally { btn.disabled = false; btn.textContent = label; }
+}
+
 function renderArticle(progress = 0) {
   const it = reader.item;
   const orig = $('#btn-original');
@@ -696,6 +742,7 @@ function renderArticle(progress = 0) {
     <h1 class="title">${esc(it.title)}</h1>
     <div class="byline">${author ? esc(author) + '<br>' : ''}${esc(longDate(it.date))} · ${readMinutes(body)} Min. Lesezeit</div>
     ${reader.loadingFull ? '<div class="loading-note">Ganzer Artikel wird geladen …</div>' : ''}
+    ${audioBox(it, body)}
     <div class="body">${body || '<p><em>Dieser Feed liefert keinen Text mit.</em></p>'}</div>
     <div class="end">
       <span class="fleuron">❦</span>
@@ -707,6 +754,7 @@ function renderArticle(progress = 0) {
         <button data-act="next">Nächster Artikel →</button>
       </div>
     </div>`;
+  if (content.querySelector('.audio-box')) content.querySelectorAll('.body audio').forEach((a) => a.remove());
   const firstP = Array.from(content.querySelectorAll('.body p')).find((p) => p.textContent.trim().length > 120 && !p.closest('blockquote, figure, li, table'));
   if (firstP) firstP.classList.add('dropcap');
   layoutReader(false, progress);
@@ -855,6 +903,7 @@ content.addEventListener('click', (e) => {
   if (act === 'full') maybeFetchFull(true);
   if (act === 'toggle') { reader.mode = reader.mode === 'full' ? 'feed' : 'full'; renderArticle(0); }
   if (act === 'next') nextArticle();
+  if (act === 'save-audio') saveAudio(b.dataset.url, b);
 });
 document.addEventListener('keydown', (e) => {
   if (!reader.item || $('.sheet:not([hidden])')) return;
@@ -1062,7 +1111,7 @@ document.addEventListener('visibilitychange', () => {
 (async function init() {
   if (location.hash) history.replaceState(null, '', location.pathname + location.search);
   applySettings();
-  try { (await DB.all()).forEach((it) => items.set(it.id, it)); } catch (e) { console.warn(e); }
+  try { (await DB.all()).forEach((it) => { delete it._clean; items.set(it.id, it); }); } catch (e) { console.warn(e); }
   prune();
   renderList(); renderSources();
   const last = +(localStorage.getItem('bw.lastRefresh') || 0);
