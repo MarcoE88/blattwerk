@@ -1,0 +1,191 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"
+xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd"
+xmlns:podcast="https://podcastindex.org/namespace/1.0"
+xmlns:atom="http://www.w3.org/2005/Atom"
+xmlns:content="http://purl.org/rss/1.0/modules/content/">
+
+<channel>
+	<title>#PropagandaWatch - The Corbett Report</title>
+	<link>https://www.corbettreport.com</link>
+	<language>en-us</language>
+	<copyright>&#x2117; &amp; &#xA9; The Corbett Report</copyright>
+	<itunes:author>The Corbett Report</itunes:author>
+	<description>A podcast exploring how media, government, corporations and other powerful entities seek to shape public behaviours and perceptions via propaganda.</description>
+	<itunes:image href="https://www.corbettreport.com/images/podcastlogonewnew.jpg" />
+	<itunes:category text="News"> <itunes:category text="Politics" /></itunes:category>
+	<itunes:explicit>false</itunes:explicit>
+	<atom:link href="https://www.corbettreport.com/propagandawatchrss.xml" rel="self" type="application/rss+xml" />
+
+<item>
+		<title>Toilet Paper Panic!!! - #PropagandaWatch</title>
+		<itunes:author>The Corbett Report</itunes:author>
+		<podcast:transcript url="https://www.corbettreport.com/vtt/propagandawatch-toiletpaper.vtt" type="text/vtt" />
+		<description>You all remember the Great Toilet Paper Panic, don't you? No, not the scamdemic toilet paper panic? The 1973 toilet paper panic! Oh, you don't know how that panic got started? Well, pull up a chair and get a notepad. The story of the media-generated fake toilet paper panic has a lot to teach us about how the establishment and its media mouthpieces can corral the population...and how we can fight back.</description>
+		<enclosure 
+			url="https://www.corbettreport.com/mp3/propagandawatch-toiletpaper.mp3" 
+			length="21807878" 
+			type="audio/mpeg"/>
+		<guid>https://www.corbettreport.com/mp3/propagandawatch-toiletpaper.mp3</guid>
+		<link>https://corbettreport.com/toilet-paper-panic-propagandawatch/</link>
+		<pubDate>Tue, 02 Jun 2026 11:15:00 +0900</pubDate>
+		<itunes:duration>25:00</itunes:duration>
+		<itunes:image href="https://corbettreport.com/images/propagandawatch-toiletpaper.jpg" />
+		<itunes:keywords>news,weird</itunes:keywords>
+		<itunes:explicit>false</itunes:explicit>
+	</item>
+
+<item>
+		<title>So, they're wearing literal skin suits on the news now... - #PropagandaWatch</title>
+		<itunes:author>The Corbett Report</itunes:author>
+		<podcast:transcript url="https://www.corbettreport.com/vtt/propagandawatch-mask.vtt" type="text/vtt" />
+		<description>So, Fox News just interviewed a talking head and it looks...weird. Am I taking crazy pills or is that TV talking head wearing a face mask? Or maybe they just want us to believe we're taking crazy pills. Or maybe this is the beginning of the deepfake post-truth reality in which we believe nothing and are divided and conquered? Find out what all the hubbub is about (and what it really means) on today's edition of #PropagandaWatch!</description>
+		<enclosure 
+			url="https://www.corbettreport.com/mp3/propagandawatch-mask.mp3" 
+			length="36797951" 
+			type="audio/mpeg"/>
+		<guid>https://www.corbettreport.com/mp3/propagandawatch-mask.mp3</guid>
+		<link>https://corbettreport.com/so-theyre-wearing-literal-skin-suits-on-the-news-now/</link>
+		<pubDate>Mon, 25 May 2026 20:55:00 +0900</pubDate>
+		<itunes:duration>43:34</itunes:duration>
+		<itunes:image href="https://corbettreport.com/images/propagandawatch-mask.jpg" />
+		<itunes:keywords>news,weird</itunes:keywords>
+		<itunes:explicit>false</itunes:explicit>
+	</item>
+
+<item>
+		<title>The Stupidest Poll of All Time - #PropagandaWatch</title>
+		<itunes:author>The Corbett Report</itunes:author>
+		<podcast:transcript url="https://www.corbettreport.com/vtt/propagandawatch-polls.vtt" type="text/vtt" />
+		<description>The stupidest poll of all time? No, not the recent CNN MAGA poll. I mean the practice of silicon sampling! Oh, you don't know about silicon sampling? Well, strap in and hold on. Pollsters are taking crazy to a whole new level!</description>
+		<enclosure 
+			url="https://www.corbettreport.com/mp3/propagandawatch-polls.mp3" 
+			length="19351829" 
+			type="audio/mpeg"/>
+		<guid>https://www.corbettreport.com/mp3/propagandawatch-polls.mp3</guid>
+		<link>https://corbettreport.com/the-stupidest-poll-of-all-time/</link>
+		<pubDate>Tue, 05 May 2026 06:15:00 +0900</pubDate>
+		<itunes:duration>20:30</itunes:duration>
+		<itunes:image href="https://corbettreport.com/images/propagandawatch-falseflag.jpg" />
+		<itunes:keywords>polls,ai</itunes:keywords>
+		<itunes:explicit>false</itunes:explicit>
+	</item>
+
+<item>
+		<title>How to Create a COMPLETELY FICTIONAL Terror Hysteria! - #PropagandaWatch</title>
+		<itunes:author>The Corbett Report</itunes:author>
+		<podcast:transcript url="https://www.corbettreport.com/vtt/propagandawatch-falseflag.vtt" type="text/vtt" />
+		<description>The media is telling us to be afraid of a fearsome new Iranian state-sponsored terror group that's unleashing antisemitic terror and chaos on London ambulances. So, where did this organization come from? On today's special edition of Propaganda Watch (remember that series?), James dives deep into "Ashab Al Yamim" and deconstructs the terror hysteria in real time.</description>
+		<enclosure 
+			url="https://www.corbettreport.com/mp3/propagandawatch-falseflag.mp3" 
+			length="19351829" 
+			type="audio/mpeg"/>
+		<guid>https://www.corbettreport.com/mp3/propagandawatch-falseflag.mp3</guid>
+		<link>https://corbettreport.com/how-to-create-a-completely-fictional-terror-hysteria-propagandawatch/</link>
+		<pubDate>Wed, 01 Apr 2026 08:15:00 +0900</pubDate>
+		<itunes:duration>26:17</itunes:duration>
+		<itunes:image href="https://corbettreport.com/images/propagandawatch-falseflag.jpg" />
+		<itunes:keywords>news,terror,iran</itunes:keywords>
+		<itunes:explicit>false</itunes:explicit>
+	</item>
+
+    <item>
+	<title>Eat Ze Bugs or You're Racist! #PropagandaWatch</title>
+	<itunes:author>The Corbett Report</itunes:author>
+	<itunes:subtitle>Hang on to your hats! PropWatch is back with a doozy!</itunes:subtitle>
+	<itunes:summary>You know how #SolutionsWatch replaced #PropagandaWatch three years ago? Well, I found a piece of propaganda so crazy, so self-contradictory, so hilariously reaching, so weirdly self-deconstructing that it has to be heard to be believed. Feast your ears on this wet hot dumpster fire of nonsense served up by the very confused propaganda pushers over at NPR.</itunes:summary>
+	<link>https://corbettreport.com/eatzebugs/</link>
+      <enclosure url="https://www.corbettreport.com/mp3/propagandawatch-eatzebugs.mp3"
+type="audio/mpeg" length="28496857"></enclosure>
+      <guid>https://www.corbettreport.com/mp3/propagandawatch-eatzebugs.mp3</guid>
+      <pubDate>Tue, 02 Apr 2024 21:15:00 +0900</pubDate>
+      <itunes:duration>28:35</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+
+    <item>
+	<title>Stop Watching Propaganda - #PropagandaWatch</title>
+	<itunes:author>The Corbett Report</itunes:author>
+	<itunes:subtitle>All good things . . .</itunes:subtitle>
+	<itunes:summary>The new year brings with it a new approach, and that means the regular #PropagandaWatch series is being discontinued. Today James explains the decision to end the series, reflects on the value of the information contained in this podcast, and teases the introduction of a new series . . .</itunes:summary>
+	<link>https://www.corbettreport.com/stop-watching-propaganda-propagandawatch/</link>
+      <enclosure url="http://www.corbettreport.com/mp3/propagandawatch-stop.mp3"
+type="audio/mpeg" length="18476749"></enclosure>
+      <guid>http://www.corbettreport.com/mp3/propagandawatch-stop.mp3</guid>
+      <pubDate>Wed, 06 Jan 2021 14:15:00 +0900</pubDate>
+      <itunes:duration>18:51</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+
+    <item>
+	<title>Mouse Utopia and The Blackest Pill - #PropagandaWatch</title>
+	<itunes:author>The Corbett Report</itunes:author>
+	<itunes:subtitle>The dark agenda beneath the mouse utopia</itunes:subtitle>
+	<itunes:summary>You've probably heard about John B. Calhoun's mouse utopia experiment by now. Everyone's been talking about it recently. But what does this experiment really tell us about the human experience, and can we avoid swallowing the poisoned black pill of the propagandists when covering this highly anti-human idea? Join James for this important exposé of the Malthusian eugenicists behind the great reset.</itunes:summary>
+	<link>https://www.corbettreport.com/blackpill/</link>
+      <enclosure url="http://www.corbettreport.com/mp3/propagandawatch-mouseutopia.mp3"
+type="audio/mpeg" length="47275991"></enclosure>
+      <guid>http://www.corbettreport.com/mp3/propagandawatch-mouseutopia.mp3</guid>
+      <pubDate>Tue, 08 Dec 2020 22:15:00 +0900</pubDate>
+      <itunes:duration>48:51</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+
+    <item>
+	<title>How to Spot a Propaganda Trial Balloon - #PropagandaWatch</title>
+	<itunes:author>The Corbett Report</itunes:author>
+	<itunes:subtitle>Your guide to spotting trial balloons</itunes:subtitle>
+	<itunes:summary>Your thoughts and opinions are incredibly important to those who want to direct your behaviour. So it should be no surprise that propagandists float trial balloons in order to gauge public reaction to new proposals before going ahead with their plans. Join James on today's #PropagandaWatch as he breaks down this important mechanism of propaganda.</itunes:summary>
+	<link>https://www.corbettreport.com/how-to-spot-a-propaganda-trial-balloon-propagandawatch/</link>
+      <enclosure url="http://www.corbettreport.com/mp3/propagandawatch-trialballoons.mp3"
+type="audio/mpeg" length="15972688"></enclosure>
+      <guid>http://www.corbettreport.com/mp3/propagandawatch-trialballoons.mp3</guid>
+      <pubDate>Wed, 18 Nov 2020 22:15:00 +0900</pubDate>
+      <itunes:duration>16:15</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+
+    <item>
+	<title>The Canadian Military Declares War on Canadians - #PropagandaWatch</title>
+	<itunes:author>The Corbett Report</itunes:author>
+	<itunes:subtitle>Canada says Canadians are the target</itunes:subtitle>
+	<itunes:summary>Dan Dicks of PressForTruth.ca joins us to delve deeper into the insane story of the Canadian military fake wolves psyop. We go beyond the ludicrous story of the government using fake wolves to scare the public to discover that the Canadian military is now openly announcing that they are targeting the Canadian public themselves with their newly-weaponized public affairs department. The Canadian military has declared war on Canada. Will Canadians even notice?
+</itunes:summary>
+	<link>https://www.corbettreport.com/the-canadian-military-declares-war-on-canadians-propagandawatch/</link>
+	<enclosure url="http://www.corbettreport.com/mp3/propagandawatch-wolves.mp3"
+type="audio/mpeg" length="18635368"></enclosure>
+	<guid>http://www.corbettreport.com/mp3/propagandawatch-wolves.mp3</guid>
+	<pubDate>Fri, 13 Nov 2020 22:15:00 +0900</pubDate>
+	<itunes:duration>19:01</itunes:duration>
+	<itunes:explicit>false</itunes:explicit>
+    </item>
+
+    <item>
+	<title>Same Facts, Opposite Conclusions - #PropagandaWatch</title>
+	<itunes:author>The Corbett Report</itunes:author>
+	<itunes:subtitle>When facts won't change minds</itunes:subtitle>
+	<itunes:summary> So how do you start from the same facts and arrive at exactly opposite conclusions? Let's find out as we delve into a recent report about lockdown-related deaths from The Sunday Times.</itunes:summary>
+	<link>https://www.corbettreport.com/same-facts-opposite-conclusions-propagandawatch/</link>
+	<enclosure url="http://www.corbettreport.com/mp3/propagandawatch-lockdowndeaths.mp3"
+type="audio/mpeg" length="18336597"></enclosure>
+	<guid>http://www.corbettreport.com/mp3/propagandawatch-lockdowndeaths.mp3</guid>
+	<pubDate>Wed, 04 Nov 2020 22:15:00 +0900</pubDate>
+	<itunes:duration>18:43</itunes:duration>
+	<itunes:explicit>false</itunes:explicit>
+    </item>
+
+    <item>
+	<title>After the Virus: The World of 2025 – #PropagandaWatch</title>
+	<itunes:author>The Corbett Report</itunes:author>
+	<itunes:subtitle>What does the future have in store?</itunes:subtitle>
+	<itunes:summary>What will the world look like in 2025? Don’t worry, you don’t have to think about the world you want and then work to bring it about. That’s silly! Just listen to the good Bilderbergers at Cognizant, who are more than happy to tell you about the new police state on steroids that is about to be erected to fight the invisible enemy of coronavirus . . . and how you can cash in on the opportunity!!!</itunes:summary>
+	<link>https://www.corbettreport.com/after-the-virus-the-world-of-2025-propagandawatch/</link>
+	<enclosure url="http://www.corbettreport.com/mp3/propagandawatch-2025.mp3"
+type="audio/mpeg" length="21671459"></enclosure>
+	<guid>http://www.corbettreport.com/mp3/propagandawatch-2025.mp3</guid>
+	<pubDate>Fri, 30 Oct 2020 16:15:00 +0900</pubDate>
+	<itunes:duration>22:11</itunes:duration>
+	<itunes:explicit>false</itunes:explicit>
+    </item>
+   </channel>
+</rss>

@@ -1,0 +1,865 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"
+xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd"
+xmlns:podcast="https://podcastindex.org/namespace/1.0"
+xmlns:atom="http://www.w3.org/2005/Atom"
+xmlns:content="http://purl.org/rss/1.0/modules/content/">
+
+<channel>
+	<title>The Corbett Report - Film, Literature and the New World Order</title>
+	<link>http://www.corbettreport.com</link>
+	<language>en-us</language>
+	<copyright>&#x2117; &amp; &#xA9; The Corbett Report</copyright>
+	<itunes:author>The Corbett Report</itunes:author>
+	<description>Film, Literature and the New World Order is a monthly podcast series from CorbettReport.com. In this series, James Corbett of The Corbett Report and a rotating series of guests dissect a different book or movie each month, examining its messages, exposing propaganda, understanding connections and finding the real agenda (and sometimes the real solutions) offered to us in the media we consume.</description>
+	<itunes:image href="https://corbettreport.com/images/showart_flnwo.jpg" />
+	<itunes:category text="Arts"> <itunes:category text="Books" /></itunes:category>
+	<itunes:explicit>false</itunes:explicit>
+	<atom:link href="https://www.corbettreport.com/flnworss.xml" rel="self" type="application/rss+xml" />
+	
+	<item>
+		<title>The Prisoner (1967) – Film, Literature and the New World Order</title>
+		<itunes:episode>10</itunes:episode>
+ 		<itunes:season>2</itunes:season>
+		<itunes:author>The Corbett Report</itunes:author>
+		<podcast:transcript url="https://www.corbettreport.com/vtt/flnwo-theprisoner.vtt" type="text/vtt" />
+		<description>What do you want? Whose side are you on? And who is Number 1? That would be telling! Join James Corbett and Hrvoje Moric for this deep dive exploration of the classic 1960s television series, The Prisoner. What makes this series so unique? And what does it all mean, anyway? Find out in this lengthy edition of Film, Literature and the New World Order!</description>
+		<enclosure 
+			url="https://www.corbettreport.com/mp3/flnwo-theprisoner.mp3"
+			length="94313225"
+			type="audio/mpeg"/>
+		<guid>https://www.corbettreport.com/mp3/flnwo-theprisoner.mp3</guid>
+		<link>https://corbettreport.com/the-prisoner-1967-film-literature-and-the-new-world-order/</link>
+		<pubDate>Tue, 08 Dec 2026 17:14:00 +0900</pubDate>
+		<itunes:duration>01:49:38</itunes:duration>
+		<itunes:image href="https://corbettreport.com/images/flnwo-theprisoner.jpg" />
+		<itunes:explicit>false</itunes:explicit>
+	</item>
+
+	<item>
+		<title>Dostoevsky's The Brothers Karamazov - Film, Literature and the New World Order</title>
+		<itunes:episode>09</itunes:episode>
+ 		<itunes:season>2</itunes:season>
+		<itunes:author>The Corbett Report</itunes:author>
+		<podcast:transcript url="https://www.corbettreport.com/vtt/flnwo-karamazov.vtt" type="text/vtt" />
+		<description>The Brothers Karamazov is famed Russian novelist Fyodor Dostoevsky's final novel. Generally hailed as one of the greatest novels of Russian literature, this profound work provides insight into the human mind and the human soul, and it grapples with the great questions of suffering, sin and redemption. Here to discuss this novel is Ninel Ganea of ContraMundum.ro, the publisher of the Romanian edition of REPORTAGE (Reportaj).</description>
+		<enclosure 
+			url="https://www.corbettreport.com/mp3/flnwo-karamazov.mp3"
+			length="76770096"
+			type="audio/mpeg"/>
+		<guid>https://www.corbettreport.com/mp3/flnwo-karamazov.mp3</guid>
+		<link>https://corbettreport.com/dostoevskys-the-brothers-karamazov/</link>
+		<pubDate>Fri, 06 Nov 2026 21:10:00 +0900</pubDate>
+		<itunes:duration>01:30:52</itunes:duration>
+		<itunes:image href="https://corbettreport.com/images/flnwo-karamazov.jpg" />
+		<itunes:explicit>false</itunes:explicit>
+	</item>
+
+	<item>
+		<title>The Conversation (1974) - Film, Literature and the New World Order</title>
+		<itunes:episode>08</itunes:episode>
+ 		<itunes:season>2</itunes:season>
+		<itunes:author>The Corbett Report</itunes:author>
+		<podcast:transcript url="https://www.corbettreport.com/vtt/flnwo-theconversation.vtt" type="text/vtt" />
+		<description>In The Conversation—the 1974 conspiracy thriller/psychodrama from writer/director Francis Ford Coppola—we follow the story of Harry Caul, the greatest surveillance technician in the world. Caul has been hired to clandestinely record a conversation for a mysterious corporate client—but that conversation ends up having lethal implications. So, what did Coppola know about the surveillance state, and what does this half-century old film have to teach us about the electronic panopticon that exists around us in 2026? Joining us to dissect this New Hollywood-era classic is Antony Rotunno, the host of the Film Gold podcast.</description>
+		<enclosure 
+			url="https://www.corbettreport.com/mp3/flnwo-theconversation.mp3"
+			length="61355501"
+			type="audio/mpeg"/>
+		<guid>https://www.corbettreport.com/mp3/flnwo-theconversation.mp3</guid>
+		<link>https://corbettreport.com/books/</link>
+		<pubDate>Tue, 29 Sep 2026 21:19:00 +0900</pubDate>
+		<itunes:duration>01:11:15</itunes:duration>
+		<itunes:image href="https://corbettreport.com/images/flnwo-theconversation.jpg" />
+		<itunes:explicit>false</itunes:explicit>
+	</item>
+	
+	<item>
+		<title>Philip K. Dick's The Three Stigmata of Palmer Eldritch - Film, Literature and the New World Order</title>
+		<itunes:episode>07</itunes:episode>
+ 		<itunes:season>2</itunes:season>
+		<itunes:author>The Corbett Report</itunes:author>
+		<podcast:transcript url="https://www.corbettreport.com/vtt/flnwo-palmereldritch.vtt" type="text/vtt" />
+		<description>What do the exploits of Leo Bolero and Barney Mayerson have to do with anamnesis, the Platonic forms and Valentinian gnosis? Find out in this fascinating conversation!</description>
+		<enclosure 
+			url="https://www.corbettreport.com/mp3/flnwo-palmereldritch.mp3"
+			length="92878496"
+			type="audio/mpeg"/>
+		<guid>https://www.corbettreport.com/mp3/flnwo-palmereldritch.mp3</guid>
+		<link>https://corbettreport.com/books/</link>
+		<pubDate>Tue, 01 Sep 2026 17:59:00 +0900</pubDate>
+		<itunes:duration>01:52:08</itunes:duration>
+		<itunes:image href="https://corbettreport.com/images/flnwo-palmereldritch.jpg" />
+		<itunes:explicit>false</itunes:explicit>
+	</item>
+
+	<item>
+		<title>The James Corbett Book (and Movie!) Club</title>
+		<itunes:episode>06</itunes:episode>
+ 		<itunes:season>2</itunes:season>
+		<itunes:author>The Corbett Report</itunes:author>
+		<podcast:transcript url="https://www.corbettreport.com/vtt/flnwo-bookclubannouncement.vtt" type="text/vtt" />
+		<description>Become a Corbett Report member and join in on The James Corbett Book (and Movie!) Club...or the Film, Literature and the New World Order livestream, or whatever it's called!</description>
+		<enclosure 
+			url="https://www.corbettreport.com/mp3/flnwo-bookclubannouncement.mp3"
+			length="3922238"
+			type="audio/mpeg"/>
+		<guid>https://www.corbettreport.com/mp3/flnwo-bookclubannouncement.mp3</guid>
+		<link>https://corbettreport.com/books/</link>
+		<pubDate>Tue, 25 Aug 2026 15:59:00 +0900</pubDate>
+		<itunes:duration>04:11</itunes:duration>
+		<itunes:image href="https://corbettreport.com/images/bookclubannouncement.jpg" />
+		<itunes:explicit>false</itunes:explicit>
+	</item>
+
+	<item>
+		<title>Umberto Eco's Foucault's Pendulum - Film, Literature and the New World Order</title>
+		<itunes:episode>05</itunes:episode>
+ 		<itunes:season>2</itunes:season>
+		<itunes:author>The Corbett Report</itunes:author>
+		<podcast:transcript url="https://www.corbettreport.com/vtt/flnwo-foucaultspendulum.vtt" type="text/vtt" />
+		<description>When you read Umberto Eco's Foucault’s Pendulum and saw the allusions to Francis Bacon's New Atlantis, did you begin to suspect a Plan. Did you think that James was obviously sending you on a literary journey from one stepping stone to the next on the way to a predetermined destination? That would be a perfectly reasonable supposition...but it's completely incorrect. These works were chosen completely independently from each other by people who didn't even know of the other's existence, let alone the other's choice of book. Does this information bother you? Should it? Why? These are the sorts of questions one begins to ask oneself when you engage in a rabbit hole as large and as all consuming as Foucault's Pendulum—a rabbit hole that contains all other rabbit holes. And that's precisely how Eco would have wanted it...maybe. Find out more about this elaborate, meticulously researched, clockwork conspiracy yarn in this month's edition of Film, Literature and the New World Order with special guest Tom-Oliver Regenauer of Regenauer.press.</description>
+		<enclosure 
+			url="https://www.corbettreport.com/mp3/flnwo-foucaultspendulum.mp3"
+			length="68525024"
+			type="audio/mpeg"/>
+		<guid>https://www.corbettreport.com/mp3/flnwo-foucaultspendulum.mp3</guid>
+		<link>https://corbettreport.com/umberto-ecos-foucaults-pendulum/</link>
+		<pubDate>Tue, 04 Aug 2026 09:09:00 +0900</pubDate>
+		<itunes:duration>01:15:39</itunes:duration>
+		<itunes:image href="https://corbettreport.com/images/flnwo-foucaultspendulum.jpg" />
+		<itunes:explicit>false</itunes:explicit>
+	</item>
+
+	<item>
+		<title>Francis Bacon's New Atlantis - Film, Literature and the New World Order</title>
+		<itunes:episode>04</itunes:episode>
+ 		<itunes:season>2</itunes:season>
+		<itunes:author>The Corbett Report</itunes:author>
+		<podcast:transcript url="https://www.corbettreport.com/vtt/flnwo-newatlantis.vtt" type="text/vtt" />
+		<description>What is the New Atlantis? And who is Francis Bacon? And what does this obscure, posthumously published fragment of utopian (?) narrative have to say about technocracy? Good questions! Today, James explores those questions and more in this deep dive on Francis Bacon's The New Atlantis with Heys Reviews host, Nick Heys.</description>
+		<enclosure 
+			url="https://www.corbettreport.com/mp3/flnwo-newatlantis.mp3"
+			length="50732629"
+			type="audio/mpeg"/>
+		<guid>https://www.corbettreport.com/mp3/flnwo-newatlantis.mp3</guid>
+		<link>https://corbettreport.com/francis-bacons-new-atlantis/</link>
+		<pubDate>Mon, 29 Jun 2026 09:09:00 +0900</pubDate>
+		<itunes:duration>59:06</itunes:duration>
+		<itunes:image href="https://corbettreport.com/images/flnwo-newatlantis.jpg" />
+		<itunes:explicit>false</itunes:explicit>
+	</item>
+
+	<item>
+		<title>Powerless by Harry Turtledove - Film, Literature and the New World Order</title>
+		<itunes:episode>03</itunes:episode>
+ 		<itunes:season>2</itunes:season>
+		<itunes:author>The Corbett Report</itunes:author>
+		<podcast:transcript url="https://www.corbettreport.com/vtt/flnwo-powerless.vtt" type="text/vtt" />
+		<description>In Harry Turtledove's Powerless, the citizens of the West Coast People's Democratic Republic know their place and they know what's expected of them. One day, however, one citizen decides not to hang the obligatory Workers of the World, Unite! propaganda poster in his window...and soon, the entire political order is crashing down around him. So, what does this work of alternative history tell us about our own political predicament, and what does it reveal about the dangers of political transitions? This month on Film, Literature and the New World Order, James discusses the Prometheus Award-nominated Powerless with author John C. A. Manley.</description>
+		<enclosure 
+			url="https://www.corbettreport.com/mp3/flnwo-powerless.mp3"
+			length="47337649"
+			type="audio/mpeg"/>
+		<guid>https://www.corbettreport.com/mp3/flnwo-powerless.mp3</guid>
+		<link>https://corbettreport.com/powerless-by-harry-turtledove/</link>
+		<pubDate>Thu, 21 May 2026 06:39:00 +0900</pubDate>
+		<itunes:duration>56:56</itunes:duration>
+		<itunes:image href="https://corbettreport.com/images/flnwo-powerless.jpg" />
+		<itunes:explicit>false</itunes:explicit>
+	</item>
+
+	<item>
+		<title>Join The First-Ever Corbett Report Livestream!</title>
+		<itunes:episode>02</itunes:episode>
+ 		<itunes:season>2</itunes:season>
+		<itunes:author>The Corbett Report</itunes:author>
+		<podcast:transcript url="https://www.corbettreport.com/vtt/flnwo-livestream.vtt" type="text/vtt" />
+		<description>In an effort to make the Film, Literature and The New World Order podcast more like a real book club, we're going to try something different: a livestream! That's right, for the first time in Corbett Report history I'm going to be livestreaming my upcoming conversation with John C. A. Manley about Harry Turtledove's Powerless.</description>
+		<enclosure 
+			url="https://www.corbettreport.com/mp3/flnwo-livestream.mp3"
+			length="4037562"
+			type="audio/mpeg"/>
+		<guid>https://www.corbettreport.com/mp3/flnwo-livestream.mp3</guid>
+		<link>https://corbettreport.com/join-the-first-ever-corbett-report-livestream/</link>
+		<pubDate>Sun, 17 May 2026 20:39:00 +0900</pubDate>
+		<itunes:duration>04:41</itunes:duration>
+		<itunes:image href="https://corbettreport.com/images/flnwo-livestream.jpg" />
+		<itunes:keywords>books,literature,discussion</itunes:keywords>
+		<itunes:explicit>false</itunes:explicit>
+	</item>
+
+	<item>
+		<title>The Return of Film, Literature and the New World Order</title>
+		<itunes:episode>01</itunes:episode>
+ 		<itunes:season>2</itunes:season>
+		<itunes:author>The Corbett Report</itunes:author>
+		<podcast:transcript url="https://www.corbettreport.com/vtt/flnwo-return.vtt" type="text/vtt" />
+		<description>Film, Literature and the New World Order is back! You do remember that long-abandoned podcast, don’t you? If not, you have some archive deep diving to do. And now, you have a new book to read in the next month. It’s called Powerless and it’s by Harry Turtledove. Happy reading!</description>
+		<enclosure 
+			url="https://www.corbettreport.com/mp3/flnwo-return.mp3"
+			length="3049989"
+			type="audio/mpeg"/>
+		<guid>https://www.corbettreport.com/mp3/flnwo-return.mp3</guid>
+		<link>https://corbettreport.com/flnwo43/</link>
+		<pubDate>Thu, 23 Apr 2026 08:31:00 +0900</pubDate>
+		<itunes:duration>04:18</itunes:duration>
+		<itunes:image href="https://corbettreport.com/images/flnwo-return.jpg" />
+		<itunes:keywords>books,literature,discussion</itunes:keywords>
+		<itunes:explicit>false</itunes:explicit>
+	</item>
+
+	<item>
+		<title>Conspiracy Theory (1997)</title>
+		<itunes:episode>43</itunes:episode>
+ 		<itunes:season>1</itunes:season>
+		<itunes:author>The Corbett Report</itunes:author>
+		<description>In this special surprise edition of Film, Literature and the New World Order, James joins the Big Puff Podcast to discuss Conspiracy Theory, the 1997 action drama starring Mel Gibson, Julia Roberts and Patrick Stewart. As silly as the movie may be, it actually makes for a very interesting discussion. Enjoy.</description>
+		<enclosure 
+			url="https://www.corbettreport.com/mp3/flnwo43.mp3"
+			length="61865046"
+			type="audio/mpeg"/>
+		<guid>https://www.corbettreport.com/mp3/flnwo43.mp3</guid>
+		<link>https://corbettreport.com/flnwo43/</link>
+		<pubDate>Tue, 05 Dec 2023 20:31:00 +0900</pubDate>
+		<itunes:duration>59:49</itunes:duration>
+		<itunes:image href="https://corbettreport.com/images/flnwo43.jpg" />
+		<itunes:keywords>movie, conspiracy</itunes:keywords>
+		<itunes:explicit>false</itunes:explicit>
+	</item>
+
+	<item>
+		<title>Aesop's Fables</title>
+		<itunes:episode>42</itunes:episode>
+ 		<itunes:season>1</itunes:season>
+		<itunes:author>The Corbett Report</itunes:author>
+		<description>On this edition of Film, Literature and the New World Order, James examines Aesop's Fables for some of the timeless wisdom that we can still benefit from here in the 21st century.</description>
+		<enclosure
+			url="https://www.corbettreport.com/mp3/flnwo42.mp3"
+			length="21999932"
+			type="audio/mpeg"/>
+		<guid>https://www.corbettreport.com/mp3/flnwo42.mp3</guid>
+		<link>https://corbettreport.com/aesops-fables-flnwo-42/</link>
+		<pubDate>Fri, 20 Sep 2019 16:31:00 +0900</pubDate>
+		<itunes:duration>22:31</itunes:duration>
+		<itunes:keywords>literature, classic</itunes:keywords>
+		<itunes:explicit>false</itunes:explicit>
+	</item>
+
+	<item>
+		<title>...And Then There Were None by Eric Frank Russell</title>
+		<itunes:episode>41</itunes:episode>
+ 		<itunes:season>1</itunes:season>
+		<itunes:author>The Corbett Report</itunes:author>
+		<description>Take Us To Your Leader! is the science fiction cliche...but what if there's no leader to be taken to, and no one to do the leading? In this edition of the Film, Literature and the New World Order series, James examines the philosophy of Eric Frank Russell's 1951 story And Then There Were None, and unlocks the secret of the most dangerous weapon.</description>
+		<enclosure url="http://www.corbettreport.com/mp3/flnwo41.mp3" length="57458106" type="audio/mpeg"/>
+		<guid>http://www.corbettreport.com/mp3/flnwo41.mp3</guid>
+		<link>https://corbettreport.com/flnwo41/</link>
+		<pubDate>Fri, 16 Mar 2018 16:31:00 +0900</pubDate>
+		<itunes:duration>59:28</itunes:duration>
+		<itunes:keywords>anarchy,philosophy,money</itunes:keywords>
+		<itunes:explicit>false</itunes:explicit>
+	</item>
+
+	<item>
+		<title>American Tabloid by James Ellroy</title>
+		<itunes:episode>40</itunes:episode>
+ 		<itunes:season>1</itunes:season>
+		<itunes:author>The Corbett Report</itunes:author>
+		<description>This month on Film, Literature and the New World Order, James is joined by Prof CJ of the Dangerous History podcast to explore James Elroy’s American Tabloid. What do you get when you have a novel with fictional FBI/CIA/Mafia/Anti-Castro Cuban stooges become embroiled in a years-long mess that ends up with the assassination of the president? A more plausible scenario than 99% of the documentaries and books out there on the subject, that’s what. Find out more in this edition of FLNWO.</description>
+		<enclosure url="http://www.corbettreport.com/mp3/flnwo40.mp3" length="48373772" type="audio/mpeg"/>
+		<guid>http://www.corbettreport.com/mp3/flnwo40.mp3</guid>
+		<link>https://corbettreport.com/james-ellroys-american-tabloid-flnwo-40/</link>
+		<pubDate>Mon, 21 Nov 2016 21:33:00 +0900</pubDate>
+		<itunes:duration>50:00</itunes:duration>
+		<itunes:keywords>jfk,history</itunes:keywords>
+		<itunes:explicit>false</itunes:explicit>
+	</item>
+
+	<item>
+		<title>Being There</title>
+		<itunes:episode>39</itunes:episode>
+ 		<itunes:season>1</itunes:season>
+		<itunes:author>The Corbett Report</itunes:author>
+		<description>Julian Charles of TheMindRenewed.com joins us this month to discuss Being There, the 1979 film by director Hal Ashby that follows the story of Chance the Gardener, a simple man with no experience of the outside world who is suddenly thrust onto the national political stage. Despite his complete lack of knowledge and experience (or precisely because of it) the powers behind the scenes float him as a potential candidate for next president of the United States. So is this a reflection of political reality, or broad satire? What does the movie tell us about the way modern media shapes the political landscape? Find out in this edition of Film, Literature and the New World Order.</description>
+		<enclosure url="http://www.corbettreport.com/mp3/flnwo39.mp3" length="57203974" type="audio/mpeg"/>
+		<guid>http://www.corbettreport.com/mp3/flnwo39.mp3</guid>
+		<link>https://corbettreport.com/being-there-flnwo-39/</link>
+		<pubDate>Mon, 17 Oct 2016 21:33:00 +0900</pubDate>
+		<itunes:duration>59:12</itunes:duration>
+		<itunes:keywords>media,propaganda,satire</itunes:keywords>
+		<itunes:explicit>false</itunes:explicit>
+	</item>
+
+	<item>
+		<title>The Purge: Election Year</title>
+		<itunes:episode>38</itunes:episode>
+ 		<itunes:season>1</itunes:season>
+		<itunes:author>The Corbett Report</itunes:author>
+		<description>The sElection is upon us and the tensions are rising as the summer of rage gives way to the autumn of our discontent. And wouldn’t you know it, Hollywood is already programming purges, legalized murder and anarchy into the population. This month on Film, Literature and the New World Order James Evan Pilato joins James Corbett to discuss The Purge: Election Year.</description>
+		<enclosure url="http://www.corbettreport.com/mp3/flnwo38.mp3" length="39203739" type="audio/mpeg"/>
+		<guid>http://www.corbettreport.com/mp3/flnwo38.mp3</guid>
+		<link>https://corbettreport.com/the-purge-election-year-flnwo-38/</link>
+		<pubDate>Mon, 19 Sep 2016 21:33:00 +0900</pubDate>
+		<itunes:duration>40:27</itunes:duration>
+		<itunes:keywords>elections,voting,anarchy</itunes:keywords>
+		<itunes:explicit>false</itunes:explicit>
+	</item>
+
+	<item>
+		<title>Rambo 3</title>
+		<itunes:episode>37</itunes:episode>
+ 		<itunes:season>1</itunes:season>
+		<itunes:author>The Corbett Report</itunes:author>
+		<description>Rambo III is silly popcorn entertainment. But it is silly popcorn entertainment that is set during the Soviet-Afghan war, and as such it reflects the standard propaganda narrative that was being fed to the American public at that time? So what do we make of this silly propaganda today, after 9/11 and the conquest of the brave freedomfighters of Afghanistan by NATO?</description>
+		<enclosure url="http://www.corbettreport.com/mp3/flnwo37.mp3" length="38322248" type="audio/mpeg"/>
+		<guid>http://www.corbettreport.com/mp3/flnwo37.mp3</guid>
+		<link>https://corbettreport.com/rambo-iii-flnwo-37/</link>
+		<pubDate>Mon, 22 Aug 2016 23:33:00 +0900</pubDate>
+		<itunes:duration>39:32</itunes:duration>
+		<itunes:keywords>afghanistan,history,propaganda,qaeda,cia</itunes:keywords>
+		<itunes:explicit>false</itunes:explicit>
+	</item>
+
+	<item>
+		<title>The Poetry of F.R. Scott</title>
+		<itunes:episode>36</itunes:episode>
+ 		<itunes:season>1</itunes:season>
+		<itunes:author>The Corbett Report</itunes:author>
+		<description>Francis Reginald Scott was a celebrated Canadian lawyer, constitutional expert, translator and scholar. And he was also the father of Peter Dale Scott. And the man who advised Pierre Elliot Trudeau to invoke the War Measures Act in 1970. Join us for this exploration of the poetry, life and fascinating career of F.R. Scott with the world’s foremost researcher on deep politics, Peter Dale Scott.</description>
+		<enclosure url="http://www.corbettreport.com/mp3/flnwo36.mp3" length="53450832" type="audio/mpeg"/>
+		<guid>http://www.corbettreport.com/mp3/flnwo36.mp3</guid>
+		<link>https://corbettreport.com/the-poetry-of-f-r-scott-flnwo-36/</link>
+		<pubDate>Wed, 29 Jun 2016 23:33:00 +0900</pubDate>
+		<itunes:duration>54:39</itunes:duration>
+		<itunes:keywords>canada,poetry,deep,politics</itunes:keywords>
+		<itunes:explicit>false</itunes:explicit>
+	</item>
+
+	<item>
+		<title>The Jungle by Upton Sinclair</title>
+		<itunes:episode>35</itunes:episode>
+ 		<itunes:season>1</itunes:season>
+		<itunes:author>The Corbett Report</itunes:author>
+		<description>You've probably heard all about Upton Sinclair's 1906 expose of the turn-of-the-century American meatpacking industry and the Chicago stockyards...but everything you've heard about it is wrong. The book wasn't an expose of the meatpackers, the legislation it inspired served to help the industry it sought to punish, and Sinclair himself hated the end result of his book, which aimed for the heart and hit the stomach by accident. Join us for this month's edition of the Film, Literature and the New World Order as we learn not to trust what's on the label of mainline history.</description>
+		<enclosure url="http://www.corbettreport.com/mp3/flnwo35.mp3" length="50186137" type="audio/mpeg"/>
+		<guid>http://www.corbettreport.com/mp3/flnwo35.mp3</guid>
+		<link>https://corbettreport.com/upton-sinclairs-the-jungle-flnwo-35/</link>
+		<pubDate>Mon, 30 May 2016 23:43:00 +0900</pubDate>
+		<itunes:duration>51:15</itunes:duration>
+		<itunes:keywords>regulations,government,socialism</itunes:keywords>
+		<itunes:explicit>false</itunes:explicit>
+	</item>
+
+	<item>
+		<title>Three Days of the Condor</title>
+		<itunes:episode>34</itunes:episode>
+ 		<itunes:season>1</itunes:season>
+		<itunes:author>The Corbett Report</itunes:author>
+		<description>On this edition of Film, Literature and the New World Order we talk to Sibel Edmonds of BoilingFrogsPost.com about the 1975 spy thriller, Three Days of the Condor. We explore the context of the film's release, the possible CIA involvement with the production itself, and what the film's ambiguous ending tells us about the nature of the deep state and the media's role in covering it up. We also discuss the future of Newsbud.</description>
+		<enclosure url="http://www.corbettreport.com/mp3/flnwo34.mp3" length="52614494" type="audio/mpeg"/>
+		<guid>http://www.corbettreport.com/mp3/flnwo34.mp3</guid>
+		<link>https://corbettreport.com/three-days-of-the-condor-flnwo-34/</link>
+		<pubDate>Mon, 18 Apr 2016 23:43:00 +0900</pubDate>
+		<itunes:duration>53:47</itunes:duration>
+		<itunes:keywords>via,media,journalism</itunes:keywords>
+		<itunes:explicit>false</itunes:explicit>
+	</item>
+
+	<item>
+		<title>The Moon Is A Harsh Mistress by Robert Heinlein</title>
+		<itunes:episode>33</itunes:episode>
+ 		<itunes:season>1</itunes:season>
+		<itunes:author>The Corbett Report</itunes:author>
+		<description>This month on Film, Literature and the New World Order David Friedman joins us to discuss Robert Heinlein’s science fiction classic, The Moon Is A Harsh Mistress. We discuss the power of Heinlein’s example of an anarchistic society and examine that society’s devolution into democracy. We also talk about whether books like this have value as metaphor or even blueprint for an anarchist transformation of society.</description>
+		<enclosure url="http://www.corbettreport.com/mp3/flnwo33.mp3" length="38967892" type="audio/mpeg"/>
+		<guid>http://www.corbettreport.com/mp3/flnwo33.mp3</guid>
+		<link>https://corbettreport.com/the-moon-is-a-harsh-mistress-flnwo-33/</link>
+		<pubDate>Mon, 14 Mar 2016 20:43:00 +0900</pubDate>
+		<itunes:duration>39:34</itunes:duration>
+		<itunes:keywords>anarchy,philosophy,law</itunes:keywords>
+		<itunes:explicit>false</itunes:explicit>
+	</item>
+
+	<item>
+		<title>The Big Short</title>
+		<itunes:episode>32</itunes:episode>
+ 		<itunes:season>1</itunes:season>
+		<itunes:author>The Corbett Report</itunes:author>
+		<description>The Big Short purports to tell the story of the housing bubble of the last decade and the subsequent global financial collapse…and it actually isn’t as terrible as you might think. Join James on this week’s edition of Film, Literature and the New World Order as we talk to Robert Wenzel of EconomicPolicyJournal.com about what The Big Short gets right and what it leaves out.</description>
+		<enclosure url="http://www.corbettreport.com/mp3/flnwo32.mp3" length="48054549" type="audio/mpeg"/>
+		<guid>http://www.corbettreport.com/mp3/flnwo32.mp3</guid>
+		<link>https://corbettreport.com/the-big-short-flnwo-32/</link>
+		<pubDate>Mon, 15 Feb 2016 20:43:00 +0900</pubDate>
+		<itunes:duration>49:02</itunes:duration>
+		<itunes:keywords>banks,economy,fed,reserve,bubble</itunes:keywords>
+		<itunes:explicit>false</itunes:explicit>
+	</item>
+
+	<item>
+		<title>The Manchurian Candidate</title>
+		<itunes:episode>31</itunes:episode>
+ 		<itunes:season>1</itunes:season>
+		<itunes:author>The Corbett Report</itunes:author>
+		<description>The Film, Literature and the New World Order podcast returns to its regular schedule after a brief hiatus with a conversation with Tim Kelly of the Our Interesting Times podcast about the 1962 film adaptation of Richard Condon’s 1959 novel The Manchurian Candidate. We discuss the details of the MK-ULTRA mind control program of the CIA that were still classified at the time of the movie and why/how these details were being put before the public in fictional form at that time.</description>
+		<enclosure url="http://www.corbettreport.com/mp3/flnwo31.mp3" length="44571288" type="audio/mpeg"/>
+		<guid>http://www.corbettreport.com/mp3/flnwo31.mp3</guid>
+		<link>https://corbettreport.com/the-manchurian-candidate-flnwo-31/</link>
+		<pubDate>Mon, 18 Jan 2016 16:43:00 +0900</pubDate>
+		<itunes:duration>45:24</itunes:duration>
+		<itunes:keywords>mind,control,mkultra</itunes:keywords>
+		<itunes:explicit>false</itunes:explicit>
+	</item>
+
+	<item>
+		<title>The Prestige</title>
+		<itunes:episode>30</itunes:episode>
+ 		<itunes:season>1</itunes:season>
+		<itunes:author>The Corbett Report</itunes:author>
+		<description>This month on Film, Literature and the New World Order we talk to Jay Dyer of JaysAnalysis.com about his review of the 2006 Christopher Nolan film, The Prestige. Topics discussed include twilight language and the revelation of the method, what Nikola Tesla signifies in the story, the art of misdirection, the similarities between stagecraft and statecraft, and much more.</description>
+		<enclosure url="http://www.corbettreport.com/mp3/flnwo30.mp3" length="41526025" type="audio/mpeg"/>
+		<guid>http://www.corbettreport.com/mp3/flnwo30.mp3</guid>
+		<link>https://corbettreport.com/the-prestige-flnwo-30/</link>
+		<pubDate>Mon, 21 Sep 2015 23:09:00 +0900</pubDate>
+		<itunes:duration>42:14</itunes:duration>
+		<itunes:keywords>art,magic</itunes:keywords>
+		<itunes:explicit>false</itunes:explicit>
+	</item>
+
+	<item>
+		<title>A Portrait Of The Artist As A Young Man by James Joyce</title>
+		<itunes:episode>29</itunes:episode>
+ 		<itunes:season>1</itunes:season>
+		<itunes:author>The Corbett Report</itunes:author>
+		<description>In this edition of Film, Literature and the New World Order James is joined by author, artist, podcaster and researcher Thomas Sheridan of ThomasSheridanArts.com. Together they tackle James Joyce's A Portrait of the Artist as a Young Man...and the entirety of the Joycean ouevre. Is Joyce the ultimate anti-imperialist, post-colonial, iconoclastic exile hero? The smith of the uncreated conscience? A literary magician? A man whose hand did many other things as well? All and none of the above? Yes I said yes he will yes.</description>
+		<enclosure url="http://www.corbettreport.com/mp3/flnwo29.mp3" length="53411357" type="audio/mpeg"/>
+		<guid>http://www.corbettreport.com/mp3/flnwo29.mp3</guid>
+		<link>https://corbettreport.com/a-portrait-of-the-artist-as-a-young-man-flnwo-29/</link>
+		<pubDate>Mon, 17 Aug 2015 21:09:00 +0900</pubDate>
+		<itunes:duration>54:37</itunes:duration>
+		<itunes:keywords>consciousness,art,magic</itunes:keywords>
+		<itunes:explicit>false</itunes:explicit>
+	</item>
+
+	<item>
+		<title>Daredevil</title>
+		<itunes:episode>28</itunes:episode>
+ 		<itunes:season>1</itunes:season>
+		<itunes:author>The Corbett Report</itunes:author>
+		<description>With their new Netflix original series, Daredevil, the Marvel Entertainment juggernaut of recent years looks set to grow even bigger. But given that Marvel is now owned by Disney, and given the long history of comic books being used for propaganda, and given the documented ties between Marvel and the Pentagon, what kind of cultural conditioning is this series subjecting us to? Are we facing a tide of propaganda of violence, and, if so, how should we react to it? Join us in this month's Film, Literature and the New World Order for an exploration of these issues with James Evan Pilato of MediaMonarchy.com</description>
+		<enclosure url="http://www.corbettreport.com/mp3/flnwo28.mp3" length="38460292" type="audio/mpeg"/>
+		<guid>http://www.corbettreport.com/mp3/flnwo28.mp3</guid>
+		<link>https://corbettreport.com/daredevil-flnwo-028/</link>
+		<pubDate>Sat, 08 Aug 2015 22:17:00 +0900</pubDate>
+		<itunes:duration>39:02</itunes:duration>
+		<itunes:keywords>propaganda,pentagon,cia</itunes:keywords>
+		<itunes:explicit>false</itunes:explicit>
+	</item>
+
+	<item>
+		<title>The Library of Babel by Jorge Luis Borges</title>
+		<itunes:episode>27</itunes:episode>
+ 		<itunes:season>1</itunes:season>
+		<itunes:author>The Corbett Report</itunes:author>
+		<description>The universe is the internet is the library is the internet is the universe. Or is it? And if so, who are the librarians? And if we have all the information we can ever want, does that mean we have knowledge or wisdom? If not, how do we make it? Or who will make it for us? Join James this month for a Film, Literature and the New World Order examination of The Library of Babel by Jorge Luis Borges.</description>
+		<enclosure url="http://www.corbettreport.com/mp3/flnwo27.mp3" length="46495568" type="audio/mpeg"/>
+		<guid>http://www.corbettreport.com/mp3/flnwo27.mp3</guid>
+		<link>https://corbettreport.com/the-library-of-babel-flnwo-27/</link>
+		<pubDate>Mon, 15 Jun 2015 23:17:00 +0900</pubDate>
+		<itunes:duration>47:25</itunes:duration>
+		<itunes:keywords>internet,google,cia</itunes:keywords>
+		<itunes:explicit>false</itunes:explicit>
+	</item>
+
+	<item>
+		<title>Brazil</title>
+		<itunes:episode>26</itunes:episode>
+ 		<itunes:season>1</itunes:season>
+		<itunes:author>The Corbett Report</itunes:author>
+		<description>Satire? Farce? Romance? Comedy? Documentary? Dream? Mundane reality? A subversive critique of the system, or merely more predictive programming of an inescapable tyranny? Join us on this month's edition of Film, Literature and the New World Order as we attempt to answer the deceptively simple question: What is Brazil?</description>
+		<enclosure url="http://www.corbettreport.com/mp3/flnwo26.mp3" length="36535586" type="audio/mpeg"/>
+		<guid>http://www.corbettreport.com/mp3/flnwo26.mp3</guid>
+		<link>https://corbettreport.com/brazil-flnwo-26/</link>
+		<pubDate>Mon, 18 May 2015 23:17:00 +0900</pubDate>
+		<itunes:duration>37:02</itunes:duration>
+		<itunes:keywords>terror,satire</itunes:keywords>
+		<itunes:explicit>false</itunes:explicit>
+	</item>
+
+	<item>
+		<title>Pink Cadillac</title>
+		<itunes:episode>25</itunes:episode>
+ 		<itunes:season>1</itunes:season>
+		<itunes:author>The Corbett Report</itunes:author>
+		<description>Pink Cadillac is a silly and forgettable action/comedy flick starring Dirty Harry himself, Clint Eastwood. So what on earth does this cornball 1989 film have to do with the FBI's Patriot Conspiracy, Timothy McVeigh and the OKC Bombing? Find out in this month's exploration of Film, Literature and the New World Order.</description>
+		<enclosure url="http://www.corbettreport.com/mp3/flnwo25.mp3" length="48984926" type="audio/mpeg"/>
+		<guid>http://www.corbettreport.com/mp3/flnwo25.mp3</guid>
+		<link>https://corbettreport.com/pink-cadillac-flnwo-25/</link>
+		<pubDate>Mon, 16 Mar 2015 23:17:00 +0900</pubDate>
+		<itunes:duration>50:00</itunes:duration>
+		<itunes:keywords>okc,fbi,militia</itunes:keywords>
+		<itunes:explicit>false</itunes:explicit>
+	</item>
+
+	<item>
+		<title>Narcissus and Goldmund by Herman Hesse</title>
+		<itunes:episode>24</itunes:episode>
+ 		<itunes:season>1</itunes:season>
+		<itunes:author>The Corbett Report</itunes:author>
+		<description>Logic and emotion. Language and image. Discipline and instinct. In his classic 1930 novel, Narcissus and Goldmund, Herman Hesse captures the essence of the duality of the human spirit. But while this duality is everywhere evident within us and those around us, is there a higher level of consciousness that combines both Narcissus’ and Goldmunds’ strengths? Is that the answer to the problems posed by fear, authority and tyranny? This month Tjeerd Andringa of the University of Groningen joins James for another fascinating dissection of a classic piece of literature.</description>
+		<enclosure url="http://www.corbettreport.com/mp3/flnwo24.mp3" length="54674613" type="audio/mpeg"/>
+		<guid>http://www.corbettreport.com/mp3/flnwo24.mp3</guid>
+		<link>https://corbettreport.com/narcissus-and-goldmund-flnwo-24/</link>
+		<pubDate>Mon, 16 Feb 2015 22:17:00 +0900</pubDate>
+		<itunes:duration>55:56</itunes:duration>
+		<itunes:keywords>psychology,duality</itunes:keywords>
+		<itunes:explicit>false</itunes:explicit>
+	</item>
+
+	<item>
+		<title>Philip Dru by Edward Mandell House</title>
+		<itunes:episode>23</itunes:episode>
+ 		<itunes:season>1</itunes:season>
+		<itunes:author>The Corbett Report</itunes:author>
+		<description>Richard Grove of TragedyandHope.com and PeaceRevolution.org joins us on this month's edition of Film, Literature and the New World Order to discuss Philip Dru: Administrator by Edward Mandell House. We examine the man behind the work and how the novel presages House's time as the power behind the throne of the Wilson presidency.</description>
+		<enclosure url="http://www.corbettreport.com/mp3/flnwo23.mp3" length="48000668" type="audio/mpeg"/>
+		<guid>http://www.corbettreport.com/mp3/flnwo23.mp3</guid>
+		<link>https://corbettreport.com/philip-dru-flnwo-23/</link>
+		<pubDate>Mon, 19 Jan 2015 17:17:00 +0900</pubDate>
+		<itunes:duration>50:00</itunes:duration>
+		<itunes:keywords>wilson,house,cfr,wwi,history</itunes:keywords>
+		<itunes:explicit>false</itunes:explicit>
+	</item>
+
+	<item>
+		<title>A Christmas Carol by Charles Dickens</title>
+		<itunes:episode>22</itunes:episode>
+ 		<itunes:season>1</itunes:season>
+		<itunes:author>The Corbett Report</itunes:author>
+		<description>On this edition of Film, Literature and the New World Order we are joined by Roderick Long of the Austro-Athenian Empire blog to discuss Charles Dickens' classic, A Christmas Carol. Is Ebeneezer Scrooge a model of the modern libertarian, or is this image a distortion of what it means to be libertarian? Join us for this very philosophical examination of the ghosts of Christmas past, present and future.</description>
+		<enclosure url="http://www.corbettreport.com/mp3/flnwo22.mp3" length="42936653" type="audio/mpeg"/>
+		<guid>http://www.corbettreport.com/mp3/flnwo22.mp3</guid>
+		<link>https://corbettreport.com/dickens-a-christmas-carol-flnwo-22/</link>
+		<pubDate>Mon, 15 Dec 2014 17:17:00 +0900</pubDate>
+		<itunes:duration>43:42</itunes:duration>
+		<itunes:keywords>christmas,philosophy,libertarianism,philanthropy</itunes:keywords>
+		<itunes:explicit>false</itunes:explicit>
+	</item>
+
+	<item>
+		<title>Tora, Tora, Tora!</title>
+		<itunes:episode>21</itunes:episode>
+ 		<itunes:season>1</itunes:season>
+		<itunes:author>The Corbett Report</itunes:author>
+		<description>On this edition of Film, Literature and the New World Order James Perloff, author of The Shadows of Power and Truth Is A Lonely Warrior, joins us to discuss the 1970 Hollywood/Japanese production, Tora, Tora Tora! We discuss Perloff's recent article on the Pearl Harbor deception, Pearl Harbor: Roosevelt’s 9/11 and the pieces of the Pearl Harbor puzzle that the movie leaves out. We get into the details of where the movie came from and how it paints Pearl Harbor as a tragic accident rather than a devious deception.</description>
+		<enclosure url="http://www.corbettreport.com/mp3/flnwo21.mp3" length="64540117" type="audio/mpeg"/>
+		<guid>http://www.corbettreport.com/mp3/flnwo21.mp3</guid>
+		<link>https://corbettreport.com/tora-tora-tora-flnwo-21/</link>
+		<pubDate>Fri, 14 Nov 2014 20:39:00 +0900</pubDate>
+		<itunes:duration>1:06:12</itunes:duration>
+		<itunes:keywords>wwii,pearl,harbour,false,flag,japan,us,war</itunes:keywords>
+		<itunes:explicit>false</itunes:explicit>
+	</item>
+
+	<item>
+		<title>Grave of the Fireflies</title>
+		<itunes:episode>20</itunes:episode>
+ 		<itunes:season>1</itunes:season>
+		<itunes:author>The Corbett Report</itunes:author>
+		<description>On this edition of Film, Literature and the New World Order James and Broc West of APPerspective.net discuss Grave of the Fireflies, the 1988 animated film from Studio Ghibli that just may be the greatest war movie ever made. Break out the tissues and prepare for some tears as we hash out the psychological scars this film leaves and examine the movie as a work of art, as an anti-war movie, as a moral tale, and as a stark reminder of how the victors write the history books.</description>
+		<enclosure url="http://www.corbettreport.com/mp3/flnwo20.mp3" length="56923233" type="audio/mpeg"/>
+		<guid>http://www.corbettreport.com/mp3/flnwo20.mp3</guid>
+		<link>https://corbettreport.com/grave-of-the-fireflies-flnwo-20/</link>
+		<pubDate>Mon, 20 Oct 2014 23:39:00 +0900</pubDate>
+		<itunes:duration>58:16</itunes:duration>
+		<itunes:keywords>war,crimes,firebombing,japan,wwii</itunes:keywords>
+		<itunes:explicit>false</itunes:explicit>
+	</item>
+
+	<item>
+		<title>Contagion</title>
+		<itunes:episode>19</itunes:episode>
+ 		<itunes:season>1</itunes:season>
+		<itunes:author>The Corbett Report</itunes:author>
+		<description>This month on Film, Literature and the New World Order, Tim Kilkenny of RevelationsRadioNews joins us to discuss the 2011 propaganda film, Contagion. We examine Participant Media, the media venture of billionaire Jeff Skoll that produces social action campaigns for each of its 55 films and seeks to shape public debate in five main target areas, including pandemic disease. In this episode, James and Tim dissect the propaganda techniques and message of the film and point out how the film seeks to shape the opinions of the audience.</description>
+		<enclosure url="http://www.corbettreport.com/mp3/flnwo19.mp3" length="52595671" type="audio/mpeg"/>
+		<guid>http://www.corbettreport.com/mp3/flnwo19.mp3</guid>
+		<link>https://corbettreport.com/contagion-flnwo-19/</link>
+		<pubDate>Mon, 15 Sep 2014 05:39:00 +0900</pubDate>
+		<itunes:duration>53:46</itunes:duration>
+		<itunes:keywords>ebola,pandemic,vaccine,cdc,who,propaganda</itunes:keywords>
+		<itunes:explicit>false</itunes:explicit>
+	</item>
+
+	<item>
+		<title>They Live</title>
+		<itunes:episode>18</itunes:episode>
+ 		<itunes:season>1</itunes:season>
+		<itunes:author>The Corbett Report</itunes:author>
+		<description>This month on the Film, Literature and New World Order podcast, James talks to Guillermo Jimenez of TracesofReality.com about They Live, John Carpenter's surprisingly prescient 1988 film about a society hypnotized and controlled by an alien species that cannot be seen directly. We discuss the film as a metaphor for the modern day truth movement viewpoint of a world controlled by a conspiratorial ruling elite, and what that metaphor can teach us about rebellion and resistance to the system as it exists.</description>
+		<enclosure url="http://www.corbettreport.com/mp3/flnwo18.mp3" length="43835247" type="audio/mpeg"/>
+		<guid>http://www.corbettreport.com/mp3/flnwo18.mp3</guid>
+		<link>https://corbettreport.com/they-live-flnwo-18/</link>
+		<pubDate>Mon, 18 Aug 2014 20:39:00 +0900</pubDate>
+		<itunes:duration>44:38</itunes:duration>
+		<itunes:keywords>conspiracy,media,truth,movement</itunes:keywords>
+		<itunes:explicit>false</itunes:explicit>
+	</item>
+
+	<item>
+		<title>Walden Two by B.F. Skinner</title>
+		<itunes:episode>17</itunes:episode>
+ 		<itunes:season>1</itunes:season>
+		<itunes:author>The Corbett Report</itunes:author>
+		<description>This month on the Film, Literature and New World Order podcast, James explores B.F. Skinner’s 1948 utopian novel, Walden Two. We discuss Skinner’s ideas of behavioural engineering, how they are employed in the novel, and why this raises the ire of the general reading public. We also interrogate the roots of behavioural “science” and find it to be ethically and intellectually bankrupt.</description>
+		<enclosure url="http://www.corbettreport.com/mp3/flnwo17.mp3" length="67318101" type="audio/mpeg"/>
+		<guid>http://www.corbettreport.com/mp3/flnwo17.mp3</guid>
+		<link>https://corbettreport.com/b-f-skinners-walden-two-flnwo-17/</link>
+		<pubDate>Tue, 29 Jul 2014 20:39:00 +0900</pubDate>
+		<itunes:duration>01:09:06</itunes:duration>
+		<itunes:keywords>psychology,science,behaviour,utopia,engineering</itunes:keywords>
+		<itunes:explicit>false</itunes:explicit>
+	</item>
+
+	<item>
+		<title>Charlie Wilson's War</title>
+		<itunes:episode>16</itunes:episode>
+ 		<itunes:season>1</itunes:season>
+		<itunes:author>The Corbett Report</itunes:author>
+		<description>How and why did the Afghan-Soviet war start? What was the CIA's involvement in the affair? Who did they support and what were they aiming at? If you're interested in the answers to these questions you won't find them in 2007's Hollywood drama, Charlie Wilson's War, but you will hear them discussed on this podcast. Join us today for another edition of Film, Literature and the New World Order as Pearse Redmond of Porkin's Policy Review joins us to dissect the propaganda and predictive programming of this CIA-Afghan cover up movie.</description>
+		<enclosure url="http://www.corbettreport.com/mp3/flnwo16.mp3" length="64772505" type="audio/mpeg"/>
+		<guid>http://www.corbettreport.com/mp3/flnwo16.mp3</guid>
+		<link>https://corbettreport.com/charlie-wilsons-war-flnwo-16/</link>
+		<pubDate>Mon, 16 Jun 2014 23:59:00 +0900</pubDate>
+		<itunes:duration>01:06:27</itunes:duration>
+		<itunes:keywords>afghanistan,cia,terror,taliban,propaganda</itunes:keywords>
+		<itunes:explicit>false</itunes:explicit>
+	</item>
+
+	<item>
+		<title>Island by Aldous Huxley</title>
+		<itunes:episode>15</itunes:episode>
+ 		<itunes:season>1</itunes:season>
+		<itunes:author>The Corbett Report</itunes:author>
+		<description>This month on Film, Literature and the New World Order we’re joined by Will Morgan of The Sync Book to discuss Aldous Huxley’s final novel, Island. A philosophical exploration of Huxley’s imagined utopia, Island raises the question of what paradise looks like and how it can be achieved. Join James and Will for this exploration of the subject from two different viewpoints and discover more about Huxley’s most overlooked work.</description>
+		<enclosure url="http://www.corbettreport.com/mp3/flnwo15.mp3" length="49764303" type="audio/mpeg"/>
+		<guid>http://www.corbettreport.com/mp3/flnwo15.mp3</guid>
+		<link>https://corbettreport.com/aldous-huxleys-island-flnwo-15/</link>
+		<pubDate>Mon, 19 May 2014 23:59:00 +0900</pubDate>
+		<itunes:duration>51:44</itunes:duration>
+		<itunes:keywords>huxley,utopia,island,paradise,buddha,eden,fall</itunes:keywords>
+		<itunes:explicit>false</itunes:explicit>
+	</item>
+
+	<item>
+		<title>Citizen Kane</title>
+		<itunes:episode>14</itunes:episode>
+ 		<itunes:season>1</itunes:season>
+		<itunes:author>The Corbett Report</itunes:author>
+		<description>This month on Film, Literature and the New World Order James teams up with James Evan Pilato of MediaMonarchy.com to dissect the man, the myth and the legend of Citizen Kane. From the brilliance of the film's production to an examination of the Hearst/Kane/Welles parallels to a discussion about art attacking power, this wide-ranging podcast covers it all.</description>
+		<enclosure url="http://www.corbettreport.com/mp3/flnwo14.mp3" length="49636525" type="audio/mpeg"/>
+		<guid>http://www.corbettreport.com/mp3/flnwo14.mp3</guid>
+		<link>https://corbettreport.com/citizen-kane-flnwo-14/</link>
+		<pubDate>Mon, 21 Apr 2014 22:59:00 +0900</pubDate>
+		<itunes:duration>51:36</itunes:duration>
+		<itunes:keywords>hearst,welles,power,money,influence</itunes:keywords>
+		<itunes:explicit>false</itunes:explicit>
+	</item>
+
+	<item>
+		<title>Leap of Faith</title>
+		<itunes:episode>13</itunes:episode>
+ 		<itunes:season>1</itunes:season>
+		<itunes:author>The Corbett Report</itunes:author>
+		<description>In this month's edition we talk to Sibel Edmonds of BoilingFrogsPost.com about Leap of Faith, the 1992 Hollywood flick starring Steve Martin. We talk about conmen and suckers, how and why people allow themselves to get fooled, and how the movie exposes (and reinforces?) the power of belief.</description>
+		<enclosure url="http://www.corbettreport.com/mp3/flnwo13.mp3" length="37020300" type="audio/mpeg"/>
+		<guid>http://www.corbettreport.com/mp3/flnwo13.mp3</guid>
+		<link>https://corbettreport.com/leap-of-faith-flnwo-13/</link>
+		<pubDate>Mon, 17 Mar 2014 23:59:00 +0900</pubDate>
+		<itunes:duration>38:28</itunes:duration>
+		<itunes:keywords>conman,hope,change,obama,belief,miracle,faith</itunes:keywords>
+		<itunes:explicit>false</itunes:explicit>
+	</item>
+
+	<item>
+		<title>This Is What We Do by Tom Hansen</title>
+		<itunes:episode>12</itunes:episode>
+ 		<itunes:season>1</itunes:season>
+		<itunes:author>The Corbett Report</itunes:author>
+		<description>Jack Blood of Deadlinelive.info joins us for this month’s edition of Film, Literature and the New World Order, where we discuss Tom Hansen’s 2013 novel, This Is What We Do. We talk about the themes raised in the book, including the idea of a global leaderless revolution. We also discuss the role of violence in revolution and why such a revolution hasn’t taken place yet.</description>
+		<enclosure url="http://www.corbettreport.com/mp3/flnwo12.mp3" length="37735852" type="audio/mpeg"/>
+		<guid>http://www.corbettreport.com/mp3/flnwo12.mp3</guid>
+		<link>https://corbettreport.com/this-is-what-we-do-flnwo12/</link>
+		<pubDate>Tue, 18 Feb 2014 10:54:00 +0900</pubDate>
+		<itunes:duration>39:12</itunes:duration>
+		<itunes:keywords>fiction,novel,revolution,bankers,violence</itunes:keywords>
+		<itunes:explicit>false</itunes:explicit>
+	</item>
+
+	<item>
+		<title>Wall Street / Money Never Sleeps</title>
+		<itunes:episode>11</itunes:episode>
+ 		<itunes:season>1</itunes:season>
+		<itunes:author>The Corbett Report</itunes:author>
+		<description>Today on the Film, Literature and New World Order series, James and Richard Grove of the Tragedy and Hope community and the Peace Revolution podcast discuss Oliver Stone's 1987 flick, Wall Street, and its 2010 follow-up, Money Never Sleeps. We discuss the movies' historical context and significance, as well as how they relate to Grove's own Wall Street whistleblowing experience.</description>
+		<enclosure url="http://www.corbettreport.com/mp3/flnwo11.mp3" length="64723186" type="audio/mpeg"/>
+		<guid>http://www.corbettreport.com/mp3/flnwo11.mp3</guid>
+		<link>https://corbettreport.com/wall-street-money-never-sleeps-flnwo-11/</link>
+		<pubDate>Mon, 20 Jan 2014 23:45:00 +0900</pubDate>
+		<itunes:duration>01:07:19</itunes:duration>
+		<itunes:keywords>whistleblower,sec,money,greed,psychopathy</itunes:keywords>
+		<itunes:explicit>false</itunes:explicit>
+	</item>
+
+	<item>
+		<title>Trollhunter</title>
+		<itunes:episode>010</itunes:episode>
+ 		<itunes:season>1</itunes:season>
+		<itunes:author>The Corbett Report</itunes:author>
+		<description>In this month's edition of Film, Literature and the New World Order, Tom Secker joins us to talk about Trollhunter, a 2010 Norwegian found footage mockumentary about a secret government agency that is dedicated to disposing of (and concealing evidence of) trolls. We talk about the mockumentary genre, conspiritainment, how socialist societies deal with national security threats, and much more.</description>
+		<enclosure url="http://www.corbettreport.com/mp3/flnwo10.mp3" length="37083693" type="audio/mpeg"/>
+		<guid>http://www.corbettreport.com/mp3/flnwo10.mp3</guid>
+		<link>https://corbettreport.com/trollhunter-flnwo-10/</link>
+		<pubDate>Mon, 16 Dec 2013 23:45:00 +0900</pubDate>
+		<itunes:duration>38:35</itunes:duration>
+		<itunes:keywords>conspiracy,mockumentary,conspiritainment</itunes:keywords>
+		<itunes:explicit>false</itunes:explicit>
+	</item>
+
+	<item>
+		<title>Kim by Rudyard Kipling</title>
+		<itunes:episode>498</itunes:episode>
+ 		<itunes:season>1</itunes:season>
+		<itunes:author>The Corbett Report</itunes:author>
+		<description>In his 1901 novel, Kim, Rudyard Kipling paints a vivid portrait of an orphaned vagabond in 19th century India. After joining himself to a Tibetan lama on a spiritual quest, Kim stumbles into the middle of the Great Game for imperial conquest of Central Asia between Russia and Britain. Joining us to examine the continuing importance of this novel is David L. Smith of the Geneva Business Insider.</description>
+		<enclosure url="http://www.corbettreport.com/mp3/flnwo09.mp3" length="35922690" type="audio/mpeg"/>
+		<guid>http://www.corbettreport.com/mp3/flnwo09.mp3</guid>
+		<link>https://corbettreport.com/kiplings-kim-flnwo-09/</link>
+		<pubDate>Thu, 14 Nov 2013 23:45:00 +0900</pubDate>
+		<itunes:duration>37:23</itunes:duration>
+		<itunes:keywords>geopolitics,imperialism,empire,colonialism,kipping,nobel</itunes:keywords>
+		<itunes:explicit>false</itunes:explicit>
+	</item>
+
+	<item>
+		<title>Gaslight</title>
+		<itunes:episode>08</itunes:episode>
+ 		<itunes:season>1</itunes:season>
+		<itunes:author>The Corbett Report</itunes:author>
+		<description>In this edition of Film, Literature and the New World Order we welcome Thomas Sheridan, author of The Anvil of the Psyche, to discuss Gaslight, the 1940 British psychological thriller that introduced us to the concept of gaslighting. In the discussion we point out how common gaslighting is, ask Are you being gaslighted?, talk about techniques for defending oneself from gaslighting, and talk about how this technique is used on a societal level by the psychopaths at the top of the pyramid.</description>
+		<enclosure url="http://www.corbettreport.com/mp3/flnwo08.mp3" length="39308523" type="audio/mpeg"/>
+		<guid>http://www.corbettreport.com/mp3/flnwo08.mp3</guid>
+		<link>https://corbettreport.com/gaslight-flnwo-08/</link>
+		<pubDate>Mon, 16 Sep 2013 23:45:00 +0900</pubDate>
+		<itunes:duration>40:54</itunes:duration>
+		<itunes:keywords>psychopath,manipulation,society,defense,solutions</itunes:keywords>
+		<itunes:explicit>false</itunes:explicit>
+	</item>
+
+	<item>
+		<title>The Lord of the Rings</title>
+		<itunes:episode>07</itunes:episode>
+ 		<itunes:season>1</itunes:season>
+		<itunes:author>The Corbett Report</itunes:author>
+		<description>The Lord of the Rings is an epic tale of good and evil, centering around a lowly hobbit's quest to destroy the One Ring with its magical power before it falls into the hands of Sauron, the dark lord. The story is well-known by now, if not in its own right then from the popular Hollywood adaptations of the tale. But what is the deeper significance of the story? What does the ring really stand for? Is the ring a symbol of our quest for political power, and if so, then was Tolkein an anarchist? Join us this month on Film, Literature and the New World Order as we explore these issues with Andrew Hoffman, co-host of the Revelations Radio News podcast and author of The New World Order and the Eugenics Wars.</description>
+		<enclosure url="http://www.corbettreport.com/mp3/flnwo07.mp3" length="47530593" type="audio/mpeg"/>
+		<guid>http://www.corbettreport.com/mp3/flnwo07.mp3</guid>
+		<link>https://corbettreport.com/the-lord-of-the-rings-flnwo-07/</link>
+		<pubDate>Mon, 19 Aug 2013 20:55:00 +0900</pubDate>
+		<itunes:duration>49:28</itunes:duration>
+		<itunes:keywords>literature,politics,power,anarchy,symbolism</itunes:keywords>
+		<itunes:explicit>false</itunes:explicit>
+	</item>
+
+	<item>
+		<title>Enemy of the State</title>
+		<itunes:episode>06</itunes:episode>
+ 		<itunes:season>1</itunes:season>
+		<itunes:author>The Corbett Report</itunes:author>
+		<description>Enemy of the State is a typical Jerry Bruckheimer Hollywood blockbuster, including a Hollywood A-list cast and enough chases and explosions to keep even the most easily distracted fixated on the screen. But beneath the Hollywood gloss there is a remarkably prescient story about total government surveillance...and the risks associated with that power. Join us this week as we examine the CIA-approved predictive programming of this 1998 action flick.</description>
+		<enclosure url="http://www.corbettreport.com/mp3/flnwo06.mp3" length="34838877" type="audio/mpeg"/>
+		<guid>http://www.corbettreport.com/mp3/flnwo06.mp3</guid>
+		<link>https://corbettreport.com/enemy-of-the-state-flnwo-06/</link>
+		<pubDate>Mon, 15 Jul 2013 23:55:00 +0900</pubDate>
+		<itunes:duration>36:15</itunes:duration>
+		<itunes:keywords>nsa,intelligence,panopticon,spying</itunes:keywords>
+		<itunes:explicit>false</itunes:explicit>
+	</item>
+
+	<item>
+		<title>The Catcher in the Rye</title>
+		<itunes:episode>05</itunes:episode>
+ 		<itunes:season>1</itunes:season>
+		<itunes:author>The Corbett Report</itunes:author>
+		<description>The Catcher in the Rye. Since it's publication in 1951, it has become an iconic work of American literature. In its gritty idiomatic style, it has captured the imagination of generations of disaffected young boys. But is there something more to the novel than young teenage angst? Today on the program we explore the appearance of this book in the assassination of John Lennon and the attempted assassination of Ronald Reagan. We also explore the real roots of Holden Caufield's angst in childhood sexual abuse.</description>
+		<enclosure url="http://www.corbettreport.com/mp3/flnwo05.mp3" length="34122881" type="audio/mpeg"/>
+		<guid>http://www.corbettreport.com/mp3/flnwo05.mp3</guid>
+		<link>https://corbettreport.com/the-catcher-in-the-rye-flnwo-05/</link>
+		<pubDate>Mon, 17 Jun 2013 18:55:00 +0900</pubDate>
+		<itunes:duration>35:30</itunes:duration>
+		<itunes:keywords>chapman,lennon,hinckley,reagan</itunes:keywords>
+		<itunes:explicit>false</itunes:explicit>
+	</item>
+
+	<item>
+		<title>Soylent Green</title>
+		<itunes:episode>04</itunes:episode>
+ 		<itunes:season>1</itunes:season>
+		<itunes:author>The Corbett Report</itunes:author>
+		<description>This month on Film, Literature and the New World Order we talk to James Evan Pilato of MediaMonarchy.com about Soylent Green, the 1973 sci-fi movie based on the 1966 novel Make Room! Make Room! by Harry Harrison. We discuss the differences between the book and the movie, the eminent personage who wrote the introduction to the book, and how the story has been used to predictively program some of the favourite memes of the eugenics propagandists.</description>
+		<enclosure url="http://www.corbettreport.com/mp3/flnwo04.mp3" length="49612024" type="audio/mpeg"/>
+		<guid>http://www.corbettreport.com/mp3/flnwo04.mp3</guid>
+		<link>https://corbettreport.com/soylent-green-flnwo-04/</link>
+		<pubDate>Mon, 15 Apr 2013 18:28:00 +0900</pubDate>
+		<itunes:duration>47:49</itunes:duration>
+		<itunes:keywords>overpopulation,eugenics</itunes:keywords>
+		<itunes:explicit>false</itunes:explicit>
+	</item>
+
+	<item>
+		<title>The Secret Agent</title>
+		<itunes:episode>03</itunes:episode>
+ 		<itunes:season>1</itunes:season>
+		<itunes:author>The Corbett Report</itunes:author>
+		<description>This month on Film, Literature and the New World Order we talk to Tom Secker of SpyCulture.com about Joseph Conrad’s 1907 classic, The Secret Agent. From anarchy to agent provocateurs and shady police dealings, Conrad’s work has been hailed as a chillingly accurate prediction of terrorism in the 20th century…not to mention the 21st. Don’t miss this fascinating and in-depth conversation about this thought-provoking literary masterpiece.</description>
+		<enclosure url="http://www.corbettreport.com/mp3/flnwo03.mp3" length="49612024" type="audio/mpeg"/>
+		<guid>http://www.corbettreport.com/mp3/flnwo03.mp3</guid>
+		<link>https://corbettreport.com/the-secret-agent-flnwo-03/</link>
+		<pubDate>Mon, 18 Mar 2013 22:33:00 +0900</pubDate>
+		<itunes:duration>51:38</itunes:duration>
+		<itunes:keywords>anarchy,revolution,terror,provocateur,conrad</itunes:keywords>
+		<itunes:explicit>false</itunes:explicit>
+	</item>
+
+	<item>
+		<title>Syriana</title>
+		<itunes:episode>02</itunes:episode>
+ 		<itunes:season>1</itunes:season>
+		<itunes:author>The Corbett Report</itunes:author>
+		<description>Syriana is a rarity in the land of Hollywood fluff and schlock; a political thriller that revolves around plot and character, not car chases and explosions. The movie pushes the boundary of mainstream moviemaking, with no clear good guys, no easy answers and no happy ending. But for all its complexity, does the story fall back on liberal establishment narratives of blowback and corruption? In this edition of the Film, Literature and the New World Order series, we examine the roots of Syriana in the experiences of ex-CIA agent Bob Baer, and unpack this sophisticated example of second order propaganda.</description>
+		<enclosure url="http://www.corbettreport.com/mp3/flnwo02.mp3" length="49819561" type="audio/mpeg"/>
+		<guid>http://www.corbettreport.com/mp3/flnwo02.mp3</guid>
+		<link>https://corbettreport.com/syriana-flnwo-02/</link>
+		<pubDate>Mon, 18 Feb 2013 21:33:00 +0900</pubDate>
+		<itunes:duration>51:52</itunes:duration>
+		<itunes:keywords>syriana,cia,terror,oil</itunes:keywords>
+		<itunes:explicit>false</itunes:explicit>
+	</item>
+
+	<item>
+		<title>The Call of the Wild</title>
+		<itunes:episode>01</itunes:episode>
+ 		<itunes:season>1</itunes:season>
+		<itunes:author>The Corbett Report</itunes:author>
+		<description>In the inaugural edition of this Film, Literature and the New World Order series, we examine The Call of the Wild, the 1903 novel by Jack London. Joined by Aaron Franz of TheAgeofTransitions.com, we examine the book in relation to eugenics, social Darwinism, and the possibility of breaking our social conditioning. Aaron also reveals the author's connection to the Bohemian Grove.</description>
+		<enclosure url="http://www.corbettreport.com/mp3/flnwo01.mp3" length="37876252" type="audio/mpeg"/>
+		<guid>http://www.corbettreport.com/mp3/flnwo01.mp3</guid>
+		<link>https://corbettreport.com/the-call-of-the-wild-flnwo-01/</link>
+		<pubDate>Mon, 21 Jan 2013 16:33:00 +0900</pubDate>
+		<itunes:duration>39:26</itunes:duration>
+		<itunes:keywords>literature,book,eugenics,philosophy,critique</itunes:keywords>
+		<itunes:explicit>false</itunes:explicit>
+	</item>
+
+</channel>
+</rss>
