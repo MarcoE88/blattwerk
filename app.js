@@ -22,11 +22,20 @@ const FONTS = [
 ];
 const MARGINS = { s: 16, m: 26, l: 40 };
 const DEFAULT_SETTINGS = {
-  theme: 'paper', font: 'newyork', fontSize: 20, lineHeight: 1.6, margin: 'm',
+  theme: 'paper', font: 'newyork', fontSize: 22, lineHeight: 1.6, margin: 'm',
   layout: 'pages', justify: true, autoFullText: true, showImages: true, autoRefresh: true, proxy: '',
 };
 const settings = Object.assign({}, DEFAULT_SETTINGS, JSON.parse(localStorage.getItem('bw.settings') || '{}'));
 const saveSettings = () => localStorage.setItem('bw.settings', JSON.stringify(settings));
+// Neue Version: Schrift etwas größer, Feeds sofort neu laden
+const APP_VERSION = '13';
+if (localStorage.getItem('bw.ver') !== APP_VERSION) {
+  if (!localStorage.getItem('bw.fs22') && settings.fontSize <= 21) settings.fontSize += 2;
+  localStorage.setItem('bw.fs22', '1');
+  saveSettings();
+  localStorage.removeItem('bw.lastRefresh');
+  localStorage.setItem('bw.ver', APP_VERSION);
+}
 
 /* ---------------- Feeds ---------------- */
 const SUGGESTIONS = [
@@ -459,26 +468,29 @@ function thumbFromContent(item) {
 }
 
 /* Ältere Artikel nachladen (WordPress-Feeds kennen ?paged=2,3 …) */
-const BACKFILL_SINCE = Date.parse('2026-11-01T00:00:00+01:00');
+const BACKFILL_SINCE = Date.parse('2026-01-01T00:00:00+01:00');
 const canPage = (url) => /\/feed\/?(atom\/?|rss2?\/?)?$|[?&]feed=/.test(url);
 function pagedUrl(url, n) { const u = new URL(url); u.searchParams.set('paged', n); return u.href; }
 
 async function backfillFeed(feed) {
-  if (feed.backfilled === 'v1' || feedErrors[feed.id] || !canPage(feed.url)) return;
-  const own = () => Array.from(items.values()).filter((x) => x.feedId === feed.id);
-  if (own().some((x) => x.date < BACKFILL_SINCE)) { feed.backfilled = 'v1'; return; }
-  for (let n = 2; n <= 15; n++) {
+  if (feed.backfilled === 'v2' || feedErrors[feed.id] || !canPage(feed.url)) return;
+  const idx = await loadCacheIndex();
+  const inCache = (u) => !!(idx.files && idx.files[u]);
+  const useCache = inCache(feed.url);
+  let complete = false;
+  for (let n = 2; n <= 80; n++) {
+    const url = pagedUrl(feed.url, n);
+    if (useCache && !inCache(url)) { complete = true; break; } // der Server hat nicht mehr Seiten
     let parsed;
-    try { parsed = parseFeed(await fetchText(pagedUrl(feed.url, n)), feed.url); } catch { break; }
-    if (!parsed || !parsed.items.length) break;
+    try { parsed = parseFeed(await fetchText(url), feed.url); } catch { break; }
+    if (!parsed || !parsed.items.length) { complete = true; break; }
     const all = parsed.items.map((r) => makeItem(feed, r));
     const fresh = all.filter((x) => !items.has(x.id) && x.date >= BACKFILL_SINCE);
     fresh.forEach((x) => { thumbFromContent(x); items.set(x.id, x); });
-    if (fresh.length) { await DB.putMany(fresh); renderList(true); }
-    if (!fresh.length || all.some((x) => x.date < BACKFILL_SINCE)) break;
+    if (fresh.length) { await DB.putMany(fresh); renderList(true); renderSources(); }
+    if (all.some((x) => x.date < BACKFILL_SINCE)) { complete = true; break; }
   }
-  feed.backfilled = 'v1';
-  saveFeeds();
+  if (complete) { feed.backfilled = 'v2'; saveFeeds(); }
 }
 
 async function refreshAll(onlyFeed) {
@@ -505,14 +517,14 @@ async function refreshAll(onlyFeed) {
 }
 
 function prune() {
-  const cutoff = Date.now() - 45 * 864e5;
+  const cutoff = Math.min(BACKFILL_SINCE, Date.now() - 45 * 864e5);
   const byFeed = {};
   for (const it of items.values()) (byFeed[it.feedId] = byFeed[it.feedId] || []).push(it);
   const del = [];
   for (const [fid, arr] of Object.entries(byFeed)) {
     if (!feedById(fid)) { arr.filter((x) => !x.starred).forEach((x) => del.push(x.id)); continue; }
     arr.sort((a, b) => b.date - a.date);
-    arr.forEach((x, idx) => { if (!x.starred && x.read && (idx >= 300 || x.date < cutoff)) del.push(x.id); });
+    arr.forEach((x, idx) => { if (!x.starred && x.read && (idx >= 2000 || x.date < cutoff)) del.push(x.id); });
   }
   if (del.length) { del.forEach((id) => items.delete(id)); DB.del(del); }
 }

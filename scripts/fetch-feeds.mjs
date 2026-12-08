@@ -13,9 +13,9 @@ import { Readability } from '@mozilla/readability';
 
 const ROOT = path.resolve(path.dirname(new URL(import.meta.url).pathname), '..');
 const DATA = path.join(ROOT, 'data');
-const BACKFILL_SINCE = Date.parse('2026-11-01T00:00:00+01:00');
-const KEEP_DAYS = 60;
-const MAX_FULL_PER_RUN = 120;
+const BACKFILL_SINCE = Date.parse('2026-01-01T00:00:00+01:00');
+const KEEP_DAYS = 400;
+const MAX_FULL_PER_RUN = 400;
 const UA = 'Mozilla/5.0 (Macintosh; Intel Mac OS X 14_0) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.0 Safari/605.1.15';
 
 const quiet = new VirtualConsole();
@@ -103,7 +103,7 @@ async function doFeed(url) {
   store(feedUrl, buf, 'xml');
   const all = [...items];
   if (canPage(feedUrl) && items.length && !items.some((i) => i.date < BACKFILL_SINCE)) {
-    for (let n = 2; n <= 15; n++) {
+    for (let n = 2; n <= 80; n++) {
       const pu = pagedUrl(feedUrl, n);
       try {
         const r = await get(pu);
@@ -152,12 +152,14 @@ await Promise.all(Array.from({ length: 4 }, async () => {
 
 // Volltexte (bereits geholte werden wiederverwendet)
 let j = 0, fresh = 0;
+const fullErr = {};
 const links = [...new Set(fullCandidates)];
 await Promise.all(Array.from({ length: 4 }, async () => {
   while (j < links.length) {
     const link = links[j++];
     if (!prev.full[link] && fresh >= MAX_FULL_PER_RUN) continue;
-    try { if ((await doFull(link)) === 'new') fresh++; } catch (e) { /* ignorieren */ }
+    try { if ((await doFull(link)) === 'new') fresh++; }
+    catch (e) { const k = new URL(link).hostname + ': ' + e.message; fullErr[k] = (fullErr[k] || 0) + 1; }
   }
 }));
 // Volltexte, die gerade nicht mehr im Feed stehen, noch eine Weile behalten
@@ -173,5 +175,6 @@ const used = new Set([...Object.values(index.files), ...Object.values(index.full
 for (const dir of ['f', 't']) {
   for (const f of fs.readdirSync(path.join(DATA, dir))) if (!used.has(`${dir}/${f}`)) fs.unlinkSync(path.join(DATA, dir, f));
 }
+console.log('Volltext-Fehler:', JSON.stringify(fullErr, null, 1));
 fs.writeFileSync(path.join(DATA, 'index.json'), JSON.stringify(index, null, 1));
 console.log(`Fertig: ${Object.keys(index.files).length} Feed-Dateien, ${Object.keys(index.full).length} Volltexte (${fresh} neu), ${Object.keys(index.errors).length} Fehler`);
