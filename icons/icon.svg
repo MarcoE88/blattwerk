@@ -15,9 +15,15 @@
   </defs>
   <rect width="1024" height="1024" fill="url(#bg)"/>
   <!-- open book -->
-  <g fill="none" stroke="url(#blue)" stroke-width="34" stroke-linejoin="round" stroke-linecap="round">
+  <g fill="url(#blue)" stroke="url(#blue)" stroke-width="34" stroke-linejoin="round" stroke-linecap="round">
     <path d="M512 812 C 430 752 320 736 196 756 L 196 492 C 320 472 430 488 512 548 Z"/>
     <path d="M512 812 C 594 752 704 736 828 756 L 828 492 C 704 472 594 488 512 548 Z"/>
+  </g>
+  <!-- Buchrücken und Zeilen -->
+  <path d="M512 552 L 512 806" stroke="#0d2a85" stroke-width="12" stroke-linecap="round"/>
+  <g fill="none" stroke="#9dbcff" stroke-opacity=".55" stroke-width="12" stroke-linecap="round">
+    <path d="M262 572 C 340 562 400 570 450 590"/><path d="M262 632 C 340 622 400 630 450 650"/><path d="M262 692 C 340 682 400 690 450 710"/>
+    <path d="M762 572 C 684 562 624 570 574 590"/><path d="M762 632 C 684 622 624 630 574 650"/><path d="M762 692 C 684 682 624 690 574 710"/>
   </g>
   <!-- feed waves rising from the spine -->
   <circle cx="512" cy="470" r="38" fill="url(#red)"/>

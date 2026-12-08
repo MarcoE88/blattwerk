@@ -1,5 +1,5 @@
 /* Blattwerk Service Worker: App-Dateien offline verfügbar machen */
-const CACHE = 'blattwerk-v8';
+const CACHE = 'blattwerk-v9';
 const SHELL = [
   './', 'index.html', 'styles.css', 'app.js', 'manifest.webmanifest', 'vendor/Readability.js',
   'icons/icon.svg', 'icons/apple-touch-icon.png', 'icons/icon-192.png', 'icons/icon-512.png', 'icons/favicon-32.png',
