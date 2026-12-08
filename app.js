@@ -577,6 +577,8 @@ function articleBodyHtml(it) {
 
 function renderArticle(progress = 0) {
   const it = reader.item;
+  const orig = $('#btn-original');
+  if (it.link) { orig.href = it.link; orig.hidden = false; } else { orig.removeAttribute('href'); orig.hidden = true; }
   const feed = feedById(it.feedId) || {};
   const body = articleBodyHtml(it);
   const author = it.fullByline || it.author;
