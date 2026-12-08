@@ -16,5 +16,15 @@
  "https://www.nachdenkseiten.de/?feed=rss2",
  "https://multipolar-magazin.de/",
  "https://overton-magazin.de/feed/",
- "https://www.telepolis.de/news-atom.xml"
+ "https://www.telepolis.de/news-atom.xml",
+ "https://www.corbettreport.com/articlerss.xml",
+ "https://www.corbettreport.com/newrss.xml",
+ "https://www.corbettreport.com/newinterviewrss.xml",
+ "https://www.corbettreport.com/videorss.xml",
+ "https://www.corbettreport.com/qfcrss.xml",
+ "https://www.corbettreport.com/solutionswatchrss.xml",
+ "https://www.corbettreport.com/propagandawatchrss.xml",
+ "https://www.corbettreport.com/flnworss.xml",
+ "https://www.corbettreport.com/radiorss.xml",
+ "https://www.corbettreport.com/wrarss.xml"
 ]
