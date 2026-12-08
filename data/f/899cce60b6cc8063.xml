@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>urn:uuid:5b5c8d6d-a32f-4621-8f96-5caa114f82f7</id>
     <title/>
-    <updated>2026-12-08T13:00:00.000Z</updated>
+    <updated>2026-12-08T23:00:00.000Z</updated>
     <generator>Heise - Content</generator>
     <author>
         <name>Telepolis</name>
@@ -10,6 +10,15 @@
     </author>
     <link rel="alternate" href="https://www.telepolis.de/feed.xml"/>
     <rights>Copyright (c) Heise Medien</rights>
+    <entry>
+        <title type="html"><![CDATA[China schließt Design des nächsten Hochgeschwindigkeitszugs CR450 ab]]></title>
+        <id>urn:bid:5215767</id>
+        <link href="https://www.telepolis.de/article/China-schliesst-Design-des-naechsten-Hochgeschwindigkeitszugs-CR450-ab-11553109.html"/>
+        <updated>2026-12-08T23:00:00.000Z</updated>
+        <summary type="html"><![CDATA[Der CR450 verbraucht bei 400 km/h so viel Energie wie sein Vorgänger bei 350. Peking feiert den Durchbruch. Bleibt die Frage, wann der Zug wirklich fährt.]]></summary>
+        <content type="html"><![CDATA[<section><a href="https://www.telepolis.de/article/China-schliesst-Design-des-naechsten-Hochgeschwindigkeitszugs-CR450-ab-11553109.html"><img src="https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/1/5/7/6/7/CR450AF-0201_at_CARS_Testing_Track__20250213152718_-d9b1c812a6240f65.jpeg?height=300&amp;org_if_sml=1&amp;q=75" alt="Ein Hochgeschwindigkeitszug auf einer Schiene"/></a><p>Der CR450 verbraucht bei 400 km/h so viel Energie wie sein Vorgänger bei 350. Peking feiert den Durchbruch. Bleibt die Frage, wann der Zug wirklich fährt.</p></section>]]></content>
+        <published>2026-12-08T23:00:00.000Z</published>
+    </entry>
     <entry>
         <title type="html"><![CDATA[Hamburg prüft wieder: Wenn der Verfassungsschutz Berufswege mitbestimmt]]></title>
         <id>urn:bid:5215640</id>
@@ -900,14 +909,5 @@
         <summary type="html"><![CDATA[Seit 2021 zahlt der Bund für nicht recycelte Verpackungen an die EU. Hersteller blockieren eine nationale Steuer, viele Verpackungen sind nicht recycelbar.]]></summary>
         <content type="html"><![CDATA[<section><a href="https://www.telepolis.de/article/Plastikabgabe-an-die-EU-Warum-sie-weder-Verbraucher-noch-Umwelt-erreicht-11537353.html"><img src="https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/0/7/7/8/5/plastik-2-eb520ec0796e986c.jpeg?height=300&amp;org_if_sml=1&amp;q=75" alt="Plastikmüll mit Geldschien in Flasche und Aufdrucken Feuer und Export"/></a><p>Seit 2021 zahlt der Bund für nicht recycelte Verpackungen an die EU. Hersteller blockieren eine nationale Steuer, viele Verpackungen sind nicht recycelbar.</p></section>]]></content>
         <published>2026-11-26T07:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Delta statt Palantir? Bundeswehr erhält Zugang zu ukrainischem Kampfsystem]]></title>
-        <id>urn:bid:5208142</id>
-        <link href="https://www.telepolis.de/article/Delta-statt-Palantir-Bundeswehr-erhaelt-Zugang-zu-ukrainischem-Kampfsystem-11538054.html"/>
-        <updated>2026-11-25T15:43:00.000Z</updated>
-        <summary type="html"><![CDATA[Die Bundeswehr erprobt bereits das ukrainische Gefechtssystem Delta. Ob es die umstrittene Palantir-Software ersetzen kann, ist noch offen.]]></summary>
-        <content type="html"><![CDATA[<section><a href="https://www.telepolis.de/article/Delta-statt-Palantir-Bundeswehr-erhaelt-Zugang-zu-ukrainischem-Kampfsystem-11538054.html"><img src="https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/0/8/1/4/2/medium_umod-de-delta-agreement-site-01-61c6930c1a-7b53df808b100d26.jpeg?height=300&amp;org_if_sml=1&amp;q=75" alt="Verteidigungsminister Boris Pistorius mit seinem ukrainischen Amtskollegen Jewhenij Chmara"/></a><p>Die Bundeswehr erprobt bereits das ukrainische Gefechtssystem Delta. Ob es die umstrittene Palantir-Software ersetzen kann, ist noch offen.</p></section>]]></content>
-        <published>2026-11-25T15:43:00.000Z</published>
     </entry>
 </feed>
