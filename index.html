@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Blattwerk</title>
+  <meta name="description" content="Ein ruhiger RSS-Reader mit E-Reader-Gefühl.">
+  <meta name="theme-color" content="#000000">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-title" content="Blattwerk">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="format-detection" content="telephone=no">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+  <link rel="icon" type="image/png" sizes="32x32" href="icons/favicon-32.png">
+  <link rel="icon" type="image/svg+xml" href="icons/icon.svg">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body data-theme="paper">
+
+  <!-- ============ Artikelliste ============ -->
+  <section id="view-list" class="view active" aria-label="Artikel">
+    <header class="bar">
+      <button class="icon-btn" id="btn-sources" aria-label="Quellen">
+        <svg viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h10"/></svg>
+      </button>
+      <div class="bar-title">
+        <span id="list-title">Alle Artikel</span>
+        <small id="list-sub"></small>
+      </div>
+      <button class="icon-btn" id="btn-refresh" aria-label="Aktualisieren">
+        <svg viewBox="0 0 24 24"><path d="M20 12a8 8 0 1 1-2.34-5.66M20 4v5h-5"/></svg>
+      </button>
+    </header>
+    <div class="filters" role="tablist">
+      <button class="seg active" data-filter="unread">Ungelesen</button>
+      <button class="seg" data-filter="all">Alle</button>
+      <button class="seg" data-filter="starred">Gemerkt</button>
+    </div>
+    <div class="scroller" id="list-scroller">
+      <ul id="article-list" class="article-list"></ul>
+      <div id="list-empty" class="empty" hidden></div>
+      <div class="list-footer">
+        <button class="text-btn" id="btn-mark-all">Alle als gelesen markieren</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ Quellen ============ -->
+  <section id="view-sources" class="view" aria-label="Quellen">
+    <header class="bar">
+      <button class="icon-btn" id="btn-settings" aria-label="Einstellungen">
+        <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.7 1.7 0 0 0 .3 1.8l.1.1a2 2 0 1 1-2.8 2.8l-.1-.1a1.7 1.7 0 0 0-1.8-.3 1.7 1.7 0 0 0-1 1.5V21a2 2 0 1 1-4 0v-.1a1.7 1.7 0 0 0-1.1-1.5 1.7 1.7 0 0 0-1.8.3l-.1.1a2 2 0 1 1-2.8-2.8l.1-.1a1.7 1.7 0 0 0 .3-1.8 1.7 1.7 0 0 0-1.5-1H3a2 2 0 1 1 0-4h.1a1.7 1.7 0 0 0 1.5-1.1 1.7 1.7 0 0 0-.3-1.8l-.1-.1a2 2 0 1 1 2.8-2.8l.1.1a1.7 1.7 0 0 0 1.8.3H9a1.7 1.7 0 0 0 1-1.5V3a2 2 0 1 1 4 0v.1a1.7 1.7 0 0 0 1 1.5 1.7 1.7 0 0 0 1.8-.3l.1-.1a2 2 0 1 1 2.8 2.8l-.1.1a1.7 1.7 0 0 0-.3 1.8V9a1.7 1.7 0 0 0 1.5 1H21a2 2 0 1 1 0 4h-.1a1.7 1.7 0 0 0-1.5 1z"/></svg>
+      </button>
+      <div class="bar-title brand">
+        <img src="icons/icon.svg" alt="" width="26" height="26"><span>Blattwerk</span>
+      </div>
+      <button class="icon-btn" id="btn-close-sources" aria-label="Schließen">
+        <svg viewBox="0 0 24 24"><path d="M9 6l6 6-6 6"/></svg>
+      </button>
+    </header>
+    <div class="scroller">
+      <ul class="source-list" id="source-special"></ul>
+      <div class="section-head">
+        <h2>Quellen</h2>
+        <button class="text-btn small" id="btn-edit-sources">Bearbeiten</button>
+      </div>
+      <ul class="source-list" id="source-list"></ul>
+      <div class="list-footer">
+        <button class="primary-btn" id="btn-add-feed">+ Quelle hinzufügen</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ Leser ============ -->
+  <section id="view-reader" class="view" aria-label="Artikel lesen">
+    <header class="bar reader-bar">
+      <button class="icon-btn" id="btn-back" aria-label="Zurück">
+        <svg viewBox="0 0 24 24"><path d="M15 6l-6 6 6 6"/></svg>
+      </button>
+      <div class="bar-title"><small id="reader-feed"></small></div>
+      <button class="icon-btn" id="btn-type" aria-label="Darstellung">
+        <span class="aa">Aa</span>
+      </button>
+      <button class="icon-btn" id="btn-star" aria-label="Merken">
+        <svg viewBox="0 0 24 24"><path d="M6 3h12v18l-6-4-6 4z"/></svg>
+      </button>
+      <button class="icon-btn" id="btn-share" aria-label="Teilen">
+        <svg viewBox="0 0 24 24"><path d="M12 3v12M7 8l5-5 5 5M5 13v6a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-6"/></svg>
+      </button>
+    </header>
+    <div id="reader-viewport">
+      <article id="reader-content" lang="de"></article>
+    </div>
+    <footer class="reader-foot">
+      <div class="progress"><span id="progress-bar"></span></div>
+      <span id="page-indicator"></span>
+    </footer>
+  </section>
+
+  <!-- ============ Sheets ============ -->
+  <div id="scrim" hidden></div>
+
+  <div class="sheet" id="sheet-type" role="dialog" aria-label="Darstellung" hidden>
+    <div class="grabber"></div>
+    <div class="row themes" id="theme-row">
+      <button data-theme-pick="paper" class="swatch paper" aria-label="Papier"><span>Papier</span></button>
+      <button data-theme-pick="sepia" class="swatch sepia" aria-label="Sepia"><span>Sepia</span></button>
+      <button data-theme-pick="dusk" class="swatch dusk" aria-label="Dämmerung"><span>Dämmerung</span></button>
+      <button data-theme-pick="night" class="swatch night" aria-label="Nacht"><span>Nacht</span></button>
+      <button data-theme-pick="auto" class="swatch auto" aria-label="Automatisch"><span>Auto</span></button>
+    </div>
+    <div class="row size-row">
+      <button class="size-btn" id="font-smaller" aria-label="Kleiner">A</button>
+      <div class="size-val" id="font-size-val">20</div>
+      <button class="size-btn big" id="font-bigger" aria-label="Größer">A</button>
+    </div>
+    <div class="row fonts" id="font-row"></div>
+    <label class="row slider-row">
+      <span>Zeilenabstand</span>
+      <input type="range" id="line-height" min="1.3" max="2.1" step="0.05">
+    </label>
+    <div class="row">
+      <span class="row-label">Ränder</span>
+      <div class="segmented" id="margin-seg">
+        <button data-margin="s">Schmal</button><button data-margin="m">Normal</button><button data-margin="l">Breit</button>
+      </div>
+    </div>
+    <div class="row">
+      <span class="row-label">Lesemodus</span>
+      <div class="segmented" id="layout-seg">
+        <button data-layout="pages">Blättern</button><button data-layout="scroll">Scrollen</button>
+      </div>
+    </div>
+    <label class="row switch-row">
+      <span>Blocksatz &amp; Silbentrennung</span>
+      <input type="checkbox" id="justify" class="switch">
+    </label>
+  </div>
+
+  <div class="sheet tall" id="sheet-settings" role="dialog" aria-label="Einstellungen" hidden>
+    <div class="grabber"></div>
+    <h2>Einstellungen</h2>
+    <label class="row switch-row">
+      <span>Volltext automatisch laden<small>Wenn der Feed nur einen Anriss liefert, wird der Artikel von der Webseite geholt.</small></span>
+      <input type="checkbox" id="auto-fulltext" class="switch">
+    </label>
+    <label class="row switch-row">
+      <span>Bilder anzeigen</span>
+      <input type="checkbox" id="show-images" class="switch">
+    </label>
+    <label class="row switch-row">
+      <span>Beim Öffnen aktualisieren</span>
+      <input type="checkbox" id="auto-refresh" class="switch">
+    </label>
+    <div class="row column">
+      <span class="row-label">Eigener CORS-Proxy (optional)</span>
+      <input type="url" id="custom-proxy" placeholder="https://mein-proxy.workers.dev/?url={url}" autocomplete="off" autocapitalize="off" spellcheck="false">
+      <small>Leer lassen, dann werden öffentliche Proxys genutzt. <code>{url}</code> wird durch die Feed-Adresse ersetzt.</small>
+    </div>
+    <div class="row column">
+      <span class="row-label">Quellen sichern</span>
+      <div class="btn-row">
+        <button class="secondary-btn" id="btn-export">OPML exportieren</button>
+        <label class="secondary-btn file-btn">OPML importieren<input type="file" id="opml-file" accept=".opml,.xml,text/xml,application/xml" hidden></label>
+      </div>
+    </div>
+    <div class="row column">
+      <button class="secondary-btn danger" id="btn-clear-read">Gelesene Artikel löschen</button>
+    </div>
+    <p class="about">Blattwerk · alle Daten bleiben auf diesem Gerät.</p>
+  </div>
+
+  <div class="sheet tall" id="sheet-add" role="dialog" aria-label="Quelle hinzufügen" hidden>
+    <div class="grabber"></div>
+    <h2>Quelle hinzufügen</h2>
+    <form id="add-form" class="row column">
+      <input type="url" id="add-url" placeholder="Webseite oder Feed-Adresse" required autocomplete="off" autocapitalize="off" spellcheck="false" inputmode="url">
+      <button class="primary-btn" type="submit" id="add-submit">Hinzufügen</button>
+      <small id="add-status" class="status"></small>
+    </form>
+    <h3>Vorschläge</h3>
+    <ul class="suggest-list" id="suggest-list"></ul>
+  </div>
+
+  <div id="toast" role="status" aria-live="polite"></div>
+
+  <script src="app.js"></script>
+</body>
+</html>
