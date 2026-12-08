@@ -12,7 +12,7 @@
 	<atom:link href="https://news.antiwar.com/feed/?paged=48" rel="self" type="application/rss+xml" />
 	<link>https://news.antiwar.com</link>
 	<description>Original and up-to-date news</description>
-	<lastBuildDate>Wed, 07 Oct 2026 19:03:57 +0000</lastBuildDate>
+	<lastBuildDate>Wed, 16 Sep 2026 02:37:54 +0000</lastBuildDate>
 	<language>en-US</language>
 	<sy:updatePeriod>
 	hourly	</sy:updatePeriod>
@@ -20,6 +20,25 @@
 	1	</sy:updateFrequency>
 	<generator>https://wordpress.org/?v=7.1.5</generator>
 <site xmlns="com-wordpress:feed-additions:1">63342337</site>	<item>
+		<title>Two Children Reported Killed by US-Backed Saudi Airstrikes in Yemen</title>
+		<link>https://news.antiwar.com/2026/09/15/two-children-reported-killed-by-us-backed-saudi-airstrikes-in-yemen/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=two-children-reported-killed-by-us-backed-saudi-airstrikes-in-yemen</link>
+					<comments>https://news.antiwar.com/2026/09/15/two-children-reported-killed-by-us-backed-saudi-airstrikes-in-yemen/#comments</comments>
+		
+		<dc:creator><![CDATA[Dave DeCamp]]></dc:creator>
+		<pubDate>Tue, 15 Sep 2026 22:22:00 +0000</pubDate>
+				<category><![CDATA[News]]></category>
+		<category><![CDATA[Saudi Arabia]]></category>
+		<category><![CDATA[Yemen]]></category>
+		<guid isPermaLink="false">https://news.antiwar.com/?p=175690</guid>
+
+					<description><![CDATA[Saudi airstrikes in Yemen&#8217;s southwestern Taiz province killed three civilians, including two children, according to Anees al-Asbahi, spokesman for the Health Ministry within the Ansar Allah-led Yemeni government. Al-Asbahi said another two people were wounded by the strikes, which he said hit the districts of Dhubab and Maqbanah in Taiz. He didn&#8217;t specify what was [&#8230;]]]></description>
+		
+					<wfw:commentRss>https://news.antiwar.com/2026/09/15/two-children-reported-killed-by-us-backed-saudi-airstrikes-in-yemen/feed/</wfw:commentRss>
+			<slash:comments>3</slash:comments>
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">175690</post-id>	</item>
+		<item>
 		<title>US Africa Command Launches 82nd Airstrike in Somalia Of the Year</title>
 		<link>https://news.antiwar.com/2026/09/15/us-africa-command-launches-82nd-airstrike-in-somalia-of-the-year/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=us-africa-command-launches-82nd-airstrike-in-somalia-of-the-year</link>
 					<comments>https://news.antiwar.com/2026/09/15/us-africa-command-launches-82nd-airstrike-in-somalia-of-the-year/#comments</comments>
@@ -186,23 +205,5 @@
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">175651</post-id>	</item>
-		<item>
-		<title>Iran Says It Shot Down Another US MQ-1 Drone Over the Strait of Hormuz</title>
-		<link>https://news.antiwar.com/2026/09/14/iran-says-it-shot-down-another-us-mq-1-drone-over-the-strait-of-hormuz/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=iran-says-it-shot-down-another-us-mq-1-drone-over-the-strait-of-hormuz</link>
-					<comments>https://news.antiwar.com/2026/09/14/iran-says-it-shot-down-another-us-mq-1-drone-over-the-strait-of-hormuz/#comments</comments>
-		
-		<dc:creator><![CDATA[Dave DeCamp]]></dc:creator>
-		<pubDate>Mon, 14 Sep 2026 19:10:46 +0000</pubDate>
-				<category><![CDATA[News]]></category>
-		<category><![CDATA[Iran]]></category>
-		<guid isPermaLink="false">https://news.antiwar.com/?p=175648</guid>
-
-					<description><![CDATA[Iran&#8217;s Islamic Revolutionary Guard Corps (IRGC) said on Monday that its forces shot down a US &#8220;MQ-1&#8221; drone over the Strait of Hormuz as tensions remain high in the region amid the continued US blockade of Iranian ports. It&#8217;s unclear if the &#8220;MQ-1&#8221; Iran referred to was an MQ-1 Predator drone, which was officially retired [&#8230;]]]></description>
-		
-					<wfw:commentRss>https://news.antiwar.com/2026/09/14/iran-says-it-shot-down-another-us-mq-1-drone-over-the-strait-of-hormuz/feed/</wfw:commentRss>
-			<slash:comments>9</slash:comments>
-		
-		
-		<post-id xmlns="com-wordpress:feed-additions:1">175648</post-id>	</item>
 	</channel>
 </rss>

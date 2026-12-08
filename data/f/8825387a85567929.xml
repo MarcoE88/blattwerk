@@ -12,7 +12,7 @@
 	<atom:link href="https://news.antiwar.com/feed/?paged=43" rel="self" type="application/rss+xml" />
 	<link>https://news.antiwar.com</link>
 	<description>Original and up-to-date news</description>
-	<lastBuildDate>Thu, 24 Sep 2026 17:37:07 +0000</lastBuildDate>
+	<lastBuildDate>Thu, 24 Sep 2026 18:29:24 +0000</lastBuildDate>
 	<language>en-US</language>
 	<sy:updatePeriod>
 	hourly	</sy:updatePeriod>
@@ -20,6 +20,24 @@
 	1	</sy:updateFrequency>
 	<generator>https://wordpress.org/?v=7.1.5</generator>
 <site xmlns="com-wordpress:feed-additions:1">63342337</site>	<item>
+		<title>Bessent Says He&#8217;s Not Sure How Iranian Officials Will Get Home From UN Due to US Airline Sanctions</title>
+		<link>https://news.antiwar.com/2026/09/24/bessent-says-hes-not-sure-how-iranian-officials-will-get-home-from-un-due-to-us-airline-sanctions/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=bessent-says-hes-not-sure-how-iranian-officials-will-get-home-from-un-due-to-us-airline-sanctions</link>
+					<comments>https://news.antiwar.com/2026/09/24/bessent-says-hes-not-sure-how-iranian-officials-will-get-home-from-un-due-to-us-airline-sanctions/#comments</comments>
+		
+		<dc:creator><![CDATA[Dave DeCamp]]></dc:creator>
+		<pubDate>Thu, 24 Sep 2026 18:05:35 +0000</pubDate>
+				<category><![CDATA[News]]></category>
+		<category><![CDATA[Iran]]></category>
+		<guid isPermaLink="false">https://news.antiwar.com/?p=175948</guid>
+
+					<description><![CDATA[US Treasury Secretary Scott Bessent has said that he isn&#8217;t sure how the Iranian delegation attending the UN General Assembly in New York City will get home due to US sanctions targeting Iran&#8217;s airlines and threats to sanction countries conducting flights to and from Iran. In an interview with Fox News on Wednesday, Bessent claimed [&#8230;]]]></description>
+		
+					<wfw:commentRss>https://news.antiwar.com/2026/09/24/bessent-says-hes-not-sure-how-iranian-officials-will-get-home-from-un-due-to-us-airline-sanctions/feed/</wfw:commentRss>
+			<slash:comments>50</slash:comments>
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">175948</post-id>	</item>
+		<item>
 		<title>Israel Continues to Pound Southern Lebanon, But Reportedly Reduces Deployment of Ground Troops</title>
 		<link>https://news.antiwar.com/2026/09/24/israel-continues-to-pound-southern-lebanon-but-reportedly-reduces-deployment-of-ground-troops/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=israel-continues-to-pound-southern-lebanon-but-reportedly-reduces-deployment-of-ground-troops</link>
 					<comments>https://news.antiwar.com/2026/09/24/israel-continues-to-pound-southern-lebanon-but-reportedly-reduces-deployment-of-ground-troops/#comments</comments>
@@ -187,24 +205,5 @@
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">175903</post-id>	</item>
-		<item>
-		<title>In UN Speech, Iran&#8217;s President Displays Pictures of Children Killed by US, Brings Attention to Israel&#8217;s Nuclear Arsenal</title>
-		<link>https://news.antiwar.com/2026/09/23/in-un-speech-irans-president-displays-pictures-of-children-killed-by-us-brings-attention-to-israels-nuclear-arsenal/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=in-un-speech-irans-president-displays-pictures-of-children-killed-by-us-brings-attention-to-israels-nuclear-arsenal</link>
-					<comments>https://news.antiwar.com/2026/09/23/in-un-speech-irans-president-displays-pictures-of-children-killed-by-us-brings-attention-to-israels-nuclear-arsenal/#comments</comments>
-		
-		<dc:creator><![CDATA[Dave DeCamp]]></dc:creator>
-		<pubDate>Wed, 23 Sep 2026 17:05:26 +0000</pubDate>
-				<category><![CDATA[News]]></category>
-		<category><![CDATA[Iran]]></category>
-		<category><![CDATA[Israel]]></category>
-		<guid isPermaLink="false">https://news.antiwar.com/?p=175902</guid>
-
-					<description><![CDATA[Iranian President Masoud Pezeshkian gave a defiant speech at the UN General Assembly in New York City on Wednesday, which he opened by holding up photos of children killed by US strikes in Iran. &#8220;I come from an Iran where, in truth, they bombed a school. You see these children? These children perished under bombs, [&#8230;]]]></description>
-		
-					<wfw:commentRss>https://news.antiwar.com/2026/09/23/in-un-speech-irans-president-displays-pictures-of-children-killed-by-us-brings-attention-to-israels-nuclear-arsenal/feed/</wfw:commentRss>
-			<slash:comments>28</slash:comments>
-		
-		
-		<post-id xmlns="com-wordpress:feed-additions:1">175902</post-id>	</item>
 	</channel>
 </rss>

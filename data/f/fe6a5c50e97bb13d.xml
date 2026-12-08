@@ -12,7 +12,7 @@
 	<atom:link href="https://news.antiwar.com/feed/?paged=69" rel="self" type="application/rss+xml" />
 	<link>https://news.antiwar.com</link>
 	<description>Original and up-to-date news</description>
-	<lastBuildDate>Thu, 06 Aug 2026 21:16:36 +0000</lastBuildDate>
+	<lastBuildDate>Thu, 06 Aug 2026 22:55:25 +0000</lastBuildDate>
 	<language>en-US</language>
 	<sy:updatePeriod>
 	hourly	</sy:updatePeriod>
@@ -20,6 +20,24 @@
 	1	</sy:updateFrequency>
 	<generator>https://wordpress.org/?v=7.1.5</generator>
 <site xmlns="com-wordpress:feed-additions:1">63342337</site>	<item>
+		<title>Iran&#8217;s Ghalibaf Says Trump Engaging in &#8216;Theater Diplomacy&#8217;</title>
+		<link>https://news.antiwar.com/2026/08/06/irans-ghalibaf-says-trump-engaging-in-theater-diplomacy/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=irans-ghalibaf-says-trump-engaging-in-theater-diplomacy</link>
+					<comments>https://news.antiwar.com/2026/08/06/irans-ghalibaf-says-trump-engaging-in-theater-diplomacy/#comments</comments>
+		
+		<dc:creator><![CDATA[Dave DeCamp]]></dc:creator>
+		<pubDate>Thu, 06 Aug 2026 22:55:17 +0000</pubDate>
+				<category><![CDATA[News]]></category>
+		<category><![CDATA[Iran]]></category>
+		<guid isPermaLink="false">https://news.antiwar.com/?p=174739</guid>
+
+					<description><![CDATA[Iranian Parliament Speaker Mohammed Bagher Ghalibaf said on Thursday that President Trump was engaging in &#8220;theater diplomacy,&#8221; citing the US president&#8217;s many threats and climbdowns amid uncertainty over whether a deal between Iran and Oman over the Strait of Hormuz will be reached. &#8220;&#8216;Massive attack coming… wait, never mind, they want to negotiate.&#8217; That’s theater [&#8230;]]]></description>
+		
+					<wfw:commentRss>https://news.antiwar.com/2026/08/06/irans-ghalibaf-says-trump-engaging-in-theater-diplomacy/feed/</wfw:commentRss>
+			<slash:comments>50</slash:comments>
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">174739</post-id>	</item>
+		<item>
 		<title>Ukrainian Drone Attacks in Russia Hit Oil Refineries, Kill at Least Two Civilians</title>
 		<link>https://news.antiwar.com/2026/08/06/ukrainian-drone-attacks-in-russia-hit-oil-refineries-kill-at-least-two-civilians/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=ukrainian-drone-attacks-in-russia-hit-oil-refineries-kill-at-least-two-civilians</link>
 					<comments>https://news.antiwar.com/2026/08/06/ukrainian-drone-attacks-in-russia-hit-oil-refineries-kill-at-least-two-civilians/#comments</comments>
@@ -190,24 +208,5 @@
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">174692</post-id>	</item>
-		<item>
-		<title>Russian Missiles Pound Kyiv, Killing at Least 17 People</title>
-		<link>https://news.antiwar.com/2026/08/05/russian-missiles-pound-kyiv-killing-at-least-17-people/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=russian-missiles-pound-kyiv-killing-at-least-17-people</link>
-					<comments>https://news.antiwar.com/2026/08/05/russian-missiles-pound-kyiv-killing-at-least-17-people/#comments</comments>
-		
-		<dc:creator><![CDATA[Dave DeCamp]]></dc:creator>
-		<pubDate>Wed, 05 Aug 2026 18:54:29 +0000</pubDate>
-				<category><![CDATA[News]]></category>
-		<category><![CDATA[Russia]]></category>
-		<category><![CDATA[Ukraine]]></category>
-		<guid isPermaLink="false">https://news.antiwar.com/?p=174685</guid>
-
-					<description><![CDATA[Russian missiles pounded the Ukrainian capital Kyiv and its surrounding region on Wednesday, killing at least 17 people, as Ukrainian officials reported that not a single ballistic missile was intercepted due to Ukraine&#8217;s lack of advanced air defense munitions. According to Reuters, Ukraine&#8217;s Air Force said that it was able to intercept 90% of the [&#8230;]]]></description>
-		
-					<wfw:commentRss>https://news.antiwar.com/2026/08/05/russian-missiles-pound-kyiv-killing-at-least-17-people/feed/</wfw:commentRss>
-			<slash:comments>13</slash:comments>
-		
-		
-		<post-id xmlns="com-wordpress:feed-additions:1">174685</post-id>	</item>
 	</channel>
 </rss>

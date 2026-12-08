@@ -12,7 +12,7 @@
 	<atom:link href="https://news.antiwar.com/feed/?paged=33" rel="self" type="application/rss+xml" />
 	<link>https://news.antiwar.com</link>
 	<description>Original and up-to-date news</description>
-	<lastBuildDate>Tue, 13 Oct 2026 17:01:40 +0000</lastBuildDate>
+	<lastBuildDate>Tue, 13 Oct 2026 17:30:28 +0000</lastBuildDate>
 	<language>en-US</language>
 	<sy:updatePeriod>
 	hourly	</sy:updatePeriod>
@@ -20,6 +20,24 @@
 	1	</sy:updateFrequency>
 	<generator>https://wordpress.org/?v=7.1.5</generator>
 <site xmlns="com-wordpress:feed-additions:1">63342337</site>	<item>
+		<title>Saudi Airstrikes Hit Girls&#8217; School and Health Center in Yemen, Killing Five Civilians: Yemeni Media</title>
+		<link>https://news.antiwar.com/2026/10/13/saudi-airstrikes-hit-girls-school-and-health-center-in-yemen-killing-five-civilians-yemeni-media/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=saudi-airstrikes-hit-girls-school-and-health-center-in-yemen-killing-five-civilians-yemeni-media</link>
+					<comments>https://news.antiwar.com/2026/10/13/saudi-airstrikes-hit-girls-school-and-health-center-in-yemen-killing-five-civilians-yemeni-media/#comments</comments>
+		
+		<dc:creator><![CDATA[Dave DeCamp]]></dc:creator>
+		<pubDate>Tue, 13 Oct 2026 17:30:18 +0000</pubDate>
+				<category><![CDATA[News]]></category>
+		<category><![CDATA[Yemen]]></category>
+		<guid isPermaLink="false">https://news.antiwar.com/?p=176382</guid>
+
+					<description><![CDATA[Saudi airstrikes in Yemen&#8217;s southwestern Taiz province on Monday hit a girls&#8217; school and a health center, killing at least five civilians, according to Yemeni media reports. Yemen&#8217;s SABA news agency, citing a local source, reported that a child was among those killed and that 15 other civilians were wounded. The news agency also published [&#8230;]]]></description>
+		
+					<wfw:commentRss>https://news.antiwar.com/2026/10/13/saudi-airstrikes-hit-girls-school-and-health-center-in-yemen-killing-five-civilians-yemeni-media/feed/</wfw:commentRss>
+			<slash:comments>7</slash:comments>
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">176382</post-id>	</item>
+		<item>
 		<title>Israeli Strike Kills One Palestinian in Gaza as Four-Year-Old Dies of Wounds From Earlier IDF Attack</title>
 		<link>https://news.antiwar.com/2026/10/13/israeli-strike-kills-one-palestinian-in-gaza-as-four-year-old-dies-of-wounds-from-earlier-idf-attack/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=israeli-strike-kills-one-palestinian-in-gaza-as-four-year-old-dies-of-wounds-from-earlier-idf-attack</link>
 					<comments>https://news.antiwar.com/2026/10/13/israeli-strike-kills-one-palestinian-in-gaza-as-four-year-old-dies-of-wounds-from-earlier-idf-attack/#comments</comments>
@@ -190,24 +208,5 @@
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">176339</post-id>	</item>
-		<item>
-		<title>Trump Again Claims That Russia and Ukraine Have Agreed to an Energy Ceasefire</title>
-		<link>https://news.antiwar.com/2026/10/11/trump-again-claims-that-russia-and-ukraine-have-agreed-to-an-energy-ceasefire/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=trump-again-claims-that-russia-and-ukraine-have-agreed-to-an-energy-ceasefire</link>
-					<comments>https://news.antiwar.com/2026/10/11/trump-again-claims-that-russia-and-ukraine-have-agreed-to-an-energy-ceasefire/#comments</comments>
-		
-		<dc:creator><![CDATA[Dave DeCamp]]></dc:creator>
-		<pubDate>Sun, 11 Oct 2026 21:00:19 +0000</pubDate>
-				<category><![CDATA[News]]></category>
-		<category><![CDATA[Russia]]></category>
-		<category><![CDATA[Ukraine]]></category>
-		<guid isPermaLink="false">https://news.antiwar.com/?p=176335</guid>
-
-					<description><![CDATA[President Trump on Sunday claimed that Russia and Ukraine agreed to halt attacks on each other&#8217;s energy infrastructure, repeating a claim he made nearly a month ago that turned out not to be true. &#8220;Effective immediately, there is an ENERGY CEASEFIRE in the War between Russia and Ukraine. Both parties have agreed. Do not break [&#8230;]]]></description>
-		
-					<wfw:commentRss>https://news.antiwar.com/2026/10/11/trump-again-claims-that-russia-and-ukraine-have-agreed-to-an-energy-ceasefire/feed/</wfw:commentRss>
-			<slash:comments>39</slash:comments>
-		
-		
-		<post-id xmlns="com-wordpress:feed-additions:1">176335</post-id>	</item>
 	</channel>
 </rss>

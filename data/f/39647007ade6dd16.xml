@@ -12,7 +12,7 @@
 	<atom:link href="https://news.antiwar.com/feed/?paged=49" rel="self" type="application/rss+xml" />
 	<link>https://news.antiwar.com</link>
 	<description>Original and up-to-date news</description>
-	<lastBuildDate>Mon, 14 Sep 2026 17:49:19 +0000</lastBuildDate>
+	<lastBuildDate>Wed, 07 Oct 2026 19:03:57 +0000</lastBuildDate>
 	<language>en-US</language>
 	<sy:updatePeriod>
 	hourly	</sy:updatePeriod>
@@ -20,6 +20,24 @@
 	1	</sy:updateFrequency>
 	<generator>https://wordpress.org/?v=7.1.5</generator>
 <site xmlns="com-wordpress:feed-additions:1">63342337</site>	<item>
+		<title>Iran Says It Shot Down Another US MQ-1 Drone Over the Strait of Hormuz</title>
+		<link>https://news.antiwar.com/2026/09/14/iran-says-it-shot-down-another-us-mq-1-drone-over-the-strait-of-hormuz/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=iran-says-it-shot-down-another-us-mq-1-drone-over-the-strait-of-hormuz</link>
+					<comments>https://news.antiwar.com/2026/09/14/iran-says-it-shot-down-another-us-mq-1-drone-over-the-strait-of-hormuz/#comments</comments>
+		
+		<dc:creator><![CDATA[Dave DeCamp]]></dc:creator>
+		<pubDate>Mon, 14 Sep 2026 19:10:46 +0000</pubDate>
+				<category><![CDATA[News]]></category>
+		<category><![CDATA[Iran]]></category>
+		<guid isPermaLink="false">https://news.antiwar.com/?p=175648</guid>
+
+					<description><![CDATA[Iran&#8217;s Islamic Revolutionary Guard Corps (IRGC) said on Monday that its forces shot down a US &#8220;MQ-1&#8221; drone over the Strait of Hormuz as tensions remain high in the region amid the continued US blockade of Iranian ports. It&#8217;s unclear if the &#8220;MQ-1&#8221; Iran referred to was an MQ-1 Predator drone, which was officially retired [&#8230;]]]></description>
+		
+					<wfw:commentRss>https://news.antiwar.com/2026/09/14/iran-says-it-shot-down-another-us-mq-1-drone-over-the-strait-of-hormuz/feed/</wfw:commentRss>
+			<slash:comments>9</slash:comments>
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">175648</post-id>	</item>
+		<item>
 		<title>Israeli Attacks in Gaza Kill Two Palestinians, Injure More Than 20 as IDF Continues Constant Truce Violations</title>
 		<link>https://news.antiwar.com/2026/09/14/israeli-attacks-in-gaza-kill-two-palestinians-injure-more-than-20-as-idf-continues-constant-truce-violations/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=israeli-attacks-in-gaza-kill-two-palestinians-injure-more-than-20-as-idf-continues-constant-truce-violations</link>
 					<comments>https://news.antiwar.com/2026/09/14/israeli-attacks-in-gaza-kill-two-palestinians-injure-more-than-20-as-idf-continues-constant-truce-violations/#comments</comments>
@@ -187,24 +205,5 @@
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">175618</post-id>	</item>
-		<item>
-		<title>After Destroying South Lebanon Tunnels, Israel Continues to Shell Surrounding Area</title>
-		<link>https://news.antiwar.com/2026/09/13/after-destroying-south-lebanon-tunnels-israel-continues-to-shell-surrounding-area/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=after-destroying-south-lebanon-tunnels-israel-continues-to-shell-surrounding-area</link>
-					<comments>https://news.antiwar.com/2026/09/13/after-destroying-south-lebanon-tunnels-israel-continues-to-shell-surrounding-area/#comments</comments>
-		
-		<dc:creator><![CDATA[Jason Ditz]]></dc:creator>
-		<pubDate>Sun, 13 Sep 2026 16:46:37 +0000</pubDate>
-				<category><![CDATA[News]]></category>
-		<category><![CDATA[Israel]]></category>
-		<category><![CDATA[Lebanon]]></category>
-		<guid isPermaLink="false">https://news.antiwar.com/?p=175616</guid>
-
-					<description><![CDATA[Following weeks of offensives against the Ali al-Taher Ridge, Israeli forces carried out massive underground detonations against what they say were tunnels belonging to Hezbollah. The detonations were said to involve 1,000 tonnes of explosives, and created a detectable earthquake that could be felt as far away as Sidon. Israeli officials said the tunnels contained [&#8230;]]]></description>
-		
-					<wfw:commentRss>https://news.antiwar.com/2026/09/13/after-destroying-south-lebanon-tunnels-israel-continues-to-shell-surrounding-area/feed/</wfw:commentRss>
-			<slash:comments>1</slash:comments>
-		
-		
-		<post-id xmlns="com-wordpress:feed-additions:1">175616</post-id>	</item>
 	</channel>
 </rss>

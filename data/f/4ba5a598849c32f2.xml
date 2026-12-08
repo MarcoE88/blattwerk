@@ -12,7 +12,7 @@
 	<atom:link href="https://news.antiwar.com/feed/?paged=44" rel="self" type="application/rss+xml" />
 	<link>https://news.antiwar.com</link>
 	<description>Original and up-to-date news</description>
-	<lastBuildDate>Wed, 23 Sep 2026 01:15:50 +0000</lastBuildDate>
+	<lastBuildDate>Thu, 24 Sep 2026 02:07:07 +0000</lastBuildDate>
 	<language>en-US</language>
 	<sy:updatePeriod>
 	hourly	</sy:updatePeriod>
@@ -20,6 +20,25 @@
 	1	</sy:updateFrequency>
 	<generator>https://wordpress.org/?v=7.1.5</generator>
 <site xmlns="com-wordpress:feed-additions:1">63342337</site>	<item>
+		<title>In UN Speech, Iran&#8217;s President Displays Pictures of Children Killed by US, Brings Attention to Israel&#8217;s Nuclear Arsenal</title>
+		<link>https://news.antiwar.com/2026/09/23/in-un-speech-irans-president-displays-pictures-of-children-killed-by-us-brings-attention-to-israels-nuclear-arsenal/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=in-un-speech-irans-president-displays-pictures-of-children-killed-by-us-brings-attention-to-israels-nuclear-arsenal</link>
+					<comments>https://news.antiwar.com/2026/09/23/in-un-speech-irans-president-displays-pictures-of-children-killed-by-us-brings-attention-to-israels-nuclear-arsenal/#comments</comments>
+		
+		<dc:creator><![CDATA[Dave DeCamp]]></dc:creator>
+		<pubDate>Wed, 23 Sep 2026 17:05:26 +0000</pubDate>
+				<category><![CDATA[News]]></category>
+		<category><![CDATA[Iran]]></category>
+		<category><![CDATA[Israel]]></category>
+		<guid isPermaLink="false">https://news.antiwar.com/?p=175902</guid>
+
+					<description><![CDATA[Iranian President Masoud Pezeshkian gave a defiant speech at the UN General Assembly in New York City on Wednesday, which he opened by holding up photos of children killed by US strikes in Iran. &#8220;I come from an Iran where, in truth, they bombed a school. You see these children? These children perished under bombs, [&#8230;]]]></description>
+		
+					<wfw:commentRss>https://news.antiwar.com/2026/09/23/in-un-speech-irans-president-displays-pictures-of-children-killed-by-us-brings-attention-to-israels-nuclear-arsenal/feed/</wfw:commentRss>
+			<slash:comments>28</slash:comments>
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">175902</post-id>	</item>
+		<item>
 		<title>US To Establish Two New Military Bases In Greenland</title>
 		<link>https://news.antiwar.com/2026/09/22/us-to-establish-two-new-military-bases-in-greenland/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=us-to-establish-two-new-military-bases-in-greenland</link>
 					<comments>https://news.antiwar.com/2026/09/22/us-to-establish-two-new-military-bases-in-greenland/#comments</comments>
@@ -188,25 +207,5 @@
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">175850</post-id>	</item>
-		<item>
-		<title>Israeli Troops Destroy Former Syrian Military Sites on Mount Hermon</title>
-		<link>https://news.antiwar.com/2026/09/21/israeli-troops-destroy-former-syrian-military-sites-on-mount-hermon/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=israeli-troops-destroy-former-syrian-military-sites-on-mount-hermon</link>
-					<comments>https://news.antiwar.com/2026/09/21/israeli-troops-destroy-former-syrian-military-sites-on-mount-hermon/#respond</comments>
-		
-		<dc:creator><![CDATA[Jason Ditz]]></dc:creator>
-		<pubDate>Mon, 21 Sep 2026 19:51:50 +0000</pubDate>
-				<category><![CDATA[News]]></category>
-		<category><![CDATA[Israel]]></category>
-		<category><![CDATA[Quneitra]]></category>
-		<category><![CDATA[Syria]]></category>
-		<guid isPermaLink="false">https://news.antiwar.com/?p=175844</guid>
-
-					<description><![CDATA[In December of 2024, immediately following the ouster of Syrian President Bashar al-Assad, Israel invaded southwest Syria, and occupied a substantial swathe of land including the UNDOF demilitarized zone and Mount Hermon. Throughout negotiations and persistent further Israeli incursions, Israeli officials have insisted they don’t intend to ever return control over Mount Hermon, despite the [&#8230;]]]></description>
-		
-					<wfw:commentRss>https://news.antiwar.com/2026/09/21/israeli-troops-destroy-former-syrian-military-sites-on-mount-hermon/feed/</wfw:commentRss>
-			<slash:comments>0</slash:comments>
-		
-		
-		<post-id xmlns="com-wordpress:feed-additions:1">175844</post-id>	</item>
 	</channel>
 </rss>

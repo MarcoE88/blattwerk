@@ -12,7 +12,7 @@
 	<atom:link href="https://news.antiwar.com/feed/?paged=17" rel="self" type="application/rss+xml" />
 	<link>https://news.antiwar.com</link>
 	<description>Original and up-to-date news</description>
-	<lastBuildDate>Tue, 10 Nov 2026 18:07:27 +0000</lastBuildDate>
+	<lastBuildDate>Tue, 10 Nov 2026 18:42:58 +0000</lastBuildDate>
 	<language>en-US</language>
 	<sy:updatePeriod>
 	hourly	</sy:updatePeriod>
@@ -20,6 +20,25 @@
 	1	</sy:updateFrequency>
 	<generator>https://wordpress.org/?v=7.1.5</generator>
 <site xmlns="com-wordpress:feed-additions:1">63342337</site>	<item>
+		<title>Israeli Attacks in Gaza Kill Seven Palestinians, Including Father and 13-Year-Old Son</title>
+		<link>https://news.antiwar.com/2026/11/10/israeli-attacks-in-gaza-kill-seven-palestinians-including-father-and-13-year-old-son/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=israeli-attacks-in-gaza-kill-seven-palestinians-including-father-and-13-year-old-son</link>
+					<comments>https://news.antiwar.com/2026/11/10/israeli-attacks-in-gaza-kill-seven-palestinians-including-father-and-13-year-old-son/#comments</comments>
+		
+		<dc:creator><![CDATA[Dave DeCamp]]></dc:creator>
+		<pubDate>Tue, 10 Nov 2026 18:42:49 +0000</pubDate>
+				<category><![CDATA[News]]></category>
+		<category><![CDATA[Gaza]]></category>
+		<category><![CDATA[Israel]]></category>
+		<guid isPermaLink="false">https://news.antiwar.com/?p=177088</guid>
+
+					<description><![CDATA[Israeli forces launched attacks across Gaza on Tuesday, killing at least seven Palestinians, including a father and his 13-year-old son, as the IDF continues its constant violations of the US-backed ceasefire deal. Medics told Reuters that Fadi Rajab and his son Abubakr were killed by an Israeli strike that hit the roof of a displacement [&#8230;]]]></description>
+		
+					<wfw:commentRss>https://news.antiwar.com/2026/11/10/israeli-attacks-in-gaza-kill-seven-palestinians-including-father-and-13-year-old-son/feed/</wfw:commentRss>
+			<slash:comments>14</slash:comments>
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">177088</post-id>	</item>
+		<item>
 		<title>Israeli Troops Attack Journalists Covering Their Actions in Southwest Syria</title>
 		<link>https://news.antiwar.com/2026/11/10/israeli-troops-attack-journalists-covering-their-actions-in-southwest-syria/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=israeli-troops-attack-journalists-covering-their-actions-in-southwest-syria</link>
 					<comments>https://news.antiwar.com/2026/11/10/israeli-troops-attack-journalists-covering-their-actions-in-southwest-syria/#respond</comments>
@@ -189,23 +208,5 @@
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">177045</post-id>	</item>
-		<item>
-		<title>Iran Responds to Rubio&#8217;s Rejection of Its Peace Proposal</title>
-		<link>https://news.antiwar.com/2026/11/09/iran-responds-to-rubios-rejection-of-its-peace-proposal/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=iran-responds-to-rubios-rejection-of-its-peace-proposal</link>
-					<comments>https://news.antiwar.com/2026/11/09/iran-responds-to-rubios-rejection-of-its-peace-proposal/#comments</comments>
-		
-		<dc:creator><![CDATA[Dave DeCamp]]></dc:creator>
-		<pubDate>Mon, 09 Nov 2026 17:55:17 +0000</pubDate>
-				<category><![CDATA[News]]></category>
-		<category><![CDATA[Iran]]></category>
-		<guid isPermaLink="false">https://news.antiwar.com/?p=177042</guid>
-
-					<description><![CDATA[Iran has responded to US Secretary of State Marco Rubio&#8217;s rejection of its proposal to fully open the Strait of Hormuz and start negotiations on a final deal, as a breakthrough between the two sides still appears unlikely. Rubio said on Sunday that Iran&#8217;s conditions, which include the US ending its blockade of Iranian ports [&#8230;]]]></description>
-		
-					<wfw:commentRss>https://news.antiwar.com/2026/11/09/iran-responds-to-rubios-rejection-of-its-peace-proposal/feed/</wfw:commentRss>
-			<slash:comments>13</slash:comments>
-		
-		
-		<post-id xmlns="com-wordpress:feed-additions:1">177042</post-id>	</item>
 	</channel>
 </rss>

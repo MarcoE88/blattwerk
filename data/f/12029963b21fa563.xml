@@ -12,7 +12,7 @@
 	<atom:link href="https://news.antiwar.com/feed/?paged=51" rel="self" type="application/rss+xml" />
 	<link>https://news.antiwar.com</link>
 	<description>Original and up-to-date news</description>
-	<lastBuildDate>Wed, 09 Sep 2026 20:32:09 +0000</lastBuildDate>
+	<lastBuildDate>Wed, 09 Sep 2026 21:11:34 +0000</lastBuildDate>
 	<language>en-US</language>
 	<sy:updatePeriod>
 	hourly	</sy:updatePeriod>
@@ -20,6 +20,25 @@
 	1	</sy:updateFrequency>
 	<generator>https://wordpress.org/?v=7.1.5</generator>
 <site xmlns="com-wordpress:feed-additions:1">63342337</site>	<item>
+		<title>Report: Pakistan Likely To Carry Out Airstrikes in Yemen at Saudi Request</title>
+		<link>https://news.antiwar.com/2026/09/09/report-pakistan-likely-to-carry-out-airstrikes-in-yemen-at-saudi-request/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=report-pakistan-likely-to-carry-out-airstrikes-in-yemen-at-saudi-request</link>
+					<comments>https://news.antiwar.com/2026/09/09/report-pakistan-likely-to-carry-out-airstrikes-in-yemen-at-saudi-request/#comments</comments>
+		
+		<dc:creator><![CDATA[Dave DeCamp]]></dc:creator>
+		<pubDate>Wed, 09 Sep 2026 21:11:24 +0000</pubDate>
+				<category><![CDATA[News]]></category>
+		<category><![CDATA[Pakistan]]></category>
+		<category><![CDATA[Yemen]]></category>
+		<guid isPermaLink="false">https://news.antiwar.com/?p=175572</guid>
+
+					<description><![CDATA[Pakistan is likely to carry out airstrikes against Yemen&#8217;s Ansar Allah, also known as the Houthis, at Saudi Arabia&#8217;s request, Türkiye Today reported on Wednesday, citing Pakistani sources. The report said that one of the goals of the potential military action would be to &#8220;clear the Houthis&#8221; from northern Yemen&#8217;s Saada province, which would be [&#8230;]]]></description>
+		
+					<wfw:commentRss>https://news.antiwar.com/2026/09/09/report-pakistan-likely-to-carry-out-airstrikes-in-yemen-at-saudi-request/feed/</wfw:commentRss>
+			<slash:comments>7</slash:comments>
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">175572</post-id>	</item>
+		<item>
 		<title>&#8216;You&#8217;re Going To See a Lot More&#8217;: Trump Threatens More Attacks on Iranian Tankers</title>
 		<link>https://news.antiwar.com/2026/09/09/youre-going-to-see-a-lot-more-trump-threatens-more-attacks-on-iranian-tankers/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=youre-going-to-see-a-lot-more-trump-threatens-more-attacks-on-iranian-tankers</link>
 					<comments>https://news.antiwar.com/2026/09/09/youre-going-to-see-a-lot-more-trump-threatens-more-attacks-on-iranian-tankers/#comments</comments>
@@ -187,25 +206,5 @@
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">175536</post-id>	</item>
-		<item>
-		<title>UN Security Council Mulls Lebanon Peacekeepers’ Future as Mandate End Approaches</title>
-		<link>https://news.antiwar.com/2026/09/08/un-security-council-mulls-lebanon-peacekeepers-future-as-mandate-end-approaches/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=un-security-council-mulls-lebanon-peacekeepers-future-as-mandate-end-approaches</link>
-					<comments>https://news.antiwar.com/2026/09/08/un-security-council-mulls-lebanon-peacekeepers-future-as-mandate-end-approaches/#comments</comments>
-		
-		<dc:creator><![CDATA[Jason Ditz]]></dc:creator>
-		<pubDate>Tue, 08 Sep 2026 18:21:41 +0000</pubDate>
-				<category><![CDATA[News]]></category>
-		<category><![CDATA[Israel]]></category>
-		<category><![CDATA[Lebanon]]></category>
-		<category><![CDATA[UNIFIL]]></category>
-		<guid isPermaLink="false">https://news.antiwar.com/?p=175530</guid>
-
-					<description><![CDATA[The future of the UN Interim Force In Lebanon (UNIFIL) is up in the air as the UN Security Council is poised to start debating the possibility to extending its mandate yet again. The mandate was last extended in 2025, supposedly for the final time, and the US and Israel sought its expiration at the [&#8230;]]]></description>
-		
-					<wfw:commentRss>https://news.antiwar.com/2026/09/08/un-security-council-mulls-lebanon-peacekeepers-future-as-mandate-end-approaches/feed/</wfw:commentRss>
-			<slash:comments>1</slash:comments>
-		
-		
-		<post-id xmlns="com-wordpress:feed-additions:1">175530</post-id>	</item>
 	</channel>
 </rss>

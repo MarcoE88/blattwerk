@@ -12,7 +12,7 @@
 	<atom:link href="https://news.antiwar.com/feed/?paged=29" rel="self" type="application/rss+xml" />
 	<link>https://news.antiwar.com</link>
 	<description>Original and up-to-date news</description>
-	<lastBuildDate>Tue, 20 Oct 2026 16:54:59 +0000</lastBuildDate>
+	<lastBuildDate>Tue, 20 Oct 2026 17:46:20 +0000</lastBuildDate>
 	<language>en-US</language>
 	<sy:updatePeriod>
 	hourly	</sy:updatePeriod>
@@ -20,6 +20,25 @@
 	1	</sy:updateFrequency>
 	<generator>https://wordpress.org/?v=7.1.5</generator>
 <site xmlns="com-wordpress:feed-additions:1">63342337</site>	<item>
+		<title>Israeli Attacks in Gaza Kill at Least Four Palestinians</title>
+		<link>https://news.antiwar.com/2026/10/20/israeli-attacks-in-gaza-kill-at-least-four-palestinians/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=israeli-attacks-in-gaza-kill-at-least-four-palestinians</link>
+					<comments>https://news.antiwar.com/2026/10/20/israeli-attacks-in-gaza-kill-at-least-four-palestinians/#comments</comments>
+		
+		<dc:creator><![CDATA[Dave DeCamp]]></dc:creator>
+		<pubDate>Tue, 20 Oct 2026 17:46:12 +0000</pubDate>
+				<category><![CDATA[News]]></category>
+		<category><![CDATA[Gaza]]></category>
+		<category><![CDATA[Israel]]></category>
+		<guid isPermaLink="false">https://news.antiwar.com/?p=176564</guid>
+
+					<description><![CDATA[Israeli attacks across Gaza on Tuesday killed at least four Palestinians as the IDF continues its constant violations of the US-backed ceasefire deal. The Palestinian news agency WAFA reported that one Israeli strike hit an apartment building in Gaza City, killing a man and his wife, identified as Akram Yassin and Dina Abu Baker. Photos [&#8230;]]]></description>
+		
+					<wfw:commentRss>https://news.antiwar.com/2026/10/20/israeli-attacks-in-gaza-kill-at-least-four-palestinians/feed/</wfw:commentRss>
+			<slash:comments>4</slash:comments>
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">176564</post-id>	</item>
+		<item>
 		<title>US Africa Command Launches Its 87th Airstrike of the Year in Somalia</title>
 		<link>https://news.antiwar.com/2026/10/20/us-africa-command-launches-its-87th-airstrike-of-the-year-in-somalia/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=us-africa-command-launches-its-87th-airstrike-of-the-year-in-somalia</link>
 					<comments>https://news.antiwar.com/2026/10/20/us-africa-command-launches-its-87th-airstrike-of-the-year-in-somalia/#comments</comments>
@@ -189,23 +208,5 @@
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">176525</post-id>	</item>
-		<item>
-		<title>Saudi Airstrike on Civilian Home in Yemen Kills 10, Including Seven Children: Health Ministry</title>
-		<link>https://news.antiwar.com/2026/10/18/saudi-airstrike-on-civilian-home-in-yemen-kills-10-including-seven-children-health-ministry/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=saudi-airstrike-on-civilian-home-in-yemen-kills-10-including-seven-children-health-ministry</link>
-					<comments>https://news.antiwar.com/2026/10/18/saudi-airstrike-on-civilian-home-in-yemen-kills-10-including-seven-children-health-ministry/#comments</comments>
-		
-		<dc:creator><![CDATA[Dave DeCamp]]></dc:creator>
-		<pubDate>Sun, 18 Oct 2026 22:10:18 +0000</pubDate>
-				<category><![CDATA[News]]></category>
-		<category><![CDATA[Saudi Arabia]]></category>
-		<guid isPermaLink="false">https://news.antiwar.com/?p=176519</guid>
-
-					<description><![CDATA[A Saudi airstrike hit a civilian home in Yemen&#8217;s northern Saada province on Sunday, killing at least 10 people, including seven children and one woman, according to the Health Ministry within the Ansar Allah-led Yemeni government, as the US-backed Saudi bombing campaign continues to have a devastating impact on Yemeni civilians. The ministry said that [&#8230;]]]></description>
-		
-					<wfw:commentRss>https://news.antiwar.com/2026/10/18/saudi-airstrike-on-civilian-home-in-yemen-kills-10-including-seven-children-health-ministry/feed/</wfw:commentRss>
-			<slash:comments>4</slash:comments>
-		
-		
-		<post-id xmlns="com-wordpress:feed-additions:1">176519</post-id>	</item>
 	</channel>
 </rss>

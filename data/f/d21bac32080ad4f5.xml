@@ -20,6 +20,26 @@
 	1	</sy:updateFrequency>
 	<generator>https://wordpress.org/?v=7.1.5</generator>
 <site xmlns="com-wordpress:feed-additions:1">63342337</site>	<item>
+		<title>Israeli Strike on Car in Central Gaza Kills Two Palestinians</title>
+		<link>https://news.antiwar.com/2026/10/29/israeli-strike-on-car-in-central-gaza-kills-two-palestinians/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=israeli-strike-on-car-in-central-gaza-kills-two-palestinians</link>
+					<comments>https://news.antiwar.com/2026/10/29/israeli-strike-on-car-in-central-gaza-kills-two-palestinians/#comments</comments>
+		
+		<dc:creator><![CDATA[Dave DeCamp]]></dc:creator>
+		<pubDate>Thu, 29 Oct 2026 18:41:51 +0000</pubDate>
+				<category><![CDATA[News]]></category>
+		<category><![CDATA[Gaza]]></category>
+		<category><![CDATA[Israel]]></category>
+		<guid isPermaLink="false">https://news.antiwar.com/?p=176807</guid>
+
+					<description><![CDATA[An Israeli drone strike hit a civilian car in central Gaza on Thursday, killing at least two Palestinians, medical sources told the Anadolu Agency, as the IDF continues its relentless attacks across the Strip. The car was bombed near the entrance of the al-Maghazi refugee camp, and at least one other person was wounded. Footage [&#8230;]]]></description>
+		
+					<wfw:commentRss>https://news.antiwar.com/2026/10/29/israeli-strike-on-car-in-central-gaza-kills-two-palestinians/feed/</wfw:commentRss>
+			<slash:comments>16</slash:comments>
+		
+		<enclosure url="https://d27srd8s9736cr.cloudfront.net/video/Gaza_10_29.mp4" length="54208857" type="video/mp4" />
+
+		<post-id xmlns="com-wordpress:feed-additions:1">176807</post-id>	</item>
+		<item>
 		<title>Photo Shows Israeli Soldier Posing in Front of Damaged Lebanese Church</title>
 		<link>https://news.antiwar.com/2026/10/29/photo-shows-israeli-soldier-posing-in-front-of-damaged-lebanese-church/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=photo-shows-israeli-soldier-posing-in-front-of-damaged-lebanese-church</link>
 					<comments>https://news.antiwar.com/2026/10/29/photo-shows-israeli-soldier-posing-in-front-of-damaged-lebanese-church/#comments</comments>
@@ -190,23 +210,5 @@
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">176773</post-id>	</item>
-		<item>
-		<title>Pentagon Estimates the US Has Spent Over $47 Billion on Iran War, But True Cost Is Much Higher</title>
-		<link>https://news.antiwar.com/2026/10/28/pentagon-estimates-the-us-has-spent-over-47-billion-on-iran-war-but-true-cost-is-much-higher/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=pentagon-estimates-the-us-has-spent-over-47-billion-on-iran-war-but-true-cost-is-much-higher</link>
-					<comments>https://news.antiwar.com/2026/10/28/pentagon-estimates-the-us-has-spent-over-47-billion-on-iran-war-but-true-cost-is-much-higher/#comments</comments>
-		
-		<dc:creator><![CDATA[Dave DeCamp]]></dc:creator>
-		<pubDate>Wed, 28 Oct 2026 17:36:06 +0000</pubDate>
-				<category><![CDATA[News]]></category>
-		<category><![CDATA[Iran]]></category>
-		<guid isPermaLink="false">https://news.antiwar.com/?p=176767</guid>
-
-					<description><![CDATA[The Pentagon&#8217;s estimate for the cost of the Iran war is now over $47 billion, 25% higher than its estimate from July, according to data obtained by Reuters, though the true cost of the conflict is significantly higher since the US War Department&#8217;s numbers leave out the cost of damage to US bases. The Reuters [&#8230;]]]></description>
-		
-					<wfw:commentRss>https://news.antiwar.com/2026/10/28/pentagon-estimates-the-us-has-spent-over-47-billion-on-iran-war-but-true-cost-is-much-higher/feed/</wfw:commentRss>
-			<slash:comments>7</slash:comments>
-		
-		
-		<post-id xmlns="com-wordpress:feed-additions:1">176767</post-id>	</item>
 	</channel>
 </rss>

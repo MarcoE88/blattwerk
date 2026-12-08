@@ -12,7 +12,7 @@
 	<atom:link href="https://news.antiwar.com/feed/?paged=7" rel="self" type="application/rss+xml" />
 	<link>https://news.antiwar.com</link>
 	<description>Original and up-to-date news</description>
-	<lastBuildDate>Sun, 29 Nov 2026 19:21:35 +0000</lastBuildDate>
+	<lastBuildDate>Sun, 29 Nov 2026 20:00:18 +0000</lastBuildDate>
 	<language>en-US</language>
 	<sy:updatePeriod>
 	hourly	</sy:updatePeriod>
@@ -20,6 +20,25 @@
 	1	</sy:updateFrequency>
 	<generator>https://wordpress.org/?v=7.1.5</generator>
 <site xmlns="com-wordpress:feed-additions:1">63342337</site>	<item>
+		<title>US Bombs Chinese-Owned Bulk Carrier That It Says Attempted To Run Iran Blockade</title>
+		<link>https://news.antiwar.com/2026/11/29/us-bombs-chinese-owned-bulk-carrier-that-it-says-attempted-to-run-iran-blockade/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=us-bombs-chinese-owned-bulk-carrier-that-it-says-attempted-to-run-iran-blockade</link>
+					<comments>https://news.antiwar.com/2026/11/29/us-bombs-chinese-owned-bulk-carrier-that-it-says-attempted-to-run-iran-blockade/#comments</comments>
+		
+		<dc:creator><![CDATA[Dave DeCamp]]></dc:creator>
+		<pubDate>Sun, 29 Nov 2026 20:00:10 +0000</pubDate>
+				<category><![CDATA[News]]></category>
+		<category><![CDATA[Iran]]></category>
+		<guid isPermaLink="false">https://news.antiwar.com/?p=177501</guid>
+
+					<description><![CDATA[The US has bombed another commercial ship near Iran, according to a statement from US Central Command, as it continues to enforce a naval blockade of Iranian ports. CENTCOM said that its forces targeted the Pacific Archer, a Chinese-owned bulk carrier, after it departed the Iranian port of Bandar Abbas. According to SeaTrade Maritime News, [&#8230;]]]></description>
+		
+					<wfw:commentRss>https://news.antiwar.com/2026/11/29/us-bombs-chinese-owned-bulk-carrier-that-it-says-attempted-to-run-iran-blockade/feed/</wfw:commentRss>
+			<slash:comments>21</slash:comments>
+		
+		<enclosure url="https://news.antiwar.com/wp-content/uploads/2026/11/Bm0jVxG5dAKdezd.mp4" length="351291" type="video/mp4" />
+
+		<post-id xmlns="com-wordpress:feed-additions:1">177501</post-id>	</item>
+		<item>
 		<title>Lebanese Officials Support Extending UNIFIL Deadline Beyond December</title>
 		<link>https://news.antiwar.com/2026/11/29/lebanese-officials-support-extending-unifil-deadline-beyond-december/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=lebanese-officials-support-extending-unifil-deadline-beyond-december</link>
 					<comments>https://news.antiwar.com/2026/11/29/lebanese-officials-support-extending-unifil-deadline-beyond-december/#respond</comments>
@@ -189,24 +208,5 @@
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">177464</post-id>	</item>
-		<item>
-		<title>Two Libyan Naval Officers Die From Wounds Sustained in Ukrainian Attack on Benghazi Port</title>
-		<link>https://news.antiwar.com/2026/11/25/two-libyan-naval-officers-die-from-wounds-sustained-in-ukrainian-attack-on-benghazi-port/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=two-libyan-naval-officers-die-from-wounds-sustained-in-ukrainian-attack-on-benghazi-port</link>
-					<comments>https://news.antiwar.com/2026/11/25/two-libyan-naval-officers-die-from-wounds-sustained-in-ukrainian-attack-on-benghazi-port/#comments</comments>
-		
-		<dc:creator><![CDATA[Dave DeCamp]]></dc:creator>
-		<pubDate>Wed, 25 Nov 2026 20:34:07 +0000</pubDate>
-				<category><![CDATA[News]]></category>
-		<category><![CDATA[Libya]]></category>
-		<guid isPermaLink="false">https://news.antiwar.com/?p=177462</guid>
-
-					<description><![CDATA[Two Libyan naval officers have died of wounds sustained in a Ukrainian attack on a Russian warship in the port of Benghazi, and the Libyan National Army (LNA) is vowing to retaliate. The LNA is led by Khalifa Haftar, a former CIA asset who is the de facto ruler of most of eastern and southern [&#8230;]]]></description>
-		
-					<wfw:commentRss>https://news.antiwar.com/2026/11/25/two-libyan-naval-officers-die-from-wounds-sustained-in-ukrainian-attack-on-benghazi-port/feed/</wfw:commentRss>
-			<slash:comments>2</slash:comments>
-		
-		<enclosure url="https://news.antiwar.com/wp-content/uploads/2026/11/Libya-Drone.mp4" length="1983295" type="video/mp4" />
-
-		<post-id xmlns="com-wordpress:feed-additions:1">177462</post-id>	</item>
 	</channel>
 </rss>

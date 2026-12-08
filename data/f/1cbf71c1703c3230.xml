@@ -12,7 +12,7 @@
 	<atom:link href="https://news.antiwar.com/feed/?paged=60" rel="self" type="application/rss+xml" />
 	<link>https://news.antiwar.com</link>
 	<description>Original and up-to-date news</description>
-	<lastBuildDate>Mon, 24 Aug 2026 19:50:31 +0000</lastBuildDate>
+	<lastBuildDate>Mon, 24 Aug 2026 21:54:14 +0000</lastBuildDate>
 	<language>en-US</language>
 	<sy:updatePeriod>
 	hourly	</sy:updatePeriod>
@@ -20,6 +20,25 @@
 	1	</sy:updateFrequency>
 	<generator>https://wordpress.org/?v=7.1.5</generator>
 <site xmlns="com-wordpress:feed-additions:1">63342337</site>	<item>
+		<title>Israeli Drone Strike Kills Two Lebanese Teens in Southern Lebanon</title>
+		<link>https://news.antiwar.com/2026/08/24/israeli-drone-strike-kills-two-lebanese-teens-in-southern-lebanon/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=israeli-drone-strike-kills-two-lebanese-teens-in-southern-lebanon</link>
+					<comments>https://news.antiwar.com/2026/08/24/israeli-drone-strike-kills-two-lebanese-teens-in-southern-lebanon/#comments</comments>
+		
+		<dc:creator><![CDATA[Jason Ditz]]></dc:creator>
+		<pubDate>Mon, 24 Aug 2026 21:54:14 +0000</pubDate>
+				<category><![CDATA[News]]></category>
+		<category><![CDATA[Israel]]></category>
+		<category><![CDATA[Lebanon]]></category>
+		<guid isPermaLink="false">https://news.antiwar.com/?p=175157</guid>
+
+					<description><![CDATA[Two 17-year-old civilians, identified as Hussein Shakroun and Ahmad Roumani, were killed yesterday in the southern Lebanese town of Kfar Roumine when an Israeli drone attacked the vehicle on which they were riding. The attack happened on Sunday, but the bodies weren’t able to be recovered until Monday. Details are still emerging on the incident [&#8230;]]]></description>
+		
+					<wfw:commentRss>https://news.antiwar.com/2026/08/24/israeli-drone-strike-kills-two-lebanese-teens-in-southern-lebanon/feed/</wfw:commentRss>
+			<slash:comments>1</slash:comments>
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">175157</post-id>	</item>
+		<item>
 		<title>Robert Kagan: Iran Now the Dominant Power in the Middle East</title>
 		<link>https://news.antiwar.com/2026/08/24/robert-kagan-iran-now-the-dominant-power-in-the-middle-east/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=robert-kagan-iran-now-the-dominant-power-in-the-middle-east</link>
 					<comments>https://news.antiwar.com/2026/08/24/robert-kagan-iran-now-the-dominant-power-in-the-middle-east/#comments</comments>
@@ -175,24 +194,5 @@
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">175131</post-id>	</item>
-		<item>
-		<title>Israel DM Orders IDF to Escalate Demolitions in Southern Lebanon</title>
-		<link>https://news.antiwar.com/2026/08/23/israel-dm-orders-idf-to-escalate-demolitions-in-southern-lebanon/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=israel-dm-orders-idf-to-escalate-demolitions-in-southern-lebanon</link>
-					<comments>https://news.antiwar.com/2026/08/23/israel-dm-orders-idf-to-escalate-demolitions-in-southern-lebanon/#comments</comments>
-		
-		<dc:creator><![CDATA[Jason Ditz]]></dc:creator>
-		<pubDate>Sun, 23 Aug 2026 18:10:15 +0000</pubDate>
-				<category><![CDATA[News]]></category>
-		<category><![CDATA[Israel]]></category>
-		<category><![CDATA[Lebanon]]></category>
-		<guid isPermaLink="false">https://news.antiwar.com/?p=175124</guid>
-
-					<description><![CDATA[A week after ordering the Israeli Defense Forces (IDF) to prepare for a “long-term stay” in occupied southern Lebanon, Defense Minister Israel Katz has now also ordered them to escalate the rate at which they’re destroying what is being framed as “Hezbollah infrastructure” across the south. The issue with this is the same as it’s [&#8230;]]]></description>
-		
-					<wfw:commentRss>https://news.antiwar.com/2026/08/23/israel-dm-orders-idf-to-escalate-demolitions-in-southern-lebanon/feed/</wfw:commentRss>
-			<slash:comments>1</slash:comments>
-		
-		
-		<post-id xmlns="com-wordpress:feed-additions:1">175124</post-id>	</item>
 	</channel>
 </rss>

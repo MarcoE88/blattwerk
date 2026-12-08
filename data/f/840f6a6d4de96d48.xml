@@ -12,7 +12,7 @@
 	<atom:link href="https://news.antiwar.com/feed/?paged=57" rel="self" type="application/rss+xml" />
 	<link>https://news.antiwar.com</link>
 	<description>Original and up-to-date news</description>
-	<lastBuildDate>Sun, 30 Aug 2026 18:33:34 +0000</lastBuildDate>
+	<lastBuildDate>Sun, 30 Aug 2026 18:59:53 +0000</lastBuildDate>
 	<language>en-US</language>
 	<sy:updatePeriod>
 	hourly	</sy:updatePeriod>
@@ -20,6 +20,26 @@
 	1	</sy:updateFrequency>
 	<generator>https://wordpress.org/?v=7.1.5</generator>
 <site xmlns="com-wordpress:feed-additions:1">63342337</site>	<item>
+		<title>Amid Tensions With Syrian Government, Druze Leader Says His Community Is &#8216;Part of Israel&#8217;</title>
+		<link>https://news.antiwar.com/2026/08/30/amid-tensions-with-syrian-government-druze-leader-says-his-community-is-part-of-israel/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=amid-tensions-with-syrian-government-druze-leader-says-his-community-is-part-of-israel</link>
+					<comments>https://news.antiwar.com/2026/08/30/amid-tensions-with-syrian-government-druze-leader-says-his-community-is-part-of-israel/#comments</comments>
+		
+		<dc:creator><![CDATA[Jason Ditz]]></dc:creator>
+		<pubDate>Sun, 30 Aug 2026 18:59:53 +0000</pubDate>
+				<category><![CDATA[News]]></category>
+		<category><![CDATA[Druze]]></category>
+		<category><![CDATA[Israel]]></category>
+		<category><![CDATA[Syria]]></category>
+		<guid isPermaLink="false">https://news.antiwar.com/?p=175290</guid>
+
+					<description><![CDATA[Syria’s Druze community, centered around the southern Suwayda Governorate, is undergoing substantial unrest lately, with Sheikh al-Aql Hikmat al-Hijri, one of the religious minority’s top three spiritual leaders, declaring the Druze community to be an “integral part of the State of Israel.” Israel has its own relatively small Druze minority, chiefly in the occupied Golan [&#8230;]]]></description>
+		
+					<wfw:commentRss>https://news.antiwar.com/2026/08/30/amid-tensions-with-syrian-government-druze-leader-says-his-community-is-part-of-israel/feed/</wfw:commentRss>
+			<slash:comments>1</slash:comments>
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">175290</post-id>	</item>
+		<item>
 		<title>Russian Strike on Ukrainian Ammo Depot Kills at Least 38</title>
 		<link>https://news.antiwar.com/2026/08/30/russian-strike-on-ukrainian-ammo-depot-kills-at-least-38/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=russian-strike-on-ukrainian-ammo-depot-kills-at-least-38</link>
 					<comments>https://news.antiwar.com/2026/08/30/russian-strike-on-ukrainian-ammo-depot-kills-at-least-38/#comments</comments>
@@ -179,24 +199,5 @@
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">175257</post-id>	</item>
-		<item>
-		<title>Newlywed Woman Slain in Israeli Airstrike Against Lebanon Village</title>
-		<link>https://news.antiwar.com/2026/08/27/newlywed-woman-slain-in-israeli-airstrike-against-lebanon-village/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=newlywed-woman-slain-in-israeli-airstrike-against-lebanon-village</link>
-					<comments>https://news.antiwar.com/2026/08/27/newlywed-woman-slain-in-israeli-airstrike-against-lebanon-village/#comments</comments>
-		
-		<dc:creator><![CDATA[Jason Ditz]]></dc:creator>
-		<pubDate>Thu, 27 Aug 2026 16:35:35 +0000</pubDate>
-				<category><![CDATA[News]]></category>
-		<category><![CDATA[Israel]]></category>
-		<category><![CDATA[Lebanon]]></category>
-		<guid isPermaLink="false">https://news.antiwar.com/?p=175253</guid>
-
-					<description><![CDATA[Saja Moussa Sharara was married on Tuesday and lived in a house in the village of Arabsalim, a Shi’ite majority village in the southern part of Lebanon’s Nabatieh District. Thursday morning she was killed when an Israeli airstrike attacked her home. Sharara was killed instantly in the strike, and several other people in the house [&#8230;]]]></description>
-		
-					<wfw:commentRss>https://news.antiwar.com/2026/08/27/newlywed-woman-slain-in-israeli-airstrike-against-lebanon-village/feed/</wfw:commentRss>
-			<slash:comments>5</slash:comments>
-		
-		
-		<post-id xmlns="com-wordpress:feed-additions:1">175253</post-id>	</item>
 	</channel>
 </rss>

@@ -12,7 +12,7 @@
 	<atom:link href="https://news.antiwar.com/feed/?paged=56" rel="self" type="application/rss+xml" />
 	<link>https://news.antiwar.com</link>
 	<description>Original and up-to-date news</description>
-	<lastBuildDate>Mon, 31 Aug 2026 22:54:50 +0000</lastBuildDate>
+	<lastBuildDate>Mon, 31 Aug 2026 23:34:59 +0000</lastBuildDate>
 	<language>en-US</language>
 	<sy:updatePeriod>
 	hourly	</sy:updatePeriod>
@@ -20,6 +20,25 @@
 	1	</sy:updateFrequency>
 	<generator>https://wordpress.org/?v=7.1.5</generator>
 <site xmlns="com-wordpress:feed-additions:1">63342337</site>	<item>
+		<title>Turkish F-16s Launch Airstrikes Near Mogadishu as US-Backed Somali Government Fights Major Battle With al-Shabaab</title>
+		<link>https://news.antiwar.com/2026/08/31/turkish-f-16s-launch-airstrikes-near-mogadishu-as-us-backed-somali-govt-fights-major-battle-with-al-shabaab/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=turkish-f-16s-launch-airstrikes-near-mogadishu-as-us-backed-somali-govt-fights-major-battle-with-al-shabaab</link>
+					<comments>https://news.antiwar.com/2026/08/31/turkish-f-16s-launch-airstrikes-near-mogadishu-as-us-backed-somali-govt-fights-major-battle-with-al-shabaab/#comments</comments>
+		
+		<dc:creator><![CDATA[Dave DeCamp]]></dc:creator>
+		<pubDate>Mon, 31 Aug 2026 22:42:28 +0000</pubDate>
+				<category><![CDATA[News]]></category>
+		<category><![CDATA[Somalia]]></category>
+		<category><![CDATA[Turkey]]></category>
+		<guid isPermaLink="false">https://news.antiwar.com/?p=175337</guid>
+
+					<description><![CDATA[Turkish F-16 fighter jets have carried out airstrikes outside Mogadishu as US-backed Somali federal government forces have been locked in a major battle with al-Shabaab over Basra, a village about 22 miles northwest of the Somali capital. Garowe Online reported that Turkish strikes targeted al-Shabaab, but Ankara and Mogadishu have yet to officially confirm them. Local sources [&#8230;]]]></description>
+		
+					<wfw:commentRss>https://news.antiwar.com/2026/08/31/turkish-f-16s-launch-airstrikes-near-mogadishu-as-us-backed-somali-govt-fights-major-battle-with-al-shabaab/feed/</wfw:commentRss>
+			<slash:comments>5</slash:comments>
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">175337</post-id>	</item>
+		<item>
 		<title>Netanyahu Boasts of Efforts To Convince US To Launch War Against Iran</title>
 		<link>https://news.antiwar.com/2026/08/31/netanyahu-boasts-of-efforts-to-convince-us-to-launch-war-against-iran/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=netanyahu-boasts-of-efforts-to-convince-us-to-launch-war-against-iran</link>
 					<comments>https://news.antiwar.com/2026/08/31/netanyahu-boasts-of-efforts-to-convince-us-to-launch-war-against-iran/#comments</comments>
@@ -186,25 +205,5 @@
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">175297</post-id>	</item>
-		<item>
-		<title>Amid Tensions With Syrian Government, Druze Leader Says His Community Is &#8216;Part of Israel&#8217;</title>
-		<link>https://news.antiwar.com/2026/08/30/amid-tensions-with-syrian-government-druze-leader-says-his-community-is-part-of-israel/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=amid-tensions-with-syrian-government-druze-leader-says-his-community-is-part-of-israel</link>
-					<comments>https://news.antiwar.com/2026/08/30/amid-tensions-with-syrian-government-druze-leader-says-his-community-is-part-of-israel/#comments</comments>
-		
-		<dc:creator><![CDATA[Jason Ditz]]></dc:creator>
-		<pubDate>Sun, 30 Aug 2026 18:59:53 +0000</pubDate>
-				<category><![CDATA[News]]></category>
-		<category><![CDATA[Druze]]></category>
-		<category><![CDATA[Israel]]></category>
-		<category><![CDATA[Syria]]></category>
-		<guid isPermaLink="false">https://news.antiwar.com/?p=175290</guid>
-
-					<description><![CDATA[Syria’s Druze community, centered around the southern Suwayda Governorate, is undergoing substantial unrest lately, with Sheikh al-Aql Hikmat al-Hijri, one of the religious minority’s top three spiritual leaders, declaring the Druze community to be an “integral part of the State of Israel.” Israel has its own relatively small Druze minority, chiefly in the occupied Golan [&#8230;]]]></description>
-		
-					<wfw:commentRss>https://news.antiwar.com/2026/08/30/amid-tensions-with-syrian-government-druze-leader-says-his-community-is-part-of-israel/feed/</wfw:commentRss>
-			<slash:comments>1</slash:comments>
-		
-		
-		<post-id xmlns="com-wordpress:feed-additions:1">175290</post-id>	</item>
 	</channel>
 </rss>

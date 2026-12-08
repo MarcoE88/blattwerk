@@ -12,7 +12,7 @@
 	<atom:link href="https://news.antiwar.com/feed/?paged=79" rel="self" type="application/rss+xml" />
 	<link>https://news.antiwar.com</link>
 	<description>Original and up-to-date news</description>
-	<lastBuildDate>Mon, 20 Jul 2026 23:38:46 +0000</lastBuildDate>
+	<lastBuildDate>Tue, 21 Jul 2026 16:58:56 +0000</lastBuildDate>
 	<language>en-US</language>
 	<sy:updatePeriod>
 	hourly	</sy:updatePeriod>
@@ -20,6 +20,25 @@
 	1	</sy:updateFrequency>
 	<generator>https://wordpress.org/?v=7.1.5</generator>
 <site xmlns="com-wordpress:feed-additions:1">63342337</site>	<item>
+		<title>Israeli Airstrike in Gaza Kills Family of Six as They Sleep</title>
+		<link>https://news.antiwar.com/2026/07/21/israeli-airstrike-in-gaza-kills-family-of-six-as-they-sleep/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=israeli-airstrike-in-gaza-kills-family-of-six-as-they-sleep</link>
+					<comments>https://news.antiwar.com/2026/07/21/israeli-airstrike-in-gaza-kills-family-of-six-as-they-sleep/#comments</comments>
+		
+		<dc:creator><![CDATA[Dave DeCamp]]></dc:creator>
+		<pubDate>Tue, 21 Jul 2026 16:58:47 +0000</pubDate>
+				<category><![CDATA[News]]></category>
+		<category><![CDATA[Gaza]]></category>
+		<category><![CDATA[Israel]]></category>
+		<guid isPermaLink="false">https://news.antiwar.com/?p=174272</guid>
+
+					<description><![CDATA[An Israeli airstrike in Gaza City on Tuesday killed a man, his wife, and their four children, as the IDF continues its constant violations of the US-backed ceasefire deal. Health officials told Al Jazeera that the strike hit the al-Masri family home in the Sabra neighborhood of Gaza City as they slept, killing Firas and [&#8230;]]]></description>
+		
+					<wfw:commentRss>https://news.antiwar.com/2026/07/21/israeli-airstrike-in-gaza-kills-family-of-six-as-they-sleep/feed/</wfw:commentRss>
+			<slash:comments>10</slash:comments>
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">174272</post-id>	</item>
+		<item>
 		<title>Russia Says Ukrainian Drone Hit Bus in Belgorod Region, Killing Five Civilians</title>
 		<link>https://news.antiwar.com/2026/07/20/russia-says-ukrainian-drone-hit-bus-in-belgorod-region-killing-five-civilians/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=russia-says-ukrainian-drone-hit-bus-in-belgorod-region-killing-five-civilians</link>
 					<comments>https://news.antiwar.com/2026/07/20/russia-says-ukrainian-drone-hit-bus-in-belgorod-region-killing-five-civilians/#comments</comments>
@@ -190,24 +209,5 @@
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">174222</post-id>	</item>
-		<item>
-		<title>US Deploying Additional Warplanes to Middle East as It Prepares To Escalate Iran War</title>
-		<link>https://news.antiwar.com/2026/07/19/us-deploying-additional-warplanes-to-middle-east-as-it-prepares-to-escalate-iran-war/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=us-deploying-additional-warplanes-to-middle-east-as-it-prepares-to-escalate-iran-war</link>
-					<comments>https://news.antiwar.com/2026/07/19/us-deploying-additional-warplanes-to-middle-east-as-it-prepares-to-escalate-iran-war/#comments</comments>
-		
-		<dc:creator><![CDATA[Dave DeCamp]]></dc:creator>
-		<pubDate>Sun, 19 Jul 2026 23:11:57 +0000</pubDate>
-				<category><![CDATA[News]]></category>
-		<category><![CDATA[Iran]]></category>
-		<category><![CDATA[Israel]]></category>
-		<guid isPermaLink="false">https://news.antiwar.com/?p=174211</guid>
-
-					<description><![CDATA[The US is sending additional warplanes to the Middle East, a Trump administration official told The New York Times, as the administration is preparing to escalate its war against Iran and Israel is preparing to potentially join in. The Times report said that US F-16 fighter jets based in Germany and F-35 fighter jets from [&#8230;]]]></description>
-		
-					<wfw:commentRss>https://news.antiwar.com/2026/07/19/us-deploying-additional-warplanes-to-middle-east-as-it-prepares-to-escalate-iran-war/feed/</wfw:commentRss>
-			<slash:comments>41</slash:comments>
-		
-		
-		<post-id xmlns="com-wordpress:feed-additions:1">174211</post-id>	</item>
 	</channel>
 </rss>

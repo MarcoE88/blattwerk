@@ -12,7 +12,7 @@
 	<atom:link href="https://news.antiwar.com/feed/?paged=38" rel="self" type="application/rss+xml" />
 	<link>https://news.antiwar.com</link>
 	<description>Original and up-to-date news</description>
-	<lastBuildDate>Sun, 04 Oct 2026 21:21:39 +0000</lastBuildDate>
+	<lastBuildDate>Mon, 05 Oct 2026 00:32:40 +0000</lastBuildDate>
 	<language>en-US</language>
 	<sy:updatePeriod>
 	hourly	</sy:updatePeriod>
@@ -20,6 +20,24 @@
 	1	</sy:updateFrequency>
 	<generator>https://wordpress.org/?v=7.1.5</generator>
 <site xmlns="com-wordpress:feed-additions:1">63342337</site>	<item>
+		<title>Pentagon Raises Combat Pay for the First Time Since 2002 as Iran War Continues</title>
+		<link>https://news.antiwar.com/2026/10/04/pentagon-raises-combat-pay-for-the-first-time-since-2002-as-iran-war-continues/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=pentagon-raises-combat-pay-for-the-first-time-since-2002-as-iran-war-continues</link>
+					<comments>https://news.antiwar.com/2026/10/04/pentagon-raises-combat-pay-for-the-first-time-since-2002-as-iran-war-continues/#comments</comments>
+		
+		<dc:creator><![CDATA[Dave DeCamp]]></dc:creator>
+		<pubDate>Mon, 05 Oct 2026 00:32:30 +0000</pubDate>
+				<category><![CDATA[News]]></category>
+		<category><![CDATA[Iran]]></category>
+		<guid isPermaLink="false">https://news.antiwar.com/?p=176172</guid>
+
+					<description><![CDATA[The Pentagon has raised combat pay for US troops for the first time since 2002, Task &#38; Purpose has reported, as the Iran war continues and another round of escalation between the US and Iran appears to be coming. Pentagon spokesman Sean Parnell announced the pay increase last week. &#8220;Our troops in harm&#8217;s way deserve [&#8230;]]]></description>
+		
+					<wfw:commentRss>https://news.antiwar.com/2026/10/04/pentagon-raises-combat-pay-for-the-first-time-since-2002-as-iran-war-continues/feed/</wfw:commentRss>
+			<slash:comments>15</slash:comments>
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">176172</post-id>	</item>
+		<item>
 		<title>US Coast Guard Says It Intercepted Ship Carrying Fuel To Cuba as US Continues Enforcing Ramped-Up Blockade</title>
 		<link>https://news.antiwar.com/2026/10/04/us-coast-guard-says-it-intercepted-ship-carrying-fuel-to-cuba-as-us-continues-enforcing-ramped-up-blockade/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=us-coast-guard-says-it-intercepted-ship-carrying-fuel-to-cuba-as-us-continues-enforcing-ramped-up-blockade</link>
 					<comments>https://news.antiwar.com/2026/10/04/us-coast-guard-says-it-intercepted-ship-carrying-fuel-to-cuba-as-us-continues-enforcing-ramped-up-blockade/#comments</comments>
@@ -185,25 +203,5 @@
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">176134</post-id>	</item>
-		<item>
-		<title>As Israel Continues To Pound Southern Lebanon, UN Warns of Impact on Agriculture</title>
-		<link>https://news.antiwar.com/2026/10/01/as-israel-continues-to-pound-southern-lebanon-un-warns-of-impact-on-agriculture/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=as-israel-continues-to-pound-southern-lebanon-un-warns-of-impact-on-agriculture</link>
-					<comments>https://news.antiwar.com/2026/10/01/as-israel-continues-to-pound-southern-lebanon-un-warns-of-impact-on-agriculture/#comments</comments>
-		
-		<dc:creator><![CDATA[Jason Ditz]]></dc:creator>
-		<pubDate>Thu, 01 Oct 2026 20:27:56 +0000</pubDate>
-				<category><![CDATA[News]]></category>
-		<category><![CDATA[Israel]]></category>
-		<category><![CDATA[Lebanon]]></category>
-		<category><![CDATA[UN]]></category>
-		<guid isPermaLink="false">https://news.antiwar.com/?p=176129</guid>
-
-					<description><![CDATA[Israeli forces continued to carry out strikes across southern Lebanon on Thursday, shelling villages, destroying homes, and spraying the surrounding area with machine gun fire. The main attacks were reported, as usual of late, in Nabatieh and Tyre Districts, and other incidents were reported in Sidon and Bint Jbeil Districts. Airstrikes were reported in Mansouri [&#8230;]]]></description>
-		
-					<wfw:commentRss>https://news.antiwar.com/2026/10/01/as-israel-continues-to-pound-southern-lebanon-un-warns-of-impact-on-agriculture/feed/</wfw:commentRss>
-			<slash:comments>19</slash:comments>
-		
-		
-		<post-id xmlns="com-wordpress:feed-additions:1">176129</post-id>	</item>
 	</channel>
 </rss>

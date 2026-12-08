@@ -20,6 +20,26 @@
 	1	</sy:updateFrequency>
 	<generator>https://wordpress.org/?v=7.1.5</generator>
 <site xmlns="com-wordpress:feed-additions:1">63342337</site>	<item>
+		<title>Israeli Troops Destroy Former Syrian Military Sites on Mount Hermon</title>
+		<link>https://news.antiwar.com/2026/09/21/israeli-troops-destroy-former-syrian-military-sites-on-mount-hermon/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=israeli-troops-destroy-former-syrian-military-sites-on-mount-hermon</link>
+					<comments>https://news.antiwar.com/2026/09/21/israeli-troops-destroy-former-syrian-military-sites-on-mount-hermon/#respond</comments>
+		
+		<dc:creator><![CDATA[Jason Ditz]]></dc:creator>
+		<pubDate>Mon, 21 Sep 2026 19:51:50 +0000</pubDate>
+				<category><![CDATA[News]]></category>
+		<category><![CDATA[Israel]]></category>
+		<category><![CDATA[Quneitra]]></category>
+		<category><![CDATA[Syria]]></category>
+		<guid isPermaLink="false">https://news.antiwar.com/?p=175844</guid>
+
+					<description><![CDATA[In December of 2024, immediately following the ouster of Syrian President Bashar al-Assad, Israel invaded southwest Syria, and occupied a substantial swathe of land including the UNDOF demilitarized zone and Mount Hermon. Throughout negotiations and persistent further Israeli incursions, Israeli officials have insisted they don’t intend to ever return control over Mount Hermon, despite the [&#8230;]]]></description>
+		
+					<wfw:commentRss>https://news.antiwar.com/2026/09/21/israeli-troops-destroy-former-syrian-military-sites-on-mount-hermon/feed/</wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">175844</post-id>	</item>
+		<item>
 		<title>Ansar Allah Reports &#8216;Major Escalation&#8217; of Saudi Airstrikes and Missile Attacks on Yemen</title>
 		<link>https://news.antiwar.com/2026/09/21/ansar-allah-reports-major-escalation-of-saudi-airstrikes-and-missile-attacks-on-yemen/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=ansar-allah-reports-major-escalation-of-saudi-airstrikes-and-missile-attacks-on-yemen</link>
 					<comments>https://news.antiwar.com/2026/09/21/ansar-allah-reports-major-escalation-of-saudi-airstrikes-and-missile-attacks-on-yemen/#comments</comments>
@@ -188,24 +208,5 @@
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">175803</post-id>	</item>
-		<item>
-		<title>Ukraine Launches Over 1,000 Drones Into Russia as Part of &#8216;Largest Attack&#8217; on Moscow</title>
-		<link>https://news.antiwar.com/2026/09/20/ukraine-launches-over-1000-drones-into-russia-as-part-of-largest-attack-on-moscow/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=ukraine-launches-over-1000-drones-into-russia-as-part-of-largest-attack-on-moscow</link>
-					<comments>https://news.antiwar.com/2026/09/20/ukraine-launches-over-1000-drones-into-russia-as-part-of-largest-attack-on-moscow/#comments</comments>
-		
-		<dc:creator><![CDATA[Dave DeCamp]]></dc:creator>
-		<pubDate>Sun, 20 Sep 2026 19:11:18 +0000</pubDate>
-				<category><![CDATA[News]]></category>
-		<category><![CDATA[Russia]]></category>
-		<category><![CDATA[Ukraine]]></category>
-		<guid isPermaLink="false">https://news.antiwar.com/?p=175795</guid>
-
-					<description><![CDATA[Ukraine launched a massive drone attack against Russia on Sunday, launching more than 1,000 drones into Russian territory and conducting what the mayor of Moscow called the &#8220;largest attack&#8221; targeting the Russian capital of the war. Russia&#8217;s Defense Ministry said that overnight, its forces intercepted 1,110 Ukrainian drones over about 20 Russian regions and the [&#8230;]]]></description>
-		
-					<wfw:commentRss>https://news.antiwar.com/2026/09/20/ukraine-launches-over-1000-drones-into-russia-as-part-of-largest-attack-on-moscow/feed/</wfw:commentRss>
-			<slash:comments>71</slash:comments>
-		
-		
-		<post-id xmlns="com-wordpress:feed-additions:1">175795</post-id>	</item>
 	</channel>
 </rss>

@@ -12,7 +12,7 @@
 	<atom:link href="https://news.antiwar.com/feed/?paged=50" rel="self" type="application/rss+xml" />
 	<link>https://news.antiwar.com</link>
 	<description>Original and up-to-date news</description>
-	<lastBuildDate>Fri, 11 Sep 2026 00:45:41 +0000</lastBuildDate>
+	<lastBuildDate>Sun, 13 Sep 2026 16:46:37 +0000</lastBuildDate>
 	<language>en-US</language>
 	<sy:updatePeriod>
 	hourly	</sy:updatePeriod>
@@ -20,6 +20,25 @@
 	1	</sy:updateFrequency>
 	<generator>https://wordpress.org/?v=7.1.5</generator>
 <site xmlns="com-wordpress:feed-additions:1">63342337</site>	<item>
+		<title>After Destroying South Lebanon Tunnels, Israel Continues to Shell Surrounding Area</title>
+		<link>https://news.antiwar.com/2026/09/13/after-destroying-south-lebanon-tunnels-israel-continues-to-shell-surrounding-area/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=after-destroying-south-lebanon-tunnels-israel-continues-to-shell-surrounding-area</link>
+					<comments>https://news.antiwar.com/2026/09/13/after-destroying-south-lebanon-tunnels-israel-continues-to-shell-surrounding-area/#comments</comments>
+		
+		<dc:creator><![CDATA[Jason Ditz]]></dc:creator>
+		<pubDate>Sun, 13 Sep 2026 16:46:37 +0000</pubDate>
+				<category><![CDATA[News]]></category>
+		<category><![CDATA[Israel]]></category>
+		<category><![CDATA[Lebanon]]></category>
+		<guid isPermaLink="false">https://news.antiwar.com/?p=175616</guid>
+
+					<description><![CDATA[Following weeks of offensives against the Ali al-Taher Ridge, Israeli forces carried out massive underground detonations against what they say were tunnels belonging to Hezbollah. The detonations were said to involve 1,000 tonnes of explosives, and created a detectable earthquake that could be felt as far away as Sidon. Israeli officials said the tunnels contained [&#8230;]]]></description>
+		
+					<wfw:commentRss>https://news.antiwar.com/2026/09/13/after-destroying-south-lebanon-tunnels-israel-continues-to-shell-surrounding-area/feed/</wfw:commentRss>
+			<slash:comments>1</slash:comments>
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">175616</post-id>	</item>
+		<item>
 		<title>Three Killed by US Bombing of Alleged Drug-Running Boat in the Caribbean</title>
 		<link>https://news.antiwar.com/2026/09/10/three-killed-by-us-bombing-of-alleged-drug-running-boat-in-the-caribbean/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=three-killed-by-us-bombing-of-alleged-drug-running-boat-in-the-caribbean</link>
 					<comments>https://news.antiwar.com/2026/09/10/three-killed-by-us-bombing-of-alleged-drug-running-boat-in-the-caribbean/#comments</comments>
@@ -182,24 +201,5 @@
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">175575</post-id>	</item>
-		<item>
-		<title>Report: Pakistan Likely To Carry Out Airstrikes in Yemen at Saudi Request</title>
-		<link>https://news.antiwar.com/2026/09/09/report-pakistan-likely-to-carry-out-airstrikes-in-yemen-at-saudi-request/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=report-pakistan-likely-to-carry-out-airstrikes-in-yemen-at-saudi-request</link>
-					<comments>https://news.antiwar.com/2026/09/09/report-pakistan-likely-to-carry-out-airstrikes-in-yemen-at-saudi-request/#comments</comments>
-		
-		<dc:creator><![CDATA[Dave DeCamp]]></dc:creator>
-		<pubDate>Wed, 09 Sep 2026 21:11:24 +0000</pubDate>
-				<category><![CDATA[News]]></category>
-		<category><![CDATA[Pakistan]]></category>
-		<category><![CDATA[Yemen]]></category>
-		<guid isPermaLink="false">https://news.antiwar.com/?p=175572</guid>
-
-					<description><![CDATA[Pakistan is likely to carry out airstrikes against Yemen&#8217;s Ansar Allah, also known as the Houthis, at Saudi Arabia&#8217;s request, Türkiye Today reported on Wednesday, citing Pakistani sources. The report said that one of the goals of the potential military action would be to &#8220;clear the Houthis&#8221; from northern Yemen&#8217;s Saada province, which would be [&#8230;]]]></description>
-		
-					<wfw:commentRss>https://news.antiwar.com/2026/09/09/report-pakistan-likely-to-carry-out-airstrikes-in-yemen-at-saudi-request/feed/</wfw:commentRss>
-			<slash:comments>7</slash:comments>
-		
-		
-		<post-id xmlns="com-wordpress:feed-additions:1">175572</post-id>	</item>
 	</channel>
 </rss>

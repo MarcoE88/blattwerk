@@ -12,7 +12,7 @@
 	<atom:link href="https://news.antiwar.com/feed/?paged=30" rel="self" type="application/rss+xml" />
 	<link>https://news.antiwar.com</link>
 	<description>Original and up-to-date news</description>
-	<lastBuildDate>Sun, 18 Oct 2026 21:46:27 +0000</lastBuildDate>
+	<lastBuildDate>Mon, 19 Oct 2026 17:18:42 +0000</lastBuildDate>
 	<language>en-US</language>
 	<sy:updatePeriod>
 	hourly	</sy:updatePeriod>
@@ -20,6 +20,24 @@
 	1	</sy:updateFrequency>
 	<generator>https://wordpress.org/?v=7.1.5</generator>
 <site xmlns="com-wordpress:feed-additions:1">63342337</site>	<item>
+		<title>Saudi Airstrike on Civilian Home in Yemen Kills 10, Including Seven Children: Health Ministry</title>
+		<link>https://news.antiwar.com/2026/10/18/saudi-airstrike-on-civilian-home-in-yemen-kills-10-including-seven-children-health-ministry/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=saudi-airstrike-on-civilian-home-in-yemen-kills-10-including-seven-children-health-ministry</link>
+					<comments>https://news.antiwar.com/2026/10/18/saudi-airstrike-on-civilian-home-in-yemen-kills-10-including-seven-children-health-ministry/#comments</comments>
+		
+		<dc:creator><![CDATA[Dave DeCamp]]></dc:creator>
+		<pubDate>Sun, 18 Oct 2026 22:10:18 +0000</pubDate>
+				<category><![CDATA[News]]></category>
+		<category><![CDATA[Saudi Arabia]]></category>
+		<guid isPermaLink="false">https://news.antiwar.com/?p=176519</guid>
+
+					<description><![CDATA[A Saudi airstrike hit a civilian home in Yemen&#8217;s northern Saada province on Sunday, killing at least 10 people, including seven children and one woman, according to the Health Ministry within the Ansar Allah-led Yemeni government, as the US-backed Saudi bombing campaign continues to have a devastating impact on Yemeni civilians. The ministry said that [&#8230;]]]></description>
+		
+					<wfw:commentRss>https://news.antiwar.com/2026/10/18/saudi-airstrike-on-civilian-home-in-yemen-kills-10-including-seven-children-health-ministry/feed/</wfw:commentRss>
+			<slash:comments>4</slash:comments>
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">176519</post-id>	</item>
+		<item>
 		<title>Israeli Forces Kill Two Children in Gaza as IDF Continues Relentless Attacks</title>
 		<link>https://news.antiwar.com/2026/10/18/israeli-forces-kill-two-children-in-gaza-as-idf-continues-relentless-attacks/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=israeli-forces-kill-two-children-in-gaza-as-idf-continues-relentless-attacks</link>
 					<comments>https://news.antiwar.com/2026/10/18/israeli-forces-kill-two-children-in-gaza-as-idf-continues-relentless-attacks/#comments</comments>
@@ -194,24 +212,5 @@
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">176479</post-id>	</item>
-		<item>
-		<title>Israel Cuts Off Commercial Goods From Entering Gaza as It Continues Attacks</title>
-		<link>https://news.antiwar.com/2026/10/15/israel-cuts-off-commercial-goods-from-entering-gaza-as-it-continues-attacks/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=israel-cuts-off-commercial-goods-from-entering-gaza-as-it-continues-attacks</link>
-					<comments>https://news.antiwar.com/2026/10/15/israel-cuts-off-commercial-goods-from-entering-gaza-as-it-continues-attacks/#comments</comments>
-		
-		<dc:creator><![CDATA[Dave DeCamp]]></dc:creator>
-		<pubDate>Thu, 15 Oct 2026 20:40:44 +0000</pubDate>
-				<category><![CDATA[News]]></category>
-		<category><![CDATA[Gaza]]></category>
-		<category><![CDATA[Israel]]></category>
-		<guid isPermaLink="false">https://news.antiwar.com/?p=176471</guid>
-
-					<description><![CDATA[Israel has cut off the shipment of commercial goods from Israel into the Gaza Strip, tightening the siege of the besieged Palestinian territory, as its forces continue daily attacks in violation of the US-backed ceasefire deal. According to a report from The Associated Press, the Israeli military&#8217;s occupation authority, COGAT, announced on Thursday that commercial [&#8230;]]]></description>
-		
-					<wfw:commentRss>https://news.antiwar.com/2026/10/15/israel-cuts-off-commercial-goods-from-entering-gaza-as-it-continues-attacks/feed/</wfw:commentRss>
-			<slash:comments>18</slash:comments>
-		
-		
-		<post-id xmlns="com-wordpress:feed-additions:1">176471</post-id>	</item>
 	</channel>
 </rss>

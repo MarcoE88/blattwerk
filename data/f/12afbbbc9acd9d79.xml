@@ -12,7 +12,7 @@
 	<atom:link href="https://news.antiwar.com/feed/?paged=35" rel="self" type="application/rss+xml" />
 	<link>https://news.antiwar.com</link>
 	<description>Original and up-to-date news</description>
-	<lastBuildDate>Thu, 08 Oct 2026 19:53:36 +0000</lastBuildDate>
+	<lastBuildDate>Thu, 08 Oct 2026 20:52:45 +0000</lastBuildDate>
 	<language>en-US</language>
 	<sy:updatePeriod>
 	hourly	</sy:updatePeriod>
@@ -20,6 +20,24 @@
 	1	</sy:updateFrequency>
 	<generator>https://wordpress.org/?v=7.1.5</generator>
 <site xmlns="com-wordpress:feed-additions:1">63342337</site>	<item>
+		<title>Saudi Airstrike on Passenger Vehicle in Yemen Kills at Least Two Civilians, Injures Children: Health Ministry</title>
+		<link>https://news.antiwar.com/2026/10/08/saudi-airstrike-on-passenger-vehicle-in-yemen-kills-at-least-two-civilians-injures-children-health-ministry/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=saudi-airstrike-on-passenger-vehicle-in-yemen-kills-at-least-two-civilians-injures-children-health-ministry</link>
+					<comments>https://news.antiwar.com/2026/10/08/saudi-airstrike-on-passenger-vehicle-in-yemen-kills-at-least-two-civilians-injures-children-health-ministry/#comments</comments>
+		
+		<dc:creator><![CDATA[Dave DeCamp]]></dc:creator>
+		<pubDate>Thu, 08 Oct 2026 20:52:36 +0000</pubDate>
+				<category><![CDATA[News]]></category>
+		<category><![CDATA[Yemen]]></category>
+		<guid isPermaLink="false">https://news.antiwar.com/?p=176293</guid>
+
+					<description><![CDATA[Saudi airstrikes hit a passenger vehicle in Yemen&#8217;s southwestern Taiz province on Thursday, killing at least two civilians and wounding six others, as civilian casualties continue to mount in the US-supported bombing campaign. According to the Yemeni Health Ministry within the Ansar Allah-led government, a pregnant woman also lost her baby due to the strike, [&#8230;]]]></description>
+		
+					<wfw:commentRss>https://news.antiwar.com/2026/10/08/saudi-airstrike-on-passenger-vehicle-in-yemen-kills-at-least-two-civilians-injures-children-health-ministry/feed/</wfw:commentRss>
+			<slash:comments>2</slash:comments>
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">176293</post-id>	</item>
+		<item>
 		<title>Ansar Allah Pounds Saudi Airports as Yemen War Escalates</title>
 		<link>https://news.antiwar.com/2026/10/08/ansar-allah-pounds-saudi-airports-as-yemen-war-escalates/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=ansar-allah-pounds-saudi-airports-as-yemen-war-escalates</link>
 					<comments>https://news.antiwar.com/2026/10/08/ansar-allah-pounds-saudi-airports-as-yemen-war-escalates/#comments</comments>
@@ -191,25 +209,5 @@
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">176259</post-id>	</item>
-		<item>
-		<title>Israeli Forces Shoot and Wound Another Civilian in Southwest Syria</title>
-		<link>https://news.antiwar.com/2026/10/07/israeli-forces-shoot-and-wound-another-civilian-in-southwest-syria/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=israeli-forces-shoot-and-wound-another-civilian-in-southwest-syria</link>
-					<comments>https://news.antiwar.com/2026/10/07/israeli-forces-shoot-and-wound-another-civilian-in-southwest-syria/#respond</comments>
-		
-		<dc:creator><![CDATA[Jason Ditz]]></dc:creator>
-		<pubDate>Wed, 07 Oct 2026 19:52:58 +0000</pubDate>
-				<category><![CDATA[News]]></category>
-		<category><![CDATA[Israel]]></category>
-		<category><![CDATA[Quneitra]]></category>
-		<category><![CDATA[Syria]]></category>
-		<guid isPermaLink="false">https://news.antiwar.com/?p=176256</guid>
-
-					<description><![CDATA[The incidents of Israeli forces shooting Syrian civilians inside Syrian territory have continued to grow today, with reports that, after three were shot earlier this week in two separate incidents, a fourth was shot, wounded, and ultimately detained on Wednesday. The latest incident took place in the northern Quneitra town of Jabata al-Khashab, a town [&#8230;]]]></description>
-		
-					<wfw:commentRss>https://news.antiwar.com/2026/10/07/israeli-forces-shoot-and-wound-another-civilian-in-southwest-syria/feed/</wfw:commentRss>
-			<slash:comments>0</slash:comments>
-		
-		
-		<post-id xmlns="com-wordpress:feed-additions:1">176256</post-id>	</item>
 	</channel>
 </rss>

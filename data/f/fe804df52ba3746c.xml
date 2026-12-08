@@ -12,7 +12,7 @@
 	<atom:link href="https://news.antiwar.com/feed/?paged=16" rel="self" type="application/rss+xml" />
 	<link>https://news.antiwar.com</link>
 	<description>Original and up-to-date news</description>
-	<lastBuildDate>Wed, 11 Nov 2026 18:44:55 +0000</lastBuildDate>
+	<lastBuildDate>Wed, 11 Nov 2026 19:29:01 +0000</lastBuildDate>
 	<language>en-US</language>
 	<sy:updatePeriod>
 	hourly	</sy:updatePeriod>
@@ -20,6 +20,26 @@
 	1	</sy:updateFrequency>
 	<generator>https://wordpress.org/?v=7.1.5</generator>
 <site xmlns="com-wordpress:feed-additions:1">63342337</site>	<item>
+		<title>US Envoy Denounces UNIFIL as ‘Human Shields for Terrorists’</title>
+		<link>https://news.antiwar.com/2026/11/11/us-envoy-denounces-unifil-as-human-shields-for-terrorists/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=us-envoy-denounces-unifil-as-human-shields-for-terrorists</link>
+					<comments>https://news.antiwar.com/2026/11/11/us-envoy-denounces-unifil-as-human-shields-for-terrorists/#comments</comments>
+		
+		<dc:creator><![CDATA[Jason Ditz]]></dc:creator>
+		<pubDate>Wed, 11 Nov 2026 19:29:01 +0000</pubDate>
+				<category><![CDATA[News]]></category>
+		<category><![CDATA[Lebanon]]></category>
+		<category><![CDATA[Trump]]></category>
+		<category><![CDATA[UNIFIL]]></category>
+		<guid isPermaLink="false">https://news.antiwar.com/?p=177132</guid>
+
+					<description><![CDATA[The UN Interim Force in Lebanon (UNIFIL) sees its 48-year mandate to monitor the situation on the Israel-Lebanon border coming to an end at the end of December, and Israel has stepped up efforts to denounce the group in recent days, claiming they found Hezbollah arms in civilian homes sort of near UNIFIL positions. The [&#8230;]]]></description>
+		
+					<wfw:commentRss>https://news.antiwar.com/2026/11/11/us-envoy-denounces-unifil-as-human-shields-for-terrorists/feed/</wfw:commentRss>
+			<slash:comments>2</slash:comments>
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">177132</post-id>	</item>
+		<item>
 		<title>Growing Food Insecurity in Lebanon: Over a Million Face Acute Shortages</title>
 		<link>https://news.antiwar.com/2026/11/11/growing-food-insecurity-in-lebanon-over-a-million-face-acute-shortages/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=growing-food-insecurity-in-lebanon-over-a-million-face-acute-shortages</link>
 					<comments>https://news.antiwar.com/2026/11/11/growing-food-insecurity-in-lebanon-over-a-million-face-acute-shortages/#respond</comments>
@@ -184,24 +204,5 @@
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">177092</post-id>	</item>
-		<item>
-		<title>Israeli Attacks in Gaza Kill Seven Palestinians, Including Father and 13-Year-Old Son</title>
-		<link>https://news.antiwar.com/2026/11/10/israeli-attacks-in-gaza-kill-seven-palestinians-including-father-and-13-year-old-son/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=israeli-attacks-in-gaza-kill-seven-palestinians-including-father-and-13-year-old-son</link>
-					<comments>https://news.antiwar.com/2026/11/10/israeli-attacks-in-gaza-kill-seven-palestinians-including-father-and-13-year-old-son/#comments</comments>
-		
-		<dc:creator><![CDATA[Dave DeCamp]]></dc:creator>
-		<pubDate>Tue, 10 Nov 2026 18:42:49 +0000</pubDate>
-				<category><![CDATA[News]]></category>
-		<category><![CDATA[Gaza]]></category>
-		<category><![CDATA[Israel]]></category>
-		<guid isPermaLink="false">https://news.antiwar.com/?p=177088</guid>
-
-					<description><![CDATA[Israeli forces launched attacks across Gaza on Tuesday, killing at least seven Palestinians, including a father and his 13-year-old son, as the IDF continues its constant violations of the US-backed ceasefire deal. Medics told Reuters that Fadi Rajab and his son Abubakr were killed by an Israeli strike that hit the roof of a displacement [&#8230;]]]></description>
-		
-					<wfw:commentRss>https://news.antiwar.com/2026/11/10/israeli-attacks-in-gaza-kill-seven-palestinians-including-father-and-13-year-old-son/feed/</wfw:commentRss>
-			<slash:comments>14</slash:comments>
-		
-		
-		<post-id xmlns="com-wordpress:feed-additions:1">177088</post-id>	</item>
 	</channel>
 </rss>

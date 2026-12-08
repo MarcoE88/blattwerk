@@ -12,7 +12,7 @@
 	<atom:link href="https://news.antiwar.com/feed/?paged=68" rel="self" type="application/rss+xml" />
 	<link>https://news.antiwar.com</link>
 	<description>Original and up-to-date news</description>
-	<lastBuildDate>Mon, 10 Aug 2026 16:49:03 +0000</lastBuildDate>
+	<lastBuildDate>Mon, 10 Aug 2026 20:15:09 +0000</lastBuildDate>
 	<language>en-US</language>
 	<sy:updatePeriod>
 	hourly	</sy:updatePeriod>
@@ -20,6 +20,25 @@
 	1	</sy:updateFrequency>
 	<generator>https://wordpress.org/?v=7.1.5</generator>
 <site xmlns="com-wordpress:feed-additions:1">63342337</site>	<item>
+		<title>Ukrainian Drone Attack on Russian City of Nizhnekamsk Kills 13, Including a Child</title>
+		<link>https://news.antiwar.com/2026/08/10/ukrainian-drone-attack-on-russian-city-of-nizhnekamsk-kills-13-including-a-child/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=ukrainian-drone-attack-on-russian-city-of-nizhnekamsk-kills-13-including-a-child</link>
+					<comments>https://news.antiwar.com/2026/08/10/ukrainian-drone-attack-on-russian-city-of-nizhnekamsk-kills-13-including-a-child/#respond</comments>
+		
+		<dc:creator><![CDATA[Dave DeCamp]]></dc:creator>
+		<pubDate>Mon, 10 Aug 2026 17:42:05 +0000</pubDate>
+				<category><![CDATA[News]]></category>
+		<category><![CDATA[Russia]]></category>
+		<category><![CDATA[Ukraine]]></category>
+		<guid isPermaLink="false">https://news.antiwar.com/?p=174793</guid>
+
+					<description><![CDATA[A Ukrainian drone attack on Monday hit the Russian city of Nizhnekamsk in the Tatarstan region, more than 600 miles from the Ukrainian border, and killed at least 13 people, including a child, and wounded 75, as the US-backed Ukrainian drone attacks continue to inflict a significant toll on civilians. Russian Foreign Ministry spokesman Maria [&#8230;]]]></description>
+		
+					<wfw:commentRss>https://news.antiwar.com/2026/08/10/ukrainian-drone-attack-on-russian-city-of-nizhnekamsk-kills-13-including-a-child/feed/</wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">174793</post-id>	</item>
+		<item>
 		<title>Thirteen-Year-Old Gaza Girl Dies of Wounds Two Days After Being Shot by Israeli Forces</title>
 		<link>https://news.antiwar.com/2026/08/10/thirteen-year-old-gaza-girl-dies-of-wounds-two-days-after-being-shot-by-israeli-forces/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=thirteen-year-old-gaza-girl-dies-of-wounds-two-days-after-being-shot-by-israeli-forces</link>
 					<comments>https://news.antiwar.com/2026/08/10/thirteen-year-old-gaza-girl-dies-of-wounds-two-days-after-being-shot-by-israeli-forces/#comments</comments>
@@ -185,23 +204,5 @@
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">174744</post-id>	</item>
-		<item>
-		<title>Iran&#8217;s Ghalibaf Says Trump Engaging in &#8216;Theater Diplomacy&#8217;</title>
-		<link>https://news.antiwar.com/2026/08/06/irans-ghalibaf-says-trump-engaging-in-theater-diplomacy/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=irans-ghalibaf-says-trump-engaging-in-theater-diplomacy</link>
-					<comments>https://news.antiwar.com/2026/08/06/irans-ghalibaf-says-trump-engaging-in-theater-diplomacy/#comments</comments>
-		
-		<dc:creator><![CDATA[Dave DeCamp]]></dc:creator>
-		<pubDate>Thu, 06 Aug 2026 22:55:17 +0000</pubDate>
-				<category><![CDATA[News]]></category>
-		<category><![CDATA[Iran]]></category>
-		<guid isPermaLink="false">https://news.antiwar.com/?p=174739</guid>
-
-					<description><![CDATA[Iranian Parliament Speaker Mohammed Bagher Ghalibaf said on Thursday that President Trump was engaging in &#8220;theater diplomacy,&#8221; citing the US president&#8217;s many threats and climbdowns amid uncertainty over whether a deal between Iran and Oman over the Strait of Hormuz will be reached. &#8220;&#8216;Massive attack coming… wait, never mind, they want to negotiate.&#8217; That’s theater [&#8230;]]]></description>
-		
-					<wfw:commentRss>https://news.antiwar.com/2026/08/06/irans-ghalibaf-says-trump-engaging-in-theater-diplomacy/feed/</wfw:commentRss>
-			<slash:comments>50</slash:comments>
-		
-		
-		<post-id xmlns="com-wordpress:feed-additions:1">174739</post-id>	</item>
 	</channel>
 </rss>

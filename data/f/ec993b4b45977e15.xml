@@ -12,7 +12,7 @@
 	<atom:link href="https://news.antiwar.com/feed/?paged=65" rel="self" type="application/rss+xml" />
 	<link>https://news.antiwar.com</link>
 	<description>Original and up-to-date news</description>
-	<lastBuildDate>Sat, 15 Aug 2026 16:44:33 +0000</lastBuildDate>
+	<lastBuildDate>Sun, 16 Aug 2026 17:02:33 +0000</lastBuildDate>
 	<language>en-US</language>
 	<sy:updatePeriod>
 	hourly	</sy:updatePeriod>
@@ -20,6 +20,26 @@
 	1	</sy:updateFrequency>
 	<generator>https://wordpress.org/?v=7.1.5</generator>
 <site xmlns="com-wordpress:feed-additions:1">63342337</site>	<item>
+		<title>&#8216;They&#8217;re Not Even People&#8217;: Ben Gvir Says Israel Should Kill 30-40 Palestinians in Gaza Every Night</title>
+		<link>https://news.antiwar.com/2026/08/16/theyre-not-even-people-ben-gvir-says-israel-should-kill-30-40-palestinians-in-gaza-every-night/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=theyre-not-even-people-ben-gvir-says-israel-should-kill-30-40-palestinians-in-gaza-every-night</link>
+					<comments>https://news.antiwar.com/2026/08/16/theyre-not-even-people-ben-gvir-says-israel-should-kill-30-40-palestinians-in-gaza-every-night/#comments</comments>
+		
+		<dc:creator><![CDATA[Dave DeCamp]]></dc:creator>
+		<pubDate>Sun, 16 Aug 2026 17:02:22 +0000</pubDate>
+				<category><![CDATA[News]]></category>
+		<category><![CDATA[Gaza]]></category>
+		<category><![CDATA[Israel]]></category>
+		<category><![CDATA[Palestine]]></category>
+		<guid isPermaLink="false">https://news.antiwar.com/?p=174944</guid>
+
+					<description><![CDATA[Israeli National Security Minister Itamar Ben Gvir has called for Israel to kill 30 to 40 Palestinians every night in Gaza and said there are people in the Strip &#8220;who are not worthy of life.&#8221; Ben Gvir made the comments when discussing the reduction in Israeli attacks in Gaza, though the IDF hasn&#8217;t fully stopped [&#8230;]]]></description>
+		
+					<wfw:commentRss>https://news.antiwar.com/2026/08/16/theyre-not-even-people-ben-gvir-says-israel-should-kill-30-40-palestinians-in-gaza-every-night/feed/</wfw:commentRss>
+			<slash:comments>61</slash:comments>
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">174944</post-id>	</item>
+		<item>
 		<title>Israeli Strikes Kill at Least 11 in Deadliest Lebanon Attack Since June</title>
 		<link>https://news.antiwar.com/2026/08/15/israeli-strikes-kill-at-least-11-in-deadliest-lebanon-attack-since-june/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=israeli-strikes-kill-at-least-11-in-deadliest-lebanon-attack-since-june</link>
 					<comments>https://news.antiwar.com/2026/08/15/israeli-strikes-kill-at-least-11-in-deadliest-lebanon-attack-since-june/#comments</comments>
@@ -190,23 +210,5 @@
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">174893</post-id>	</item>
-		<item>
-		<title>Iranian Official Denies There Have Been Talks Between the US and Iran on Extending MoU Ceasefire</title>
-		<link>https://news.antiwar.com/2026/08/12/iranian-official-denies-there-have-been-talks-between-the-us-and-iran-on-extending-mou-ceasefire/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=iranian-official-denies-there-have-been-talks-between-the-us-and-iran-on-extending-mou-ceasefire</link>
-					<comments>https://news.antiwar.com/2026/08/12/iranian-official-denies-there-have-been-talks-between-the-us-and-iran-on-extending-mou-ceasefire/#comments</comments>
-		
-		<dc:creator><![CDATA[Dave DeCamp]]></dc:creator>
-		<pubDate>Wed, 12 Aug 2026 22:55:03 +0000</pubDate>
-				<category><![CDATA[News]]></category>
-		<category><![CDATA[Iran]]></category>
-		<guid isPermaLink="false">https://news.antiwar.com/?p=174887</guid>
-
-					<description><![CDATA[An Iranian source speaking to Reuters has denied that the US and Iran had agreed to extend a 60-day ceasefire under the US-Iran Memorandum of Understanding, since the deal fell apart shortly after it was signed. The official was responding to a report from Turkey&#8217;s Anadolu Agency, which cited Pakistani government sources who claimed that [&#8230;]]]></description>
-		
-					<wfw:commentRss>https://news.antiwar.com/2026/08/12/iranian-official-denies-there-have-been-talks-between-the-us-and-iran-on-extending-mou-ceasefire/feed/</wfw:commentRss>
-			<slash:comments>4</slash:comments>
-		
-		
-		<post-id xmlns="com-wordpress:feed-additions:1">174887</post-id>	</item>
 	</channel>
 </rss>

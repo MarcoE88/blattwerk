@@ -12,7 +12,7 @@
 	<atom:link href="https://news.antiwar.com/feed/?paged=46" rel="self" type="application/rss+xml" />
 	<link>https://news.antiwar.com</link>
 	<description>Original and up-to-date news</description>
-	<lastBuildDate>Sun, 20 Sep 2026 17:33:22 +0000</lastBuildDate>
+	<lastBuildDate>Sun, 20 Sep 2026 19:11:27 +0000</lastBuildDate>
 	<language>en-US</language>
 	<sy:updatePeriod>
 	hourly	</sy:updatePeriod>
@@ -20,6 +20,25 @@
 	1	</sy:updateFrequency>
 	<generator>https://wordpress.org/?v=7.1.5</generator>
 <site xmlns="com-wordpress:feed-additions:1">63342337</site>	<item>
+		<title>Ukraine Launches Over 1,000 Drones Into Russia as Part of &#8216;Largest Attack&#8217; on Moscow</title>
+		<link>https://news.antiwar.com/2026/09/20/ukraine-launches-over-1000-drones-into-russia-as-part-of-largest-attack-on-moscow/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=ukraine-launches-over-1000-drones-into-russia-as-part-of-largest-attack-on-moscow</link>
+					<comments>https://news.antiwar.com/2026/09/20/ukraine-launches-over-1000-drones-into-russia-as-part-of-largest-attack-on-moscow/#comments</comments>
+		
+		<dc:creator><![CDATA[Dave DeCamp]]></dc:creator>
+		<pubDate>Sun, 20 Sep 2026 19:11:18 +0000</pubDate>
+				<category><![CDATA[News]]></category>
+		<category><![CDATA[Russia]]></category>
+		<category><![CDATA[Ukraine]]></category>
+		<guid isPermaLink="false">https://news.antiwar.com/?p=175795</guid>
+
+					<description><![CDATA[Ukraine launched a massive drone attack against Russia on Sunday, launching more than 1,000 drones into Russian territory and conducting what the mayor of Moscow called the &#8220;largest attack&#8221; targeting the Russian capital of the war. Russia&#8217;s Defense Ministry said that overnight, its forces intercepted 1,110 Ukrainian drones over about 20 Russian regions and the [&#8230;]]]></description>
+		
+					<wfw:commentRss>https://news.antiwar.com/2026/09/20/ukraine-launches-over-1000-drones-into-russia-as-part-of-largest-attack-on-moscow/feed/</wfw:commentRss>
+			<slash:comments>71</slash:comments>
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">175795</post-id>	</item>
+		<item>
 		<title>Israeli Attacks on Ambulances Kill One, Wound at Least Two in Southern Lebanon</title>
 		<link>https://news.antiwar.com/2026/09/20/israeli-attacks-on-ambulances-kill-one-wound-at-least-two-in-southern-lebanon/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=israeli-attacks-on-ambulances-kill-one-wound-at-least-two-in-southern-lebanon</link>
 					<comments>https://news.antiwar.com/2026/09/20/israeli-attacks-on-ambulances-kill-one-wound-at-least-two-in-southern-lebanon/#respond</comments>
@@ -178,24 +197,5 @@
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">175755</post-id>	</item>
-		<item>
-		<title>Rep. Gregory Meeks Says He Will Not Clear Massive $2.8 Billion Bomb Transfer to Israel &#8216;At This Time&#8217;</title>
-		<link>https://news.antiwar.com/2026/09/16/rep-gregory-meeks-says-he-will-not-clear-massive-2-8-billion-bomb-transfer-to-israel-at-this-time/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=rep-gregory-meeks-says-he-will-not-clear-massive-2-8-billion-bomb-transfer-to-israel-at-this-time</link>
-					<comments>https://news.antiwar.com/2026/09/16/rep-gregory-meeks-says-he-will-not-clear-massive-2-8-billion-bomb-transfer-to-israel-at-this-time/#comments</comments>
-		
-		<dc:creator><![CDATA[Dave DeCamp]]></dc:creator>
-		<pubDate>Wed, 16 Sep 2026 23:29:19 +0000</pubDate>
-				<category><![CDATA[News]]></category>
-		<category><![CDATA[Gaza]]></category>
-		<category><![CDATA[Israel]]></category>
-		<guid isPermaLink="false">https://news.antiwar.com/?p=175749</guid>
-
-					<description><![CDATA[Rep. Gregory Meeks (D-NY), the top Democrat on the House Foreign Affairs Committee, said on Wednesday that he would not approve a massive US-funded $2.8 billion transfer of 2,000-pound bombs to Israel that the Trump administration is planning to advance. &#8220;I remain firmly committed to Israel&#8217;s security and its ability to defend itself against serious [&#8230;]]]></description>
-		
-					<wfw:commentRss>https://news.antiwar.com/2026/09/16/rep-gregory-meeks-says-he-will-not-clear-massive-2-8-billion-bomb-transfer-to-israel-at-this-time/feed/</wfw:commentRss>
-			<slash:comments>26</slash:comments>
-		
-		
-		<post-id xmlns="com-wordpress:feed-additions:1">175749</post-id>	</item>
 	</channel>
 </rss>

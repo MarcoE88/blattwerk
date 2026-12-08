@@ -12,7 +12,7 @@
 	<atom:link href="https://news.antiwar.com/feed/?paged=37" rel="self" type="application/rss+xml" />
 	<link>https://news.antiwar.com</link>
 	<description>Original and up-to-date news</description>
-	<lastBuildDate>Tue, 06 Oct 2026 01:57:01 +0000</lastBuildDate>
+	<lastBuildDate>Tue, 06 Oct 2026 16:02:49 +0000</lastBuildDate>
 	<language>en-US</language>
 	<sy:updatePeriod>
 	hourly	</sy:updatePeriod>
@@ -20,6 +20,26 @@
 	1	</sy:updateFrequency>
 	<generator>https://wordpress.org/?v=7.1.5</generator>
 <site xmlns="com-wordpress:feed-additions:1">63342337</site>	<item>
+		<title>US To Deploy Anti-Ship Missile System To Japanese Island Near Taiwan</title>
+		<link>https://news.antiwar.com/2026/10/06/us-to-deploy-anti-ship-missile-system-to-japanese-island-near-taiwan/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=us-to-deploy-anti-ship-missile-system-to-japanese-island-near-taiwan</link>
+					<comments>https://news.antiwar.com/2026/10/06/us-to-deploy-anti-ship-missile-system-to-japanese-island-near-taiwan/#comments</comments>
+		
+		<dc:creator><![CDATA[Dave DeCamp]]></dc:creator>
+		<pubDate>Tue, 06 Oct 2026 16:02:40 +0000</pubDate>
+				<category><![CDATA[News]]></category>
+		<category><![CDATA[China]]></category>
+		<category><![CDATA[Japan]]></category>
+		<category><![CDATA[Taiwan]]></category>
+		<guid isPermaLink="false">https://news.antiwar.com/?p=176214</guid>
+
+					<description><![CDATA[The US military will deploy an anti-ship missile system to Japan&#8217;s westernmost island of Yonaguni, which lies just 68 miles east of Taiwan, an unprecedented move that will ratchet up tensions with China. US Marines will deploy with the Navy-Marine Expeditionary Ship Interdiction System, or NMESIS, as part of Keen Sword, the largest joint US-Japanese [&#8230;]]]></description>
+		
+					<wfw:commentRss>https://news.antiwar.com/2026/10/06/us-to-deploy-anti-ship-missile-system-to-japanese-island-near-taiwan/feed/</wfw:commentRss>
+			<slash:comments>4</slash:comments>
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">176214</post-id>	</item>
+		<item>
 		<title>Attacks on Tankers in the Strait of Hormuz Escalate</title>
 		<link>https://news.antiwar.com/2026/10/05/attacks-on-tankers-in-the-strait-of-hormuz-escalate/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=attacks-on-tankers-in-the-strait-of-hormuz-escalate</link>
 					<comments>https://news.antiwar.com/2026/10/05/attacks-on-tankers-in-the-strait-of-hormuz-escalate/#comments</comments>
@@ -194,23 +214,5 @@
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">176175</post-id>	</item>
-		<item>
-		<title>Pentagon Raises Combat Pay for the First Time Since 2002 as Iran War Continues</title>
-		<link>https://news.antiwar.com/2026/10/04/pentagon-raises-combat-pay-for-the-first-time-since-2002-as-iran-war-continues/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=pentagon-raises-combat-pay-for-the-first-time-since-2002-as-iran-war-continues</link>
-					<comments>https://news.antiwar.com/2026/10/04/pentagon-raises-combat-pay-for-the-first-time-since-2002-as-iran-war-continues/#comments</comments>
-		
-		<dc:creator><![CDATA[Dave DeCamp]]></dc:creator>
-		<pubDate>Mon, 05 Oct 2026 00:32:30 +0000</pubDate>
-				<category><![CDATA[News]]></category>
-		<category><![CDATA[Iran]]></category>
-		<guid isPermaLink="false">https://news.antiwar.com/?p=176172</guid>
-
-					<description><![CDATA[The Pentagon has raised combat pay for US troops for the first time since 2002, Task &#38; Purpose has reported, as the Iran war continues and another round of escalation between the US and Iran appears to be coming. Pentagon spokesman Sean Parnell announced the pay increase last week. &#8220;Our troops in harm&#8217;s way deserve [&#8230;]]]></description>
-		
-					<wfw:commentRss>https://news.antiwar.com/2026/10/04/pentagon-raises-combat-pay-for-the-first-time-since-2002-as-iran-war-continues/feed/</wfw:commentRss>
-			<slash:comments>15</slash:comments>
-		
-		
-		<post-id xmlns="com-wordpress:feed-additions:1">176172</post-id>	</item>
 	</channel>
 </rss>

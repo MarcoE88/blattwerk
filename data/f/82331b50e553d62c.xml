@@ -12,7 +12,7 @@
 	<atom:link href="https://news.antiwar.com/feed/?paged=71" rel="self" type="application/rss+xml" />
 	<link>https://news.antiwar.com</link>
 	<description>Original and up-to-date news</description>
-	<lastBuildDate>Mon, 03 Aug 2026 22:16:09 +0000</lastBuildDate>
+	<lastBuildDate>Tue, 04 Aug 2026 17:13:36 +0000</lastBuildDate>
 	<language>en-US</language>
 	<sy:updatePeriod>
 	hourly	</sy:updatePeriod>
@@ -20,6 +20,26 @@
 	1	</sy:updateFrequency>
 	<generator>https://wordpress.org/?v=7.1.5</generator>
 <site xmlns="com-wordpress:feed-additions:1">63342337</site>	<item>
+		<title>Mass Funeral Held in Gaza for 112 Palestinians From the Same Family Killed by Israeli Airstrikes in 2023</title>
+		<link>https://news.antiwar.com/2026/08/04/mass-funeral-held-in-gaza-for-112-palestinians-from-the-same-family-killed-by-israeli-airstrikes-in-2023/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=mass-funeral-held-in-gaza-for-112-palestinians-from-the-same-family-killed-by-israeli-airstrikes-in-2023</link>
+					<comments>https://news.antiwar.com/2026/08/04/mass-funeral-held-in-gaza-for-112-palestinians-from-the-same-family-killed-by-israeli-airstrikes-in-2023/#comments</comments>
+		
+		<dc:creator><![CDATA[Dave DeCamp]]></dc:creator>
+		<pubDate>Tue, 04 Aug 2026 17:13:27 +0000</pubDate>
+				<category><![CDATA[News]]></category>
+		<category><![CDATA[Gaza]]></category>
+		<category><![CDATA[Israel]]></category>
+		<category><![CDATA[Palestine]]></category>
+		<guid isPermaLink="false">https://news.antiwar.com/?p=174643</guid>
+
+					<description><![CDATA[Thousands of Palestinians in Gaza City on Tuesday held a mass funeral for 112 members of the Abu Sharia al-Hassaina family, a well-known and respected clan that has been nearly wiped out by Israel&#8217;s genocidal war, the Palestinian news agency WAFA has reported. The bodies of the 112 Palestinians mourned on Tuesday were recovered from [&#8230;]]]></description>
+		
+					<wfw:commentRss>https://news.antiwar.com/2026/08/04/mass-funeral-held-in-gaza-for-112-palestinians-from-the-same-family-killed-by-israeli-airstrikes-in-2023/feed/</wfw:commentRss>
+			<slash:comments>13</slash:comments>
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">174643</post-id>	</item>
+		<item>
 		<title>Trump&#8217;s &#8216;Board of Peace&#8217; Walks Back Key Part of Gaza Deal After Netanyahu Meeting</title>
 		<link>https://news.antiwar.com/2026/08/03/trumps-board-of-peace-walks-back-key-part-of-gaza-deal-after-netanyahu-meeting/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=trumps-board-of-peace-walks-back-key-part-of-gaza-deal-after-netanyahu-meeting</link>
 					<comments>https://news.antiwar.com/2026/08/03/trumps-board-of-peace-walks-back-key-part-of-gaza-deal-after-netanyahu-meeting/#comments</comments>
@@ -188,24 +208,5 @@
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">174595</post-id>	</item>
-		<item>
-		<title>Israeli Lawyer Says All Palestinians Living in Villages Around His West Bank Settlement Should Be Killed</title>
-		<link>https://news.antiwar.com/2026/08/02/israeli-settler-and-lawyer-says-all-palestinians-living-in-villages-around-his-west-bank-settlement-should-be-killed/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=israeli-settler-and-lawyer-says-all-palestinians-living-in-villages-around-his-west-bank-settlement-should-be-killed</link>
-					<comments>https://news.antiwar.com/2026/08/02/israeli-settler-and-lawyer-says-all-palestinians-living-in-villages-around-his-west-bank-settlement-should-be-killed/#comments</comments>
-		
-		<dc:creator><![CDATA[Dave DeCamp]]></dc:creator>
-		<pubDate>Sun, 02 Aug 2026 21:21:50 +0000</pubDate>
-				<category><![CDATA[News]]></category>
-		<category><![CDATA[Israel]]></category>
-		<category><![CDATA[Palestine]]></category>
-		<guid isPermaLink="false">https://news.antiwar.com/?p=174591</guid>
-
-					<description><![CDATA[An Israeli lawyer who lives in an illegal settlement in the Israeli-occupied West Bank has told the BBC that all the Palestinians living in villages around his settlement, the Havat Gilad outpost, should be killed, and said that one Jewish life is worth 10 million Palestinian lives. Yehuda Shimon made the comments in reference to [&#8230;]]]></description>
-		
-					<wfw:commentRss>https://news.antiwar.com/2026/08/02/israeli-settler-and-lawyer-says-all-palestinians-living-in-villages-around-his-west-bank-settlement-should-be-killed/feed/</wfw:commentRss>
-			<slash:comments>15</slash:comments>
-		
-		
-		<post-id xmlns="com-wordpress:feed-additions:1">174591</post-id>	</item>
 	</channel>
 </rss>

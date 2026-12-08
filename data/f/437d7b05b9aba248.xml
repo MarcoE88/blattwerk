@@ -12,7 +12,7 @@
 	<atom:link href="https://news.antiwar.com/feed/?paged=52" rel="self" type="application/rss+xml" />
 	<link>https://news.antiwar.com</link>
 	<description>Original and up-to-date news</description>
-	<lastBuildDate>Tue, 08 Sep 2026 18:13:50 +0000</lastBuildDate>
+	<lastBuildDate>Tue, 08 Sep 2026 18:21:41 +0000</lastBuildDate>
 	<language>en-US</language>
 	<sy:updatePeriod>
 	hourly	</sy:updatePeriod>
@@ -20,6 +20,26 @@
 	1	</sy:updateFrequency>
 	<generator>https://wordpress.org/?v=7.1.5</generator>
 <site xmlns="com-wordpress:feed-additions:1">63342337</site>	<item>
+		<title>UN Security Council Mulls Lebanon Peacekeepers’ Future as Mandate End Approaches</title>
+		<link>https://news.antiwar.com/2026/09/08/un-security-council-mulls-lebanon-peacekeepers-future-as-mandate-end-approaches/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=un-security-council-mulls-lebanon-peacekeepers-future-as-mandate-end-approaches</link>
+					<comments>https://news.antiwar.com/2026/09/08/un-security-council-mulls-lebanon-peacekeepers-future-as-mandate-end-approaches/#comments</comments>
+		
+		<dc:creator><![CDATA[Jason Ditz]]></dc:creator>
+		<pubDate>Tue, 08 Sep 2026 18:21:41 +0000</pubDate>
+				<category><![CDATA[News]]></category>
+		<category><![CDATA[Israel]]></category>
+		<category><![CDATA[Lebanon]]></category>
+		<category><![CDATA[UNIFIL]]></category>
+		<guid isPermaLink="false">https://news.antiwar.com/?p=175530</guid>
+
+					<description><![CDATA[The future of the UN Interim Force In Lebanon (UNIFIL) is up in the air as the UN Security Council is poised to start debating the possibility to extending its mandate yet again. The mandate was last extended in 2025, supposedly for the final time, and the US and Israel sought its expiration at the [&#8230;]]]></description>
+		
+					<wfw:commentRss>https://news.antiwar.com/2026/09/08/un-security-council-mulls-lebanon-peacekeepers-future-as-mandate-end-approaches/feed/</wfw:commentRss>
+			<slash:comments>1</slash:comments>
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">175530</post-id>	</item>
+		<item>
 		<title>UK Announces Sanctions on Israeli West Bank Settlements, Says &#8216;Settler Terrorists&#8217; Are Committing Ethnic Cleansing</title>
 		<link>https://news.antiwar.com/2026/09/08/uk-announces-sanctions-on-israeli-west-bank-settlements-says-settler-terrorists-are-committing-ethnic-cleansing/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=uk-announces-sanctions-on-israeli-west-bank-settlements-says-settler-terrorists-are-committing-ethnic-cleansing</link>
 					<comments>https://news.antiwar.com/2026/09/08/uk-announces-sanctions-on-israeli-west-bank-settlements-says-settler-terrorists-are-committing-ethnic-cleansing/#comments</comments>
@@ -189,24 +209,5 @@
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">175485</post-id>	</item>
-		<item>
-		<title>US Forces Interdict and Sink Alleged Drug-Linked Boat Near Ecuador for the Fourth Time</title>
-		<link>https://news.antiwar.com/2026/09/06/us-forces-interdict-and-sink-alleged-drug-linked-boat-near-ecuador-for-the-fourth-time/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=us-forces-interdict-and-sink-alleged-drug-linked-boat-near-ecuador-for-the-fourth-time</link>
-					<comments>https://news.antiwar.com/2026/09/06/us-forces-interdict-and-sink-alleged-drug-linked-boat-near-ecuador-for-the-fourth-time/#comments</comments>
-		
-		<dc:creator><![CDATA[Dave DeCamp]]></dc:creator>
-		<pubDate>Sun, 06 Sep 2026 22:48:05 +0000</pubDate>
-				<category><![CDATA[News]]></category>
-		<category><![CDATA[Ecuador]]></category>
-		<guid isPermaLink="false">https://news.antiwar.com/?p=175479</guid>
-
-					<description><![CDATA[US Southern Command said in a press release on Saturday that its forces interdicted alleged drug-linked boats in the eastern Pacific Ocean and sank the main vessel after the crew was removed and handed over to the Ecuadorian authorities. It marked the fourth such interdiction the US military has carried out since August 28. The [&#8230;]]]></description>
-		
-					<wfw:commentRss>https://news.antiwar.com/2026/09/06/us-forces-interdict-and-sink-alleged-drug-linked-boat-near-ecuador-for-the-fourth-time/feed/</wfw:commentRss>
-			<slash:comments>4</slash:comments>
-		
-		<enclosure url="https://news.antiwar.com/wp-content/uploads/2026/09/ky74XUPLIH5UWHfO.mp4" length="450170" type="video/mp4" />
-
-		<post-id xmlns="com-wordpress:feed-additions:1">175479</post-id>	</item>
 	</channel>
 </rss>

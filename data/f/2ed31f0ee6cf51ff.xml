@@ -12,7 +12,7 @@
 	<atom:link href="https://news.antiwar.com/feed/?paged=12" rel="self" type="application/rss+xml" />
 	<link>https://news.antiwar.com</link>
 	<description>Original and up-to-date news</description>
-	<lastBuildDate>Thu, 19 Nov 2026 02:40:33 +0000</lastBuildDate>
+	<lastBuildDate>Thu, 19 Nov 2026 03:43:41 +0000</lastBuildDate>
 	<language>en-US</language>
 	<sy:updatePeriod>
 	hourly	</sy:updatePeriod>
@@ -20,6 +20,25 @@
 	1	</sy:updateFrequency>
 	<generator>https://wordpress.org/?v=7.1.5</generator>
 <site xmlns="com-wordpress:feed-additions:1">63342337</site>	<item>
+		<title>Report: Mossad Chief Pushed for Joint US-Israeli Strikes Against Iran During Washington Visit</title>
+		<link>https://news.antiwar.com/2026/11/18/report-mossad-chief-pushed-for-joint-us-israeli-strikes-against-iran-during-washington-visit/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=report-mossad-chief-pushed-for-joint-us-israeli-strikes-against-iran-during-washington-visit</link>
+					<comments>https://news.antiwar.com/2026/11/18/report-mossad-chief-pushed-for-joint-us-israeli-strikes-against-iran-during-washington-visit/#comments</comments>
+		
+		<dc:creator><![CDATA[Dave DeCamp]]></dc:creator>
+		<pubDate>Wed, 18 Nov 2026 22:52:09 +0000</pubDate>
+				<category><![CDATA[News]]></category>
+		<category><![CDATA[Iran]]></category>
+		<category><![CDATA[Israel]]></category>
+		<guid isPermaLink="false">https://news.antiwar.com/?p=177300</guid>
+
+					<description><![CDATA[The head of the Israeli spy agency Mossad, Roman Gofman, lobbied for the resumption of the US-Israeli bombing campaign against Iran during his visit to Washington last week, Reuters reported on Wednesday. The report, which cited two unnamed sources briefed on the visit, said that Gofman met with senior US officials, including CIA Director John [&#8230;]]]></description>
+		
+					<wfw:commentRss>https://news.antiwar.com/2026/11/18/report-mossad-chief-pushed-for-joint-us-israeli-strikes-against-iran-during-washington-visit/feed/</wfw:commentRss>
+			<slash:comments>117</slash:comments>
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">177300</post-id>	</item>
+		<item>
 		<title>Hegseth Makes Surprise Visit to Venezuela, Announces Military Cooperation Deal</title>
 		<link>https://news.antiwar.com/2026/11/18/hegseth-makes-surprise-visit-to-venezuela-announces-military-cooperation-deal/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=hegseth-makes-surprise-visit-to-venezuela-announces-military-cooperation-deal</link>
 					<comments>https://news.antiwar.com/2026/11/18/hegseth-makes-surprise-visit-to-venezuela-announces-military-cooperation-deal/#comments</comments>
@@ -188,25 +207,5 @@
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">177257</post-id>	</item>
-		<item>
-		<title>As Israeli Incursions Soar, Syrians Fear the ‘Golanizing’ of Quneitra</title>
-		<link>https://news.antiwar.com/2026/11/17/as-israeli-incursions-soar-syrians-fear-the-golanizing-of-quneitra/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=as-israeli-incursions-soar-syrians-fear-the-golanizing-of-quneitra</link>
-					<comments>https://news.antiwar.com/2026/11/17/as-israeli-incursions-soar-syrians-fear-the-golanizing-of-quneitra/#comments</comments>
-		
-		<dc:creator><![CDATA[Jason Ditz]]></dc:creator>
-		<pubDate>Tue, 17 Nov 2026 19:28:24 +0000</pubDate>
-				<category><![CDATA[News]]></category>
-		<category><![CDATA[Israel]]></category>
-		<category><![CDATA[Quneitra]]></category>
-		<category><![CDATA[Syria]]></category>
-		<guid isPermaLink="false">https://news.antiwar.com/?p=177252</guid>
-
-					<description><![CDATA[The number of Israeli ground troop incursions into southwest Syria has been growing at an alarming rate in recent weeks, to the point where several incursions per day is the new norm in late 2026. From the ouster of President Assad in late 2024 through the end of 2025, Israel carried out 460 incursions. This [&#8230;]]]></description>
-		
-					<wfw:commentRss>https://news.antiwar.com/2026/11/17/as-israeli-incursions-soar-syrians-fear-the-golanizing-of-quneitra/feed/</wfw:commentRss>
-			<slash:comments>1</slash:comments>
-		
-		
-		<post-id xmlns="com-wordpress:feed-additions:1">177252</post-id>	</item>
 	</channel>
 </rss>

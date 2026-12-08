@@ -12,7 +12,7 @@
 	<atom:link href="https://news.antiwar.com/feed/?paged=70" rel="self" type="application/rss+xml" />
 	<link>https://news.antiwar.com</link>
 	<description>Original and up-to-date news</description>
-	<lastBuildDate>Wed, 05 Aug 2026 17:44:42 +0000</lastBuildDate>
+	<lastBuildDate>Wed, 05 Aug 2026 19:25:07 +0000</lastBuildDate>
 	<language>en-US</language>
 	<sy:updatePeriod>
 	hourly	</sy:updatePeriod>
@@ -20,6 +20,25 @@
 	1	</sy:updateFrequency>
 	<generator>https://wordpress.org/?v=7.1.5</generator>
 <site xmlns="com-wordpress:feed-additions:1">63342337</site>	<item>
+		<title>Russian Missiles Pound Kyiv, Killing at Least 17 People</title>
+		<link>https://news.antiwar.com/2026/08/05/russian-missiles-pound-kyiv-killing-at-least-17-people/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=russian-missiles-pound-kyiv-killing-at-least-17-people</link>
+					<comments>https://news.antiwar.com/2026/08/05/russian-missiles-pound-kyiv-killing-at-least-17-people/#comments</comments>
+		
+		<dc:creator><![CDATA[Dave DeCamp]]></dc:creator>
+		<pubDate>Wed, 05 Aug 2026 18:54:29 +0000</pubDate>
+				<category><![CDATA[News]]></category>
+		<category><![CDATA[Russia]]></category>
+		<category><![CDATA[Ukraine]]></category>
+		<guid isPermaLink="false">https://news.antiwar.com/?p=174685</guid>
+
+					<description><![CDATA[Russian missiles pounded the Ukrainian capital Kyiv and its surrounding region on Wednesday, killing at least 17 people, as Ukrainian officials reported that not a single ballistic missile was intercepted due to Ukraine&#8217;s lack of advanced air defense munitions. According to Reuters, Ukraine&#8217;s Air Force said that it was able to intercept 90% of the [&#8230;]]]></description>
+		
+					<wfw:commentRss>https://news.antiwar.com/2026/08/05/russian-missiles-pound-kyiv-killing-at-least-17-people/feed/</wfw:commentRss>
+			<slash:comments>13</slash:comments>
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">174685</post-id>	</item>
+		<item>
 		<title>After a Year in Detention, Israel Finally Releases Captured Syrians</title>
 		<link>https://news.antiwar.com/2026/08/05/after-a-year-in-detention-israel-finally-releases-captured-syrians/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=after-a-year-in-detention-israel-finally-releases-captured-syrians</link>
 					<comments>https://news.antiwar.com/2026/08/05/after-a-year-in-detention-israel-finally-releases-captured-syrians/#comments</comments>
@@ -188,25 +207,5 @@
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">174647</post-id>	</item>
-		<item>
-		<title>Mass Funeral Held in Gaza for 112 Palestinians From the Same Family Killed by Israeli Airstrikes in 2023</title>
-		<link>https://news.antiwar.com/2026/08/04/mass-funeral-held-in-gaza-for-112-palestinians-from-the-same-family-killed-by-israeli-airstrikes-in-2023/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=mass-funeral-held-in-gaza-for-112-palestinians-from-the-same-family-killed-by-israeli-airstrikes-in-2023</link>
-					<comments>https://news.antiwar.com/2026/08/04/mass-funeral-held-in-gaza-for-112-palestinians-from-the-same-family-killed-by-israeli-airstrikes-in-2023/#comments</comments>
-		
-		<dc:creator><![CDATA[Dave DeCamp]]></dc:creator>
-		<pubDate>Tue, 04 Aug 2026 17:13:27 +0000</pubDate>
-				<category><![CDATA[News]]></category>
-		<category><![CDATA[Gaza]]></category>
-		<category><![CDATA[Israel]]></category>
-		<category><![CDATA[Palestine]]></category>
-		<guid isPermaLink="false">https://news.antiwar.com/?p=174643</guid>
-
-					<description><![CDATA[Thousands of Palestinians in Gaza City on Tuesday held a mass funeral for 112 members of the Abu Sharia al-Hassaina family, a well-known and respected clan that has been nearly wiped out by Israel&#8217;s genocidal war, the Palestinian news agency WAFA has reported. The bodies of the 112 Palestinians mourned on Tuesday were recovered from [&#8230;]]]></description>
-		
-					<wfw:commentRss>https://news.antiwar.com/2026/08/04/mass-funeral-held-in-gaza-for-112-palestinians-from-the-same-family-killed-by-israeli-airstrikes-in-2023/feed/</wfw:commentRss>
-			<slash:comments>13</slash:comments>
-		
-		
-		<post-id xmlns="com-wordpress:feed-additions:1">174643</post-id>	</item>
 	</channel>
 </rss>

@@ -12,7 +12,7 @@
 	<atom:link href="https://news.antiwar.com/feed/?paged=4" rel="self" type="application/rss+xml" />
 	<link>https://news.antiwar.com</link>
 	<description>Original and up-to-date news</description>
-	<lastBuildDate>Thu, 03 Dec 2026 19:01:30 +0000</lastBuildDate>
+	<lastBuildDate>Thu, 03 Dec 2026 19:03:55 +0000</lastBuildDate>
 	<language>en-US</language>
 	<sy:updatePeriod>
 	hourly	</sy:updatePeriod>
@@ -20,6 +20,26 @@
 	1	</sy:updateFrequency>
 	<generator>https://wordpress.org/?v=7.1.5</generator>
 <site xmlns="com-wordpress:feed-additions:1">63342337</site>	<item>
+		<title>France Aims to Merge US-Israel-Lebanon Deal With UNSC Resolution 1701</title>
+		<link>https://news.antiwar.com/2026/12/03/france-aims-to-merge-us-israel-lebanon-deal-with-unsc-resolution-1701/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=france-aims-to-merge-us-israel-lebanon-deal-with-unsc-resolution-1701</link>
+					<comments>https://news.antiwar.com/2026/12/03/france-aims-to-merge-us-israel-lebanon-deal-with-unsc-resolution-1701/#comments</comments>
+		
+		<dc:creator><![CDATA[Jason Ditz]]></dc:creator>
+		<pubDate>Thu, 03 Dec 2026 19:03:55 +0000</pubDate>
+				<category><![CDATA[News]]></category>
+		<category><![CDATA[France]]></category>
+		<category><![CDATA[Israel]]></category>
+		<category><![CDATA[Lebanon]]></category>
+		<guid isPermaLink="false">https://news.antiwar.com/?p=177639</guid>
+
+					<description><![CDATA[The French government is reportedly finalizing a new UN Security Council draft which aims to reconcile the UNSC Resolution 1701 with the June trilateral framework deal between the US, Israel and Lebanon. The trilateral deal expressed theoretical support for both Israel and Lebanon’s sovereignty, and assured that Israel has no territorial ambitions in Lebanon. It [&#8230;]]]></description>
+		
+					<wfw:commentRss>https://news.antiwar.com/2026/12/03/france-aims-to-merge-us-israel-lebanon-deal-with-unsc-resolution-1701/feed/</wfw:commentRss>
+			<slash:comments>5</slash:comments>
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">177639</post-id>	</item>
+		<item>
 		<title>Ansar Allah Strike on Saudi Arabia Kills Commander of Syrian Navy: Report</title>
 		<link>https://news.antiwar.com/2026/12/03/ansar-allah-strike-on-saudi-arabia-kills-commander-of-syrian-navy-report/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=ansar-allah-strike-on-saudi-arabia-kills-commander-of-syrian-navy-report</link>
 					<comments>https://news.antiwar.com/2026/12/03/ansar-allah-strike-on-saudi-arabia-kills-commander-of-syrian-navy-report/#comments</comments>
@@ -187,25 +207,5 @@
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">177599</post-id>	</item>
-		<item>
-		<title>US Executes Six People in Latest Caribbean Boat Strike</title>
-		<link>https://news.antiwar.com/2026/12/01/us-executes-six-people-in-latest-caribbean-boat-strike/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=us-executes-six-people-in-latest-caribbean-boat-strike</link>
-					<comments>https://news.antiwar.com/2026/12/01/us-executes-six-people-in-latest-caribbean-boat-strike/#comments</comments>
-		
-		<dc:creator><![CDATA[Dave DeCamp]]></dc:creator>
-		<pubDate>Tue, 01 Dec 2026 19:37:33 +0000</pubDate>
-				<category><![CDATA[News]]></category>
-		<category><![CDATA[Boat Strikes]]></category>
-		<category><![CDATA[Southcom]]></category>
-		<guid isPermaLink="false">https://news.antiwar.com/?p=177592</guid>
-
-					<description><![CDATA[US Southern Command said in a statement on Monday night that its forces bombed an alleged drug-running boat in the Caribbean Sea and killed at least six people, as the Trump administration continues to conduct extrajudicial executions at sea. &#8220;On November 30, under the direction of US Southern Command, Joint Task Force Western Hemisphere executed [&#8230;]]]></description>
-		
-					<wfw:commentRss>https://news.antiwar.com/2026/12/01/us-executes-six-people-in-latest-caribbean-boat-strike/feed/</wfw:commentRss>
-			<slash:comments>5</slash:comments>
-		
-		<enclosure url="https://news.antiwar.com/wp-content/uploads/2026/12/ssstwitter.com_1796153281233.mp4" length="926491" type="video/mp4" />
-
-		<post-id xmlns="com-wordpress:feed-additions:1">177592</post-id>	</item>
 	</channel>
 </rss>

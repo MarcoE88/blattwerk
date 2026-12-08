@@ -20,6 +20,24 @@
 	1	</sy:updateFrequency>
 	<generator>https://wordpress.org/?v=7.1.5</generator>
 <site xmlns="com-wordpress:feed-additions:1">63342337</site>	<item>
+		<title>US Helicopter Bombs Cargo Ship in the Gulf of Oman</title>
+		<link>https://news.antiwar.com/2026/08/11/us-helicopter-bombs-cargo-ship-in-the-gulf-of-oman/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=us-helicopter-bombs-cargo-ship-in-the-gulf-of-oman</link>
+					<comments>https://news.antiwar.com/2026/08/11/us-helicopter-bombs-cargo-ship-in-the-gulf-of-oman/#comments</comments>
+		
+		<dc:creator><![CDATA[Dave DeCamp]]></dc:creator>
+		<pubDate>Tue, 11 Aug 2026 19:57:32 +0000</pubDate>
+				<category><![CDATA[News]]></category>
+		<category><![CDATA[Iran]]></category>
+		<guid isPermaLink="false">https://news.antiwar.com/?p=174837</guid>
+
+					<description><![CDATA[US Central Command on Tuesday announced that a US military helicopter bombed a civilian cargo ship in the Gulf of Oman that it accused of attempting to break the US blockade of Iranian ports. CENTCOM said a US Navy MH-60 helicopter fired two Hellfire missiles into the engine room of the Panama-flagged Vela Nova after [&#8230;]]]></description>
+		
+					<wfw:commentRss>https://news.antiwar.com/2026/08/11/us-helicopter-bombs-cargo-ship-in-the-gulf-of-oman/feed/</wfw:commentRss>
+			<slash:comments>15</slash:comments>
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">174837</post-id>	</item>
+		<item>
 		<title>Russia Strikes Pound Ukrainian Cities, Killing at Least 10</title>
 		<link>https://news.antiwar.com/2026/08/11/russia-strikes-pound-ukrainian-cities-killing-at-least-10/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=russia-strikes-pound-ukrainian-cities-killing-at-least-10</link>
 					<comments>https://news.antiwar.com/2026/08/11/russia-strikes-pound-ukrainian-cities-killing-at-least-10/#comments</comments>
@@ -185,24 +203,5 @@
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">174794</post-id>	</item>
-		<item>
-		<title>Ukrainian Drone Attack on Russian City of Nizhnekamsk Kills 13, Including a Child</title>
-		<link>https://news.antiwar.com/2026/08/10/ukrainian-drone-attack-on-russian-city-of-nizhnekamsk-kills-13-including-a-child/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=ukrainian-drone-attack-on-russian-city-of-nizhnekamsk-kills-13-including-a-child</link>
-					<comments>https://news.antiwar.com/2026/08/10/ukrainian-drone-attack-on-russian-city-of-nizhnekamsk-kills-13-including-a-child/#respond</comments>
-		
-		<dc:creator><![CDATA[Dave DeCamp]]></dc:creator>
-		<pubDate>Mon, 10 Aug 2026 17:42:05 +0000</pubDate>
-				<category><![CDATA[News]]></category>
-		<category><![CDATA[Russia]]></category>
-		<category><![CDATA[Ukraine]]></category>
-		<guid isPermaLink="false">https://news.antiwar.com/?p=174793</guid>
-
-					<description><![CDATA[A Ukrainian drone attack on Monday hit the Russian city of Nizhnekamsk in the Tatarstan region, more than 600 miles from the Ukrainian border, and killed at least 13 people, including a child, and wounded 75, as the US-backed Ukrainian drone attacks continue to inflict a significant toll on civilians. Russian Foreign Ministry spokesman Maria [&#8230;]]]></description>
-		
-					<wfw:commentRss>https://news.antiwar.com/2026/08/10/ukrainian-drone-attack-on-russian-city-of-nizhnekamsk-kills-13-including-a-child/feed/</wfw:commentRss>
-			<slash:comments>0</slash:comments>
-		
-		
-		<post-id xmlns="com-wordpress:feed-additions:1">174793</post-id>	</item>
 	</channel>
 </rss>

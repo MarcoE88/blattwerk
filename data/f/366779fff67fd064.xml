@@ -12,7 +12,7 @@
 	<atom:link href="https://news.antiwar.com/feed/?paged=32" rel="self" type="application/rss+xml" />
 	<link>https://news.antiwar.com</link>
 	<description>Original and up-to-date news</description>
-	<lastBuildDate>Wed, 14 Oct 2026 17:59:13 +0000</lastBuildDate>
+	<lastBuildDate>Wed, 14 Oct 2026 18:11:08 +0000</lastBuildDate>
 	<language>en-US</language>
 	<sy:updatePeriod>
 	hourly	</sy:updatePeriod>
@@ -20,6 +20,25 @@
 	1	</sy:updateFrequency>
 	<generator>https://wordpress.org/?v=7.1.5</generator>
 <site xmlns="com-wordpress:feed-additions:1">63342337</site>	<item>
+		<title>Black Sea Shipping Hit With Escalating Attacks</title>
+		<link>https://news.antiwar.com/2026/10/14/black-sea-shipping-hit-with-escalating-attacks/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=black-sea-shipping-hit-with-escalating-attacks</link>
+					<comments>https://news.antiwar.com/2026/10/14/black-sea-shipping-hit-with-escalating-attacks/#comments</comments>
+		
+		<dc:creator><![CDATA[John Weeks]]></dc:creator>
+		<pubDate>Wed, 14 Oct 2026 18:10:58 +0000</pubDate>
+				<category><![CDATA[News]]></category>
+		<category><![CDATA[Bulgaria]]></category>
+		<category><![CDATA[Russia]]></category>
+		<guid isPermaLink="false">https://news.antiwar.com/?p=176426</guid>
+
+					<description><![CDATA[Drone attacks on commercial shipping in the Black Sea on Tuesday sank one ship and damaged another. The cargo ship Dignity, a Guinea-Bissau-flagged vessel, was sunk. The Ukrainian-operated coastal freighter Chelsea, a Malta-flagged vessel, was disabled. Both ships were attacked approximately 20 miles off the coast of Bulgaria. Officials in Bulgaria, which joined NATO in [&#8230;]]]></description>
+		
+					<wfw:commentRss>https://news.antiwar.com/2026/10/14/black-sea-shipping-hit-with-escalating-attacks/feed/</wfw:commentRss>
+			<slash:comments>3</slash:comments>
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">176426</post-id>	</item>
+		<item>
 		<title>Israel Has Killed Over 1,500 Palestinians in Gaza Since Signing So-Called Ceasefire Deal</title>
 		<link>https://news.antiwar.com/2026/10/14/israel-has-killed-over-1500-palestinians-in-gaza-since-signing-so-called-ceasefire-deal/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=israel-has-killed-over-1500-palestinians-in-gaza-since-signing-so-called-ceasefire-deal</link>
 					<comments>https://news.antiwar.com/2026/10/14/israel-has-killed-over-1500-palestinians-in-gaza-since-signing-so-called-ceasefire-deal/#comments</comments>
@@ -191,23 +210,5 @@
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">176385</post-id>	</item>
-		<item>
-		<title>Saudi Airstrikes Hit Girls&#8217; School and Health Center in Yemen, Killing Five Civilians: Yemeni Media</title>
-		<link>https://news.antiwar.com/2026/10/13/saudi-airstrikes-hit-girls-school-and-health-center-in-yemen-killing-five-civilians-yemeni-media/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=saudi-airstrikes-hit-girls-school-and-health-center-in-yemen-killing-five-civilians-yemeni-media</link>
-					<comments>https://news.antiwar.com/2026/10/13/saudi-airstrikes-hit-girls-school-and-health-center-in-yemen-killing-five-civilians-yemeni-media/#comments</comments>
-		
-		<dc:creator><![CDATA[Dave DeCamp]]></dc:creator>
-		<pubDate>Tue, 13 Oct 2026 17:30:18 +0000</pubDate>
-				<category><![CDATA[News]]></category>
-		<category><![CDATA[Yemen]]></category>
-		<guid isPermaLink="false">https://news.antiwar.com/?p=176382</guid>
-
-					<description><![CDATA[Saudi airstrikes in Yemen&#8217;s southwestern Taiz province on Monday hit a girls&#8217; school and a health center, killing at least five civilians, according to Yemeni media reports. Yemen&#8217;s SABA news agency, citing a local source, reported that a child was among those killed and that 15 other civilians were wounded. The news agency also published [&#8230;]]]></description>
-		
-					<wfw:commentRss>https://news.antiwar.com/2026/10/13/saudi-airstrikes-hit-girls-school-and-health-center-in-yemen-killing-five-civilians-yemeni-media/feed/</wfw:commentRss>
-			<slash:comments>7</slash:comments>
-		
-		
-		<post-id xmlns="com-wordpress:feed-additions:1">176382</post-id>	</item>
 	</channel>
 </rss>

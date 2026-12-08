@@ -12,7 +12,7 @@
 	<atom:link href="https://news.antiwar.com/feed/?paged=72" rel="self" type="application/rss+xml" />
 	<link>https://news.antiwar.com</link>
 	<description>Original and up-to-date news</description>
-	<lastBuildDate>Sun, 02 Aug 2026 21:20:24 +0000</lastBuildDate>
+	<lastBuildDate>Sun, 02 Aug 2026 21:23:12 +0000</lastBuildDate>
 	<language>en-US</language>
 	<sy:updatePeriod>
 	hourly	</sy:updatePeriod>
@@ -20,6 +20,25 @@
 	1	</sy:updateFrequency>
 	<generator>https://wordpress.org/?v=7.1.5</generator>
 <site xmlns="com-wordpress:feed-additions:1">63342337</site>	<item>
+		<title>Israeli Lawyer Says All Palestinians Living in Villages Around His West Bank Settlement Should Be Killed</title>
+		<link>https://news.antiwar.com/2026/08/02/israeli-settler-and-lawyer-says-all-palestinians-living-in-villages-around-his-west-bank-settlement-should-be-killed/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=israeli-settler-and-lawyer-says-all-palestinians-living-in-villages-around-his-west-bank-settlement-should-be-killed</link>
+					<comments>https://news.antiwar.com/2026/08/02/israeli-settler-and-lawyer-says-all-palestinians-living-in-villages-around-his-west-bank-settlement-should-be-killed/#comments</comments>
+		
+		<dc:creator><![CDATA[Dave DeCamp]]></dc:creator>
+		<pubDate>Sun, 02 Aug 2026 21:21:50 +0000</pubDate>
+				<category><![CDATA[News]]></category>
+		<category><![CDATA[Israel]]></category>
+		<category><![CDATA[Palestine]]></category>
+		<guid isPermaLink="false">https://news.antiwar.com/?p=174591</guid>
+
+					<description><![CDATA[An Israeli lawyer who lives in an illegal settlement in the Israeli-occupied West Bank has told the BBC that all the Palestinians living in villages around his settlement, the Havat Gilad outpost, should be killed, and said that one Jewish life is worth 10 million Palestinian lives. Yehuda Shimon made the comments in reference to [&#8230;]]]></description>
+		
+					<wfw:commentRss>https://news.antiwar.com/2026/08/02/israeli-settler-and-lawyer-says-all-palestinians-living-in-villages-around-his-west-bank-settlement-should-be-killed/feed/</wfw:commentRss>
+			<slash:comments>15</slash:comments>
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">174591</post-id>	</item>
+		<item>
 		<title>Israel Steps Up Southwest Syria Operations, Establishes New Checkpoints</title>
 		<link>https://news.antiwar.com/2026/08/02/israel-steps-up-southwest-syria-operations-establishes-new-checkpoints/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=israel-steps-up-southwest-syria-operations-establishes-new-checkpoints</link>
 					<comments>https://news.antiwar.com/2026/08/02/israel-steps-up-southwest-syria-operations-establishes-new-checkpoints/#comments</comments>
@@ -190,24 +209,5 @@
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">174555</post-id>	</item>
-		<item>
-		<title>Russian Missiles Pound Ukraine, Killing 10 People, Including Three Children</title>
-		<link>https://news.antiwar.com/2026/07/30/russian-missiles-pound-ukraine-killing-10-people-including-three-children/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=russian-missiles-pound-ukraine-killing-10-people-including-three-children</link>
-					<comments>https://news.antiwar.com/2026/07/30/russian-missiles-pound-ukraine-killing-10-people-including-three-children/#comments</comments>
-		
-		<dc:creator><![CDATA[Dave DeCamp]]></dc:creator>
-		<pubDate>Thu, 30 Jul 2026 20:20:05 +0000</pubDate>
-				<category><![CDATA[News]]></category>
-		<category><![CDATA[Russia]]></category>
-		<category><![CDATA[Ukraine]]></category>
-		<guid isPermaLink="false">https://news.antiwar.com/?p=174551</guid>
-
-					<description><![CDATA[Russian missiles pounded areas across Ukraine on Thursday, killing at least 10 civilians, including three children, according to local Ukrainian officials, strikes that came a day after Ukrainian drone attacks on Russia killed three civilians. According to The Associated Press, Oleksandr Hanzha, the head of the military administration in Ukraine&#8217;s Dnipropetrovsk Oblast, said six people [&#8230;]]]></description>
-		
-					<wfw:commentRss>https://news.antiwar.com/2026/07/30/russian-missiles-pound-ukraine-killing-10-people-including-three-children/feed/</wfw:commentRss>
-			<slash:comments>5</slash:comments>
-		
-		
-		<post-id xmlns="com-wordpress:feed-additions:1">174551</post-id>	</item>
 	</channel>
 </rss>

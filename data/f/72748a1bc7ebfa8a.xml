@@ -12,7 +12,7 @@
 	<atom:link href="https://news.antiwar.com/feed/?paged=13" rel="self" type="application/rss+xml" />
 	<link>https://news.antiwar.com</link>
 	<description>Original and up-to-date news</description>
-	<lastBuildDate>Tue, 17 Nov 2026 19:27:03 +0000</lastBuildDate>
+	<lastBuildDate>Tue, 17 Nov 2026 19:28:24 +0000</lastBuildDate>
 	<language>en-US</language>
 	<sy:updatePeriod>
 	hourly	</sy:updatePeriod>
@@ -20,6 +20,26 @@
 	1	</sy:updateFrequency>
 	<generator>https://wordpress.org/?v=7.1.5</generator>
 <site xmlns="com-wordpress:feed-additions:1">63342337</site>	<item>
+		<title>As Israeli Incursions Soar, Syrians Fear the ‘Golanizing’ of Quneitra</title>
+		<link>https://news.antiwar.com/2026/11/17/as-israeli-incursions-soar-syrians-fear-the-golanizing-of-quneitra/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=as-israeli-incursions-soar-syrians-fear-the-golanizing-of-quneitra</link>
+					<comments>https://news.antiwar.com/2026/11/17/as-israeli-incursions-soar-syrians-fear-the-golanizing-of-quneitra/#comments</comments>
+		
+		<dc:creator><![CDATA[Jason Ditz]]></dc:creator>
+		<pubDate>Tue, 17 Nov 2026 19:28:24 +0000</pubDate>
+				<category><![CDATA[News]]></category>
+		<category><![CDATA[Israel]]></category>
+		<category><![CDATA[Quneitra]]></category>
+		<category><![CDATA[Syria]]></category>
+		<guid isPermaLink="false">https://news.antiwar.com/?p=177252</guid>
+
+					<description><![CDATA[The number of Israeli ground troop incursions into southwest Syria has been growing at an alarming rate in recent weeks, to the point where several incursions per day is the new norm in late 2026. From the ouster of President Assad in late 2024 through the end of 2025, Israel carried out 460 incursions. This [&#8230;]]]></description>
+		
+					<wfw:commentRss>https://news.antiwar.com/2026/11/17/as-israeli-incursions-soar-syrians-fear-the-golanizing-of-quneitra/feed/</wfw:commentRss>
+			<slash:comments>1</slash:comments>
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">177252</post-id>	</item>
+		<item>
 		<title>Iran Rejects CNN&#8217;s Report on &#8216;Dirty Bomb&#8217; Plot as &#8216;Baseless&#8217;</title>
 		<link>https://news.antiwar.com/2026/11/17/iran-rejects-cnns-report-on-dirty-bomb-plot-as-baseless/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=iran-rejects-cnns-report-on-dirty-bomb-plot-as-baseless</link>
 					<comments>https://news.antiwar.com/2026/11/17/iran-rejects-cnns-report-on-dirty-bomb-plot-as-baseless/#comments</comments>
@@ -187,25 +207,5 @@
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">177214</post-id>	</item>
-		<item>
-		<title>Israel Launches Overnight Raid on South Lebanon Town, Captures Two Brothers</title>
-		<link>https://news.antiwar.com/2026/11/16/israel-launches-overnight-raid-on-south-lebanon-town-captures-two-brothers/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=israel-launches-overnight-raid-on-south-lebanon-town-captures-two-brothers</link>
-					<comments>https://news.antiwar.com/2026/11/16/israel-launches-overnight-raid-on-south-lebanon-town-captures-two-brothers/#comments</comments>
-		
-		<dc:creator><![CDATA[Jason Ditz]]></dc:creator>
-		<pubDate>Mon, 16 Nov 2026 18:41:17 +0000</pubDate>
-				<category><![CDATA[News]]></category>
-		<category><![CDATA[Hezbollah]]></category>
-		<category><![CDATA[Israel]]></category>
-		<category><![CDATA[Lebanon]]></category>
-		<guid isPermaLink="false">https://news.antiwar.com/?p=177209</guid>
-
-					<description><![CDATA[Israeli troops raided the predominantly Sunni village of Kfar Chouba in southern Lebanon overnight, forcing their way into a home belonging to Mohammad and Asaad Hamdan in what the IDF later claimed was an operation searching for a weapons cache bound for Hezbollah. The house was damaged and the two brothers were captured. Various reports [&#8230;]]]></description>
-		
-					<wfw:commentRss>https://news.antiwar.com/2026/11/16/israel-launches-overnight-raid-on-south-lebanon-town-captures-two-brothers/feed/</wfw:commentRss>
-			<slash:comments>10</slash:comments>
-		
-		
-		<post-id xmlns="com-wordpress:feed-additions:1">177209</post-id>	</item>
 	</channel>
 </rss>

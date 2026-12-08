@@ -20,6 +20,26 @@
 	1	</sy:updateFrequency>
 	<generator>https://wordpress.org/?v=7.1.5</generator>
 <site xmlns="com-wordpress:feed-additions:1">63342337</site>	<item>
+		<title>US Executes Six People in Latest Caribbean Boat Strike</title>
+		<link>https://news.antiwar.com/2026/12/01/us-executes-six-people-in-latest-caribbean-boat-strike/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=us-executes-six-people-in-latest-caribbean-boat-strike</link>
+					<comments>https://news.antiwar.com/2026/12/01/us-executes-six-people-in-latest-caribbean-boat-strike/#comments</comments>
+		
+		<dc:creator><![CDATA[Dave DeCamp]]></dc:creator>
+		<pubDate>Tue, 01 Dec 2026 19:37:33 +0000</pubDate>
+				<category><![CDATA[News]]></category>
+		<category><![CDATA[Boat Strikes]]></category>
+		<category><![CDATA[Southcom]]></category>
+		<guid isPermaLink="false">https://news.antiwar.com/?p=177592</guid>
+
+					<description><![CDATA[US Southern Command said in a statement on Monday night that its forces bombed an alleged drug-running boat in the Caribbean Sea and killed at least six people, as the Trump administration continues to conduct extrajudicial executions at sea. &#8220;On November 30, under the direction of US Southern Command, Joint Task Force Western Hemisphere executed [&#8230;]]]></description>
+		
+					<wfw:commentRss>https://news.antiwar.com/2026/12/01/us-executes-six-people-in-latest-caribbean-boat-strike/feed/</wfw:commentRss>
+			<slash:comments>5</slash:comments>
+		
+		<enclosure url="https://news.antiwar.com/wp-content/uploads/2026/12/ssstwitter.com_1796153281233.mp4" length="926491" type="video/mp4" />
+
+		<post-id xmlns="com-wordpress:feed-additions:1">177592</post-id>	</item>
+		<item>
 		<title>IRGC Navy Official Says Iran Has Operational Plans To Counter US Blockade and Will Soon Carry Them Out</title>
 		<link>https://news.antiwar.com/2026/12/01/irgc-navy-official-says-iran-has-operational-plans-to-counter-us-blockade-and-will-soon-carry-them-out/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=irgc-navy-official-says-iran-has-operational-plans-to-counter-us-blockade-and-will-soon-carry-them-out</link>
 					<comments>https://news.antiwar.com/2026/12/01/irgc-navy-official-says-iran-has-operational-plans-to-counter-us-blockade-and-will-soon-carry-them-out/#comments</comments>
@@ -187,23 +207,5 @@
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">177552</post-id>	</item>
-		<item>
-		<title>Trump Says Israel Shouldn&#8217;t Attack Iran Before New Government Is Formed</title>
-		<link>https://news.antiwar.com/2026/11/30/trump-says-israel-shouldnt-attack-iran-before-new-government-is-formed/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=trump-says-israel-shouldnt-attack-iran-before-new-government-is-formed</link>
-					<comments>https://news.antiwar.com/2026/11/30/trump-says-israel-shouldnt-attack-iran-before-new-government-is-formed/#comments</comments>
-		
-		<dc:creator><![CDATA[Dave DeCamp]]></dc:creator>
-		<pubDate>Mon, 30 Nov 2026 21:29:45 +0000</pubDate>
-				<category><![CDATA[News]]></category>
-		<category><![CDATA[Iran]]></category>
-		<guid isPermaLink="false">https://news.antiwar.com/?p=177549</guid>
-
-					<description><![CDATA[President Trump has told Axios that he doesn&#8217;t think Israel should attack Iran until a new Israeli government is formed, comments seen as a blow to caretaker Prime Minister Benjamin Netanyahu&#8217;s efforts to use a renewed war with Tehran to remain in power. &#8220;You have to find out who the government is before you go [&#8230;]]]></description>
-		
-					<wfw:commentRss>https://news.antiwar.com/2026/11/30/trump-says-israel-shouldnt-attack-iran-before-new-government-is-formed/feed/</wfw:commentRss>
-			<slash:comments>24</slash:comments>
-		
-		
-		<post-id xmlns="com-wordpress:feed-additions:1">177549</post-id>	</item>
 	</channel>
 </rss>

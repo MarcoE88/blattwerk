@@ -12,7 +12,7 @@
 	<atom:link href="https://news.antiwar.com/feed/?paged=36" rel="self" type="application/rss+xml" />
 	<link>https://news.antiwar.com</link>
 	<description>Original and up-to-date news</description>
-	<lastBuildDate>Wed, 07 Oct 2026 19:06:01 +0000</lastBuildDate>
+	<lastBuildDate>Wed, 07 Oct 2026 19:52:58 +0000</lastBuildDate>
 	<language>en-US</language>
 	<sy:updatePeriod>
 	hourly	</sy:updatePeriod>
@@ -20,6 +20,26 @@
 	1	</sy:updateFrequency>
 	<generator>https://wordpress.org/?v=7.1.5</generator>
 <site xmlns="com-wordpress:feed-additions:1">63342337</site>	<item>
+		<title>Israeli Forces Shoot and Wound Another Civilian in Southwest Syria</title>
+		<link>https://news.antiwar.com/2026/10/07/israeli-forces-shoot-and-wound-another-civilian-in-southwest-syria/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=israeli-forces-shoot-and-wound-another-civilian-in-southwest-syria</link>
+					<comments>https://news.antiwar.com/2026/10/07/israeli-forces-shoot-and-wound-another-civilian-in-southwest-syria/#respond</comments>
+		
+		<dc:creator><![CDATA[Jason Ditz]]></dc:creator>
+		<pubDate>Wed, 07 Oct 2026 19:52:58 +0000</pubDate>
+				<category><![CDATA[News]]></category>
+		<category><![CDATA[Israel]]></category>
+		<category><![CDATA[Quneitra]]></category>
+		<category><![CDATA[Syria]]></category>
+		<guid isPermaLink="false">https://news.antiwar.com/?p=176256</guid>
+
+					<description><![CDATA[The incidents of Israeli forces shooting Syrian civilians inside Syrian territory have continued to grow today, with reports that, after three were shot earlier this week in two separate incidents, a fourth was shot, wounded, and ultimately detained on Wednesday. The latest incident took place in the northern Quneitra town of Jabata al-Khashab, a town [&#8230;]]]></description>
+		
+					<wfw:commentRss>https://news.antiwar.com/2026/10/07/israeli-forces-shoot-and-wound-another-civilian-in-southwest-syria/feed/</wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">176256</post-id>	</item>
+		<item>
 		<title>Report Details 81 US Aircraft Lost or Damaged in Iran War</title>
 		<link>https://news.antiwar.com/2026/10/07/report-details-81-us-aircraft-lost-or-damaged-in-iran-war/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=report-details-81-us-aircraft-lost-or-damaged-in-iran-war</link>
 					<comments>https://news.antiwar.com/2026/10/07/report-details-81-us-aircraft-lost-or-damaged-in-iran-war/#comments</comments>
@@ -191,25 +211,5 @@
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">176219</post-id>	</item>
-		<item>
-		<title>US To Deploy Anti-Ship Missile System To Japanese Island Near Taiwan</title>
-		<link>https://news.antiwar.com/2026/10/06/us-to-deploy-anti-ship-missile-system-to-japanese-island-near-taiwan/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=us-to-deploy-anti-ship-missile-system-to-japanese-island-near-taiwan</link>
-					<comments>https://news.antiwar.com/2026/10/06/us-to-deploy-anti-ship-missile-system-to-japanese-island-near-taiwan/#comments</comments>
-		
-		<dc:creator><![CDATA[Dave DeCamp]]></dc:creator>
-		<pubDate>Tue, 06 Oct 2026 16:02:40 +0000</pubDate>
-				<category><![CDATA[News]]></category>
-		<category><![CDATA[China]]></category>
-		<category><![CDATA[Japan]]></category>
-		<category><![CDATA[Taiwan]]></category>
-		<guid isPermaLink="false">https://news.antiwar.com/?p=176214</guid>
-
-					<description><![CDATA[The US military will deploy an anti-ship missile system to Japan&#8217;s westernmost island of Yonaguni, which lies just 68 miles east of Taiwan, an unprecedented move that will ratchet up tensions with China. US Marines will deploy with the Navy-Marine Expeditionary Ship Interdiction System, or NMESIS, as part of Keen Sword, the largest joint US-Japanese [&#8230;]]]></description>
-		
-					<wfw:commentRss>https://news.antiwar.com/2026/10/06/us-to-deploy-anti-ship-missile-system-to-japanese-island-near-taiwan/feed/</wfw:commentRss>
-			<slash:comments>4</slash:comments>
-		
-		
-		<post-id xmlns="com-wordpress:feed-additions:1">176214</post-id>	</item>
 	</channel>
 </rss>

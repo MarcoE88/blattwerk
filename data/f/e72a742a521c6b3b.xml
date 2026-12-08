@@ -12,7 +12,7 @@
 	<atom:link href="https://news.antiwar.com/feed/?paged=40" rel="self" type="application/rss+xml" />
 	<link>https://news.antiwar.com</link>
 	<description>Original and up-to-date news</description>
-	<lastBuildDate>Wed, 30 Sep 2026 14:52:16 +0000</lastBuildDate>
+	<lastBuildDate>Wed, 30 Sep 2026 15:34:38 +0000</lastBuildDate>
 	<language>en-US</language>
 	<sy:updatePeriod>
 	hourly	</sy:updatePeriod>
@@ -20,6 +20,25 @@
 	1	</sy:updateFrequency>
 	<generator>https://wordpress.org/?v=7.1.5</generator>
 <site xmlns="com-wordpress:feed-additions:1">63342337</site>	<item>
+		<title>Israeli Bombing of Van in Gaza City Kills Six Palestinians</title>
+		<link>https://news.antiwar.com/2026/09/30/israeli-bombing-of-van-in-gaza-city-kills-six-palestinians/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=israeli-bombing-of-van-in-gaza-city-kills-six-palestinians</link>
+					<comments>https://news.antiwar.com/2026/09/30/israeli-bombing-of-van-in-gaza-city-kills-six-palestinians/#comments</comments>
+		
+		<dc:creator><![CDATA[Dave DeCamp]]></dc:creator>
+		<pubDate>Wed, 30 Sep 2026 15:34:30 +0000</pubDate>
+				<category><![CDATA[News]]></category>
+		<category><![CDATA[Gaza]]></category>
+		<category><![CDATA[Israel]]></category>
+		<guid isPermaLink="false">https://news.antiwar.com/?p=176080</guid>
+
+					<description><![CDATA[An Israeli strike hit a vehicle in Gaza City&#8217;s Tal al-Hawa neighborhood, killing at least six Palestinians, as the IDF continues its constant violations of the US-backed ceasefire deal. According to the Palestinian news agency WAFA, 10 others were wounded in the strike. Photos of the aftermath show the strike destroyed a large van, which [&#8230;]]]></description>
+		
+					<wfw:commentRss>https://news.antiwar.com/2026/09/30/israeli-bombing-of-van-in-gaza-city-kills-six-palestinians/feed/</wfw:commentRss>
+			<slash:comments>147</slash:comments>
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">176080</post-id>	</item>
+		<item>
 		<title>Senate Defeats Effort To Require Report on Israeli Killings of US Citizens in the West Bank</title>
 		<link>https://news.antiwar.com/2026/09/30/senate-defeats-effort-to-require-report-on-israeli-killings-of-us-citizens-in-the-west-bank/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=senate-defeats-effort-to-require-report-on-israeli-killings-of-us-citizens-in-the-west-bank</link>
 					<comments>https://news.antiwar.com/2026/09/30/senate-defeats-effort-to-require-report-on-israeli-killings-of-us-citizens-in-the-west-bank/#comments</comments>
@@ -187,24 +206,5 @@
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">176038</post-id>	</item>
-		<item>
-		<title>Israeli Attacks Across Gaza Kill at Least Five Palestinians, Including Head of Hamas&#8217;s Armed Wing</title>
-		<link>https://news.antiwar.com/2026/09/29/israeli-attacks-across-gaza-kill-at-least-five-palestinians-including-head-of-hamass-armed-wing/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=israeli-attacks-across-gaza-kill-at-least-five-palestinians-including-head-of-hamass-armed-wing</link>
-					<comments>https://news.antiwar.com/2026/09/29/israeli-attacks-across-gaza-kill-at-least-five-palestinians-including-head-of-hamass-armed-wing/#respond</comments>
-		
-		<dc:creator><![CDATA[Dave DeCamp]]></dc:creator>
-		<pubDate>Tue, 29 Sep 2026 16:33:09 +0000</pubDate>
-				<category><![CDATA[News]]></category>
-		<category><![CDATA[Gaza]]></category>
-		<category><![CDATA[Israel]]></category>
-		<guid isPermaLink="false">https://news.antiwar.com/?p=176035</guid>
-
-					<description><![CDATA[Israeli attacks in Gaza on Tuesday killed at least five Palestinians, including the head of Hamas&#8217;s armed wing, as the IDF continues its constant violations of the US-backed ceasefire deal. Izz al-Din Al-Beik, the head of Hamas&#8217;s al-Qassams Brigades, was killed by an Israeli airstrike in northern Gaza. Hamas confirmed his death, and a funeral [&#8230;]]]></description>
-		
-					<wfw:commentRss>https://news.antiwar.com/2026/09/29/israeli-attacks-across-gaza-kill-at-least-five-palestinians-including-head-of-hamass-armed-wing/feed/</wfw:commentRss>
-			<slash:comments>0</slash:comments>
-		
-		
-		<post-id xmlns="com-wordpress:feed-additions:1">176035</post-id>	</item>
 	</channel>
 </rss>

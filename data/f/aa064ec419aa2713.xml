@@ -20,6 +20,25 @@
 	1	</sy:updateFrequency>
 	<generator>https://wordpress.org/?v=7.1.5</generator>
 <site xmlns="com-wordpress:feed-additions:1">63342337</site>	<item>
+		<title>Russian Missiles Pound Ukraine, Killing 10 People, Including Three Children</title>
+		<link>https://news.antiwar.com/2026/07/30/russian-missiles-pound-ukraine-killing-10-people-including-three-children/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=russian-missiles-pound-ukraine-killing-10-people-including-three-children</link>
+					<comments>https://news.antiwar.com/2026/07/30/russian-missiles-pound-ukraine-killing-10-people-including-three-children/#comments</comments>
+		
+		<dc:creator><![CDATA[Dave DeCamp]]></dc:creator>
+		<pubDate>Thu, 30 Jul 2026 20:20:05 +0000</pubDate>
+				<category><![CDATA[News]]></category>
+		<category><![CDATA[Russia]]></category>
+		<category><![CDATA[Ukraine]]></category>
+		<guid isPermaLink="false">https://news.antiwar.com/?p=174551</guid>
+
+					<description><![CDATA[Russian missiles pounded areas across Ukraine on Thursday, killing at least 10 civilians, including three children, according to local Ukrainian officials, strikes that came a day after Ukrainian drone attacks on Russia killed three civilians. According to The Associated Press, Oleksandr Hanzha, the head of the military administration in Ukraine&#8217;s Dnipropetrovsk Oblast, said six people [&#8230;]]]></description>
+		
+					<wfw:commentRss>https://news.antiwar.com/2026/07/30/russian-missiles-pound-ukraine-killing-10-people-including-three-children/feed/</wfw:commentRss>
+			<slash:comments>5</slash:comments>
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">174551</post-id>	</item>
+		<item>
 		<title>Al-Houthi Says There Are Indications Saudi Arabia Is Planning Major Escalation in Yemen</title>
 		<link>https://news.antiwar.com/2026/07/30/al-houthi-says-there-are-indications-saudi-arabia-is-planning-major-escalation-in-yemen/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=al-houthi-says-there-are-indications-saudi-arabia-is-planning-major-escalation-in-yemen</link>
 					<comments>https://news.antiwar.com/2026/07/30/al-houthi-says-there-are-indications-saudi-arabia-is-planning-major-escalation-in-yemen/#comments</comments>
@@ -191,24 +210,5 @@
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">174498</post-id>	</item>
-		<item>
-		<title>Israeli Strikes in Gaza Kill at Least Two Palestinians</title>
-		<link>https://news.antiwar.com/2026/07/29/israeli-strikes-in-gaza-kill-at-least-two-palestinians/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=israeli-strikes-in-gaza-kill-at-least-two-palestinians</link>
-					<comments>https://news.antiwar.com/2026/07/29/israeli-strikes-in-gaza-kill-at-least-two-palestinians/#comments</comments>
-		
-		<dc:creator><![CDATA[Dave DeCamp]]></dc:creator>
-		<pubDate>Wed, 29 Jul 2026 17:41:01 +0000</pubDate>
-				<category><![CDATA[News]]></category>
-		<category><![CDATA[Gaza]]></category>
-		<category><![CDATA[Israel]]></category>
-		<guid isPermaLink="false">https://news.antiwar.com/?p=174496</guid>
-
-					<description><![CDATA[Israeli attacks in Gaza on Wednesday killed at least two Palestinians, according to reports from the Strip, as the IDF continues its constant violations of the US-backed ceasefire deal. The Palestinian news agency WAFA reported that one Palestinian was killed by an Israeli drone strike on the Rimal neighborhood of Gaza City. The report said [&#8230;]]]></description>
-		
-					<wfw:commentRss>https://news.antiwar.com/2026/07/29/israeli-strikes-in-gaza-kill-at-least-two-palestinians/feed/</wfw:commentRss>
-			<slash:comments>1</slash:comments>
-		
-		
-		<post-id xmlns="com-wordpress:feed-additions:1">174496</post-id>	</item>
 	</channel>
 </rss>

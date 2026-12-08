@@ -12,7 +12,7 @@
 	<atom:link href="https://news.antiwar.com/feed/?paged=25" rel="self" type="application/rss+xml" />
 	<link>https://news.antiwar.com</link>
 	<description>Original and up-to-date news</description>
-	<lastBuildDate>Tue, 27 Oct 2026 00:39:15 +0000</lastBuildDate>
+	<lastBuildDate>Tue, 27 Oct 2026 17:04:01 +0000</lastBuildDate>
 	<language>en-US</language>
 	<sy:updatePeriod>
 	hourly	</sy:updatePeriod>
@@ -20,6 +20,25 @@
 	1	</sy:updateFrequency>
 	<generator>https://wordpress.org/?v=7.1.5</generator>
 <site xmlns="com-wordpress:feed-additions:1">63342337</site>	<item>
+		<title>Jordan Acknowledges Civilian Casualties in Its Airstrikes in Syria, Claims ISIS Fighters Were Also Killed</title>
+		<link>https://news.antiwar.com/2026/10/27/jordan-acknowledges-civilian-casualties-in-its-airstrikes-in-syria-claims-isis-fighters-were-also-killed/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=jordan-acknowledges-civilian-casualties-in-its-airstrikes-in-syria-claims-isis-fighters-were-also-killed</link>
+					<comments>https://news.antiwar.com/2026/10/27/jordan-acknowledges-civilian-casualties-in-its-airstrikes-in-syria-claims-isis-fighters-were-also-killed/#comments</comments>
+		
+		<dc:creator><![CDATA[Dave DeCamp]]></dc:creator>
+		<pubDate>Tue, 27 Oct 2026 17:03:53 +0000</pubDate>
+				<category><![CDATA[News]]></category>
+		<category><![CDATA[Jordan]]></category>
+		<category><![CDATA[Syria]]></category>
+		<guid isPermaLink="false">https://news.antiwar.com/?p=176727</guid>
+
+					<description><![CDATA[Jordan on Tuesday acknowledged that airstrikes it launched in southern Syria on Monday caused civilian casualties, while also claiming that the attack killed about 20 ISIS fighters. Amman framed the strikes as retaliation for the October 23 attack on St. George’s Orthodox Church in Jordan’s western Karak province, which killed nine Christians who were attending [&#8230;]]]></description>
+		
+					<wfw:commentRss>https://news.antiwar.com/2026/10/27/jordan-acknowledges-civilian-casualties-in-its-airstrikes-in-syria-claims-isis-fighters-were-also-killed/feed/</wfw:commentRss>
+			<slash:comments>2</slash:comments>
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">176727</post-id>	</item>
+		<item>
 		<title>Civilians Reported Killed by Jordanian Airstrikes in Syria</title>
 		<link>https://news.antiwar.com/2026/10/26/civilians-reported-killed-by-jordanian-airstrikes-in-syria/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=civilians-reported-killed-by-jordanian-airstrikes-in-syria</link>
 					<comments>https://news.antiwar.com/2026/10/26/civilians-reported-killed-by-jordanian-airstrikes-in-syria/#comments</comments>
@@ -193,23 +212,5 @@
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">176690</post-id>	</item>
-		<item>
-		<title>Iranian Army Says It Shot Down US LUCAS Drone That Was Flying Over Southern Iran</title>
-		<link>https://news.antiwar.com/2026/10/25/iranian-army-says-it-shot-down-us-lucas-drone-that-was-flying-over-southern-iran/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=iranian-army-says-it-shot-down-us-lucas-drone-that-was-flying-over-southern-iran</link>
-					<comments>https://news.antiwar.com/2026/10/25/iranian-army-says-it-shot-down-us-lucas-drone-that-was-flying-over-southern-iran/#comments</comments>
-		
-		<dc:creator><![CDATA[Dave DeCamp]]></dc:creator>
-		<pubDate>Sun, 25 Oct 2026 20:02:24 +0000</pubDate>
-				<category><![CDATA[News]]></category>
-		<category><![CDATA[Iran]]></category>
-		<guid isPermaLink="false">https://news.antiwar.com/?p=176687</guid>
-
-					<description><![CDATA[The Iranian Army said on Sunday that its forces shot down a US LUCAS drone over the southern Iranian port city of Bandar Abbas, an incident that comes as the US and Israel appear poised to launch another round of major strikes against Iran. So far, the US hasn&#8217;t confirmed losing a LUCAS and hasn&#8217;t [&#8230;]]]></description>
-		
-					<wfw:commentRss>https://news.antiwar.com/2026/10/25/iranian-army-says-it-shot-down-us-lucas-drone-that-was-flying-over-southern-iran/feed/</wfw:commentRss>
-			<slash:comments>5</slash:comments>
-		
-		
-		<post-id xmlns="com-wordpress:feed-additions:1">176687</post-id>	</item>
 	</channel>
 </rss>

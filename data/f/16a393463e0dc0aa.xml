@@ -12,7 +12,7 @@
 	<atom:link href="https://news.antiwar.com/feed/?paged=64" rel="self" type="application/rss+xml" />
 	<link>https://news.antiwar.com</link>
 	<description>Original and up-to-date news</description>
-	<lastBuildDate>Mon, 17 Aug 2026 17:50:56 +0000</lastBuildDate>
+	<lastBuildDate>Mon, 17 Aug 2026 22:29:41 +0000</lastBuildDate>
 	<language>en-US</language>
 	<sy:updatePeriod>
 	hourly	</sy:updatePeriod>
@@ -20,6 +20,25 @@
 	1	</sy:updateFrequency>
 	<generator>https://wordpress.org/?v=7.1.5</generator>
 <site xmlns="com-wordpress:feed-additions:1">63342337</site>	<item>
+		<title>Report: Kushner-Netanyahu Meeting Ends With Agreement That Israel Will Keep Bombing Gaza</title>
+		<link>https://news.antiwar.com/2026/08/17/report-kushner-netanyahu-meeting-ends-with-agreement-that-israel-will-keep-bombing-gaza/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=report-kushner-netanyahu-meeting-ends-with-agreement-that-israel-will-keep-bombing-gaza</link>
+					<comments>https://news.antiwar.com/2026/08/17/report-kushner-netanyahu-meeting-ends-with-agreement-that-israel-will-keep-bombing-gaza/#comments</comments>
+		
+		<dc:creator><![CDATA[Dave DeCamp]]></dc:creator>
+		<pubDate>Mon, 17 Aug 2026 19:09:06 +0000</pubDate>
+				<category><![CDATA[News]]></category>
+		<category><![CDATA[Gaza]]></category>
+		<category><![CDATA[Israel]]></category>
+		<guid isPermaLink="false">https://news.antiwar.com/?p=174985</guid>
+
+					<description><![CDATA[A meeting between Israeli Prime Minister Benjamin Netanyahu and President Trump&#8217;s son-in-law, Jared Kushner, a long-time family friend of the Israeli leader, ended with an agreement that Israel will continue so-called &#8220;targeted strikes&#8221; in Gaza, Haaretz reported on Monday. The reported agreement to allow Israel to continue attacks in Gaza comes despite Kushner holding a [&#8230;]]]></description>
+		
+					<wfw:commentRss>https://news.antiwar.com/2026/08/17/report-kushner-netanyahu-meeting-ends-with-agreement-that-israel-will-keep-bombing-gaza/feed/</wfw:commentRss>
+			<slash:comments>167</slash:comments>
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">174985</post-id>	</item>
+		<item>
 		<title>Israel Steps Up Strikes, Offensive Against Southern Lebanon, Anticipates Ground Combat</title>
 		<link>https://news.antiwar.com/2026/08/17/israel-steps-up-strikes-offensive-against-southern-lebanon-anticipates-ground-combat/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=israel-steps-up-strikes-offensive-against-southern-lebanon-anticipates-ground-combat</link>
 					<comments>https://news.antiwar.com/2026/08/17/israel-steps-up-strikes-offensive-against-southern-lebanon-anticipates-ground-combat/#comments</comments>
@@ -191,25 +210,5 @@
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">174946</post-id>	</item>
-		<item>
-		<title>&#8216;They&#8217;re Not Even People&#8217;: Ben Gvir Says Israel Should Kill 30-40 Palestinians in Gaza Every Night</title>
-		<link>https://news.antiwar.com/2026/08/16/theyre-not-even-people-ben-gvir-says-israel-should-kill-30-40-palestinians-in-gaza-every-night/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=theyre-not-even-people-ben-gvir-says-israel-should-kill-30-40-palestinians-in-gaza-every-night</link>
-					<comments>https://news.antiwar.com/2026/08/16/theyre-not-even-people-ben-gvir-says-israel-should-kill-30-40-palestinians-in-gaza-every-night/#comments</comments>
-		
-		<dc:creator><![CDATA[Dave DeCamp]]></dc:creator>
-		<pubDate>Sun, 16 Aug 2026 17:02:22 +0000</pubDate>
-				<category><![CDATA[News]]></category>
-		<category><![CDATA[Gaza]]></category>
-		<category><![CDATA[Israel]]></category>
-		<category><![CDATA[Palestine]]></category>
-		<guid isPermaLink="false">https://news.antiwar.com/?p=174944</guid>
-
-					<description><![CDATA[Israeli National Security Minister Itamar Ben Gvir has called for Israel to kill 30 to 40 Palestinians every night in Gaza and said there are people in the Strip &#8220;who are not worthy of life.&#8221; Ben Gvir made the comments when discussing the reduction in Israeli attacks in Gaza, though the IDF hasn&#8217;t fully stopped [&#8230;]]]></description>
-		
-					<wfw:commentRss>https://news.antiwar.com/2026/08/16/theyre-not-even-people-ben-gvir-says-israel-should-kill-30-40-palestinians-in-gaza-every-night/feed/</wfw:commentRss>
-			<slash:comments>61</slash:comments>
-		
-		
-		<post-id xmlns="com-wordpress:feed-additions:1">174944</post-id>	</item>
 	</channel>
 </rss>

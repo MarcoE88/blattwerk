@@ -12,7 +12,7 @@
 	<atom:link href="https://news.antiwar.com/feed/?paged=75" rel="self" type="application/rss+xml" />
 	<link>https://news.antiwar.com</link>
 	<description>Original and up-to-date news</description>
-	<lastBuildDate>Tue, 28 Jul 2026 17:18:11 +0000</lastBuildDate>
+	<lastBuildDate>Tue, 28 Jul 2026 19:19:33 +0000</lastBuildDate>
 	<language>en-US</language>
 	<sy:updatePeriod>
 	hourly	</sy:updatePeriod>
@@ -20,6 +20,25 @@
 	1	</sy:updateFrequency>
 	<generator>https://wordpress.org/?v=7.1.5</generator>
 <site xmlns="com-wordpress:feed-additions:1">63342337</site>	<item>
+		<title>At Least 14 Palestinians Wounded by Israeli Attacks in Gaza as IDF Continues Constant Ceasefire Violations</title>
+		<link>https://news.antiwar.com/2026/07/28/at-least-14-palestinians-wounded-by-israeli-attacks-in-gaza-as-idf-continues-constant-ceasefire-violations/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=at-least-14-palestinians-wounded-by-israeli-attacks-in-gaza-as-idf-continues-constant-ceasefire-violations</link>
+					<comments>https://news.antiwar.com/2026/07/28/at-least-14-palestinians-wounded-by-israeli-attacks-in-gaza-as-idf-continues-constant-ceasefire-violations/#respond</comments>
+		
+		<dc:creator><![CDATA[Dave DeCamp]]></dc:creator>
+		<pubDate>Tue, 28 Jul 2026 17:58:43 +0000</pubDate>
+				<category><![CDATA[News]]></category>
+		<category><![CDATA[Gaza]]></category>
+		<category><![CDATA[Israel]]></category>
+		<guid isPermaLink="false">https://news.antiwar.com/?p=174452</guid>
+
+					<description><![CDATA[Israeli attacks in Gaza wounded at least 14 Palestinians on Tuesday, according to reports from the Strip, as the IDF continues its constant violations of the US-backed ceasefire deal. The Palestinian news agency WAFA reported that nine were injured when Israeli warplanes targeted the al-Balata Market area of the Nuseirat refugee camp in the central [&#8230;]]]></description>
+		
+					<wfw:commentRss>https://news.antiwar.com/2026/07/28/at-least-14-palestinians-wounded-by-israeli-attacks-in-gaza-as-idf-continues-constant-ceasefire-violations/feed/</wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">174452</post-id>	</item>
+		<item>
 		<title>Poll: 49% of Americans Want Netanyahu Arrested During His Visit to the US</title>
 		<link>https://news.antiwar.com/2026/07/28/poll-49-of-americans-want-netanyahu-arrested-during-his-visit-to-the-us/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=poll-49-of-americans-want-netanyahu-arrested-during-his-visit-to-the-us</link>
 					<comments>https://news.antiwar.com/2026/07/28/poll-49-of-americans-want-netanyahu-arrested-during-his-visit-to-the-us/#comments</comments>
@@ -187,23 +206,5 @@
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">174412</post-id>	</item>
-		<item>
-		<title>&#8216;I Almost Cried&#8217;: Unreleased Documentary Footage Shows Lindsey Graham Celebrating Start of Iran War</title>
-		<link>https://news.antiwar.com/2026/07/26/i-almost-cried-unreleased-documentary-footage-shows-lindsey-graham-celebrating-start-of-iran-war/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=i-almost-cried-unreleased-documentary-footage-shows-lindsey-graham-celebrating-start-of-iran-war</link>
-					<comments>https://news.antiwar.com/2026/07/26/i-almost-cried-unreleased-documentary-footage-shows-lindsey-graham-celebrating-start-of-iran-war/#comments</comments>
-		
-		<dc:creator><![CDATA[Dave DeCamp]]></dc:creator>
-		<pubDate>Sun, 26 Jul 2026 22:33:17 +0000</pubDate>
-				<category><![CDATA[News]]></category>
-		<category><![CDATA[Iran]]></category>
-		<guid isPermaLink="false">https://news.antiwar.com/?p=174407</guid>
-
-					<description><![CDATA[Footage from an unreleased documentary about the late Lindsey Graham shows the notoriously hawkish senator celebrating the start of the US-Israeli war against Iran just days after the bombing campaign started. &#8220;Look what we&#8217;ve done here. I almost cried. How long have we been pushing this?&#8221; a laughing Graham is heard saying in the footage, [&#8230;]]]></description>
-		
-					<wfw:commentRss>https://news.antiwar.com/2026/07/26/i-almost-cried-unreleased-documentary-footage-shows-lindsey-graham-celebrating-start-of-iran-war/feed/</wfw:commentRss>
-			<slash:comments>31</slash:comments>
-		
-		
-		<post-id xmlns="com-wordpress:feed-additions:1">174407</post-id>	</item>
 	</channel>
 </rss>

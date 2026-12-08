@@ -20,6 +20,25 @@
 	1	</sy:updateFrequency>
 	<generator>https://wordpress.org/?v=7.1.5</generator>
 <site xmlns="com-wordpress:feed-additions:1">63342337</site>	<item>
+		<title>Lebanese PM Reports Over 111 Wounded in Hezbollah Protests in Beirut</title>
+		<link>https://news.antiwar.com/2026/12/06/lebanese-pm-reports-over-80-wounded-in-hezbollah-protests-in-beirut/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=lebanese-pm-reports-over-80-wounded-in-hezbollah-protests-in-beirut</link>
+					<comments>https://news.antiwar.com/2026/12/06/lebanese-pm-reports-over-80-wounded-in-hezbollah-protests-in-beirut/#comments</comments>
+		
+		<dc:creator><![CDATA[Jason Ditz]]></dc:creator>
+		<pubDate>Sun, 06 Dec 2026 19:23:18 +0000</pubDate>
+				<category><![CDATA[News]]></category>
+		<category><![CDATA[Hezbollah]]></category>
+		<category><![CDATA[Lebanon]]></category>
+		<guid isPermaLink="false">https://news.antiwar.com/?p=177692</guid>
+
+					<description><![CDATA[Friday’s Day of Rage protests called by Hezbollah in the Lebanese capital city of Beirut quickly spiraled out of control, as Lebanese security forces tried to clamp down on them and faced resistance, giving way to a weekend of clashes, which Lebanese officials termed “riots.” There were already soldiers wounded on Friday, but a great [&#8230;]]]></description>
+		
+					<wfw:commentRss>https://news.antiwar.com/2026/12/06/lebanese-pm-reports-over-80-wounded-in-hezbollah-protests-in-beirut/feed/</wfw:commentRss>
+			<slash:comments>1</slash:comments>
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">177692</post-id>	</item>
+		<item>
 		<title>Israeli Helicopters Kill Six Men in Southwest Syria</title>
 		<link>https://news.antiwar.com/2026/12/06/israeli-helicopters-kill-six-men-in-southwest-syria/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=israeli-helicopters-kill-six-men-in-southwest-syria</link>
 					<comments>https://news.antiwar.com/2026/12/06/israeli-helicopters-kill-six-men-in-southwest-syria/#comments</comments>
@@ -186,25 +205,5 @@
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">177647</post-id>	</item>
-		<item>
-		<title>France Aims to Merge US-Israel-Lebanon Deal With UNSC Resolution 1701</title>
-		<link>https://news.antiwar.com/2026/12/03/france-aims-to-merge-us-israel-lebanon-deal-with-unsc-resolution-1701/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=france-aims-to-merge-us-israel-lebanon-deal-with-unsc-resolution-1701</link>
-					<comments>https://news.antiwar.com/2026/12/03/france-aims-to-merge-us-israel-lebanon-deal-with-unsc-resolution-1701/#comments</comments>
-		
-		<dc:creator><![CDATA[Jason Ditz]]></dc:creator>
-		<pubDate>Thu, 03 Dec 2026 19:03:55 +0000</pubDate>
-				<category><![CDATA[News]]></category>
-		<category><![CDATA[France]]></category>
-		<category><![CDATA[Israel]]></category>
-		<category><![CDATA[Lebanon]]></category>
-		<guid isPermaLink="false">https://news.antiwar.com/?p=177639</guid>
-
-					<description><![CDATA[The French government is reportedly finalizing a new UN Security Council draft which aims to reconcile the UNSC Resolution 1701 with the June trilateral framework deal between the US, Israel and Lebanon. The trilateral deal expressed theoretical support for both Israel and Lebanon’s sovereignty, and assured that Israel has no territorial ambitions in Lebanon. It [&#8230;]]]></description>
-		
-					<wfw:commentRss>https://news.antiwar.com/2026/12/03/france-aims-to-merge-us-israel-lebanon-deal-with-unsc-resolution-1701/feed/</wfw:commentRss>
-			<slash:comments>5</slash:comments>
-		
-		
-		<post-id xmlns="com-wordpress:feed-additions:1">177639</post-id>	</item>
 	</channel>
 </rss>

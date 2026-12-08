@@ -12,7 +12,7 @@
 	<atom:link href="https://news.antiwar.com/feed/?paged=76" rel="self" type="application/rss+xml" />
 	<link>https://news.antiwar.com</link>
 	<description>Original and up-to-date news</description>
-	<lastBuildDate>Sun, 26 Jul 2026 21:13:08 +0000</lastBuildDate>
+	<lastBuildDate>Sun, 26 Jul 2026 22:33:25 +0000</lastBuildDate>
 	<language>en-US</language>
 	<sy:updatePeriod>
 	hourly	</sy:updatePeriod>
@@ -20,6 +20,24 @@
 	1	</sy:updateFrequency>
 	<generator>https://wordpress.org/?v=7.1.5</generator>
 <site xmlns="com-wordpress:feed-additions:1">63342337</site>	<item>
+		<title>&#8216;I Almost Cried&#8217;: Unreleased Documentary Footage Shows Lindsey Graham Celebrating Start of Iran War</title>
+		<link>https://news.antiwar.com/2026/07/26/i-almost-cried-unreleased-documentary-footage-shows-lindsey-graham-celebrating-start-of-iran-war/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=i-almost-cried-unreleased-documentary-footage-shows-lindsey-graham-celebrating-start-of-iran-war</link>
+					<comments>https://news.antiwar.com/2026/07/26/i-almost-cried-unreleased-documentary-footage-shows-lindsey-graham-celebrating-start-of-iran-war/#comments</comments>
+		
+		<dc:creator><![CDATA[Dave DeCamp]]></dc:creator>
+		<pubDate>Sun, 26 Jul 2026 22:33:17 +0000</pubDate>
+				<category><![CDATA[News]]></category>
+		<category><![CDATA[Iran]]></category>
+		<guid isPermaLink="false">https://news.antiwar.com/?p=174407</guid>
+
+					<description><![CDATA[Footage from an unreleased documentary about the late Lindsey Graham shows the notoriously hawkish senator celebrating the start of the US-Israeli war against Iran just days after the bombing campaign started. &#8220;Look what we&#8217;ve done here. I almost cried. How long have we been pushing this?&#8221; a laughing Graham is heard saying in the footage, [&#8230;]]]></description>
+		
+					<wfw:commentRss>https://news.antiwar.com/2026/07/26/i-almost-cried-unreleased-documentary-footage-shows-lindsey-graham-celebrating-start-of-iran-war/feed/</wfw:commentRss>
+			<slash:comments>31</slash:comments>
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">174407</post-id>	</item>
+		<item>
 		<title>Yemeni Forces Down Saudi Drone After Exchange of Strikes</title>
 		<link>https://news.antiwar.com/2026/07/26/yemeni-forces-down-saudi-drone-after-exchange-of-strikes/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=yemeni-forces-down-saudi-drone-after-exchange-of-strikes</link>
 					<comments>https://news.antiwar.com/2026/07/26/yemeni-forces-down-saudi-drone-after-exchange-of-strikes/#comments</comments>
@@ -186,24 +204,5 @@
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">174368</post-id>	</item>
-		<item>
-		<title>Israeli Attacks in Gaza Kill at Least Four Palestinians as IDF Continues Constant Ceasefire Violations</title>
-		<link>https://news.antiwar.com/2026/07/23/israeli-attacks-in-gaza-kill-at-least-four-palestinians-as-idf-continues-constant-ceasefire-violations/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=israeli-attacks-in-gaza-kill-at-least-four-palestinians-as-idf-continues-constant-ceasefire-violations</link>
-					<comments>https://news.antiwar.com/2026/07/23/israeli-attacks-in-gaza-kill-at-least-four-palestinians-as-idf-continues-constant-ceasefire-violations/#comments</comments>
-		
-		<dc:creator><![CDATA[Dave DeCamp]]></dc:creator>
-		<pubDate>Thu, 23 Jul 2026 21:47:00 +0000</pubDate>
-				<category><![CDATA[News]]></category>
-		<category><![CDATA[Gaza]]></category>
-		<category><![CDATA[Israel]]></category>
-		<guid isPermaLink="false">https://news.antiwar.com/?p=174363</guid>
-
-					<description><![CDATA[Israeli attacks in Gaza on Thursday killed at least four Palestinians, according to reports from the Strip, as the IDF continues its constant violations of the US-backed ceasefire deal. The Palestinian news agency WAFA reported that two Palestinians were killed and several others were wounded by an Israeli airstrike on the Jabalia refugee camp in [&#8230;]]]></description>
-		
-					<wfw:commentRss>https://news.antiwar.com/2026/07/23/israeli-attacks-in-gaza-kill-at-least-four-palestinians-as-idf-continues-constant-ceasefire-violations/feed/</wfw:commentRss>
-			<slash:comments>1</slash:comments>
-		
-		
-		<post-id xmlns="com-wordpress:feed-additions:1">174363</post-id>	</item>
 	</channel>
 </rss>

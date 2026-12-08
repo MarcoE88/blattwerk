@@ -12,7 +12,7 @@
 	<atom:link href="https://news.antiwar.com/feed/?paged=53" rel="self" type="application/rss+xml" />
 	<link>https://news.antiwar.com</link>
 	<description>Original and up-to-date news</description>
-	<lastBuildDate>Sun, 06 Sep 2026 22:08:10 +0000</lastBuildDate>
+	<lastBuildDate>Sun, 06 Sep 2026 22:48:13 +0000</lastBuildDate>
 	<language>en-US</language>
 	<sy:updatePeriod>
 	hourly	</sy:updatePeriod>
@@ -20,6 +20,25 @@
 	1	</sy:updateFrequency>
 	<generator>https://wordpress.org/?v=7.1.5</generator>
 <site xmlns="com-wordpress:feed-additions:1">63342337</site>	<item>
+		<title>US Forces Interdict and Sink Alleged Drug-Linked Boat Near Ecuador for the Fourth Time</title>
+		<link>https://news.antiwar.com/2026/09/06/us-forces-interdict-and-sink-alleged-drug-linked-boat-near-ecuador-for-the-fourth-time/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=us-forces-interdict-and-sink-alleged-drug-linked-boat-near-ecuador-for-the-fourth-time</link>
+					<comments>https://news.antiwar.com/2026/09/06/us-forces-interdict-and-sink-alleged-drug-linked-boat-near-ecuador-for-the-fourth-time/#comments</comments>
+		
+		<dc:creator><![CDATA[Dave DeCamp]]></dc:creator>
+		<pubDate>Sun, 06 Sep 2026 22:48:05 +0000</pubDate>
+				<category><![CDATA[News]]></category>
+		<category><![CDATA[Ecuador]]></category>
+		<guid isPermaLink="false">https://news.antiwar.com/?p=175479</guid>
+
+					<description><![CDATA[US Southern Command said in a press release on Saturday that its forces interdicted alleged drug-linked boats in the eastern Pacific Ocean and sank the main vessel after the crew was removed and handed over to the Ecuadorian authorities. It marked the fourth such interdiction the US military has carried out since August 28. The [&#8230;]]]></description>
+		
+					<wfw:commentRss>https://news.antiwar.com/2026/09/06/us-forces-interdict-and-sink-alleged-drug-linked-boat-near-ecuador-for-the-fourth-time/feed/</wfw:commentRss>
+			<slash:comments>4</slash:comments>
+		
+		<enclosure url="https://news.antiwar.com/wp-content/uploads/2026/09/ky74XUPLIH5UWHfO.mp4" length="450170" type="video/mp4" />
+
+		<post-id xmlns="com-wordpress:feed-additions:1">175479</post-id>	</item>
+		<item>
 		<title>Over 300 Reported Killed in Days of Heavy Clashes in Yemen</title>
 		<link>https://news.antiwar.com/2026/09/06/over-300-reported-killed-in-days-of-heavy-clashes-in-yemen/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=over-300-reported-killed-in-days-of-heavy-clashes-in-yemen</link>
 					<comments>https://news.antiwar.com/2026/09/06/over-300-reported-killed-in-days-of-heavy-clashes-in-yemen/#comments</comments>
@@ -187,24 +206,5 @@
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">175434</post-id>	</item>
-		<item>
-		<title>Israel&#8217;s Ben Gvir Unveils Plan To Remove All Palestinians From Gaza</title>
-		<link>https://news.antiwar.com/2026/09/03/israels-ben-gvir-unveils-plan-to-remove-all-palestinians-from-gaza/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=israels-ben-gvir-unveils-plan-to-remove-all-palestinians-from-gaza</link>
-					<comments>https://news.antiwar.com/2026/09/03/israels-ben-gvir-unveils-plan-to-remove-all-palestinians-from-gaza/#comments</comments>
-		
-		<dc:creator><![CDATA[Dave DeCamp]]></dc:creator>
-		<pubDate>Thu, 03 Sep 2026 20:19:11 +0000</pubDate>
-				<category><![CDATA[News]]></category>
-		<category><![CDATA[Gaza]]></category>
-		<category><![CDATA[Israel]]></category>
-		<guid isPermaLink="false">https://news.antiwar.com/?p=175431</guid>
-
-					<description><![CDATA[Israeli National Security Minister Itamar Ben Gvir on Thursday unveiled a plan for the ethnic cleansing of Gaza&#8217;s Palestinian population, which he and other Israeli ministers refer to as &#8220;voluntary migration,&#8221; a day after Israeli Defense Minister Israel Katz said the removal of Palestinians was the only &#8220;real solution&#8221; for Gaza. Ben Gvir dubbed his [&#8230;]]]></description>
-		
-					<wfw:commentRss>https://news.antiwar.com/2026/09/03/israels-ben-gvir-unveils-plan-to-remove-all-palestinians-from-gaza/feed/</wfw:commentRss>
-			<slash:comments>53</slash:comments>
-		
-		
-		<post-id xmlns="com-wordpress:feed-additions:1">175431</post-id>	</item>
 	</channel>
 </rss>

@@ -12,7 +12,7 @@
 	<atom:link href="https://news.antiwar.com/feed/?paged=10" rel="self" type="application/rss+xml" />
 	<link>https://news.antiwar.com</link>
 	<description>Original and up-to-date news</description>
-	<lastBuildDate>Mon, 23 Nov 2026 17:46:51 +0000</lastBuildDate>
+	<lastBuildDate>Mon, 23 Nov 2026 18:01:26 +0000</lastBuildDate>
 	<language>en-US</language>
 	<sy:updatePeriod>
 	hourly	</sy:updatePeriod>
@@ -20,6 +20,25 @@
 	1	</sy:updateFrequency>
 	<generator>https://wordpress.org/?v=7.1.5</generator>
 <site xmlns="com-wordpress:feed-additions:1">63342337</site>	<item>
+		<title>Lebanese PM Accuses Israel of Using Schoolchildren for Propaganda</title>
+		<link>https://news.antiwar.com/2026/11/23/lebanese-pm-accuses-israel-of-using-schoolchildren-for-propaganda/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=lebanese-pm-accuses-israel-of-using-schoolchildren-for-propaganda</link>
+					<comments>https://news.antiwar.com/2026/11/23/lebanese-pm-accuses-israel-of-using-schoolchildren-for-propaganda/#respond</comments>
+		
+		<dc:creator><![CDATA[Jason Ditz]]></dc:creator>
+		<pubDate>Mon, 23 Nov 2026 18:01:26 +0000</pubDate>
+				<category><![CDATA[News]]></category>
+		<category><![CDATA[Israel]]></category>
+		<category><![CDATA[Lebanon]]></category>
+		<guid isPermaLink="false">https://news.antiwar.com/?p=177387</guid>
+
+					<description><![CDATA[The southern Lebanese Christian town of Debel has found itself in the news yet again, incredible as it may seem for a small farming village, and it’s once again the center of a controversy, after an IDF spokesperson released a video of herself visiting the town’s middle school. The video was several months old, and [&#8230;]]]></description>
+		
+					<wfw:commentRss>https://news.antiwar.com/2026/11/23/lebanese-pm-accuses-israel-of-using-schoolchildren-for-propaganda/feed/</wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">177387</post-id>	</item>
+		<item>
 		<title>Israeli Strike in Gaza Kills UN Employee Working at Well</title>
 		<link>https://news.antiwar.com/2026/11/23/israeli-strike-in-gaza-kills-un-employee-working-at-well/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=israeli-strike-in-gaza-kills-un-employee-working-at-well</link>
 					<comments>https://news.antiwar.com/2026/11/23/israeli-strike-in-gaza-kills-un-employee-working-at-well/#comments</comments>
@@ -192,24 +211,5 @@
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">177352</post-id>	</item>
-		<item>
-		<title>Israeli Ambassador to Americans: Your Soldiers Will Return to Their Families Once Iran Is &#8216;Defeated&#8217;</title>
-		<link>https://news.antiwar.com/2026/11/19/israeli-ambassador-to-americans-your-soldiers-will-return-to-their-families-once-iran-is-defeated/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=israeli-ambassador-to-americans-your-soldiers-will-return-to-their-families-once-iran-is-defeated</link>
-					<comments>https://news.antiwar.com/2026/11/19/israeli-ambassador-to-americans-your-soldiers-will-return-to-their-families-once-iran-is-defeated/#comments</comments>
-		
-		<dc:creator><![CDATA[Dave DeCamp]]></dc:creator>
-		<pubDate>Fri, 20 Nov 2026 01:48:09 +0000</pubDate>
-				<category><![CDATA[News]]></category>
-		<category><![CDATA[Iran]]></category>
-		<category><![CDATA[Israel]]></category>
-		<guid isPermaLink="false">https://news.antiwar.com/?p=177346</guid>
-
-					<description><![CDATA[Israeli Ambassador to the US Yechiel Leiter has said that American soldiers deployed in the Middle East will be home with their families only after Iran is &#8220;defeated,&#8221; comments that come as Israel is pushing for a renewed round of joint US-Israeli strikes against the Islamic Republic. Leiter, who was born in the US, made [&#8230;]]]></description>
-		
-					<wfw:commentRss>https://news.antiwar.com/2026/11/19/israeli-ambassador-to-americans-your-soldiers-will-return-to-their-families-once-iran-is-defeated/feed/</wfw:commentRss>
-			<slash:comments>67</slash:comments>
-		
-		
-		<post-id xmlns="com-wordpress:feed-additions:1">177346</post-id>	</item>
 	</channel>
 </rss>
