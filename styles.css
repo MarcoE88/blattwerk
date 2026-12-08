@@ -14,6 +14,12 @@
   --read-lh: 1.6;
   --read-margin: 24px;
   --page-h: 600px;
+  --edge-blur: 0px;
+}
+/* iOS 26/27 legt im Home-Bildschirm-Modus einen Unschärfe-Streifen unter die Statusleiste.
+   Die Kopfleiste rutscht darum etwas tiefer, damit Symbole und Titel scharf bleiben. */
+@media (display-mode: standalone) {
+  :root { --edge-blur: 26px; }
 }
 
 /* ---------- Farbthemen ---------- */
@@ -77,8 +83,8 @@ svg { width: 24px; height: 24px; fill: none; stroke: currentColor; stroke-width:
 .bar {
   flex: none;
   display: flex; align-items: center; gap: 4px;
-  min-height: calc(var(--bar-h) + var(--safe-top));
-  padding: var(--safe-top) calc(8px + var(--safe-right)) 0 calc(8px + var(--safe-left));
+  min-height: calc(var(--bar-h) + var(--safe-top) + var(--edge-blur));
+  padding: calc(var(--safe-top) + var(--edge-blur)) calc(8px + var(--safe-right)) 0 calc(8px + var(--safe-left));
   background: var(--bg);
   border-bottom: 1px solid var(--line);
   transition: transform .25s ease, opacity .25s ease;
