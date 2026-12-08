@@ -12,7 +12,7 @@
 	<atom:link href="https://news.antiwar.com/feed/?paged=57" rel="self" type="application/rss+xml" />
 	<link>https://news.antiwar.com</link>
 	<description>Original and up-to-date news</description>
-	<lastBuildDate>Sun, 30 Aug 2026 18:00:41 +0000</lastBuildDate>
+	<lastBuildDate>Sun, 30 Aug 2026 18:33:34 +0000</lastBuildDate>
 	<language>en-US</language>
 	<sy:updatePeriod>
 	hourly	</sy:updatePeriod>
@@ -20,6 +20,25 @@
 	1	</sy:updateFrequency>
 	<generator>https://wordpress.org/?v=7.1.5</generator>
 <site xmlns="com-wordpress:feed-additions:1">63342337</site>	<item>
+		<title>Russian Strike on Ukrainian Ammo Depot Kills at Least 38</title>
+		<link>https://news.antiwar.com/2026/08/30/russian-strike-on-ukrainian-ammo-depot-kills-at-least-38/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=russian-strike-on-ukrainian-ammo-depot-kills-at-least-38</link>
+					<comments>https://news.antiwar.com/2026/08/30/russian-strike-on-ukrainian-ammo-depot-kills-at-least-38/#comments</comments>
+		
+		<dc:creator><![CDATA[Dave DeCamp]]></dc:creator>
+		<pubDate>Sun, 30 Aug 2026 18:33:23 +0000</pubDate>
+				<category><![CDATA[News]]></category>
+		<category><![CDATA[Russia]]></category>
+		<category><![CDATA[Ukraine]]></category>
+		<guid isPermaLink="false">https://news.antiwar.com/?p=175289</guid>
+
+					<description><![CDATA[A Friday night Russian strike on a warehouse storing ammunition west of Kyiv has killed at least 38 people, according to Ukrainian officials, as Moscow continues its heavy bombardments across Ukraine, which it frames as a response to Ukraine&#8217;s escalated drone attacks on Russian territory. The Associated Press reported that the ammunition stored at the [&#8230;]]]></description>
+		
+					<wfw:commentRss>https://news.antiwar.com/2026/08/30/russian-strike-on-ukrainian-ammo-depot-kills-at-least-38/feed/</wfw:commentRss>
+			<slash:comments>3</slash:comments>
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">175289</post-id>	</item>
+		<item>
 		<title>Israeli Strike Kills Three-Year-Old in Gaza as IDF Continues Constant Ceasefire Violations</title>
 		<link>https://news.antiwar.com/2026/08/30/israeli-strike-kills-three-year-old-in-gaza-as-idf-continues-constant-ceasefire-violations/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=israeli-strike-kills-three-year-old-in-gaza-as-idf-continues-constant-ceasefire-violations</link>
 					<comments>https://news.antiwar.com/2026/08/30/israeli-strike-kills-three-year-old-in-gaza-as-idf-continues-constant-ceasefire-violations/#comments</comments>
@@ -179,22 +198,5 @@
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">175253</post-id>	</item>
-		<item>
-		<title>US Kills Four on Suspected Drug Boat</title>
-		<link>https://news.antiwar.com/2026/08/26/us-kills-four-on-suspected-drug-boat/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=us-kills-four-on-suspected-drug-boat</link>
-					<comments>https://news.antiwar.com/2026/08/26/us-kills-four-on-suspected-drug-boat/#comments</comments>
-		
-		<dc:creator><![CDATA[Kyle Anzalone]]></dc:creator>
-		<pubDate>Thu, 27 Aug 2026 01:17:20 +0000</pubDate>
-				<category><![CDATA[News]]></category>
-		<guid isPermaLink="false">https://news.antiwar.com/?p=175241</guid>
-
-					<description><![CDATA[US Southern Command (SOUTHCOM) announced it had targeted a suspected drug boat in the Caribbean Sea, and Green Berets conducted anti-drug operations in Ecuador. President Donald Trump ordered increased military operations in Central and South America against cartels.  “Joint Task Force Western Hemisphere executed a lethal kinetic strike on a go-fast vessel operating along established [&#8230;]]]></description>
-		
-					<wfw:commentRss>https://news.antiwar.com/2026/08/26/us-kills-four-on-suspected-drug-boat/feed/</wfw:commentRss>
-			<slash:comments>14</slash:comments>
-		
-		
-		<post-id xmlns="com-wordpress:feed-additions:1">175241</post-id>	</item>
 	</channel>
 </rss>

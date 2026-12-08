@@ -12,7 +12,7 @@
 	<atom:link href="https://news.antiwar.com/feed/?paged=52" rel="self" type="application/rss+xml" />
 	<link>https://news.antiwar.com</link>
 	<description>Original and up-to-date news</description>
-	<lastBuildDate>Tue, 08 Sep 2026 17:13:29 +0000</lastBuildDate>
+	<lastBuildDate>Tue, 08 Sep 2026 18:13:50 +0000</lastBuildDate>
 	<language>en-US</language>
 	<sy:updatePeriod>
 	hourly	</sy:updatePeriod>
@@ -20,6 +20,25 @@
 	1	</sy:updateFrequency>
 	<generator>https://wordpress.org/?v=7.1.5</generator>
 <site xmlns="com-wordpress:feed-additions:1">63342337</site>	<item>
+		<title>UK Announces Sanctions on Israeli West Bank Settlements, Says &#8216;Settler Terrorists&#8217; Are Committing Ethnic Cleansing</title>
+		<link>https://news.antiwar.com/2026/09/08/uk-announces-sanctions-on-israeli-west-bank-settlements-says-settler-terrorists-are-committing-ethnic-cleansing/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=uk-announces-sanctions-on-israeli-west-bank-settlements-says-settler-terrorists-are-committing-ethnic-cleansing</link>
+					<comments>https://news.antiwar.com/2026/09/08/uk-announces-sanctions-on-israeli-west-bank-settlements-says-settler-terrorists-are-committing-ethnic-cleansing/#comments</comments>
+		
+		<dc:creator><![CDATA[Dave DeCamp]]></dc:creator>
+		<pubDate>Tue, 08 Sep 2026 18:13:42 +0000</pubDate>
+				<category><![CDATA[News]]></category>
+		<category><![CDATA[Israel]]></category>
+		<category><![CDATA[UK]]></category>
+		<guid isPermaLink="false">https://news.antiwar.com/?p=175529</guid>
+
+					<description><![CDATA[British Foreign Secretary Ed Miliband announced on Tuesday that the UK was imposing trade restrictions on Jewish settlements in the Israeli-occupied West Bank, which are illegal under international law, and said that &#8220;settler terrorists&#8221; are committing &#8220;ethnic cleansing&#8221; against the Palestinian population. Miliband said it was the official position of the British government that the [&#8230;]]]></description>
+		
+					<wfw:commentRss>https://news.antiwar.com/2026/09/08/uk-announces-sanctions-on-israeli-west-bank-settlements-says-settler-terrorists-are-committing-ethnic-cleansing/feed/</wfw:commentRss>
+			<slash:comments>8</slash:comments>
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">175529</post-id>	</item>
+		<item>
 		<title>Ansar Allah Launches Major Attack Across Southwestern Saudi Arabia, Setting Oil Sites Ablaze and Wounding Dozens</title>
 		<link>https://news.antiwar.com/2026/09/08/ansar-allah-launches-major-attack-across-southwestern-saudi-arabia-setting-oil-sites-ablaze-and-wounding-dozens/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=ansar-allah-launches-major-attack-across-southwestern-saudi-arabia-setting-oil-sites-ablaze-and-wounding-dozens</link>
 					<comments>https://news.antiwar.com/2026/09/08/ansar-allah-launches-major-attack-across-southwestern-saudi-arabia-setting-oil-sites-ablaze-and-wounding-dozens/#comments</comments>
@@ -189,23 +208,5 @@
 		<enclosure url="https://news.antiwar.com/wp-content/uploads/2026/09/ky74XUPLIH5UWHfO.mp4" length="450170" type="video/mp4" />
 
 		<post-id xmlns="com-wordpress:feed-additions:1">175479</post-id>	</item>
-		<item>
-		<title>Over 300 Reported Killed in Days of Heavy Clashes in Yemen</title>
-		<link>https://news.antiwar.com/2026/09/06/over-300-reported-killed-in-days-of-heavy-clashes-in-yemen/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=over-300-reported-killed-in-days-of-heavy-clashes-in-yemen</link>
-					<comments>https://news.antiwar.com/2026/09/06/over-300-reported-killed-in-days-of-heavy-clashes-in-yemen/#comments</comments>
-		
-		<dc:creator><![CDATA[Dave DeCamp]]></dc:creator>
-		<pubDate>Sun, 06 Sep 2026 22:08:02 +0000</pubDate>
-				<category><![CDATA[News]]></category>
-		<category><![CDATA[Yemen]]></category>
-		<guid isPermaLink="false">https://news.antiwar.com/?p=175475</guid>
-
-					<description><![CDATA[Over 300 people have been killed in days of clashes in southwestern Yemen, causing many civilians to flee the area, AFP reported on Sunday, as the war in the country has reignited following escalations that began in the wake of Saudi Arabia&#8217;s July airstrikes that targeted the Sanaa International Airport. The report cited sources in [&#8230;]]]></description>
-		
-					<wfw:commentRss>https://news.antiwar.com/2026/09/06/over-300-reported-killed-in-days-of-heavy-clashes-in-yemen/feed/</wfw:commentRss>
-			<slash:comments>1</slash:comments>
-		
-		
-		<post-id xmlns="com-wordpress:feed-additions:1">175475</post-id>	</item>
 	</channel>
 </rss>

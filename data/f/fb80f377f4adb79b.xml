@@ -20,6 +20,25 @@
 	1	</sy:updateFrequency>
 	<generator>https://wordpress.org/?v=7.1.5</generator>
 <site xmlns="com-wordpress:feed-additions:1">63342337</site>	<item>
+		<title>Zelensky Says He&#8217;ll Hold Elections If Putin Agrees to a 60-Day Ceasefire</title>
+		<link>https://news.antiwar.com/2026/10/11/zelensky-says-hell-hold-elections-if-putin-agrees-to-a-60-day-ceasefire/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=zelensky-says-hell-hold-elections-if-putin-agrees-to-a-60-day-ceasefire</link>
+					<comments>https://news.antiwar.com/2026/10/11/zelensky-says-hell-hold-elections-if-putin-agrees-to-a-60-day-ceasefire/#comments</comments>
+		
+		<dc:creator><![CDATA[Dave DeCamp]]></dc:creator>
+		<pubDate>Sun, 11 Oct 2026 20:28:47 +0000</pubDate>
+				<category><![CDATA[News]]></category>
+		<category><![CDATA[Russia]]></category>
+		<category><![CDATA[Ukraine]]></category>
+		<guid isPermaLink="false">https://news.antiwar.com/?p=176331</guid>
+
+					<description><![CDATA[Ukrainian President Volodymyr Zelensky said on Sunday that he would hold elections in Ukraine if Russian President Vladimir Putin agreed to a 60-day ceasefire, comments that came after President Trump said Ukraine needed a new president to reach a deal with Russia. Zelensky’s term expired in May 2024, but he has remained in power because no [&#8230;]]]></description>
+		
+					<wfw:commentRss>https://news.antiwar.com/2026/10/11/zelensky-says-hell-hold-elections-if-putin-agrees-to-a-60-day-ceasefire/feed/</wfw:commentRss>
+			<slash:comments>2</slash:comments>
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">176331</post-id>	</item>
+		<item>
 		<title>Israeli Drone Strikes Wounds Six, Mostly Syrians, in Northeast Lebanon</title>
 		<link>https://news.antiwar.com/2026/10/11/israeli-drone-strikes-wounds-six-mostly-syrians-in-northeast-lebanon/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=israeli-drone-strikes-wounds-six-mostly-syrians-in-northeast-lebanon</link>
 					<comments>https://news.antiwar.com/2026/10/11/israeli-drone-strikes-wounds-six-mostly-syrians-in-northeast-lebanon/#respond</comments>
@@ -192,24 +211,5 @@
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">176293</post-id>	</item>
-		<item>
-		<title>Ansar Allah Pounds Saudi Airports as Yemen War Escalates</title>
-		<link>https://news.antiwar.com/2026/10/08/ansar-allah-pounds-saudi-airports-as-yemen-war-escalates/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=ansar-allah-pounds-saudi-airports-as-yemen-war-escalates</link>
-					<comments>https://news.antiwar.com/2026/10/08/ansar-allah-pounds-saudi-airports-as-yemen-war-escalates/#comments</comments>
-		
-		<dc:creator><![CDATA[Dave DeCamp]]></dc:creator>
-		<pubDate>Thu, 08 Oct 2026 19:53:27 +0000</pubDate>
-				<category><![CDATA[News]]></category>
-		<category><![CDATA[Saudi Arabia]]></category>
-		<category><![CDATA[Yemen]]></category>
-		<guid isPermaLink="false">https://news.antiwar.com/?p=176291</guid>
-
-					<description><![CDATA[Yemen&#8217;s Ansar Allah, also known as the Houthis, has launched multiple attacks on airports in Saudi Arabia in recent days, marking an escalation of the conflict, which was reignited by Saudi airstrikes on the Sanaa International Airport back in July. The ramped-up Ansar Allah strikes on airports came after the group warned on October 5 [&#8230;]]]></description>
-		
-					<wfw:commentRss>https://news.antiwar.com/2026/10/08/ansar-allah-pounds-saudi-airports-as-yemen-war-escalates/feed/</wfw:commentRss>
-			<slash:comments>5</slash:comments>
-		
-		
-		<post-id xmlns="com-wordpress:feed-additions:1">176291</post-id>	</item>
 	</channel>
 </rss>

@@ -12,7 +12,7 @@
 	<atom:link href="https://news.antiwar.com/feed/?paged=30" rel="self" type="application/rss+xml" />
 	<link>https://news.antiwar.com</link>
 	<description>Original and up-to-date news</description>
-	<lastBuildDate>Sun, 18 Oct 2026 20:24:44 +0000</lastBuildDate>
+	<lastBuildDate>Sun, 18 Oct 2026 21:46:27 +0000</lastBuildDate>
 	<language>en-US</language>
 	<sy:updatePeriod>
 	hourly	</sy:updatePeriod>
@@ -20,6 +20,26 @@
 	1	</sy:updateFrequency>
 	<generator>https://wordpress.org/?v=7.1.5</generator>
 <site xmlns="com-wordpress:feed-additions:1">63342337</site>	<item>
+		<title>Israeli Forces Kill Two Children in Gaza as IDF Continues Relentless Attacks</title>
+		<link>https://news.antiwar.com/2026/10/18/israeli-forces-kill-two-children-in-gaza-as-idf-continues-relentless-attacks/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=israeli-forces-kill-two-children-in-gaza-as-idf-continues-relentless-attacks</link>
+					<comments>https://news.antiwar.com/2026/10/18/israeli-forces-kill-two-children-in-gaza-as-idf-continues-relentless-attacks/#comments</comments>
+		
+		<dc:creator><![CDATA[Dave DeCamp]]></dc:creator>
+		<pubDate>Sun, 18 Oct 2026 21:14:39 +0000</pubDate>
+				<category><![CDATA[News]]></category>
+		<category><![CDATA[Gaza]]></category>
+		<category><![CDATA[Israel]]></category>
+		<guid isPermaLink="false">https://news.antiwar.com/?p=176517</guid>
+
+					<description><![CDATA[Two children were among five Palestinians killed by Israeli forces in Gaza on Sunday as the IDF continues its relentless attacks across the besieged Palestinian territory. A seven-year-old girl, identified as Misk Hazem al-Dalu, was killed when Israeli troops opened fire on tents in the al-Maghazi refugee camp. Later in the day, an unidentified child [&#8230;]]]></description>
+		
+					<wfw:commentRss>https://news.antiwar.com/2026/10/18/israeli-forces-kill-two-children-in-gaza-as-idf-continues-relentless-attacks/feed/</wfw:commentRss>
+			<slash:comments>5</slash:comments>
+		
+		<enclosure url="https://d27srd8s9736cr.cloudfront.net/video/Gaza_10_18.mp4" length="53104942" type="video/mp4" />
+
+		<post-id xmlns="com-wordpress:feed-additions:1">176517</post-id>	</item>
+		<item>
 		<title>Trump Decides Not To Add New Sanctions on Russia Under Lindsey Graham Act</title>
 		<link>https://news.antiwar.com/2026/10/18/trump-decides-not-to-add-new-sanctions-on-russia-under-lindsey-graham-act/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=trump-decides-not-to-add-new-sanctions-on-russia-under-lindsey-graham-act</link>
 					<comments>https://news.antiwar.com/2026/10/18/trump-decides-not-to-add-new-sanctions-on-russia-under-lindsey-graham-act/#comments</comments>
@@ -193,23 +213,5 @@
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">176471</post-id>	</item>
-		<item>
-		<title>Report: Pentagon Plans To Withhold Report on Minab School Massacre Past Midterms</title>
-		<link>https://news.antiwar.com/2026/10/15/report-pentagon-plans-to-withhold-report-on-minab-school-massacre-past-midterms/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=report-pentagon-plans-to-withhold-report-on-minab-school-massacre-past-midterms</link>
-					<comments>https://news.antiwar.com/2026/10/15/report-pentagon-plans-to-withhold-report-on-minab-school-massacre-past-midterms/#comments</comments>
-		
-		<dc:creator><![CDATA[Dave DeCamp]]></dc:creator>
-		<pubDate>Thu, 15 Oct 2026 19:01:39 +0000</pubDate>
-				<category><![CDATA[News]]></category>
-		<category><![CDATA[Iran]]></category>
-		<guid isPermaLink="false">https://news.antiwar.com/?p=176467</guid>
-
-					<description><![CDATA[Bloomberg reported on Thursday that top Pentagon officials have expressed that they will withhold the release of an internal report on the US bombing of the Shajareh Tayyebeh Elementary School in Minab, southern Iran, which massacred at least 120 children, through the midterm elections. According to an earlier Bloomberg investigation into the attack, within hours [&#8230;]]]></description>
-		
-					<wfw:commentRss>https://news.antiwar.com/2026/10/15/report-pentagon-plans-to-withhold-report-on-minab-school-massacre-past-midterms/feed/</wfw:commentRss>
-			<slash:comments>45</slash:comments>
-		
-		
-		<post-id xmlns="com-wordpress:feed-additions:1">176467</post-id>	</item>
 	</channel>
 </rss>

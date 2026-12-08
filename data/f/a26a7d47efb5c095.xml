@@ -12,7 +12,7 @@
 	<atom:link href="https://news.antiwar.com/feed/?paged=36" rel="self" type="application/rss+xml" />
 	<link>https://news.antiwar.com</link>
 	<description>Original and up-to-date news</description>
-	<lastBuildDate>Wed, 07 Oct 2026 17:52:54 +0000</lastBuildDate>
+	<lastBuildDate>Wed, 07 Oct 2026 19:06:01 +0000</lastBuildDate>
 	<language>en-US</language>
 	<sy:updatePeriod>
 	hourly	</sy:updatePeriod>
@@ -20,6 +20,24 @@
 	1	</sy:updateFrequency>
 	<generator>https://wordpress.org/?v=7.1.5</generator>
 <site xmlns="com-wordpress:feed-additions:1">63342337</site>	<item>
+		<title>Report Details 81 US Aircraft Lost or Damaged in Iran War</title>
+		<link>https://news.antiwar.com/2026/10/07/report-details-81-us-aircraft-lost-or-damaged-in-iran-war/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=report-details-81-us-aircraft-lost-or-damaged-in-iran-war</link>
+					<comments>https://news.antiwar.com/2026/10/07/report-details-81-us-aircraft-lost-or-damaged-in-iran-war/#comments</comments>
+		
+		<dc:creator><![CDATA[Dave DeCamp]]></dc:creator>
+		<pubDate>Wed, 07 Oct 2026 19:05:47 +0000</pubDate>
+				<category><![CDATA[News]]></category>
+		<category><![CDATA[Iran]]></category>
+		<guid isPermaLink="false">https://news.antiwar.com/?p=176250</guid>
+
+					<description><![CDATA[A new report from the Congressional Research Service has found that at least 81 US military aircraft have been damaged or lost in the Iran war since it was launched by the US and Israel on February 28. The report&#8217;s authors said the tally was compiled from statements by the Pentagon, US Central Command, the [&#8230;]]]></description>
+		
+					<wfw:commentRss>https://news.antiwar.com/2026/10/07/report-details-81-us-aircraft-lost-or-damaged-in-iran-war/feed/</wfw:commentRss>
+			<slash:comments>15</slash:comments>
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">176250</post-id>	</item>
+		<item>
 		<title>Israeli Strikes in Gaza Kill at Least Four Palestinians as Relentless Attacks Continue</title>
 		<link>https://news.antiwar.com/2026/10/07/israeli-strikes-in-gaza-kill-at-least-four-palestinians-as-relentless-attacks-continue/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=israeli-strikes-in-gaza-kill-at-least-four-palestinians-as-relentless-attacks-continue</link>
 					<comments>https://news.antiwar.com/2026/10/07/israeli-strikes-in-gaza-kill-at-least-four-palestinians-as-relentless-attacks-continue/#respond</comments>
@@ -193,23 +211,5 @@
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">176214</post-id>	</item>
-		<item>
-		<title>Attacks on Tankers in the Strait of Hormuz Escalate</title>
-		<link>https://news.antiwar.com/2026/10/05/attacks-on-tankers-in-the-strait-of-hormuz-escalate/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=attacks-on-tankers-in-the-strait-of-hormuz-escalate</link>
-					<comments>https://news.antiwar.com/2026/10/05/attacks-on-tankers-in-the-strait-of-hormuz-escalate/#comments</comments>
-		
-		<dc:creator><![CDATA[Dave DeCamp]]></dc:creator>
-		<pubDate>Tue, 06 Oct 2026 00:34:12 +0000</pubDate>
-				<category><![CDATA[News]]></category>
-		<category><![CDATA[Iran]]></category>
-		<guid isPermaLink="false">https://news.antiwar.com/?p=176208</guid>
-
-					<description><![CDATA[While oil exports from the Middle East have reportedly exceeded pre-war levels, attacks on tankers in or near the Strait of Hormuz have also risen over the past week, with at least 11 coming under attack since last Monday, according to a count from The New York Times. According to the UK Maritime Trade Operations, [&#8230;]]]></description>
-		
-					<wfw:commentRss>https://news.antiwar.com/2026/10/05/attacks-on-tankers-in-the-strait-of-hormuz-escalate/feed/</wfw:commentRss>
-			<slash:comments>2</slash:comments>
-		
-		
-		<post-id xmlns="com-wordpress:feed-additions:1">176208</post-id>	</item>
 	</channel>
 </rss>

@@ -12,7 +12,7 @@
 	<atom:link href="https://news.antiwar.com/feed/?paged=64" rel="self" type="application/rss+xml" />
 	<link>https://news.antiwar.com</link>
 	<description>Original and up-to-date news</description>
-	<lastBuildDate>Mon, 17 Aug 2026 16:55:42 +0000</lastBuildDate>
+	<lastBuildDate>Mon, 17 Aug 2026 17:50:56 +0000</lastBuildDate>
 	<language>en-US</language>
 	<sy:updatePeriod>
 	hourly	</sy:updatePeriod>
@@ -20,6 +20,26 @@
 	1	</sy:updateFrequency>
 	<generator>https://wordpress.org/?v=7.1.5</generator>
 <site xmlns="com-wordpress:feed-additions:1">63342337</site>	<item>
+		<title>Israel Steps Up Strikes, Offensive Against Southern Lebanon, Anticipates Ground Combat</title>
+		<link>https://news.antiwar.com/2026/08/17/israel-steps-up-strikes-offensive-against-southern-lebanon-anticipates-ground-combat/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=israel-steps-up-strikes-offensive-against-southern-lebanon-anticipates-ground-combat</link>
+					<comments>https://news.antiwar.com/2026/08/17/israel-steps-up-strikes-offensive-against-southern-lebanon-anticipates-ground-combat/#comments</comments>
+		
+		<dc:creator><![CDATA[Jason Ditz]]></dc:creator>
+		<pubDate>Mon, 17 Aug 2026 17:50:56 +0000</pubDate>
+				<category><![CDATA[News]]></category>
+		<category><![CDATA[Hezbollah]]></category>
+		<category><![CDATA[Israel]]></category>
+		<category><![CDATA[Lebanon]]></category>
+		<guid isPermaLink="false">https://news.antiwar.com/?p=174982</guid>
+
+					<description><![CDATA[Israeli forces continued their offensive against southern Lebanon on Monday, with an airstrike reportedly targeting a location in Wadi al-Hujair as Israeli ground vehicles advanced deeper into the country, with sporadic machine gun fire being reported. Troops are advancing chiefly in the Ali al-Taher area, which Israeli officials have been presenting as an important southern [&#8230;]]]></description>
+		
+					<wfw:commentRss>https://news.antiwar.com/2026/08/17/israel-steps-up-strikes-offensive-against-southern-lebanon-anticipates-ground-combat/feed/</wfw:commentRss>
+			<slash:comments>6</slash:comments>
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">174982</post-id>	</item>
+		<item>
 		<title>Trump Threatens To &#8216;Bomb the S**t&#8217; Out of Oman Over Its Talks With Iran</title>
 		<link>https://news.antiwar.com/2026/08/17/trump-threatens-to-bomb-the-st-out-of-oman-over-its-talks-with-iran/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=trump-threatens-to-bomb-the-st-out-of-oman-over-its-talks-with-iran</link>
 					<comments>https://news.antiwar.com/2026/08/17/trump-threatens-to-bomb-the-st-out-of-oman-over-its-talks-with-iran/#comments</comments>
@@ -191,24 +211,5 @@
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">174944</post-id>	</item>
-		<item>
-		<title>Israeli Strikes Kill at Least 11 in Deadliest Lebanon Attack Since June</title>
-		<link>https://news.antiwar.com/2026/08/15/israeli-strikes-kill-at-least-11-in-deadliest-lebanon-attack-since-june/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=israeli-strikes-kill-at-least-11-in-deadliest-lebanon-attack-since-june</link>
-					<comments>https://news.antiwar.com/2026/08/15/israeli-strikes-kill-at-least-11-in-deadliest-lebanon-attack-since-june/#comments</comments>
-		
-		<dc:creator><![CDATA[Jason Ditz]]></dc:creator>
-		<pubDate>Sat, 15 Aug 2026 16:29:27 +0000</pubDate>
-				<category><![CDATA[News]]></category>
-		<category><![CDATA[Israel]]></category>
-		<category><![CDATA[Lebanon]]></category>
-		<guid isPermaLink="false">https://news.antiwar.com/?p=174936</guid>
-
-					<description><![CDATA[A flurry of Israeli airstrikes against southern Lebanon early on Saturday killed at least 11 people and wounded 19 others. This is the most substantial escalation since mid-June, and the deadliest attack since the June 20 agreement went into effect. The Israeli presented the raids as targeting “Hezbollah terror infrastructure” and retaliation for Hezbollah resistance [&#8230;]]]></description>
-		
-					<wfw:commentRss>https://news.antiwar.com/2026/08/15/israeli-strikes-kill-at-least-11-in-deadliest-lebanon-attack-since-june/feed/</wfw:commentRss>
-			<slash:comments>3</slash:comments>
-		
-		
-		<post-id xmlns="com-wordpress:feed-additions:1">174936</post-id>	</item>
 	</channel>
 </rss>

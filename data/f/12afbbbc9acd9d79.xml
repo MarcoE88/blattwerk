@@ -12,7 +12,7 @@
 	<atom:link href="https://news.antiwar.com/feed/?paged=35" rel="self" type="application/rss+xml" />
 	<link>https://news.antiwar.com</link>
 	<description>Original and up-to-date news</description>
-	<lastBuildDate>Thu, 08 Oct 2026 18:35:59 +0000</lastBuildDate>
+	<lastBuildDate>Thu, 08 Oct 2026 19:53:36 +0000</lastBuildDate>
 	<language>en-US</language>
 	<sy:updatePeriod>
 	hourly	</sy:updatePeriod>
@@ -20,6 +20,25 @@
 	1	</sy:updateFrequency>
 	<generator>https://wordpress.org/?v=7.1.5</generator>
 <site xmlns="com-wordpress:feed-additions:1">63342337</site>	<item>
+		<title>Ansar Allah Pounds Saudi Airports as Yemen War Escalates</title>
+		<link>https://news.antiwar.com/2026/10/08/ansar-allah-pounds-saudi-airports-as-yemen-war-escalates/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=ansar-allah-pounds-saudi-airports-as-yemen-war-escalates</link>
+					<comments>https://news.antiwar.com/2026/10/08/ansar-allah-pounds-saudi-airports-as-yemen-war-escalates/#comments</comments>
+		
+		<dc:creator><![CDATA[Dave DeCamp]]></dc:creator>
+		<pubDate>Thu, 08 Oct 2026 19:53:27 +0000</pubDate>
+				<category><![CDATA[News]]></category>
+		<category><![CDATA[Saudi Arabia]]></category>
+		<category><![CDATA[Yemen]]></category>
+		<guid isPermaLink="false">https://news.antiwar.com/?p=176291</guid>
+
+					<description><![CDATA[Yemen&#8217;s Ansar Allah, also known as the Houthis, has launched multiple attacks on airports in Saudi Arabia in recent days, marking an escalation of the conflict, which was reignited by Saudi airstrikes on the Sanaa International Airport back in July. The ramped-up Ansar Allah strikes on airports came after the group warned on October 5 [&#8230;]]]></description>
+		
+					<wfw:commentRss>https://news.antiwar.com/2026/10/08/ansar-allah-pounds-saudi-airports-as-yemen-war-escalates/feed/</wfw:commentRss>
+			<slash:comments>5</slash:comments>
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">176291</post-id>	</item>
+		<item>
 		<title>Southwest Syrian Villages Report Israel Is Encroaching on Their Land With New Fortifications</title>
 		<link>https://news.antiwar.com/2026/10/08/southwest-syrian-villages-report-israel-is-encroaching-on-their-land-with-new-fortifications/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=southwest-syrian-villages-report-israel-is-encroaching-on-their-land-with-new-fortifications</link>
 					<comments>https://news.antiwar.com/2026/10/08/southwest-syrian-villages-report-israel-is-encroaching-on-their-land-with-new-fortifications/#respond</comments>
@@ -192,23 +211,5 @@
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">176256</post-id>	</item>
-		<item>
-		<title>Report Details 81 US Aircraft Lost or Damaged in Iran War</title>
-		<link>https://news.antiwar.com/2026/10/07/report-details-81-us-aircraft-lost-or-damaged-in-iran-war/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=report-details-81-us-aircraft-lost-or-damaged-in-iran-war</link>
-					<comments>https://news.antiwar.com/2026/10/07/report-details-81-us-aircraft-lost-or-damaged-in-iran-war/#comments</comments>
-		
-		<dc:creator><![CDATA[Dave DeCamp]]></dc:creator>
-		<pubDate>Wed, 07 Oct 2026 19:05:47 +0000</pubDate>
-				<category><![CDATA[News]]></category>
-		<category><![CDATA[Iran]]></category>
-		<guid isPermaLink="false">https://news.antiwar.com/?p=176250</guid>
-
-					<description><![CDATA[A new report from the Congressional Research Service has found that at least 81 US military aircraft have been damaged or lost in the Iran war since it was launched by the US and Israel on February 28. The report&#8217;s authors said the tally was compiled from statements by the Pentagon, US Central Command, the [&#8230;]]]></description>
-		
-					<wfw:commentRss>https://news.antiwar.com/2026/10/07/report-details-81-us-aircraft-lost-or-damaged-in-iran-war/feed/</wfw:commentRss>
-			<slash:comments>15</slash:comments>
-		
-		
-		<post-id xmlns="com-wordpress:feed-additions:1">176250</post-id>	</item>
 	</channel>
 </rss>

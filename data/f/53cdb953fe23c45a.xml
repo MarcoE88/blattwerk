@@ -12,7 +12,7 @@
 	<atom:link href="https://news.antiwar.com/feed/?paged=26" rel="self" type="application/rss+xml" />
 	<link>https://news.antiwar.com</link>
 	<description>Original and up-to-date news</description>
-	<lastBuildDate>Sun, 25 Oct 2026 18:44:46 +0000</lastBuildDate>
+	<lastBuildDate>Sun, 25 Oct 2026 19:30:32 +0000</lastBuildDate>
 	<language>en-US</language>
 	<sy:updatePeriod>
 	hourly	</sy:updatePeriod>
@@ -20,6 +20,24 @@
 	1	</sy:updateFrequency>
 	<generator>https://wordpress.org/?v=7.1.5</generator>
 <site xmlns="com-wordpress:feed-additions:1">63342337</site>	<item>
+		<title>Musk Says Ukraine Violated Starlink Terms of Service by Using It For Offensive Drone Attacks</title>
+		<link>https://news.antiwar.com/2026/10/25/musk-says-ukraine-violated-starlink-terms-of-service-by-using-it-for-offensive-drone-attacks/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=musk-says-ukraine-violated-starlink-terms-of-service-by-using-it-for-offensive-drone-attacks</link>
+					<comments>https://news.antiwar.com/2026/10/25/musk-says-ukraine-violated-starlink-terms-of-service-by-using-it-for-offensive-drone-attacks/#comments</comments>
+		
+		<dc:creator><![CDATA[Dave DeCamp]]></dc:creator>
+		<pubDate>Sun, 25 Oct 2026 19:30:24 +0000</pubDate>
+				<category><![CDATA[News]]></category>
+		<category><![CDATA[Ukraine]]></category>
+		<guid isPermaLink="false">https://news.antiwar.com/?p=176684</guid>
+
+					<description><![CDATA[SpaceX owner Elon Musk wrote in a post on X on Saturday that Ukraine had violated Starlink&#8217;s terms of service by using the satellite internet service for offensive drone attacks and said that the &#8220;loophole&#8221; allowing those attacks had been closed. &#8220;Ukraine military violated Starlink terms of service and used it for offensive drone strikes [&#8230;]]]></description>
+		
+					<wfw:commentRss>https://news.antiwar.com/2026/10/25/musk-says-ukraine-violated-starlink-terms-of-service-by-using-it-for-offensive-drone-attacks/feed/</wfw:commentRss>
+			<slash:comments>8</slash:comments>
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">176684</post-id>	</item>
+		<item>
 		<title>US Launches Two More Airstrikes in Somalia, Bringing 2026 Total to 90</title>
 		<link>https://news.antiwar.com/2026/10/25/us-launches-two-more-airstrikes-in-somalia-bringing-2026-total-to-90/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=us-launches-two-more-airstrikes-in-somalia-bringing-2026-total-to-90</link>
 					<comments>https://news.antiwar.com/2026/10/25/us-launches-two-more-airstrikes-in-somalia-bringing-2026-total-to-90/#comments</comments>
@@ -188,24 +206,5 @@
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">176649</post-id>	</item>
-		<item>
-		<title>Saudi Attacks in Yemen Have Killed 155 Civilians Since July: Health Ministry</title>
-		<link>https://news.antiwar.com/2026/10/22/saudi-attacks-in-yemen-have-killed-155-civilians-since-july-health-ministry/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=saudi-attacks-in-yemen-have-killed-155-civilians-since-july-health-ministry</link>
-					<comments>https://news.antiwar.com/2026/10/22/saudi-attacks-in-yemen-have-killed-155-civilians-since-july-health-ministry/#comments</comments>
-		
-		<dc:creator><![CDATA[Dave DeCamp]]></dc:creator>
-		<pubDate>Thu, 22 Oct 2026 19:42:59 +0000</pubDate>
-				<category><![CDATA[News]]></category>
-		<category><![CDATA[Saudi Arabia]]></category>
-		<category><![CDATA[Yemen]]></category>
-		<guid isPermaLink="false">https://news.antiwar.com/?p=176644</guid>
-
-					<description><![CDATA[Saudi airstrikes and missile attacks in Yemen have killed at least 155 civilians and wounded 455 since Riyadh reignited the war by bombing the Sanaa International Airport on July 13, according to the Health Ministry within the Ansar Allah-led Yemeni government. The vast majority of the civilian casualties were inflicted in September and October, following [&#8230;]]]></description>
-		
-					<wfw:commentRss>https://news.antiwar.com/2026/10/22/saudi-attacks-in-yemen-have-killed-155-civilians-since-july-health-ministry/feed/</wfw:commentRss>
-			<slash:comments>1</slash:comments>
-		
-		
-		<post-id xmlns="com-wordpress:feed-additions:1">176644</post-id>	</item>
 	</channel>
 </rss>

@@ -12,7 +12,7 @@
 	<atom:link href="https://news.antiwar.com/feed/?paged=45" rel="self" type="application/rss+xml" />
 	<link>https://news.antiwar.com</link>
 	<description>Original and up-to-date news</description>
-	<lastBuildDate>Mon, 21 Sep 2026 23:51:00 +0000</lastBuildDate>
+	<lastBuildDate>Tue, 22 Sep 2026 01:14:33 +0000</lastBuildDate>
 	<language>en-US</language>
 	<sy:updatePeriod>
 	hourly	</sy:updatePeriod>
@@ -20,6 +20,24 @@
 	1	</sy:updateFrequency>
 	<generator>https://wordpress.org/?v=7.1.5</generator>
 <site xmlns="com-wordpress:feed-additions:1">63342337</site>	<item>
+		<title>Ansar Allah Reports &#8216;Major Escalation&#8217; of Saudi Airstrikes and Missile Attacks on Yemen</title>
+		<link>https://news.antiwar.com/2026/09/21/ansar-allah-reports-major-escalation-of-saudi-airstrikes-and-missile-attacks-on-yemen/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=ansar-allah-reports-major-escalation-of-saudi-airstrikes-and-missile-attacks-on-yemen</link>
+					<comments>https://news.antiwar.com/2026/09/21/ansar-allah-reports-major-escalation-of-saudi-airstrikes-and-missile-attacks-on-yemen/#comments</comments>
+		
+		<dc:creator><![CDATA[Dave DeCamp]]></dc:creator>
+		<pubDate>Mon, 21 Sep 2026 19:49:39 +0000</pubDate>
+				<category><![CDATA[News]]></category>
+		<category><![CDATA[Yemen]]></category>
+		<guid isPermaLink="false">https://news.antiwar.com/?p=175846</guid>
+
+					<description><![CDATA[Ansar Allah, commonly known as the Houthis, said on Monday that its forces recorded a &#8220;major escalation&#8221; of Saudi airstrikes and missile attacks on Yemen as it continues to make gains against Saudi-backed forces on the ground. &#8220;In a major escalation, the criminal Saudi enemy targeted the governorates of al-Jawf, Taiz, Saada, and Marib with [&#8230;]]]></description>
+		
+					<wfw:commentRss>https://news.antiwar.com/2026/09/21/ansar-allah-reports-major-escalation-of-saudi-airstrikes-and-missile-attacks-on-yemen/feed/</wfw:commentRss>
+			<slash:comments>6</slash:comments>
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">175846</post-id>	</item>
+		<item>
 		<title>Israeli Attacks Across Gaza Kill at Least Four Palestinians, Including 11-Year-Old Boy</title>
 		<link>https://news.antiwar.com/2026/09/21/israeli-attacks-across-gaza-kill-at-least-four-palestinians-including-11-year-old-boy/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=israeli-attacks-across-gaza-kill-at-least-four-palestinians-including-11-year-old-boy</link>
 					<comments>https://news.antiwar.com/2026/09/21/israeli-attacks-across-gaza-kill-at-least-four-palestinians-including-11-year-old-boy/#comments</comments>
@@ -189,24 +207,5 @@
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">175795</post-id>	</item>
-		<item>
-		<title>Israeli Attacks on Ambulances Kill One, Wound at Least Two in Southern Lebanon</title>
-		<link>https://news.antiwar.com/2026/09/20/israeli-attacks-on-ambulances-kill-one-wound-at-least-two-in-southern-lebanon/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=israeli-attacks-on-ambulances-kill-one-wound-at-least-two-in-southern-lebanon</link>
-					<comments>https://news.antiwar.com/2026/09/20/israeli-attacks-on-ambulances-kill-one-wound-at-least-two-in-southern-lebanon/#respond</comments>
-		
-		<dc:creator><![CDATA[Jason Ditz]]></dc:creator>
-		<pubDate>Sun, 20 Sep 2026 17:33:22 +0000</pubDate>
-				<category><![CDATA[News]]></category>
-		<category><![CDATA[Israel]]></category>
-		<category><![CDATA[Lebanon]]></category>
-		<guid isPermaLink="false">https://news.antiwar.com/?p=175793</guid>
-
-					<description><![CDATA[Israel deliberately attacking healthcare workers has been a recurring theme throughout their ongoing invasion of Lebanon, and this weekend was no different, with multiple incidents of Israeli attacks on ambulances being reported. The fatal incident was in Kfar Roumine, where an airstrike targeted a moving ambulance, killing a paramedic aboard and wounding two others, who [&#8230;]]]></description>
-		
-					<wfw:commentRss>https://news.antiwar.com/2026/09/20/israeli-attacks-on-ambulances-kill-one-wound-at-least-two-in-southern-lebanon/feed/</wfw:commentRss>
-			<slash:comments>0</slash:comments>
-		
-		
-		<post-id xmlns="com-wordpress:feed-additions:1">175793</post-id>	</item>
 	</channel>
 </rss>

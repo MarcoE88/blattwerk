@@ -20,6 +20,25 @@
 	1	</sy:updateFrequency>
 	<generator>https://wordpress.org/?v=7.1.5</generator>
 <site xmlns="com-wordpress:feed-additions:1">63342337</site>	<item>
+		<title>Photo Shows Israeli Soldier Posing in Front of Damaged Lebanese Church</title>
+		<link>https://news.antiwar.com/2026/10/29/photo-shows-israeli-soldier-posing-in-front-of-damaged-lebanese-church/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=photo-shows-israeli-soldier-posing-in-front-of-damaged-lebanese-church</link>
+					<comments>https://news.antiwar.com/2026/10/29/photo-shows-israeli-soldier-posing-in-front-of-damaged-lebanese-church/#comments</comments>
+		
+		<dc:creator><![CDATA[Jason Ditz]]></dc:creator>
+		<pubDate>Thu, 29 Oct 2026 18:23:13 +0000</pubDate>
+				<category><![CDATA[News]]></category>
+		<category><![CDATA[Israel]]></category>
+		<category><![CDATA[Lebanon]]></category>
+		<guid isPermaLink="false">https://news.antiwar.com/?p=176808</guid>
+
+					<description><![CDATA[Since invading Lebanon in early March, Israeli officials have tried to frame the war as primarily targeting Lebanon’s Shi’ite population. From early on, the war was about destroying Shi’ite villages, displacing Shi’ite locals, and at times threatening to annihilate the Lebanese Shi’ite community outright. And certainly, the Shi’ites have borne the brunt of the destruction [&#8230;]]]></description>
+		
+					<wfw:commentRss>https://news.antiwar.com/2026/10/29/photo-shows-israeli-soldier-posing-in-front-of-damaged-lebanese-church/feed/</wfw:commentRss>
+			<slash:comments>25</slash:comments>
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">176808</post-id>	</item>
+		<item>
 		<title>Report: Trump Links Israeli Withdrawal to Lebanon Signing Abraham Accords</title>
 		<link>https://news.antiwar.com/2026/10/29/report-trump-links-israeli-withdrawal-to-lebanon-signing-abraham-accords/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=report-trump-links-israeli-withdrawal-to-lebanon-signing-abraham-accords</link>
 					<comments>https://news.antiwar.com/2026/10/29/report-trump-links-israeli-withdrawal-to-lebanon-signing-abraham-accords/#comments</comments>
@@ -189,25 +208,5 @@
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">176767</post-id>	</item>
-		<item>
-		<title>Israeli Troops Raid Southwest Syria Village, Capturing Civilian in His Home</title>
-		<link>https://news.antiwar.com/2026/10/28/israeli-troops-raid-southwest-syria-village-capturing-civilian-in-his-home/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=israeli-troops-raid-southwest-syria-village-capturing-civilian-in-his-home</link>
-					<comments>https://news.antiwar.com/2026/10/28/israeli-troops-raid-southwest-syria-village-capturing-civilian-in-his-home/#respond</comments>
-		
-		<dc:creator><![CDATA[Jason Ditz]]></dc:creator>
-		<pubDate>Wed, 28 Oct 2026 17:08:08 +0000</pubDate>
-				<category><![CDATA[News]]></category>
-		<category><![CDATA[Israel]]></category>
-		<category><![CDATA[Quneitra]]></category>
-		<category><![CDATA[Syria]]></category>
-		<guid isPermaLink="false">https://news.antiwar.com/?p=176765</guid>
-
-					<description><![CDATA[Israeli military vehicles entered the village of Saida al-Golan, in Quneitra Governorate today, searching homes in the area and capturing one civilian before withdrawing from the village toward the farmland further to the west. A large number of IDF vehicles were also reported as having entered the al-Samandiyah village, where troops searched a number of [&#8230;]]]></description>
-		
-					<wfw:commentRss>https://news.antiwar.com/2026/10/28/israeli-troops-raid-southwest-syria-village-capturing-civilian-in-his-home/feed/</wfw:commentRss>
-			<slash:comments>0</slash:comments>
-		
-		
-		<post-id xmlns="com-wordpress:feed-additions:1">176765</post-id>	</item>
 	</channel>
 </rss>

@@ -12,7 +12,7 @@
 	<atom:link href="https://news.antiwar.com/feed/?paged=20" rel="self" type="application/rss+xml" />
 	<link>https://news.antiwar.com</link>
 	<description>Original and up-to-date news</description>
-	<lastBuildDate>Thu, 05 Nov 2026 01:59:30 +0000</lastBuildDate>
+	<lastBuildDate>Thu, 05 Nov 2026 03:06:17 +0000</lastBuildDate>
 	<language>en-US</language>
 	<sy:updatePeriod>
 	hourly	</sy:updatePeriod>
@@ -20,6 +20,25 @@
 	1	</sy:updateFrequency>
 	<generator>https://wordpress.org/?v=7.1.5</generator>
 <site xmlns="com-wordpress:feed-additions:1">63342337</site>	<item>
+		<title>Paramedic Slain, Another Local Wounded in Israeli Strikes on Southern Lebanon</title>
+		<link>https://news.antiwar.com/2026/11/04/paramedic-slain-another-local-wounded-in-israeli-strikes-on-southern-lebanon/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=paramedic-slain-another-local-wounded-in-israeli-strikes-on-southern-lebanon</link>
+					<comments>https://news.antiwar.com/2026/11/04/paramedic-slain-another-local-wounded-in-israeli-strikes-on-southern-lebanon/#comments</comments>
+		
+		<dc:creator><![CDATA[Jason Ditz]]></dc:creator>
+		<pubDate>Wed, 04 Nov 2026 18:20:21 +0000</pubDate>
+				<category><![CDATA[News]]></category>
+		<category><![CDATA[Israel]]></category>
+		<category><![CDATA[Lebanon]]></category>
+		<guid isPermaLink="false">https://news.antiwar.com/?p=176936</guid>
+
+					<description><![CDATA[Multiple Israeli strikes were carried out against a pair of civilians on the outskirts of the southern Lebanon village of Qbrikha, a Shi’ite majority village in the Marjayoun District. One of the people was on a motorcycle, and later identified as a paramedic working for the Risala Scouts. The paramedic was confirmed slain in the [&#8230;]]]></description>
+		
+					<wfw:commentRss>https://news.antiwar.com/2026/11/04/paramedic-slain-another-local-wounded-in-israeli-strikes-on-southern-lebanon/feed/</wfw:commentRss>
+			<slash:comments>1</slash:comments>
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">176936</post-id>	</item>
+		<item>
 		<title>Iran&#8217;s Ghalibaf: &#8216;Americans Said No to War&#8217;</title>
 		<link>https://news.antiwar.com/2026/11/04/irans-ghalibaf-americans-said-no-to-war/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=irans-ghalibaf-americans-said-no-to-war</link>
 					<comments>https://news.antiwar.com/2026/11/04/irans-ghalibaf-americans-said-no-to-war/#comments</comments>
@@ -187,23 +206,5 @@
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">176900</post-id>	</item>
-		<item>
-		<title>US Strikes Iran&#8217;s Qeshm Island: Wall Street Journal</title>
-		<link>https://news.antiwar.com/2026/11/02/us-strikes-irans-qeshm-island-wall-street-journal/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=us-strikes-irans-qeshm-island-wall-street-journal</link>
-					<comments>https://news.antiwar.com/2026/11/02/us-strikes-irans-qeshm-island-wall-street-journal/#comments</comments>
-		
-		<dc:creator><![CDATA[Dave DeCamp]]></dc:creator>
-		<pubDate>Tue, 03 Nov 2026 01:29:25 +0000</pubDate>
-				<category><![CDATA[News]]></category>
-		<category><![CDATA[Iran]]></category>
-		<guid isPermaLink="false">https://news.antiwar.com/?p=176895</guid>
-
-					<description><![CDATA[The US bombed Iran&#8217;s Qeshm Island on Monday, The Wall Street Journal has reported, an attack that came as President Trump was downplaying the prospects of renewed full-scale war with the Islamic Republic ahead of the US midterm elections. Iranian media reported earlier in the day that five explosions were heard in Qeshm and that [&#8230;]]]></description>
-		
-					<wfw:commentRss>https://news.antiwar.com/2026/11/02/us-strikes-irans-qeshm-island-wall-street-journal/feed/</wfw:commentRss>
-			<slash:comments>16</slash:comments>
-		
-		
-		<post-id xmlns="com-wordpress:feed-additions:1">176895</post-id>	</item>
 	</channel>
 </rss>

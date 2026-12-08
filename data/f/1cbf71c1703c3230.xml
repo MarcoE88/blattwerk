@@ -12,7 +12,7 @@
 	<atom:link href="https://news.antiwar.com/feed/?paged=60" rel="self" type="application/rss+xml" />
 	<link>https://news.antiwar.com</link>
 	<description>Original and up-to-date news</description>
-	<lastBuildDate>Mon, 24 Aug 2026 19:07:07 +0000</lastBuildDate>
+	<lastBuildDate>Mon, 24 Aug 2026 19:50:31 +0000</lastBuildDate>
 	<language>en-US</language>
 	<sy:updatePeriod>
 	hourly	</sy:updatePeriod>
@@ -20,6 +20,23 @@
 	1	</sy:updateFrequency>
 	<generator>https://wordpress.org/?v=7.1.5</generator>
 <site xmlns="com-wordpress:feed-additions:1">63342337</site>	<item>
+		<title>Robert Kagan: Iran Now the Dominant Power in the Middle East</title>
+		<link>https://news.antiwar.com/2026/08/24/robert-kagan-iran-now-the-dominant-power-in-the-middle-east/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=robert-kagan-iran-now-the-dominant-power-in-the-middle-east</link>
+					<comments>https://news.antiwar.com/2026/08/24/robert-kagan-iran-now-the-dominant-power-in-the-middle-east/#comments</comments>
+		
+		<dc:creator><![CDATA[Kyle Anzalone]]></dc:creator>
+		<pubDate>Mon, 24 Aug 2026 19:50:31 +0000</pubDate>
+				<category><![CDATA[News]]></category>
+		<guid isPermaLink="false">https://news.antiwar.com/?p=175171</guid>
+
+					<description><![CDATA[In a new op-ed, Robert Kagan argues that the war started by the US and Israel has resulted in Iran becoming the dominant power in the Middle East.  “As a result, Iran has, with American help, completely reconfigured the power structure of the Middle East and the Persian Gulf,” Kagan wrote in The Atlantic on [&#8230;]]]></description>
+		
+					<wfw:commentRss>https://news.antiwar.com/2026/08/24/robert-kagan-iran-now-the-dominant-power-in-the-middle-east/feed/</wfw:commentRss>
+			<slash:comments>35</slash:comments>
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">175171</post-id>	</item>
+		<item>
 		<title>US Strike on Alleged Drug Boat Kills Two</title>
 		<link>https://news.antiwar.com/2026/08/24/us-strike-on-alleged-drug-boat-kills-two/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=us-strike-on-alleged-drug-boat-kills-two</link>
 					<comments>https://news.antiwar.com/2026/08/24/us-strike-on-alleged-drug-boat-kills-two/#respond</comments>
@@ -177,22 +194,5 @@
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">175124</post-id>	</item>
-		<item>
-		<title>Trump Posts Image Labeling Strait of Hormuz as ‘New US Territory’</title>
-		<link>https://news.antiwar.com/2026/08/23/trump-posts-image-labeling-strait-of-hormuz-as-new-us-territory/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=trump-posts-image-labeling-strait-of-hormuz-as-new-us-territory</link>
-					<comments>https://news.antiwar.com/2026/08/23/trump-posts-image-labeling-strait-of-hormuz-as-new-us-territory/#comments</comments>
-		
-		<dc:creator><![CDATA[Kyle Anzalone]]></dc:creator>
-		<pubDate>Sun, 23 Aug 2026 16:39:45 +0000</pubDate>
-				<category><![CDATA[News]]></category>
-		<guid isPermaLink="false">https://news.antiwar.com/?p=175126</guid>
-
-					<description><![CDATA[President Donald Trump posted an image on Truth Social Saturday showing the Strait of Hormuz as “new US territory.” It is the second time he posted the graphic this month.  The Strait of Hormuz has become a major issue in efforts to end the Middle East war. Before the conflict, the crucial waterway was treated [&#8230;]]]></description>
-		
-					<wfw:commentRss>https://news.antiwar.com/2026/08/23/trump-posts-image-labeling-strait-of-hormuz-as-new-us-territory/feed/</wfw:commentRss>
-			<slash:comments>21</slash:comments>
-		
-		
-		<post-id xmlns="com-wordpress:feed-additions:1">175126</post-id>	</item>
 	</channel>
 </rss>

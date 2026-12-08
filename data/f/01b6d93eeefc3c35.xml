@@ -12,7 +12,7 @@
 	<atom:link href="https://news.antiwar.com/feed/?paged=76" rel="self" type="application/rss+xml" />
 	<link>https://news.antiwar.com</link>
 	<description>Original and up-to-date news</description>
-	<lastBuildDate>Sun, 26 Jul 2026 19:57:18 +0000</lastBuildDate>
+	<lastBuildDate>Sun, 26 Jul 2026 21:13:08 +0000</lastBuildDate>
 	<language>en-US</language>
 	<sy:updatePeriod>
 	hourly	</sy:updatePeriod>
@@ -20,6 +20,25 @@
 	1	</sy:updateFrequency>
 	<generator>https://wordpress.org/?v=7.1.5</generator>
 <site xmlns="com-wordpress:feed-additions:1">63342337</site>	<item>
+		<title>Yemeni Forces Down Saudi Drone After Exchange of Strikes</title>
+		<link>https://news.antiwar.com/2026/07/26/yemeni-forces-down-saudi-drone-after-exchange-of-strikes/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=yemeni-forces-down-saudi-drone-after-exchange-of-strikes</link>
+					<comments>https://news.antiwar.com/2026/07/26/yemeni-forces-down-saudi-drone-after-exchange-of-strikes/#comments</comments>
+		
+		<dc:creator><![CDATA[Dave DeCamp]]></dc:creator>
+		<pubDate>Sun, 26 Jul 2026 21:12:59 +0000</pubDate>
+				<category><![CDATA[News]]></category>
+		<category><![CDATA[Saudi Arabia]]></category>
+		<category><![CDATA[Yemen]]></category>
+		<guid isPermaLink="false">https://news.antiwar.com/?p=174403</guid>
+
+					<description><![CDATA[Yemen&#8217;s Ansar Allah, also known as the Houthis, said on Sunday that its forces shot down a Saudi drone over northwest Yemen a day after the group launched strikes targeting Saudi oil facilities in response to Saudi strikes in Yemen. Yemeni media published photos of what is said to be the wreckage of a Turkish-made [&#8230;]]]></description>
+		
+					<wfw:commentRss>https://news.antiwar.com/2026/07/26/yemeni-forces-down-saudi-drone-after-exchange-of-strikes/feed/</wfw:commentRss>
+			<slash:comments>3</slash:comments>
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">174403</post-id>	</item>
+		<item>
 		<title>Gaza: Death Toll in Israeli Attacks Since &#8216;Ceasefire Deal&#8217; Has Reached 1,200</title>
 		<link>https://news.antiwar.com/2026/07/26/gaza-death-toll-in-israeli-attacks-since-ceasefire-deal-has-reached-1200/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=gaza-death-toll-in-israeli-attacks-since-ceasefire-deal-has-reached-1200</link>
 					<comments>https://news.antiwar.com/2026/07/26/gaza-death-toll-in-israeli-attacks-since-ceasefire-deal-has-reached-1200/#comments</comments>
@@ -186,23 +205,5 @@
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">174363</post-id>	</item>
-		<item>
-		<title>Trump Threatens To Carry Out Biggest Attack Yet on Iran</title>
-		<link>https://news.antiwar.com/2026/07/23/trump-threatens-to-carry-out-biggest-attack-yet-on-iran/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=trump-threatens-to-carry-out-biggest-attack-yet-on-iran</link>
-					<comments>https://news.antiwar.com/2026/07/23/trump-threatens-to-carry-out-biggest-attack-yet-on-iran/#comments</comments>
-		
-		<dc:creator><![CDATA[Dave DeCamp]]></dc:creator>
-		<pubDate>Thu, 23 Jul 2026 20:12:15 +0000</pubDate>
-				<category><![CDATA[News]]></category>
-		<category><![CDATA[Iran]]></category>
-		<guid isPermaLink="false">https://news.antiwar.com/?p=174359</guid>
-
-					<description><![CDATA[President Trump on Thursday threatened to carry out his biggest attack yet on Iran amid growing signs that the US is preparing to escalate the war after 12 consecutive nights of airstrikes. &#8220;I am considering a massive attack,&#8221; Trump told Axios reporter Barak Ravid. &#8220;Bigger than ever before. I am close to making a decision. [&#8230;]]]></description>
-		
-					<wfw:commentRss>https://news.antiwar.com/2026/07/23/trump-threatens-to-carry-out-biggest-attack-yet-on-iran/feed/</wfw:commentRss>
-			<slash:comments>124</slash:comments>
-		
-		
-		<post-id xmlns="com-wordpress:feed-additions:1">174359</post-id>	</item>
 	</channel>
 </rss>

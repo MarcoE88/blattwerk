@@ -12,7 +12,7 @@
 	<atom:link href="https://news.antiwar.com/feed/?paged=46" rel="self" type="application/rss+xml" />
 	<link>https://news.antiwar.com</link>
 	<description>Original and up-to-date news</description>
-	<lastBuildDate>Sun, 20 Sep 2026 17:19:24 +0000</lastBuildDate>
+	<lastBuildDate>Sun, 20 Sep 2026 17:33:22 +0000</lastBuildDate>
 	<language>en-US</language>
 	<sy:updatePeriod>
 	hourly	</sy:updatePeriod>
@@ -20,6 +20,25 @@
 	1	</sy:updateFrequency>
 	<generator>https://wordpress.org/?v=7.1.5</generator>
 <site xmlns="com-wordpress:feed-additions:1">63342337</site>	<item>
+		<title>Israeli Attacks on Ambulances Kill One, Wound at Least Two in Southern Lebanon</title>
+		<link>https://news.antiwar.com/2026/09/20/israeli-attacks-on-ambulances-kill-one-wound-at-least-two-in-southern-lebanon/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=israeli-attacks-on-ambulances-kill-one-wound-at-least-two-in-southern-lebanon</link>
+					<comments>https://news.antiwar.com/2026/09/20/israeli-attacks-on-ambulances-kill-one-wound-at-least-two-in-southern-lebanon/#respond</comments>
+		
+		<dc:creator><![CDATA[Jason Ditz]]></dc:creator>
+		<pubDate>Sun, 20 Sep 2026 17:33:22 +0000</pubDate>
+				<category><![CDATA[News]]></category>
+		<category><![CDATA[Israel]]></category>
+		<category><![CDATA[Lebanon]]></category>
+		<guid isPermaLink="false">https://news.antiwar.com/?p=175793</guid>
+
+					<description><![CDATA[Israel deliberately attacking healthcare workers has been a recurring theme throughout their ongoing invasion of Lebanon, and this weekend was no different, with multiple incidents of Israeli attacks on ambulances being reported. The fatal incident was in Kfar Roumine, where an airstrike targeted a moving ambulance, killing a paramedic aboard and wounding two others, who [&#8230;]]]></description>
+		
+					<wfw:commentRss>https://news.antiwar.com/2026/09/20/israeli-attacks-on-ambulances-kill-one-wound-at-least-two-in-southern-lebanon/feed/</wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">175793</post-id>	</item>
+		<item>
 		<title>US Launches Airstrike in Northern Somalia as It Continues Record-Breaking Bombing Campaign</title>
 		<link>https://news.antiwar.com/2026/09/20/us-launches-airstrike-in-northern-somalia-as-it-continues-record-breaking-bombing-campaign/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=us-launches-airstrike-in-northern-somalia-as-it-continues-record-breaking-bombing-campaign</link>
 					<comments>https://news.antiwar.com/2026/09/20/us-launches-airstrike-in-northern-somalia-as-it-continues-record-breaking-bombing-campaign/#comments</comments>
@@ -178,25 +197,5 @@
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">175749</post-id>	</item>
-		<item>
-		<title>Israel Raids Southwest Syrian Town, Confiscates Mobile Phones</title>
-		<link>https://news.antiwar.com/2026/09/16/israel-raids-southwest-syrian-town-confiscates-mobile-phones/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=israel-raids-southwest-syrian-town-confiscates-mobile-phones</link>
-					<comments>https://news.antiwar.com/2026/09/16/israel-raids-southwest-syrian-town-confiscates-mobile-phones/#comments</comments>
-		
-		<dc:creator><![CDATA[Jason Ditz]]></dc:creator>
-		<pubDate>Wed, 16 Sep 2026 22:54:53 +0000</pubDate>
-				<category><![CDATA[News]]></category>
-		<category><![CDATA[Israel]]></category>
-		<category><![CDATA[Quneitra]]></category>
-		<category><![CDATA[Syria]]></category>
-		<guid isPermaLink="false">https://news.antiwar.com/?p=175737</guid>
-
-					<description><![CDATA[Israeli forces have raided the town of Abdin in southwestern Syria’s Yarmouk River Basin, in Daraa Governorate. The raid saw troops advance into the al-Areadah residential neighborhood to search homes. Reports from the town were that Israeli troops, in the course of those searches, confiscated multiple mobile phones belonging to locals. As usual, there was [&#8230;]]]></description>
-		
-					<wfw:commentRss>https://news.antiwar.com/2026/09/16/israel-raids-southwest-syrian-town-confiscates-mobile-phones/feed/</wfw:commentRss>
-			<slash:comments>8</slash:comments>
-		
-		
-		<post-id xmlns="com-wordpress:feed-additions:1">175737</post-id>	</item>
 	</channel>
 </rss>

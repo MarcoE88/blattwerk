@@ -20,6 +20,25 @@
 	1	</sy:updateFrequency>
 	<generator>https://wordpress.org/?v=7.1.5</generator>
 <site xmlns="com-wordpress:feed-additions:1">63342337</site>	<item>
+		<title>Russia Strikes Pound Ukrainian Cities, Killing at Least 10</title>
+		<link>https://news.antiwar.com/2026/08/11/russia-strikes-pound-ukrainian-cities-killing-at-least-10/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=russia-strikes-pound-ukrainian-cities-killing-at-least-10</link>
+					<comments>https://news.antiwar.com/2026/08/11/russia-strikes-pound-ukrainian-cities-killing-at-least-10/#comments</comments>
+		
+		<dc:creator><![CDATA[Dave DeCamp]]></dc:creator>
+		<pubDate>Tue, 11 Aug 2026 17:28:48 +0000</pubDate>
+				<category><![CDATA[News]]></category>
+		<category><![CDATA[Russia]]></category>
+		<category><![CDATA[Ukraine]]></category>
+		<guid isPermaLink="false">https://news.antiwar.com/?p=174831</guid>
+
+					<description><![CDATA[Russian strikes pounded Ukrainian cities on Tuesday, killing at least 10 civilians, attacks that came a day after Ukrainian drones killed 13 civilians in the Russian city of Nizhnekamsk. According to The Associated Press, three people, including a 15-year-old boy, were killed by drone and artillery attacks in Ukraine&#8217;s Dnipropetrovsk region. A steel company in [&#8230;]]]></description>
+		
+					<wfw:commentRss>https://news.antiwar.com/2026/08/11/russia-strikes-pound-ukrainian-cities-killing-at-least-10/feed/</wfw:commentRss>
+			<slash:comments>2</slash:comments>
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">174831</post-id>	</item>
+		<item>
 		<title>Israeli Strike in Lebanon Kills One Civilian, Wounds Another</title>
 		<link>https://news.antiwar.com/2026/08/11/israel-wounds-two-civilians-in-lebanon-strikes-attacks-ambulance/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=israel-wounds-two-civilians-in-lebanon-strikes-attacks-ambulance</link>
 					<comments>https://news.antiwar.com/2026/08/11/israel-wounds-two-civilians-in-lebanon-strikes-attacks-ambulance/#respond</comments>
@@ -185,24 +204,5 @@
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">174793</post-id>	</item>
-		<item>
-		<title>Thirteen-Year-Old Gaza Girl Dies of Wounds Two Days After Being Shot by Israeli Forces</title>
-		<link>https://news.antiwar.com/2026/08/10/thirteen-year-old-gaza-girl-dies-of-wounds-two-days-after-being-shot-by-israeli-forces/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=thirteen-year-old-gaza-girl-dies-of-wounds-two-days-after-being-shot-by-israeli-forces</link>
-					<comments>https://news.antiwar.com/2026/08/10/thirteen-year-old-gaza-girl-dies-of-wounds-two-days-after-being-shot-by-israeli-forces/#comments</comments>
-		
-		<dc:creator><![CDATA[Dave DeCamp]]></dc:creator>
-		<pubDate>Mon, 10 Aug 2026 16:48:55 +0000</pubDate>
-				<category><![CDATA[News]]></category>
-		<category><![CDATA[Gaza]]></category>
-		<category><![CDATA[Israel]]></category>
-		<guid isPermaLink="false">https://news.antiwar.com/?p=174788</guid>
-
-					<description><![CDATA[A thirteen-year-old girl died in Gaza on Monday due to wounds sustained in an earlier Israeli attack as the IDF continues launching strikes and firing on Palestinians across the Strip despite President Trump and the so-called &#8220;Board of Peace&#8221; announcing that Hamas agreed to a disarmament deal. A medical source told the Anadolu Agency that [&#8230;]]]></description>
-		
-					<wfw:commentRss>https://news.antiwar.com/2026/08/10/thirteen-year-old-gaza-girl-dies-of-wounds-two-days-after-being-shot-by-israeli-forces/feed/</wfw:commentRss>
-			<slash:comments>1</slash:comments>
-		
-		
-		<post-id xmlns="com-wordpress:feed-additions:1">174788</post-id>	</item>
 	</channel>
 </rss>

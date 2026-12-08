@@ -12,7 +12,7 @@
 	<atom:link href="https://news.antiwar.com/feed/?paged=31" rel="self" type="application/rss+xml" />
 	<link>https://news.antiwar.com</link>
 	<description>Original and up-to-date news</description>
-	<lastBuildDate>Thu, 15 Oct 2026 17:35:12 +0000</lastBuildDate>
+	<lastBuildDate>Thu, 15 Oct 2026 19:01:49 +0000</lastBuildDate>
 	<language>en-US</language>
 	<sy:updatePeriod>
 	hourly	</sy:updatePeriod>
@@ -20,6 +20,24 @@
 	1	</sy:updateFrequency>
 	<generator>https://wordpress.org/?v=7.1.5</generator>
 <site xmlns="com-wordpress:feed-additions:1">63342337</site>	<item>
+		<title>Report: Pentagon Plans To Withhold Report on Minab School Massacre Past Midterms</title>
+		<link>https://news.antiwar.com/2026/10/15/report-pentagon-plans-to-withhold-report-on-minab-school-massacre-past-midterms/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=report-pentagon-plans-to-withhold-report-on-minab-school-massacre-past-midterms</link>
+					<comments>https://news.antiwar.com/2026/10/15/report-pentagon-plans-to-withhold-report-on-minab-school-massacre-past-midterms/#comments</comments>
+		
+		<dc:creator><![CDATA[Dave DeCamp]]></dc:creator>
+		<pubDate>Thu, 15 Oct 2026 19:01:39 +0000</pubDate>
+				<category><![CDATA[News]]></category>
+		<category><![CDATA[Iran]]></category>
+		<guid isPermaLink="false">https://news.antiwar.com/?p=176467</guid>
+
+					<description><![CDATA[Bloomberg reported on Thursday that top Pentagon officials have expressed that they will withhold the release of an internal report on the US bombing of the Shajareh Tayyebeh Elementary School in Minab, southern Iran, which massacred at least 120 children, through the midterm elections. According to an earlier Bloomberg investigation into the attack, within hours [&#8230;]]]></description>
+		
+					<wfw:commentRss>https://news.antiwar.com/2026/10/15/report-pentagon-plans-to-withhold-report-on-minab-school-massacre-past-midterms/feed/</wfw:commentRss>
+			<slash:comments>45</slash:comments>
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">176467</post-id>	</item>
+		<item>
 		<title>Hezbollah Confirms Explosives Seized at Lebanon Checkpoint Belonged to Them, Demands Their Return</title>
 		<link>https://news.antiwar.com/2026/10/15/hezbollah-confirms-explosives-seized-at-lebanon-checkpoint-belonged-to-them-demands-their-return/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=hezbollah-confirms-explosives-seized-at-lebanon-checkpoint-belonged-to-them-demands-their-return</link>
 					<comments>https://news.antiwar.com/2026/10/15/hezbollah-confirms-explosives-seized-at-lebanon-checkpoint-belonged-to-them-demands-their-return/#comments</comments>
@@ -190,24 +208,5 @@
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">176426</post-id>	</item>
-		<item>
-		<title>Israel Has Killed Over 1,500 Palestinians in Gaza Since Signing So-Called Ceasefire Deal</title>
-		<link>https://news.antiwar.com/2026/10/14/israel-has-killed-over-1500-palestinians-in-gaza-since-signing-so-called-ceasefire-deal/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=israel-has-killed-over-1500-palestinians-in-gaza-since-signing-so-called-ceasefire-deal</link>
-					<comments>https://news.antiwar.com/2026/10/14/israel-has-killed-over-1500-palestinians-in-gaza-since-signing-so-called-ceasefire-deal/#comments</comments>
-		
-		<dc:creator><![CDATA[Dave DeCamp]]></dc:creator>
-		<pubDate>Wed, 14 Oct 2026 17:59:04 +0000</pubDate>
-				<category><![CDATA[News]]></category>
-		<category><![CDATA[Israel]]></category>
-		<category><![CDATA[Palestine]]></category>
-		<guid isPermaLink="false">https://news.antiwar.com/?p=176427</guid>
-
-					<description><![CDATA[The Israeli military has now killed more than 1,500 Palestinians in Gaza since signing a so-called ceasefire deal just over one year ago in October 2025, according to numbers from Gaza&#8217;s Health Ministry, as it has continued constant violations of the agreement. The Health Ministry said on Wednesday that over the previous 24 hours, Israeli [&#8230;]]]></description>
-		
-					<wfw:commentRss>https://news.antiwar.com/2026/10/14/israel-has-killed-over-1500-palestinians-in-gaza-since-signing-so-called-ceasefire-deal/feed/</wfw:commentRss>
-			<slash:comments>3</slash:comments>
-		
-		
-		<post-id xmlns="com-wordpress:feed-additions:1">176427</post-id>	</item>
 	</channel>
 </rss>

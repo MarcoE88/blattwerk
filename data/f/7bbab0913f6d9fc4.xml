@@ -12,7 +12,7 @@
 	<atom:link href="https://news.antiwar.com/feed/?paged=68" rel="self" type="application/rss+xml" />
 	<link>https://news.antiwar.com</link>
 	<description>Original and up-to-date news</description>
-	<lastBuildDate>Mon, 10 Aug 2026 01:02:14 +0000</lastBuildDate>
+	<lastBuildDate>Mon, 10 Aug 2026 16:49:03 +0000</lastBuildDate>
 	<language>en-US</language>
 	<sy:updatePeriod>
 	hourly	</sy:updatePeriod>
@@ -20,6 +20,25 @@
 	1	</sy:updateFrequency>
 	<generator>https://wordpress.org/?v=7.1.5</generator>
 <site xmlns="com-wordpress:feed-additions:1">63342337</site>	<item>
+		<title>Thirteen-Year-Old Gaza Girl Dies of Wounds Two Days After Being Shot by Israeli Forces</title>
+		<link>https://news.antiwar.com/2026/08/10/thirteen-year-old-gaza-girl-dies-of-wounds-two-days-after-being-shot-by-israeli-forces/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=thirteen-year-old-gaza-girl-dies-of-wounds-two-days-after-being-shot-by-israeli-forces</link>
+					<comments>https://news.antiwar.com/2026/08/10/thirteen-year-old-gaza-girl-dies-of-wounds-two-days-after-being-shot-by-israeli-forces/#comments</comments>
+		
+		<dc:creator><![CDATA[Dave DeCamp]]></dc:creator>
+		<pubDate>Mon, 10 Aug 2026 16:48:55 +0000</pubDate>
+				<category><![CDATA[News]]></category>
+		<category><![CDATA[Gaza]]></category>
+		<category><![CDATA[Israel]]></category>
+		<guid isPermaLink="false">https://news.antiwar.com/?p=174788</guid>
+
+					<description><![CDATA[A thirteen-year-old girl died in Gaza on Monday due to wounds sustained in an earlier Israeli attack as the IDF continues launching strikes and firing on Palestinians across the Strip despite President Trump and the so-called &#8220;Board of Peace&#8221; announcing that Hamas agreed to a disarmament deal. A medical source told the Anadolu Agency that [&#8230;]]]></description>
+		
+					<wfw:commentRss>https://news.antiwar.com/2026/08/10/thirteen-year-old-gaza-girl-dies-of-wounds-two-days-after-being-shot-by-israeli-forces/feed/</wfw:commentRss>
+			<slash:comments>1</slash:comments>
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">174788</post-id>	</item>
+		<item>
 		<title>Pentagon Drafting New Nuclear Strategy To Expand Options for Tactical Nuclear Weapons Use</title>
 		<link>https://news.antiwar.com/2026/08/09/pentagon-drafting-new-nuclear-strategy-to-expand-options-for-tactical-nuclear-weapons-use/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=pentagon-drafting-new-nuclear-strategy-to-expand-options-for-tactical-nuclear-weapons-use</link>
 					<comments>https://news.antiwar.com/2026/08/09/pentagon-drafting-new-nuclear-strategy-to-expand-options-for-tactical-nuclear-weapons-use/#comments</comments>
@@ -184,24 +203,5 @@
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">174739</post-id>	</item>
-		<item>
-		<title>Ukrainian Drone Attacks in Russia Hit Oil Refineries, Kill at Least Two Civilians</title>
-		<link>https://news.antiwar.com/2026/08/06/ukrainian-drone-attacks-in-russia-hit-oil-refineries-kill-at-least-two-civilians/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=ukrainian-drone-attacks-in-russia-hit-oil-refineries-kill-at-least-two-civilians</link>
-					<comments>https://news.antiwar.com/2026/08/06/ukrainian-drone-attacks-in-russia-hit-oil-refineries-kill-at-least-two-civilians/#comments</comments>
-		
-		<dc:creator><![CDATA[Dave DeCamp]]></dc:creator>
-		<pubDate>Thu, 06 Aug 2026 21:08:44 +0000</pubDate>
-				<category><![CDATA[News]]></category>
-		<category><![CDATA[Russia]]></category>
-		<category><![CDATA[Ukraine]]></category>
-		<guid isPermaLink="false">https://news.antiwar.com/?p=174733</guid>
-
-					<description><![CDATA[Ukraine launched another major drone swarm into Russia on Thursday, killing at least two civilians and hitting two oil refineries, attacks that came after a day of major Russian missile strikes in Kyiv. Yegor Kovalchuk, the acting governor of Russia&#8217;s Bryansk Oblast, said that the two civilians were killed by Ukrainian attacks on towns in [&#8230;]]]></description>
-		
-					<wfw:commentRss>https://news.antiwar.com/2026/08/06/ukrainian-drone-attacks-in-russia-hit-oil-refineries-kill-at-least-two-civilians/feed/</wfw:commentRss>
-			<slash:comments>70</slash:comments>
-		
-		
-		<post-id xmlns="com-wordpress:feed-additions:1">174733</post-id>	</item>
 	</channel>
 </rss>

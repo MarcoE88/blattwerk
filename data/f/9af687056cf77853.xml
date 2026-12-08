@@ -12,7 +12,7 @@
 	<atom:link href="https://news.antiwar.com/feed/?paged=24" rel="self" type="application/rss+xml" />
 	<link>https://news.antiwar.com</link>
 	<description>Original and up-to-date news</description>
-	<lastBuildDate>Wed, 28 Oct 2026 16:45:16 +0000</lastBuildDate>
+	<lastBuildDate>Thu, 29 Oct 2026 02:06:01 +0000</lastBuildDate>
 	<language>en-US</language>
 	<sy:updatePeriod>
 	hourly	</sy:updatePeriod>
@@ -20,6 +20,26 @@
 	1	</sy:updateFrequency>
 	<generator>https://wordpress.org/?v=7.1.5</generator>
 <site xmlns="com-wordpress:feed-additions:1">63342337</site>	<item>
+		<title>Israeli Troops Raid Southwest Syria Village, Capturing Civilian in His Home</title>
+		<link>https://news.antiwar.com/2026/10/28/israeli-troops-raid-southwest-syria-village-capturing-civilian-in-his-home/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=israeli-troops-raid-southwest-syria-village-capturing-civilian-in-his-home</link>
+					<comments>https://news.antiwar.com/2026/10/28/israeli-troops-raid-southwest-syria-village-capturing-civilian-in-his-home/#respond</comments>
+		
+		<dc:creator><![CDATA[Jason Ditz]]></dc:creator>
+		<pubDate>Wed, 28 Oct 2026 17:08:08 +0000</pubDate>
+				<category><![CDATA[News]]></category>
+		<category><![CDATA[Israel]]></category>
+		<category><![CDATA[Quneitra]]></category>
+		<category><![CDATA[Syria]]></category>
+		<guid isPermaLink="false">https://news.antiwar.com/?p=176765</guid>
+
+					<description><![CDATA[Israeli military vehicles entered the village of Saida al-Golan, in Quneitra Governorate today, searching homes in the area and capturing one civilian before withdrawing from the village toward the farmland further to the west. A large number of IDF vehicles were also reported as having entered the al-Samandiyah village, where troops searched a number of [&#8230;]]]></description>
+		
+					<wfw:commentRss>https://news.antiwar.com/2026/10/28/israeli-troops-raid-southwest-syria-village-capturing-civilian-in-his-home/feed/</wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">176765</post-id>	</item>
+		<item>
 		<title>Saudi Airstrikes on Yemen Market, Gas Station Kill 14 Civilians: Health Ministry</title>
 		<link>https://news.antiwar.com/2026/10/28/saudi-airstrikes-on-yemen-market-gas-station-kill-14-civilians-health-ministry/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=saudi-airstrikes-on-yemen-market-gas-station-kill-14-civilians-health-ministry</link>
 					<comments>https://news.antiwar.com/2026/10/28/saudi-airstrikes-on-yemen-market-gas-station-kill-14-civilians-health-ministry/#comments</comments>
@@ -193,24 +213,5 @@
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">176727</post-id>	</item>
-		<item>
-		<title>Civilians Reported Killed by Jordanian Airstrikes in Syria</title>
-		<link>https://news.antiwar.com/2026/10/26/civilians-reported-killed-by-jordanian-airstrikes-in-syria/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=civilians-reported-killed-by-jordanian-airstrikes-in-syria</link>
-					<comments>https://news.antiwar.com/2026/10/26/civilians-reported-killed-by-jordanian-airstrikes-in-syria/#comments</comments>
-		
-		<dc:creator><![CDATA[Dave DeCamp]]></dc:creator>
-		<pubDate>Tue, 27 Oct 2026 00:39:07 +0000</pubDate>
-				<category><![CDATA[News]]></category>
-		<category><![CDATA[Jordan]]></category>
-		<category><![CDATA[Syria]]></category>
-		<guid isPermaLink="false">https://news.antiwar.com/?p=176722</guid>
-
-					<description><![CDATA[The Jordanian military on Monday launched airstrikes in southern Syria, a bombing that Amman framed as retaliation for the October 23 attack on St. George&#8217;s Orthodox Church in Jordan&#8217;s western Karak province, which killed nine Christians who were attending a funeral. The strikes hit multiple locations in Syria&#8217;s Suwayda and Daraa provinces, and according to [&#8230;]]]></description>
-		
-					<wfw:commentRss>https://news.antiwar.com/2026/10/26/civilians-reported-killed-by-jordanian-airstrikes-in-syria/feed/</wfw:commentRss>
-			<slash:comments>1</slash:comments>
-		
-		
-		<post-id xmlns="com-wordpress:feed-additions:1">176722</post-id>	</item>
 	</channel>
 </rss>

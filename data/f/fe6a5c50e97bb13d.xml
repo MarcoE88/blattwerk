@@ -12,7 +12,7 @@
 	<atom:link href="https://news.antiwar.com/feed/?paged=69" rel="self" type="application/rss+xml" />
 	<link>https://news.antiwar.com</link>
 	<description>Original and up-to-date news</description>
-	<lastBuildDate>Thu, 06 Aug 2026 18:57:38 +0000</lastBuildDate>
+	<lastBuildDate>Thu, 06 Aug 2026 21:16:36 +0000</lastBuildDate>
 	<language>en-US</language>
 	<sy:updatePeriod>
 	hourly	</sy:updatePeriod>
@@ -20,6 +20,25 @@
 	1	</sy:updateFrequency>
 	<generator>https://wordpress.org/?v=7.1.5</generator>
 <site xmlns="com-wordpress:feed-additions:1">63342337</site>	<item>
+		<title>Ukrainian Drone Attacks in Russia Hit Oil Refineries, Kill at Least Two Civilians</title>
+		<link>https://news.antiwar.com/2026/08/06/ukrainian-drone-attacks-in-russia-hit-oil-refineries-kill-at-least-two-civilians/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=ukrainian-drone-attacks-in-russia-hit-oil-refineries-kill-at-least-two-civilians</link>
+					<comments>https://news.antiwar.com/2026/08/06/ukrainian-drone-attacks-in-russia-hit-oil-refineries-kill-at-least-two-civilians/#comments</comments>
+		
+		<dc:creator><![CDATA[Dave DeCamp]]></dc:creator>
+		<pubDate>Thu, 06 Aug 2026 21:08:44 +0000</pubDate>
+				<category><![CDATA[News]]></category>
+		<category><![CDATA[Russia]]></category>
+		<category><![CDATA[Ukraine]]></category>
+		<guid isPermaLink="false">https://news.antiwar.com/?p=174733</guid>
+
+					<description><![CDATA[Ukraine launched another major drone swarm into Russia on Thursday, killing at least two civilians and hitting two oil refineries, attacks that came after a day of major Russian missile strikes in Kyiv. Yegor Kovalchuk, the acting governor of Russia&#8217;s Bryansk Oblast, said that the two civilians were killed by Ukrainian attacks on towns in [&#8230;]]]></description>
+		
+					<wfw:commentRss>https://news.antiwar.com/2026/08/06/ukrainian-drone-attacks-in-russia-hit-oil-refineries-kill-at-least-two-civilians/feed/</wfw:commentRss>
+			<slash:comments>70</slash:comments>
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">174733</post-id>	</item>
+		<item>
 		<title>Trump Threatens &#8216;Leakers&#8217; With Jail Time Over Reports About Munitions Shortages</title>
 		<link>https://news.antiwar.com/2026/08/06/trump-threatens-leakers-with-jail-time-over-reports-about-munitions-shortages/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=trump-threatens-leakers-with-jail-time-over-reports-about-munitions-shortages</link>
 					<comments>https://news.antiwar.com/2026/08/06/trump-threatens-leakers-with-jail-time-over-reports-about-munitions-shortages/#comments</comments>
@@ -190,25 +209,5 @@
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">174685</post-id>	</item>
-		<item>
-		<title>After a Year in Detention, Israel Finally Releases Captured Syrians</title>
-		<link>https://news.antiwar.com/2026/08/05/after-a-year-in-detention-israel-finally-releases-captured-syrians/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=after-a-year-in-detention-israel-finally-releases-captured-syrians</link>
-					<comments>https://news.antiwar.com/2026/08/05/after-a-year-in-detention-israel-finally-releases-captured-syrians/#comments</comments>
-		
-		<dc:creator><![CDATA[Jason Ditz]]></dc:creator>
-		<pubDate>Wed, 05 Aug 2026 17:44:42 +0000</pubDate>
-				<category><![CDATA[News]]></category>
-		<category><![CDATA[Israel]]></category>
-		<category><![CDATA[Quneitra]]></category>
-		<category><![CDATA[Syria]]></category>
-		<guid isPermaLink="false">https://news.antiwar.com/?p=174680</guid>
-
-					<description><![CDATA[Israel raids southwest Syria several times a day at this point, with the operations growing in scale. Detentions are still comparatively rare, and oftentimes detained civilians are released within hours, or the following day. The one consistent is that the IDF never talks about who they detained, why they detained them, or what happened to [&#8230;]]]></description>
-		
-					<wfw:commentRss>https://news.antiwar.com/2026/08/05/after-a-year-in-detention-israel-finally-releases-captured-syrians/feed/</wfw:commentRss>
-			<slash:comments>1</slash:comments>
-		
-		
-		<post-id xmlns="com-wordpress:feed-additions:1">174680</post-id>	</item>
 	</channel>
 </rss>

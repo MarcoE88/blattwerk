@@ -12,7 +12,7 @@
 	<atom:link href="https://news.antiwar.com/feed/?paged=32" rel="self" type="application/rss+xml" />
 	<link>https://news.antiwar.com</link>
 	<description>Original and up-to-date news</description>
-	<lastBuildDate>Wed, 14 Oct 2026 16:50:19 +0000</lastBuildDate>
+	<lastBuildDate>Wed, 14 Oct 2026 17:59:13 +0000</lastBuildDate>
 	<language>en-US</language>
 	<sy:updatePeriod>
 	hourly	</sy:updatePeriod>
@@ -20,6 +20,25 @@
 	1	</sy:updateFrequency>
 	<generator>https://wordpress.org/?v=7.1.5</generator>
 <site xmlns="com-wordpress:feed-additions:1">63342337</site>	<item>
+		<title>Israel Has Killed Over 1,500 Palestinians in Gaza Since Signing So-Called Ceasefire Deal</title>
+		<link>https://news.antiwar.com/2026/10/14/israel-has-killed-over-1500-palestinians-in-gaza-since-signing-so-called-ceasefire-deal/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=israel-has-killed-over-1500-palestinians-in-gaza-since-signing-so-called-ceasefire-deal</link>
+					<comments>https://news.antiwar.com/2026/10/14/israel-has-killed-over-1500-palestinians-in-gaza-since-signing-so-called-ceasefire-deal/#comments</comments>
+		
+		<dc:creator><![CDATA[Dave DeCamp]]></dc:creator>
+		<pubDate>Wed, 14 Oct 2026 17:59:04 +0000</pubDate>
+				<category><![CDATA[News]]></category>
+		<category><![CDATA[Israel]]></category>
+		<category><![CDATA[Palestine]]></category>
+		<guid isPermaLink="false">https://news.antiwar.com/?p=176427</guid>
+
+					<description><![CDATA[The Israeli military has now killed more than 1,500 Palestinians in Gaza since signing a so-called ceasefire deal just over one year ago in October 2025, according to numbers from Gaza&#8217;s Health Ministry, as it has continued constant violations of the agreement. The Health Ministry said on Wednesday that over the previous 24 hours, Israeli [&#8230;]]]></description>
+		
+					<wfw:commentRss>https://news.antiwar.com/2026/10/14/israel-has-killed-over-1500-palestinians-in-gaza-since-signing-so-called-ceasefire-deal/feed/</wfw:commentRss>
+			<slash:comments>3</slash:comments>
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">176427</post-id>	</item>
+		<item>
 		<title>Israeli DM Threatens to Seize More Lebanese Territory, Annihilate Shi’ite Community ‘Completely’</title>
 		<link>https://news.antiwar.com/2026/10/14/israeli-dm-threatens-to-seize-more-lebanese-territory-annihilate-shiite-community-completely/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=israeli-dm-threatens-to-seize-more-lebanese-territory-annihilate-shiite-community-completely</link>
 					<comments>https://news.antiwar.com/2026/10/14/israeli-dm-threatens-to-seize-more-lebanese-territory-annihilate-shiite-community-completely/#comments</comments>
@@ -190,25 +209,5 @@
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">176382</post-id>	</item>
-		<item>
-		<title>Israeli Strike Kills One Palestinian in Gaza as Four-Year-Old Dies of Wounds From Earlier IDF Attack</title>
-		<link>https://news.antiwar.com/2026/10/13/israeli-strike-kills-one-palestinian-in-gaza-as-four-year-old-dies-of-wounds-from-earlier-idf-attack/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=israeli-strike-kills-one-palestinian-in-gaza-as-four-year-old-dies-of-wounds-from-earlier-idf-attack</link>
-					<comments>https://news.antiwar.com/2026/10/13/israeli-strike-kills-one-palestinian-in-gaza-as-four-year-old-dies-of-wounds-from-earlier-idf-attack/#comments</comments>
-		
-		<dc:creator><![CDATA[Dave DeCamp]]></dc:creator>
-		<pubDate>Tue, 13 Oct 2026 17:01:29 +0000</pubDate>
-				<category><![CDATA[News]]></category>
-		<category><![CDATA[Israel]]></category>
-		<category><![CDATA[Palestine]]></category>
-		<guid isPermaLink="false">https://news.antiwar.com/?p=176377</guid>
-
-					<description><![CDATA[An Israeli strike killed at least one Palestinian in Gaza on Tuesday, as a four-year-old child died of wounds sustained in a previous Israeli attack. The Palestinian news agency WAFA reported that the child, identified as Osama Ahmed Abed, died of his injuries from Israeli shelling that hit the town of al-Zawaida in central Gaza [&#8230;]]]></description>
-		
-					<wfw:commentRss>https://news.antiwar.com/2026/10/13/israeli-strike-kills-one-palestinian-in-gaza-as-four-year-old-dies-of-wounds-from-earlier-idf-attack/feed/</wfw:commentRss>
-			<slash:comments>1</slash:comments>
-		
-		<enclosure url="https://d27srd8s9736cr.cloudfront.net/video/Gaza_10_13.mp4" length="100108102" type="video/mp4" />
-
-		<post-id xmlns="com-wordpress:feed-additions:1">176377</post-id>	</item>
 	</channel>
 </rss>

@@ -12,7 +12,7 @@
 	<atom:link href="https://news.antiwar.com/feed/?paged=29" rel="self" type="application/rss+xml" />
 	<link>https://news.antiwar.com</link>
 	<description>Original and up-to-date news</description>
-	<lastBuildDate>Tue, 20 Oct 2026 04:00:50 +0000</lastBuildDate>
+	<lastBuildDate>Tue, 20 Oct 2026 16:54:59 +0000</lastBuildDate>
 	<language>en-US</language>
 	<sy:updatePeriod>
 	hourly	</sy:updatePeriod>
@@ -20,6 +20,24 @@
 	1	</sy:updateFrequency>
 	<generator>https://wordpress.org/?v=7.1.5</generator>
 <site xmlns="com-wordpress:feed-additions:1">63342337</site>	<item>
+		<title>US Africa Command Launches Its 87th Airstrike of the Year in Somalia</title>
+		<link>https://news.antiwar.com/2026/10/20/us-africa-command-launches-its-87th-airstrike-of-the-year-in-somalia/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=us-africa-command-launches-its-87th-airstrike-of-the-year-in-somalia</link>
+					<comments>https://news.antiwar.com/2026/10/20/us-africa-command-launches-its-87th-airstrike-of-the-year-in-somalia/#comments</comments>
+		
+		<dc:creator><![CDATA[Dave DeCamp]]></dc:creator>
+		<pubDate>Tue, 20 Oct 2026 16:54:50 +0000</pubDate>
+				<category><![CDATA[News]]></category>
+		<category><![CDATA[Somalia]]></category>
+		<guid isPermaLink="false">https://news.antiwar.com/?p=176561</guid>
+
+					<description><![CDATA[US Africa Command on Tuesday announced that its forces launched an airstrike in Somalia on October 17, as the Trump administration continues a bombing campaign in the country that receives virtually no US media attention. AFRICOM said in a press release that the strike targeted al-Shabaab near the Dhooble Airport, near the Kenyan border in [&#8230;]]]></description>
+		
+					<wfw:commentRss>https://news.antiwar.com/2026/10/20/us-africa-command-launches-its-87th-airstrike-of-the-year-in-somalia/feed/</wfw:commentRss>
+			<slash:comments>4</slash:comments>
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">176561</post-id>	</item>
+		<item>
 		<title>Hegseth Meets Netanyahu During Unannounced Visit to Israel: Axios</title>
 		<link>https://news.antiwar.com/2026/10/19/hegseth-meets-netanyahu-during-unannounced-visit-to-israel-axios/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=hegseth-meets-netanyahu-during-unannounced-visit-to-israel-axios</link>
 					<comments>https://news.antiwar.com/2026/10/19/hegseth-meets-netanyahu-during-unannounced-visit-to-israel-axios/#comments</comments>
@@ -189,25 +207,5 @@
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">176519</post-id>	</item>
-		<item>
-		<title>Israeli Forces Kill Two Children in Gaza as IDF Continues Relentless Attacks</title>
-		<link>https://news.antiwar.com/2026/10/18/israeli-forces-kill-two-children-in-gaza-as-idf-continues-relentless-attacks/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=israeli-forces-kill-two-children-in-gaza-as-idf-continues-relentless-attacks</link>
-					<comments>https://news.antiwar.com/2026/10/18/israeli-forces-kill-two-children-in-gaza-as-idf-continues-relentless-attacks/#comments</comments>
-		
-		<dc:creator><![CDATA[Dave DeCamp]]></dc:creator>
-		<pubDate>Sun, 18 Oct 2026 21:14:39 +0000</pubDate>
-				<category><![CDATA[News]]></category>
-		<category><![CDATA[Gaza]]></category>
-		<category><![CDATA[Israel]]></category>
-		<guid isPermaLink="false">https://news.antiwar.com/?p=176517</guid>
-
-					<description><![CDATA[Two children were among five Palestinians killed by Israeli forces in Gaza on Sunday as the IDF continues its relentless attacks across the besieged Palestinian territory. A seven-year-old girl, identified as Misk Hazem al-Dalu, was killed when Israeli troops opened fire on tents in the al-Maghazi refugee camp. Later in the day, an unidentified child [&#8230;]]]></description>
-		
-					<wfw:commentRss>https://news.antiwar.com/2026/10/18/israeli-forces-kill-two-children-in-gaza-as-idf-continues-relentless-attacks/feed/</wfw:commentRss>
-			<slash:comments>5</slash:comments>
-		
-		<enclosure url="https://d27srd8s9736cr.cloudfront.net/video/Gaza_10_18.mp4" length="53104942" type="video/mp4" />
-
-		<post-id xmlns="com-wordpress:feed-additions:1">176517</post-id>	</item>
 	</channel>
 </rss>

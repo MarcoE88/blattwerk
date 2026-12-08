@@ -12,7 +12,7 @@
 	<atom:link href="https://news.antiwar.com/feed/?paged=74" rel="self" type="application/rss+xml" />
 	<link>https://news.antiwar.com</link>
 	<description>Original and up-to-date news</description>
-	<lastBuildDate>Wed, 29 Jul 2026 18:06:16 +0000</lastBuildDate>
+	<lastBuildDate>Thu, 30 Jul 2026 00:47:18 +0000</lastBuildDate>
 	<language>en-US</language>
 	<sy:updatePeriod>
 	hourly	</sy:updatePeriod>
@@ -20,6 +20,25 @@
 	1	</sy:updateFrequency>
 	<generator>https://wordpress.org/?v=7.1.5</generator>
 <site xmlns="com-wordpress:feed-additions:1">63342337</site>	<item>
+		<title>US Starts Bombing Iran After Trump&#8217;s Threats</title>
+		<link>https://news.antiwar.com/2026/07/29/trump-issues-expletive-laden-threat-to-iran-over-attack-on-us-base-in-jordan/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=trump-issues-expletive-laden-threat-to-iran-over-attack-on-us-base-in-jordan</link>
+					<comments>https://news.antiwar.com/2026/07/29/trump-issues-expletive-laden-threat-to-iran-over-attack-on-us-base-in-jordan/#comments</comments>
+		
+		<dc:creator><![CDATA[Dave DeCamp]]></dc:creator>
+		<pubDate>Wed, 29 Jul 2026 16:51:40 +0000</pubDate>
+				<category><![CDATA[News]]></category>
+		<category><![CDATA[Iran]]></category>
+		<category><![CDATA[Jordan]]></category>
+		<guid isPermaLink="false">https://news.antiwar.com/?p=174490</guid>
+
+					<description><![CDATA[Updated on July 29, 2026 at 8:38 pm EST US Central Command announced on Wednesday night that it began launching airstrikes against Iran, hours after President Trump threatened a response to an Iranian missile attack on a US base in Jordan. CENTCOM described the attacks as a &#8220;powerful response&#8221; to the attack in Jordan, though [&#8230;]]]></description>
+		
+					<wfw:commentRss>https://news.antiwar.com/2026/07/29/trump-issues-expletive-laden-threat-to-iran-over-attack-on-us-base-in-jordan/feed/</wfw:commentRss>
+			<slash:comments>39</slash:comments>
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">174490</post-id>	</item>
+		<item>
 		<title>Joint US-Saudi Strikes on Iraq Kill 20 PMF Fighters</title>
 		<link>https://news.antiwar.com/2026/07/29/joint-us-saudi-strikes-on-iraq-kill-20-pmf-fighters/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=joint-us-saudi-strikes-on-iraq-kill-20-pmf-fighters</link>
 					<comments>https://news.antiwar.com/2026/07/29/joint-us-saudi-strikes-on-iraq-kill-20-pmf-fighters/#comments</comments>
@@ -189,23 +208,5 @@
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">174452</post-id>	</item>
-		<item>
-		<title>Poll: 49% of Americans Want Netanyahu Arrested During His Visit to the US</title>
-		<link>https://news.antiwar.com/2026/07/28/poll-49-of-americans-want-netanyahu-arrested-during-his-visit-to-the-us/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=poll-49-of-americans-want-netanyahu-arrested-during-his-visit-to-the-us</link>
-					<comments>https://news.antiwar.com/2026/07/28/poll-49-of-americans-want-netanyahu-arrested-during-his-visit-to-the-us/#comments</comments>
-		
-		<dc:creator><![CDATA[Dave DeCamp]]></dc:creator>
-		<pubDate>Tue, 28 Jul 2026 17:18:02 +0000</pubDate>
-				<category><![CDATA[News]]></category>
-		<category><![CDATA[Israel]]></category>
-		<guid isPermaLink="false">https://news.antiwar.com/?p=174447</guid>
-
-					<description><![CDATA[Nearly half of Americans want Israeli Prime Minister Benjamin Netanyahu to be arrested by US authorities during his visit to the US, according to an Economist/YouGov poll cited by the Israeli newspaper Haaretz. The poll found that 49% of Americans wanted to see Netanyahu arrested, including 74% of Kamala Harris voters and 23% of voters [&#8230;]]]></description>
-		
-					<wfw:commentRss>https://news.antiwar.com/2026/07/28/poll-49-of-americans-want-netanyahu-arrested-during-his-visit-to-the-us/feed/</wfw:commentRss>
-			<slash:comments>39</slash:comments>
-		
-		
-		<post-id xmlns="com-wordpress:feed-additions:1">174447</post-id>	</item>
 	</channel>
 </rss>

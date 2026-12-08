@@ -12,7 +12,7 @@
 	<atom:link href="https://news.antiwar.com/feed/?paged=70" rel="self" type="application/rss+xml" />
 	<link>https://news.antiwar.com</link>
 	<description>Original and up-to-date news</description>
-	<lastBuildDate>Wed, 05 Aug 2026 17:43:06 +0000</lastBuildDate>
+	<lastBuildDate>Wed, 05 Aug 2026 17:44:42 +0000</lastBuildDate>
 	<language>en-US</language>
 	<sy:updatePeriod>
 	hourly	</sy:updatePeriod>
@@ -20,6 +20,26 @@
 	1	</sy:updateFrequency>
 	<generator>https://wordpress.org/?v=7.1.5</generator>
 <site xmlns="com-wordpress:feed-additions:1">63342337</site>	<item>
+		<title>After a Year in Detention, Israel Finally Releases Captured Syrians</title>
+		<link>https://news.antiwar.com/2026/08/05/after-a-year-in-detention-israel-finally-releases-captured-syrians/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=after-a-year-in-detention-israel-finally-releases-captured-syrians</link>
+					<comments>https://news.antiwar.com/2026/08/05/after-a-year-in-detention-israel-finally-releases-captured-syrians/#comments</comments>
+		
+		<dc:creator><![CDATA[Jason Ditz]]></dc:creator>
+		<pubDate>Wed, 05 Aug 2026 17:44:42 +0000</pubDate>
+				<category><![CDATA[News]]></category>
+		<category><![CDATA[Israel]]></category>
+		<category><![CDATA[Quneitra]]></category>
+		<category><![CDATA[Syria]]></category>
+		<guid isPermaLink="false">https://news.antiwar.com/?p=174680</guid>
+
+					<description><![CDATA[Israel raids southwest Syria several times a day at this point, with the operations growing in scale. Detentions are still comparatively rare, and oftentimes detained civilians are released within hours, or the following day. The one consistent is that the IDF never talks about who they detained, why they detained them, or what happened to [&#8230;]]]></description>
+		
+					<wfw:commentRss>https://news.antiwar.com/2026/08/05/after-a-year-in-detention-israel-finally-releases-captured-syrians/feed/</wfw:commentRss>
+			<slash:comments>1</slash:comments>
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">174680</post-id>	</item>
+		<item>
 		<title>Iran Says Deal With Oman Close, But It Doesn&#8217;t Mean the Strait of Hormuz Will Open To All Traffic</title>
 		<link>https://news.antiwar.com/2026/08/05/iran-says-deal-with-oman-close-but-it-doesnt-mean-the-strait-of-hormuz-will-open-to-all-traffic/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=iran-says-deal-with-oman-close-but-it-doesnt-mean-the-strait-of-hormuz-will-open-to-all-traffic</link>
 					<comments>https://news.antiwar.com/2026/08/05/iran-says-deal-with-oman-close-but-it-doesnt-mean-the-strait-of-hormuz-will-open-to-all-traffic/#comments</comments>
@@ -188,24 +208,5 @@
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">174643</post-id>	</item>
-		<item>
-		<title>Trump&#8217;s &#8216;Board of Peace&#8217; Walks Back Key Part of Gaza Deal After Netanyahu Meeting</title>
-		<link>https://news.antiwar.com/2026/08/03/trumps-board-of-peace-walks-back-key-part-of-gaza-deal-after-netanyahu-meeting/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=trumps-board-of-peace-walks-back-key-part-of-gaza-deal-after-netanyahu-meeting</link>
-					<comments>https://news.antiwar.com/2026/08/03/trumps-board-of-peace-walks-back-key-part-of-gaza-deal-after-netanyahu-meeting/#comments</comments>
-		
-		<dc:creator><![CDATA[Dave DeCamp]]></dc:creator>
-		<pubDate>Mon, 03 Aug 2026 20:33:03 +0000</pubDate>
-				<category><![CDATA[News]]></category>
-		<category><![CDATA[Gaza]]></category>
-		<category><![CDATA[Israel]]></category>
-		<guid isPermaLink="false">https://news.antiwar.com/?p=174637</guid>
-
-					<description><![CDATA[The so-called Board of Peace (BoP), the US-led body created to oversee President Trump&#8217;s Gaza plan, has walked back a key part of the Hamas disarmament agreement after its representatives met with Israeli Prime Minister Benjamin Netanyahu. When the deal was initially announced, statements from President Trump and the BoP&#8217;s top envoy for Gaza, Bulgarian [&#8230;]]]></description>
-		
-					<wfw:commentRss>https://news.antiwar.com/2026/08/03/trumps-board-of-peace-walks-back-key-part-of-gaza-deal-after-netanyahu-meeting/feed/</wfw:commentRss>
-			<slash:comments>28</slash:comments>
-		
-		
-		<post-id xmlns="com-wordpress:feed-additions:1">174637</post-id>	</item>
 	</channel>
 </rss>

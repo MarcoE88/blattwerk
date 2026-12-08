@@ -20,6 +20,25 @@
 	1	</sy:updateFrequency>
 	<generator>https://wordpress.org/?v=7.1.5</generator>
 <site xmlns="com-wordpress:feed-additions:1">63342337</site>	<item>
+		<title>Ukraine Launches Over 500 Drones into Russia</title>
+		<link>https://news.antiwar.com/2026/08/12/ukraine-launches-over-500-drones-into-russia/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=ukraine-launches-over-500-drones-into-russia</link>
+					<comments>https://news.antiwar.com/2026/08/12/ukraine-launches-over-500-drones-into-russia/#comments</comments>
+		
+		<dc:creator><![CDATA[Dave DeCamp]]></dc:creator>
+		<pubDate>Wed, 12 Aug 2026 20:35:27 +0000</pubDate>
+				<category><![CDATA[News]]></category>
+		<category><![CDATA[Russia]]></category>
+		<category><![CDATA[Ukraine]]></category>
+		<guid isPermaLink="false">https://news.antiwar.com/?p=174881</guid>
+
+					<description><![CDATA[The Russian Defense Ministry said on Wednesday that its forces intercepted 502 Ukrainian drones over multiple Russian regions as the Ukrainian military continues launching massive US-backed drone swarms into the country. Much of Ukraine&#8217;s attack focused on Novorossiysk, a Russian Black Sea port city in the Krasnodar Oblast, where local Russian officials said at least [&#8230;]]]></description>
+		
+					<wfw:commentRss>https://news.antiwar.com/2026/08/12/ukraine-launches-over-500-drones-into-russia/feed/</wfw:commentRss>
+			<slash:comments>23</slash:comments>
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">174881</post-id>	</item>
+		<item>
 		<title>Israeli Attacks in Gaza Kill at Least One Palestinian, Wound Several Others</title>
 		<link>https://news.antiwar.com/2026/08/12/israeli-attacks-in-gaza-kill-at-least-one-palestinian-wound-several-others/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=israeli-attacks-in-gaza-kill-at-least-one-palestinian-wound-several-others</link>
 					<comments>https://news.antiwar.com/2026/08/12/israeli-attacks-in-gaza-kill-at-least-one-palestinian-wound-several-others/#comments</comments>
@@ -188,24 +207,5 @@
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">174837</post-id>	</item>
-		<item>
-		<title>Russia Strikes Pound Ukrainian Cities, Killing at Least 10</title>
-		<link>https://news.antiwar.com/2026/08/11/russia-strikes-pound-ukrainian-cities-killing-at-least-10/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=russia-strikes-pound-ukrainian-cities-killing-at-least-10</link>
-					<comments>https://news.antiwar.com/2026/08/11/russia-strikes-pound-ukrainian-cities-killing-at-least-10/#comments</comments>
-		
-		<dc:creator><![CDATA[Dave DeCamp]]></dc:creator>
-		<pubDate>Tue, 11 Aug 2026 17:28:48 +0000</pubDate>
-				<category><![CDATA[News]]></category>
-		<category><![CDATA[Russia]]></category>
-		<category><![CDATA[Ukraine]]></category>
-		<guid isPermaLink="false">https://news.antiwar.com/?p=174831</guid>
-
-					<description><![CDATA[Russian strikes pounded Ukrainian cities on Tuesday, killing at least 10 civilians, attacks that came a day after Ukrainian drones killed 13 civilians in the Russian city of Nizhnekamsk. According to The Associated Press, three people, including a 15-year-old boy, were killed by drone and artillery attacks in Ukraine&#8217;s Dnipropetrovsk region. A steel company in [&#8230;]]]></description>
-		
-					<wfw:commentRss>https://news.antiwar.com/2026/08/11/russia-strikes-pound-ukrainian-cities-killing-at-least-10/feed/</wfw:commentRss>
-			<slash:comments>2</slash:comments>
-		
-		
-		<post-id xmlns="com-wordpress:feed-additions:1">174831</post-id>	</item>
 	</channel>
 </rss>

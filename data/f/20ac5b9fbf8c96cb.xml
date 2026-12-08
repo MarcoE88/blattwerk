@@ -12,7 +12,7 @@
 	<atom:link href="https://news.antiwar.com/feed/?paged=17" rel="self" type="application/rss+xml" />
 	<link>https://news.antiwar.com</link>
 	<description>Original and up-to-date news</description>
-	<lastBuildDate>Tue, 10 Nov 2026 17:59:48 +0000</lastBuildDate>
+	<lastBuildDate>Tue, 10 Nov 2026 18:07:27 +0000</lastBuildDate>
 	<language>en-US</language>
 	<sy:updatePeriod>
 	hourly	</sy:updatePeriod>
@@ -20,6 +20,26 @@
 	1	</sy:updateFrequency>
 	<generator>https://wordpress.org/?v=7.1.5</generator>
 <site xmlns="com-wordpress:feed-additions:1">63342337</site>	<item>
+		<title>Israeli Troops Attack Journalists Covering Their Actions in Southwest Syria</title>
+		<link>https://news.antiwar.com/2026/11/10/israeli-troops-attack-journalists-covering-their-actions-in-southwest-syria/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=israeli-troops-attack-journalists-covering-their-actions-in-southwest-syria</link>
+					<comments>https://news.antiwar.com/2026/11/10/israeli-troops-attack-journalists-covering-their-actions-in-southwest-syria/#respond</comments>
+		
+		<dc:creator><![CDATA[Jason Ditz]]></dc:creator>
+		<pubDate>Tue, 10 Nov 2026 18:07:27 +0000</pubDate>
+				<category><![CDATA[News]]></category>
+		<category><![CDATA[Israel]]></category>
+		<category><![CDATA[Quneitra]]></category>
+		<category><![CDATA[Syria]]></category>
+		<guid isPermaLink="false">https://news.antiwar.com/?p=177083</guid>
+
+					<description><![CDATA[Israeli forces have been carrying out a growing number of operations across southwest Syria in recent weeks. 35 distinct incursions were documented against Quneitra and Daraa Governorates in the past week alone. That’s attracting a lot of attention and some journalists. Multiple journalists were covering the incursions from the villages of Bir Ajam and al-Buriqa, [&#8230;]]]></description>
+		
+					<wfw:commentRss>https://news.antiwar.com/2026/11/10/israeli-troops-attack-journalists-covering-their-actions-in-southwest-syria/feed/</wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">177083</post-id>	</item>
+		<item>
 		<title>Iran&#8217;s Security Chief Says No Talks Underway With US</title>
 		<link>https://news.antiwar.com/2026/11/10/irans-security-chief-says-no-talks-underway-with-us/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=irans-security-chief-says-no-talks-underway-with-us</link>
 					<comments>https://news.antiwar.com/2026/11/10/irans-security-chief-says-no-talks-underway-with-us/#comments</comments>
@@ -187,23 +207,5 @@
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">177042</post-id>	</item>
-		<item>
-		<title>Drone Hits Gas Field in Iraq&#8217;s Kurdistan Region</title>
-		<link>https://news.antiwar.com/2026/11/08/drone-hits-gas-field-in-iraqs-kurdistan-region/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=drone-hits-gas-field-in-iraqs-kurdistan-region</link>
-					<comments>https://news.antiwar.com/2026/11/08/drone-hits-gas-field-in-iraqs-kurdistan-region/#respond</comments>
-		
-		<dc:creator><![CDATA[Dave DeCamp]]></dc:creator>
-		<pubDate>Mon, 09 Nov 2026 01:42:43 +0000</pubDate>
-				<category><![CDATA[News]]></category>
-		<category><![CDATA[Iraq]]></category>
-		<guid isPermaLink="false">https://news.antiwar.com/?p=177038</guid>
-
-					<description><![CDATA[A drone hit the Khor Mor gas field in Iraq&#8217;s Kurdistan Region on Sunday night, suspending production at the field, sources have told Reuters. The report said that the drone struck a storage tank, causing a fire that was still raging. The Khor Mor gas field, owned by the UAE-based Dana Gas, has been attacked [&#8230;]]]></description>
-		
-					<wfw:commentRss>https://news.antiwar.com/2026/11/08/drone-hits-gas-field-in-iraqs-kurdistan-region/feed/</wfw:commentRss>
-			<slash:comments>0</slash:comments>
-		
-		
-		<post-id xmlns="com-wordpress:feed-additions:1">177038</post-id>	</item>
 	</channel>
 </rss>

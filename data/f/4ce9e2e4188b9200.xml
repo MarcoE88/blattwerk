@@ -12,7 +12,7 @@
 	<atom:link href="https://news.antiwar.com/feed/?paged=4" rel="self" type="application/rss+xml" />
 	<link>https://news.antiwar.com</link>
 	<description>Original and up-to-date news</description>
-	<lastBuildDate>Thu, 03 Dec 2026 01:33:55 +0000</lastBuildDate>
+	<lastBuildDate>Thu, 03 Dec 2026 19:01:30 +0000</lastBuildDate>
 	<language>en-US</language>
 	<sy:updatePeriod>
 	hourly	</sy:updatePeriod>
@@ -20,6 +20,26 @@
 	1	</sy:updateFrequency>
 	<generator>https://wordpress.org/?v=7.1.5</generator>
 <site xmlns="com-wordpress:feed-additions:1">63342337</site>	<item>
+		<title>Ansar Allah Strike on Saudi Arabia Kills Commander of Syrian Navy: Report</title>
+		<link>https://news.antiwar.com/2026/12/03/ansar-allah-strike-on-saudi-arabia-kills-commander-of-syrian-navy-report/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=ansar-allah-strike-on-saudi-arabia-kills-commander-of-syrian-navy-report</link>
+					<comments>https://news.antiwar.com/2026/12/03/ansar-allah-strike-on-saudi-arabia-kills-commander-of-syrian-navy-report/#comments</comments>
+		
+		<dc:creator><![CDATA[Dave DeCamp]]></dc:creator>
+		<pubDate>Thu, 03 Dec 2026 18:59:31 +0000</pubDate>
+				<category><![CDATA[News]]></category>
+		<category><![CDATA[Saudi Arabia]]></category>
+		<category><![CDATA[Syria]]></category>
+		<category><![CDATA[Yemen]]></category>
+		<guid isPermaLink="false">https://news.antiwar.com/?p=177638</guid>
+
+					<description><![CDATA[The commander of Syria&#8217;s navy and three other senior Syrian officers were killed by a strike on Saudi Arabia launched by Ansar Allah, also known as the Houthis, according to a report from The Associated Press. The Syrian and Saudi defense ministries claimed the officers were killed as a result of an accident during a [&#8230;]]]></description>
+		
+					<wfw:commentRss>https://news.antiwar.com/2026/12/03/ansar-allah-strike-on-saudi-arabia-kills-commander-of-syrian-navy-report/feed/</wfw:commentRss>
+			<slash:comments>8</slash:comments>
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">177638</post-id>	</item>
+		<item>
 		<title>US Has Bombed Iran&#8217;s Coast Almost Every Other Day for Past 10 Days: NYT</title>
 		<link>https://news.antiwar.com/2026/12/02/us-has-bombed-irans-coast-almost-every-other-day-for-past-10-days-nyt/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=us-has-bombed-irans-coast-almost-every-other-day-for-past-10-days-nyt</link>
 					<comments>https://news.antiwar.com/2026/12/02/us-has-bombed-irans-coast-almost-every-other-day-for-past-10-days-nyt/#comments</comments>
@@ -187,23 +207,5 @@
 		<enclosure url="https://news.antiwar.com/wp-content/uploads/2026/12/ssstwitter.com_1796153281233.mp4" length="926491" type="video/mp4" />
 
 		<post-id xmlns="com-wordpress:feed-additions:1">177592</post-id>	</item>
-		<item>
-		<title>IRGC Navy Official Says Iran Has Operational Plans To Counter US Blockade and Will Soon Carry Them Out</title>
-		<link>https://news.antiwar.com/2026/12/01/irgc-navy-official-says-iran-has-operational-plans-to-counter-us-blockade-and-will-soon-carry-them-out/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=irgc-navy-official-says-iran-has-operational-plans-to-counter-us-blockade-and-will-soon-carry-them-out</link>
-					<comments>https://news.antiwar.com/2026/12/01/irgc-navy-official-says-iran-has-operational-plans-to-counter-us-blockade-and-will-soon-carry-them-out/#comments</comments>
-		
-		<dc:creator><![CDATA[Dave DeCamp]]></dc:creator>
-		<pubDate>Tue, 01 Dec 2026 18:58:23 +0000</pubDate>
-				<category><![CDATA[News]]></category>
-		<category><![CDATA[Iran]]></category>
-		<guid isPermaLink="false">https://news.antiwar.com/?p=177587</guid>
-
-					<description><![CDATA[A senior Iranian IRGC Navy official warned on Tuesday that Iran has drawn up operational plans to counter the US naval blockade of Iranian ports and may soon carry them out. Ali Mohammadi, political deputy of the IRGC Navy, told Iranian media that since Tehran considers the US blockade &#8220;a military action, our response could [&#8230;]]]></description>
-		
-					<wfw:commentRss>https://news.antiwar.com/2026/12/01/irgc-navy-official-says-iran-has-operational-plans-to-counter-us-blockade-and-will-soon-carry-them-out/feed/</wfw:commentRss>
-			<slash:comments>13</slash:comments>
-		
-		
-		<post-id xmlns="com-wordpress:feed-additions:1">177587</post-id>	</item>
 	</channel>
 </rss>

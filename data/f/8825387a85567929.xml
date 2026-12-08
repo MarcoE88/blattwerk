@@ -12,7 +12,7 @@
 	<atom:link href="https://news.antiwar.com/feed/?paged=43" rel="self" type="application/rss+xml" />
 	<link>https://news.antiwar.com</link>
 	<description>Original and up-to-date news</description>
-	<lastBuildDate>Thu, 24 Sep 2026 16:56:33 +0000</lastBuildDate>
+	<lastBuildDate>Thu, 24 Sep 2026 17:37:07 +0000</lastBuildDate>
 	<language>en-US</language>
 	<sy:updatePeriod>
 	hourly	</sy:updatePeriod>
@@ -20,6 +20,25 @@
 	1	</sy:updateFrequency>
 	<generator>https://wordpress.org/?v=7.1.5</generator>
 <site xmlns="com-wordpress:feed-additions:1">63342337</site>	<item>
+		<title>Israel Continues to Pound Southern Lebanon, But Reportedly Reduces Deployment of Ground Troops</title>
+		<link>https://news.antiwar.com/2026/09/24/israel-continues-to-pound-southern-lebanon-but-reportedly-reduces-deployment-of-ground-troops/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=israel-continues-to-pound-southern-lebanon-but-reportedly-reduces-deployment-of-ground-troops</link>
+					<comments>https://news.antiwar.com/2026/09/24/israel-continues-to-pound-southern-lebanon-but-reportedly-reduces-deployment-of-ground-troops/#comments</comments>
+		
+		<dc:creator><![CDATA[Jason Ditz]]></dc:creator>
+		<pubDate>Thu, 24 Sep 2026 17:37:07 +0000</pubDate>
+				<category><![CDATA[News]]></category>
+		<category><![CDATA[Israel]]></category>
+		<category><![CDATA[Lebanon]]></category>
+		<guid isPermaLink="false">https://news.antiwar.com/?p=175950</guid>
+
+					<description><![CDATA[Thursday’s reports appear like most other days with respect to Israeli operations in southern Lebanon. Artillery strikes were persistent across the region, and Israeli drones were attacking populated areas, including the area near a restaurant in Nabatieh al-Fawqa. But at the same time, Israeli Army Radio was reporting something that was more of a surprise, [&#8230;]]]></description>
+		
+					<wfw:commentRss>https://news.antiwar.com/2026/09/24/israel-continues-to-pound-southern-lebanon-but-reportedly-reduces-deployment-of-ground-troops/feed/</wfw:commentRss>
+			<slash:comments>2</slash:comments>
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">175950</post-id>	</item>
+		<item>
 		<title>Israeli Strike on Car in Gaza City Kills at Least One Palestinian</title>
 		<link>https://news.antiwar.com/2026/09/24/israeli-strike-on-car-in-gaza-city-kills-at-least-one-palestinian/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=israeli-strike-on-car-in-gaza-city-kills-at-least-one-palestinian</link>
 					<comments>https://news.antiwar.com/2026/09/24/israeli-strike-on-car-in-gaza-city-kills-at-least-one-palestinian/#comments</comments>
@@ -187,24 +206,5 @@
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">175902</post-id>	</item>
-		<item>
-		<title>US To Establish Two New Military Bases In Greenland</title>
-		<link>https://news.antiwar.com/2026/09/22/us-to-establish-two-new-military-bases-in-greenland/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=us-to-establish-two-new-military-bases-in-greenland</link>
-					<comments>https://news.antiwar.com/2026/09/22/us-to-establish-two-new-military-bases-in-greenland/#comments</comments>
-		
-		<dc:creator><![CDATA[John Weeks]]></dc:creator>
-		<pubDate>Wed, 23 Sep 2026 00:45:10 +0000</pubDate>
-				<category><![CDATA[News]]></category>
-		<category><![CDATA[Denmark]]></category>
-		<category><![CDATA[Greenland]]></category>
-		<guid isPermaLink="false">https://news.antiwar.com/?p=175895</guid>
-
-					<description><![CDATA[The United States plans to open two new military bases in Greenland, an expansion made possible by a new security agreement between the US, Denmark, and the semi-autonomous Danish territory of Greenland. On Tuesday, President Donald Trump, Danish Prime Minister Mette Frederiksen, and Greenland Prime Minister Jens-Frederik Nielsen signed the new security agreement during a [&#8230;]]]></description>
-		
-					<wfw:commentRss>https://news.antiwar.com/2026/09/22/us-to-establish-two-new-military-bases-in-greenland/feed/</wfw:commentRss>
-			<slash:comments>3</slash:comments>
-		
-		
-		<post-id xmlns="com-wordpress:feed-additions:1">175895</post-id>	</item>
 	</channel>
 </rss>

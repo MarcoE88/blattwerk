@@ -12,7 +12,7 @@
 	<atom:link href="https://news.antiwar.com/feed/?paged=33" rel="self" type="application/rss+xml" />
 	<link>https://news.antiwar.com</link>
 	<description>Original and up-to-date news</description>
-	<lastBuildDate>Tue, 13 Oct 2026 00:46:03 +0000</lastBuildDate>
+	<lastBuildDate>Tue, 13 Oct 2026 17:01:40 +0000</lastBuildDate>
 	<language>en-US</language>
 	<sy:updatePeriod>
 	hourly	</sy:updatePeriod>
@@ -20,6 +20,26 @@
 	1	</sy:updateFrequency>
 	<generator>https://wordpress.org/?v=7.1.5</generator>
 <site xmlns="com-wordpress:feed-additions:1">63342337</site>	<item>
+		<title>Israeli Strike Kills One Palestinian in Gaza as Four-Year-Old Dies of Wounds From Earlier IDF Attack</title>
+		<link>https://news.antiwar.com/2026/10/13/israeli-strike-kills-one-palestinian-in-gaza-as-four-year-old-dies-of-wounds-from-earlier-idf-attack/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=israeli-strike-kills-one-palestinian-in-gaza-as-four-year-old-dies-of-wounds-from-earlier-idf-attack</link>
+					<comments>https://news.antiwar.com/2026/10/13/israeli-strike-kills-one-palestinian-in-gaza-as-four-year-old-dies-of-wounds-from-earlier-idf-attack/#comments</comments>
+		
+		<dc:creator><![CDATA[Dave DeCamp]]></dc:creator>
+		<pubDate>Tue, 13 Oct 2026 17:01:29 +0000</pubDate>
+				<category><![CDATA[News]]></category>
+		<category><![CDATA[Israel]]></category>
+		<category><![CDATA[Palestine]]></category>
+		<guid isPermaLink="false">https://news.antiwar.com/?p=176377</guid>
+
+					<description><![CDATA[An Israeli strike killed at least one Palestinian in Gaza on Tuesday, as a four-year-old child died of wounds sustained in a previous Israeli attack. The Palestinian news agency WAFA reported that the child, identified as Osama Ahmed Abed, died of his injuries from Israeli shelling that hit the town of al-Zawaida in central Gaza [&#8230;]]]></description>
+		
+					<wfw:commentRss>https://news.antiwar.com/2026/10/13/israeli-strike-kills-one-palestinian-in-gaza-as-four-year-old-dies-of-wounds-from-earlier-idf-attack/feed/</wfw:commentRss>
+			<slash:comments>1</slash:comments>
+		
+		<enclosure url="https://d27srd8s9736cr.cloudfront.net/video/Gaza_10_13.mp4" length="100108102" type="video/mp4" />
+
+		<post-id xmlns="com-wordpress:feed-additions:1">176377</post-id>	</item>
+		<item>
 		<title>As US Backs Saudi War, US Embassy Says Americans Have Been Arrested in Saudi Arabia for Social Media Posts, Photographing Attacks</title>
 		<link>https://news.antiwar.com/2026/10/12/as-us-backs-saudi-war-us-embassy-says-americans-have-been-arrested-in-saudi-arabia-for-social-media-posts-photographing-attacks/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=as-us-backs-saudi-war-us-embassy-says-americans-have-been-arrested-in-saudi-arabia-for-social-media-posts-photographing-attacks</link>
 					<comments>https://news.antiwar.com/2026/10/12/as-us-backs-saudi-war-us-embassy-says-americans-have-been-arrested-in-saudi-arabia-for-social-media-posts-photographing-attacks/#comments</comments>
@@ -189,24 +209,5 @@
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">176335</post-id>	</item>
-		<item>
-		<title>Zelensky Says He&#8217;ll Hold Elections If Putin Agrees to a 60-Day Ceasefire</title>
-		<link>https://news.antiwar.com/2026/10/11/zelensky-says-hell-hold-elections-if-putin-agrees-to-a-60-day-ceasefire/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=zelensky-says-hell-hold-elections-if-putin-agrees-to-a-60-day-ceasefire</link>
-					<comments>https://news.antiwar.com/2026/10/11/zelensky-says-hell-hold-elections-if-putin-agrees-to-a-60-day-ceasefire/#comments</comments>
-		
-		<dc:creator><![CDATA[Dave DeCamp]]></dc:creator>
-		<pubDate>Sun, 11 Oct 2026 20:28:47 +0000</pubDate>
-				<category><![CDATA[News]]></category>
-		<category><![CDATA[Russia]]></category>
-		<category><![CDATA[Ukraine]]></category>
-		<guid isPermaLink="false">https://news.antiwar.com/?p=176331</guid>
-
-					<description><![CDATA[Ukrainian President Volodymyr Zelensky said on Sunday that he would hold elections in Ukraine if Russian President Vladimir Putin agreed to a 60-day ceasefire, comments that came after President Trump said Ukraine needed a new president to reach a deal with Russia. Zelensky’s term expired in May 2024, but he has remained in power because no [&#8230;]]]></description>
-		
-					<wfw:commentRss>https://news.antiwar.com/2026/10/11/zelensky-says-hell-hold-elections-if-putin-agrees-to-a-60-day-ceasefire/feed/</wfw:commentRss>
-			<slash:comments>2</slash:comments>
-		
-		
-		<post-id xmlns="com-wordpress:feed-additions:1">176331</post-id>	</item>
 	</channel>
 </rss>

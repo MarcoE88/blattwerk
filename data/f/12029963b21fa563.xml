@@ -12,7 +12,7 @@
 	<atom:link href="https://news.antiwar.com/feed/?paged=51" rel="self" type="application/rss+xml" />
 	<link>https://news.antiwar.com</link>
 	<description>Original and up-to-date news</description>
-	<lastBuildDate>Wed, 09 Sep 2026 19:45:11 +0000</lastBuildDate>
+	<lastBuildDate>Wed, 09 Sep 2026 20:32:09 +0000</lastBuildDate>
 	<language>en-US</language>
 	<sy:updatePeriod>
 	hourly	</sy:updatePeriod>
@@ -20,6 +20,24 @@
 	1	</sy:updateFrequency>
 	<generator>https://wordpress.org/?v=7.1.5</generator>
 <site xmlns="com-wordpress:feed-additions:1">63342337</site>	<item>
+		<title>&#8216;You&#8217;re Going To See a Lot More&#8217;: Trump Threatens More Attacks on Iranian Tankers</title>
+		<link>https://news.antiwar.com/2026/09/09/youre-going-to-see-a-lot-more-trump-threatens-more-attacks-on-iranian-tankers/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=youre-going-to-see-a-lot-more-trump-threatens-more-attacks-on-iranian-tankers</link>
+					<comments>https://news.antiwar.com/2026/09/09/youre-going-to-see-a-lot-more-trump-threatens-more-attacks-on-iranian-tankers/#comments</comments>
+		
+		<dc:creator><![CDATA[Dave DeCamp]]></dc:creator>
+		<pubDate>Wed, 09 Sep 2026 20:32:00 +0000</pubDate>
+				<category><![CDATA[News]]></category>
+		<category><![CDATA[Iran]]></category>
+		<guid isPermaLink="false">https://news.antiwar.com/?p=175568</guid>
+
+					<description><![CDATA[President Trump on Wednesday told reporters to expect more US attacks on Iranian tankers, comments that came after Iran&#8217;s forces struck US bases in Jordan and targeted multiple commercial ships in the region in retaliation for US Central Command bombing five Iranian tankers. Trump made the remarks while speaking with reporters at Joint Base Andrews [&#8230;]]]></description>
+		
+					<wfw:commentRss>https://news.antiwar.com/2026/09/09/youre-going-to-see-a-lot-more-trump-threatens-more-attacks-on-iranian-tankers/feed/</wfw:commentRss>
+			<slash:comments>24</slash:comments>
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">175568</post-id>	</item>
+		<item>
 		<title>&#8216;Do Not Join a War of Aggression&#8217;: South Koreans Rally Against Potential Hormuz Deployment</title>
 		<link>https://news.antiwar.com/2026/09/09/do-not-join-a-war-of-aggression-south-koreans-rally-against-potential-hormuz-deployment/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=do-not-join-a-war-of-aggression-south-koreans-rally-against-potential-hormuz-deployment</link>
 					<comments>https://news.antiwar.com/2026/09/09/do-not-join-a-war-of-aggression-south-koreans-rally-against-potential-hormuz-deployment/#comments</comments>
@@ -189,24 +207,5 @@
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">175530</post-id>	</item>
-		<item>
-		<title>UK Announces Sanctions on Israeli West Bank Settlements, Says &#8216;Settler Terrorists&#8217; Are Committing Ethnic Cleansing</title>
-		<link>https://news.antiwar.com/2026/09/08/uk-announces-sanctions-on-israeli-west-bank-settlements-says-settler-terrorists-are-committing-ethnic-cleansing/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=uk-announces-sanctions-on-israeli-west-bank-settlements-says-settler-terrorists-are-committing-ethnic-cleansing</link>
-					<comments>https://news.antiwar.com/2026/09/08/uk-announces-sanctions-on-israeli-west-bank-settlements-says-settler-terrorists-are-committing-ethnic-cleansing/#comments</comments>
-		
-		<dc:creator><![CDATA[Dave DeCamp]]></dc:creator>
-		<pubDate>Tue, 08 Sep 2026 18:13:42 +0000</pubDate>
-				<category><![CDATA[News]]></category>
-		<category><![CDATA[Israel]]></category>
-		<category><![CDATA[UK]]></category>
-		<guid isPermaLink="false">https://news.antiwar.com/?p=175529</guid>
-
-					<description><![CDATA[British Foreign Secretary Ed Miliband announced on Tuesday that the UK was imposing trade restrictions on Jewish settlements in the Israeli-occupied West Bank, which are illegal under international law, and said that &#8220;settler terrorists&#8221; are committing &#8220;ethnic cleansing&#8221; against the Palestinian population. Miliband said it was the official position of the British government that the [&#8230;]]]></description>
-		
-					<wfw:commentRss>https://news.antiwar.com/2026/09/08/uk-announces-sanctions-on-israeli-west-bank-settlements-says-settler-terrorists-are-committing-ethnic-cleansing/feed/</wfw:commentRss>
-			<slash:comments>8</slash:comments>
-		
-		
-		<post-id xmlns="com-wordpress:feed-additions:1">175529</post-id>	</item>
 	</channel>
 </rss>

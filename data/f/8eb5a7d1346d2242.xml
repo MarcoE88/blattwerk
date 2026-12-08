@@ -20,6 +20,25 @@
 	1	</sy:updateFrequency>
 	<generator>https://wordpress.org/?v=7.1.5</generator>
 <site xmlns="com-wordpress:feed-additions:1">63342337</site>	<item>
+		<title>Yemen&#8217;s Ansar Allah Offers Saudi Arabia Ceasefire Proposal Through Oman</title>
+		<link>https://news.antiwar.com/2026/11/30/yemens-ansar-allah-offers-saudi-arabia-ceasefire-proposal-through-oman/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=yemens-ansar-allah-offers-saudi-arabia-ceasefire-proposal-through-oman</link>
+					<comments>https://news.antiwar.com/2026/11/30/yemens-ansar-allah-offers-saudi-arabia-ceasefire-proposal-through-oman/#comments</comments>
+		
+		<dc:creator><![CDATA[Dave DeCamp]]></dc:creator>
+		<pubDate>Mon, 30 Nov 2026 21:13:59 +0000</pubDate>
+				<category><![CDATA[News]]></category>
+		<category><![CDATA[Saudi Arabia]]></category>
+		<category><![CDATA[Yemen]]></category>
+		<guid isPermaLink="false">https://news.antiwar.com/?p=177543</guid>
+
+					<description><![CDATA[Yemen&#8217;s Ansar Allah has submitted a peace proposal to Saudi Arabia through Omani mediators in an effort to end the war, which Riyadh reignited by bombing the Sanaa International Airport in July. The initiative was announced by Mahdi al-Mashat, chairman of the Sanaa-based Supreme Political Council, which acts as the governing body of Ansar Allah-controlled [&#8230;]]]></description>
+		
+					<wfw:commentRss>https://news.antiwar.com/2026/11/30/yemens-ansar-allah-offers-saudi-arabia-ceasefire-proposal-through-oman/feed/</wfw:commentRss>
+			<slash:comments>2</slash:comments>
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">177543</post-id>	</item>
+		<item>
 		<title>Iran Says Starlink Terminals Are &#8216;Legitimate Spoils of War&#8217;</title>
 		<link>https://news.antiwar.com/2026/11/30/iran-says-starlink-terminals-are-legitimate-spoils-of-war/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=iran-says-starlink-terminals-are-legitimate-spoils-of-war</link>
 					<comments>https://news.antiwar.com/2026/11/30/iran-says-starlink-terminals-are-legitimate-spoils-of-war/#comments</comments>
@@ -192,25 +211,5 @@
 		<enclosure url="https://news.antiwar.com/wp-content/uploads/2026/11/Bm0jVxG5dAKdezd.mp4" length="351291" type="video/mp4" />
 
 		<post-id xmlns="com-wordpress:feed-additions:1">177501</post-id>	</item>
-		<item>
-		<title>Lebanese Officials Support Extending UNIFIL Deadline Beyond December</title>
-		<link>https://news.antiwar.com/2026/11/29/lebanese-officials-support-extending-unifil-deadline-beyond-december/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=lebanese-officials-support-extending-unifil-deadline-beyond-december</link>
-					<comments>https://news.antiwar.com/2026/11/29/lebanese-officials-support-extending-unifil-deadline-beyond-december/#respond</comments>
-		
-		<dc:creator><![CDATA[Jason Ditz]]></dc:creator>
-		<pubDate>Sun, 29 Nov 2026 19:21:35 +0000</pubDate>
-				<category><![CDATA[News]]></category>
-		<category><![CDATA[Israel]]></category>
-		<category><![CDATA[Lebanon]]></category>
-		<category><![CDATA[UNIFIL]]></category>
-		<guid isPermaLink="false">https://news.antiwar.com/?p=177499</guid>
-
-					<description><![CDATA[As the last month of the UN Interim Force in Lebanon (UNIFIL) mandate gets underway, there is still no broad agreement on what exactly should replace the peacekeepers, who have been present in southern Lebanon since 1978. With less and less chance of an agreement being in place by the end of December, there are [&#8230;]]]></description>
-		
-					<wfw:commentRss>https://news.antiwar.com/2026/11/29/lebanese-officials-support-extending-unifil-deadline-beyond-december/feed/</wfw:commentRss>
-			<slash:comments>0</slash:comments>
-		
-		
-		<post-id xmlns="com-wordpress:feed-additions:1">177499</post-id>	</item>
 	</channel>
 </rss>

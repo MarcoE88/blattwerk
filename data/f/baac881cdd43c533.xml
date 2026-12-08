@@ -12,7 +12,7 @@
 	<atom:link href="https://news.antiwar.com/feed/?paged=9" rel="self" type="application/rss+xml" />
 	<link>https://news.antiwar.com</link>
 	<description>Original and up-to-date news</description>
-	<lastBuildDate>Tue, 24 Nov 2026 18:20:16 +0000</lastBuildDate>
+	<lastBuildDate>Wed, 25 Nov 2026 03:14:53 +0000</lastBuildDate>
 	<language>en-US</language>
 	<sy:updatePeriod>
 	hourly	</sy:updatePeriod>
@@ -20,6 +20,25 @@
 	1	</sy:updateFrequency>
 	<generator>https://wordpress.org/?v=7.1.5</generator>
 <site xmlns="com-wordpress:feed-additions:1">63342337</site>	<item>
+		<title>Saudi Airstrikes on Equestrian Club in Yemen Kill Dozens of Horses</title>
+		<link>https://news.antiwar.com/2026/11/24/saudi-airstrikes-on-equestrian-club-in-yemen-kill-dozens-of-horses/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=saudi-airstrikes-on-equestrian-club-in-yemen-kill-dozens-of-horses</link>
+					<comments>https://news.antiwar.com/2026/11/24/saudi-airstrikes-on-equestrian-club-in-yemen-kill-dozens-of-horses/#comments</comments>
+		
+		<dc:creator><![CDATA[Dave DeCamp]]></dc:creator>
+		<pubDate>Tue, 24 Nov 2026 18:50:01 +0000</pubDate>
+				<category><![CDATA[News]]></category>
+		<category><![CDATA[Saudi Arabia]]></category>
+		<category><![CDATA[Yemen]]></category>
+		<guid isPermaLink="false">https://news.antiwar.com/?p=177426</guid>
+
+					<description><![CDATA[Saudi airstrikes hit an equestrian club in the Yemeni capital of Sanaa, killing dozens of horses, Yemeni media has reported, as the US-backed bombing campaign continues to hit civilian areas. The Agriculture Ministry within the Sanaa-based Yemeni government said in a statement that the strikes on the al-Wahda Equestrian Club killed &#8220;30 purebred Arabian horses—a [&#8230;]]]></description>
+		
+					<wfw:commentRss>https://news.antiwar.com/2026/11/24/saudi-airstrikes-on-equestrian-club-in-yemen-kill-dozens-of-horses/feed/</wfw:commentRss>
+			<slash:comments>6</slash:comments>
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">177426</post-id>	</item>
+		<item>
 		<title>Saudi Airstrikes on Buses and Trucks in Southwest Yemen&#8217;s Lahj Province Kill 26</title>
 		<link>https://news.antiwar.com/2026/11/24/saudi-airstrikes-on-buses-and-trucks-in-southwest-yemens-lahj-province-kill-26/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=saudi-airstrikes-on-buses-and-trucks-in-southwest-yemens-lahj-province-kill-26</link>
 					<comments>https://news.antiwar.com/2026/11/24/saudi-airstrikes-on-buses-and-trucks-in-southwest-yemens-lahj-province-kill-26/#comments</comments>
@@ -189,25 +208,5 @@
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">177387</post-id>	</item>
-		<item>
-		<title>Israeli Strike in Gaza Kills UN Employee Working at Well</title>
-		<link>https://news.antiwar.com/2026/11/23/israeli-strike-in-gaza-kills-un-employee-working-at-well/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=israeli-strike-in-gaza-kills-un-employee-working-at-well</link>
-					<comments>https://news.antiwar.com/2026/11/23/israeli-strike-in-gaza-kills-un-employee-working-at-well/#comments</comments>
-		
-		<dc:creator><![CDATA[Dave DeCamp]]></dc:creator>
-		<pubDate>Mon, 23 Nov 2026 17:46:02 +0000</pubDate>
-				<category><![CDATA[News]]></category>
-		<category><![CDATA[Gaza]]></category>
-		<category><![CDATA[Israel]]></category>
-		<guid isPermaLink="false">https://news.antiwar.com/?p=177380</guid>
-
-					<description><![CDATA[An Israeli airstrike in Gaza on Monday killed a worker employed by the UN&#8217;s Palestinian relief agency, UNRWA, as the Israeli military continues its constant violations of the US-backed ceasefire deal. The UNRWA worker, identified as Adel al-Helo, was killed in the Jabalia refugee camp while working at a well, the agency told Reuters. &#8220;The [&#8230;]]]></description>
-		
-					<wfw:commentRss>https://news.antiwar.com/2026/11/23/israeli-strike-in-gaza-kills-un-employee-working-at-well/feed/</wfw:commentRss>
-			<slash:comments>3</slash:comments>
-		
-		<enclosure url="https://d27srd8s9736cr.cloudfront.net/video/UNRWA_Kill.mp4" length="117946202" type="video/mp4" />
-
-		<post-id xmlns="com-wordpress:feed-additions:1">177380</post-id>	</item>
 	</channel>
 </rss>

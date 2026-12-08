@@ -12,7 +12,7 @@
 	<atom:link href="https://news.antiwar.com/feed/?paged=40" rel="self" type="application/rss+xml" />
 	<link>https://news.antiwar.com</link>
 	<description>Original and up-to-date news</description>
-	<lastBuildDate>Wed, 30 Sep 2026 00:54:52 +0000</lastBuildDate>
+	<lastBuildDate>Wed, 30 Sep 2026 14:52:16 +0000</lastBuildDate>
 	<language>en-US</language>
 	<sy:updatePeriod>
 	hourly	</sy:updatePeriod>
@@ -20,6 +20,25 @@
 	1	</sy:updateFrequency>
 	<generator>https://wordpress.org/?v=7.1.5</generator>
 <site xmlns="com-wordpress:feed-additions:1">63342337</site>	<item>
+		<title>Senate Defeats Effort To Require Report on Israeli Killings of US Citizens in the West Bank</title>
+		<link>https://news.antiwar.com/2026/09/30/senate-defeats-effort-to-require-report-on-israeli-killings-of-us-citizens-in-the-west-bank/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=senate-defeats-effort-to-require-report-on-israeli-killings-of-us-citizens-in-the-west-bank</link>
+					<comments>https://news.antiwar.com/2026/09/30/senate-defeats-effort-to-require-report-on-israeli-killings-of-us-citizens-in-the-west-bank/#comments</comments>
+		
+		<dc:creator><![CDATA[Dave DeCamp]]></dc:creator>
+		<pubDate>Wed, 30 Sep 2026 14:52:08 +0000</pubDate>
+				<category><![CDATA[News]]></category>
+		<category><![CDATA[Israel]]></category>
+		<category><![CDATA[Palestine]]></category>
+		<guid isPermaLink="false">https://news.antiwar.com/?p=176077</guid>
+
+					<description><![CDATA[On Tuesday night, the Senate voted against advancing a resolution that would have required the State Department to produce a report on the killing of US citizens by Jewish settlers and Israeli security forces in the Israeli-occupied West Bank. An effort to discharge the resolution failed 47-51, with just one Republican &#8212; Sen. Rand Paul [&#8230;]]]></description>
+		
+					<wfw:commentRss>https://news.antiwar.com/2026/09/30/senate-defeats-effort-to-require-report-on-israeli-killings-of-us-citizens-in-the-west-bank/feed/</wfw:commentRss>
+			<slash:comments>87</slash:comments>
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">176077</post-id>	</item>
+		<item>
 		<title>Axios: US Officials Think Trump Could Order Resumption of Full-Scale Bombing of Iran After Midterms</title>
 		<link>https://news.antiwar.com/2026/09/29/axios-us-officials-think-trump-could-order-resumption-of-full-scale-bombing-of-iran-after-midterms/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=axios-us-officials-think-trump-could-order-resumption-of-full-scale-bombing-of-iran-after-midterms</link>
 					<comments>https://news.antiwar.com/2026/09/29/axios-us-officials-think-trump-could-order-resumption-of-full-scale-bombing-of-iran-after-midterms/#comments</comments>
@@ -187,23 +206,5 @@
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">176035</post-id>	</item>
-		<item>
-		<title>Trump Denies That He Has Offered Iran Sanctions Relief for Nuclear Concessions</title>
-		<link>https://news.antiwar.com/2026/09/28/trump-denies-that-he-has-offered-iran-sanctions-relief-for-nuclear-concessions/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=trump-denies-that-he-has-offered-iran-sanctions-relief-for-nuclear-concessions</link>
-					<comments>https://news.antiwar.com/2026/09/28/trump-denies-that-he-has-offered-iran-sanctions-relief-for-nuclear-concessions/#comments</comments>
-		
-		<dc:creator><![CDATA[Dave DeCamp]]></dc:creator>
-		<pubDate>Mon, 28 Sep 2026 22:38:09 +0000</pubDate>
-				<category><![CDATA[News]]></category>
-		<category><![CDATA[Iran]]></category>
-		<guid isPermaLink="false">https://news.antiwar.com/?p=176031</guid>
-
-					<description><![CDATA[President Trump on Monday denied a report from Axios that said he had offered Iran sanctions relief in exchange for nuclear concessions, calling it a &#8220;hoax.&#8221; &#8220;Axios just released a story that &#8216;Trump&#8217; offered Sanctions Relief and Frozen Funds to Iran. This is untrue. I offered them NOTHING!&#8221; he wrote on Truth Social. &#8220;Axios’ story, [&#8230;]]]></description>
-		
-					<wfw:commentRss>https://news.antiwar.com/2026/09/28/trump-denies-that-he-has-offered-iran-sanctions-relief-for-nuclear-concessions/feed/</wfw:commentRss>
-			<slash:comments>8</slash:comments>
-		
-		
-		<post-id xmlns="com-wordpress:feed-additions:1">176031</post-id>	</item>
 	</channel>
 </rss>

@@ -12,7 +12,7 @@
 	<atom:link href="https://news.antiwar.com/feed/?paged=10" rel="self" type="application/rss+xml" />
 	<link>https://news.antiwar.com</link>
 	<description>Original and up-to-date news</description>
-	<lastBuildDate>Mon, 23 Nov 2026 00:47:54 +0000</lastBuildDate>
+	<lastBuildDate>Mon, 23 Nov 2026 17:46:51 +0000</lastBuildDate>
 	<language>en-US</language>
 	<sy:updatePeriod>
 	hourly	</sy:updatePeriod>
@@ -20,6 +20,26 @@
 	1	</sy:updateFrequency>
 	<generator>https://wordpress.org/?v=7.1.5</generator>
 <site xmlns="com-wordpress:feed-additions:1">63342337</site>	<item>
+		<title>Israeli Strike in Gaza Kills UN Employee Working at Well</title>
+		<link>https://news.antiwar.com/2026/11/23/israeli-strike-in-gaza-kills-un-employee-working-at-well/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=israeli-strike-in-gaza-kills-un-employee-working-at-well</link>
+					<comments>https://news.antiwar.com/2026/11/23/israeli-strike-in-gaza-kills-un-employee-working-at-well/#comments</comments>
+		
+		<dc:creator><![CDATA[Dave DeCamp]]></dc:creator>
+		<pubDate>Mon, 23 Nov 2026 17:46:02 +0000</pubDate>
+				<category><![CDATA[News]]></category>
+		<category><![CDATA[Gaza]]></category>
+		<category><![CDATA[Israel]]></category>
+		<guid isPermaLink="false">https://news.antiwar.com/?p=177380</guid>
+
+					<description><![CDATA[An Israeli airstrike in Gaza on Monday killed a worker employed by the UN&#8217;s Palestinian relief agency, UNRWA, as the Israeli military continues its constant violations of the US-backed ceasefire deal. The UNRWA worker, identified as Adel al-Helo, was killed in the Jabalia refugee camp while working at a well, the agency told Reuters. &#8220;The [&#8230;]]]></description>
+		
+					<wfw:commentRss>https://news.antiwar.com/2026/11/23/israeli-strike-in-gaza-kills-un-employee-working-at-well/feed/</wfw:commentRss>
+			<slash:comments>3</slash:comments>
+		
+		<enclosure url="https://d27srd8s9736cr.cloudfront.net/video/UNRWA_Kill.mp4" length="117946202" type="video/mp4" />
+
+		<post-id xmlns="com-wordpress:feed-additions:1">177380</post-id>	</item>
+		<item>
 		<title>Kushner Doubles Down on Push for NATO-Style Security Guarantees for Ukraine Despite Russian Rejection</title>
 		<link>https://news.antiwar.com/2026/11/22/kushner-doubles-down-on-push-for-nato-style-security-guarantees-for-ukraine-despite-russian-rejection/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=kushner-doubles-down-on-push-for-nato-style-security-guarantees-for-ukraine-despite-russian-rejection</link>
 					<comments>https://news.antiwar.com/2026/11/22/kushner-doubles-down-on-push-for-nato-style-security-guarantees-for-ukraine-despite-russian-rejection/#comments</comments>
@@ -191,23 +211,5 @@
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">177346</post-id>	</item>
-		<item>
-		<title>Iran Rejects Claims of Biological and Chemical Weapons, Compares Them to Iraq War Propaganda</title>
-		<link>https://news.antiwar.com/2026/11/19/iran-rejects-claims-of-biological-and-chemical-weapons-compares-them-to-iraq-war-propaganda/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=iran-rejects-claims-of-biological-and-chemical-weapons-compares-them-to-iraq-war-propaganda</link>
-					<comments>https://news.antiwar.com/2026/11/19/iran-rejects-claims-of-biological-and-chemical-weapons-compares-them-to-iraq-war-propaganda/#comments</comments>
-		
-		<dc:creator><![CDATA[Dave DeCamp]]></dc:creator>
-		<pubDate>Fri, 20 Nov 2026 01:14:11 +0000</pubDate>
-				<category><![CDATA[News]]></category>
-		<category><![CDATA[Iran]]></category>
-		<guid isPermaLink="false">https://news.antiwar.com/?p=177343</guid>
-
-					<description><![CDATA[Iranian Foreign Ministry spokesman Esmaeil Baghaei on Thursday strongly rejected claims that Iran is advancing a chemical and biological weapons program, and compared the allegations to claims the US made about weapons of mass destruction in the lead-up to the 2003 invasion of Iraq. According to media reports, the allegations come from so-called intelligence that [&#8230;]]]></description>
-		
-					<wfw:commentRss>https://news.antiwar.com/2026/11/19/iran-rejects-claims-of-biological-and-chemical-weapons-compares-them-to-iraq-war-propaganda/feed/</wfw:commentRss>
-			<slash:comments>25</slash:comments>
-		
-		
-		<post-id xmlns="com-wordpress:feed-additions:1">177343</post-id>	</item>
 	</channel>
 </rss>

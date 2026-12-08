@@ -12,7 +12,7 @@
 	<atom:link href="https://news.antiwar.com/feed/?paged=75" rel="self" type="application/rss+xml" />
 	<link>https://news.antiwar.com</link>
 	<description>Original and up-to-date news</description>
-	<lastBuildDate>Mon, 27 Jul 2026 22:32:21 +0000</lastBuildDate>
+	<lastBuildDate>Tue, 28 Jul 2026 17:18:11 +0000</lastBuildDate>
 	<language>en-US</language>
 	<sy:updatePeriod>
 	hourly	</sy:updatePeriod>
@@ -20,6 +20,24 @@
 	1	</sy:updateFrequency>
 	<generator>https://wordpress.org/?v=7.1.5</generator>
 <site xmlns="com-wordpress:feed-additions:1">63342337</site>	<item>
+		<title>Poll: 49% of Americans Want Netanyahu Arrested During His Visit to the US</title>
+		<link>https://news.antiwar.com/2026/07/28/poll-49-of-americans-want-netanyahu-arrested-during-his-visit-to-the-us/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=poll-49-of-americans-want-netanyahu-arrested-during-his-visit-to-the-us</link>
+					<comments>https://news.antiwar.com/2026/07/28/poll-49-of-americans-want-netanyahu-arrested-during-his-visit-to-the-us/#comments</comments>
+		
+		<dc:creator><![CDATA[Dave DeCamp]]></dc:creator>
+		<pubDate>Tue, 28 Jul 2026 17:18:02 +0000</pubDate>
+				<category><![CDATA[News]]></category>
+		<category><![CDATA[Israel]]></category>
+		<guid isPermaLink="false">https://news.antiwar.com/?p=174447</guid>
+
+					<description><![CDATA[Nearly half of Americans want Israeli Prime Minister Benjamin Netanyahu to be arrested by US authorities during his visit to the US, according to an Economist/YouGov poll cited by the Israeli newspaper Haaretz. The poll found that 49% of Americans wanted to see Netanyahu arrested, including 74% of Kamala Harris voters and 23% of voters [&#8230;]]]></description>
+		
+					<wfw:commentRss>https://news.antiwar.com/2026/07/28/poll-49-of-americans-want-netanyahu-arrested-during-his-visit-to-the-us/feed/</wfw:commentRss>
+			<slash:comments>39</slash:comments>
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">174447</post-id>	</item>
+		<item>
 		<title>Zelensky To Meet With US Senators as Russia Sanctions Vote Is Expected</title>
 		<link>https://news.antiwar.com/2026/07/27/zelensky-to-meet-with-us-senators-as-russia-sanctions-vote-is-expected/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=zelensky-to-meet-with-us-senators-as-russia-sanctions-vote-is-expected</link>
 					<comments>https://news.antiwar.com/2026/07/27/zelensky-to-meet-with-us-senators-as-russia-sanctions-vote-is-expected/#comments</comments>
@@ -187,24 +205,5 @@
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">174407</post-id>	</item>
-		<item>
-		<title>Yemeni Forces Down Saudi Drone After Exchange of Strikes</title>
-		<link>https://news.antiwar.com/2026/07/26/yemeni-forces-down-saudi-drone-after-exchange-of-strikes/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=yemeni-forces-down-saudi-drone-after-exchange-of-strikes</link>
-					<comments>https://news.antiwar.com/2026/07/26/yemeni-forces-down-saudi-drone-after-exchange-of-strikes/#comments</comments>
-		
-		<dc:creator><![CDATA[Dave DeCamp]]></dc:creator>
-		<pubDate>Sun, 26 Jul 2026 21:12:59 +0000</pubDate>
-				<category><![CDATA[News]]></category>
-		<category><![CDATA[Saudi Arabia]]></category>
-		<category><![CDATA[Yemen]]></category>
-		<guid isPermaLink="false">https://news.antiwar.com/?p=174403</guid>
-
-					<description><![CDATA[Yemen&#8217;s Ansar Allah, also known as the Houthis, said on Sunday that its forces shot down a Saudi drone over northwest Yemen a day after the group launched strikes targeting Saudi oil facilities in response to Saudi strikes in Yemen. Yemeni media published photos of what is said to be the wreckage of a Turkish-made [&#8230;]]]></description>
-		
-					<wfw:commentRss>https://news.antiwar.com/2026/07/26/yemeni-forces-down-saudi-drone-after-exchange-of-strikes/feed/</wfw:commentRss>
-			<slash:comments>3</slash:comments>
-		
-		
-		<post-id xmlns="com-wordpress:feed-additions:1">174403</post-id>	</item>
 	</channel>
 </rss>

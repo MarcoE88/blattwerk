@@ -20,6 +20,23 @@
 	1	</sy:updateFrequency>
 	<generator>https://wordpress.org/?v=7.1.5</generator>
 <site xmlns="com-wordpress:feed-additions:1">63342337</site>	<item>
+		<title>US Kills Four on Suspected Drug Boat</title>
+		<link>https://news.antiwar.com/2026/08/26/us-kills-four-on-suspected-drug-boat/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=us-kills-four-on-suspected-drug-boat</link>
+					<comments>https://news.antiwar.com/2026/08/26/us-kills-four-on-suspected-drug-boat/#comments</comments>
+		
+		<dc:creator><![CDATA[Kyle Anzalone]]></dc:creator>
+		<pubDate>Thu, 27 Aug 2026 01:17:20 +0000</pubDate>
+				<category><![CDATA[News]]></category>
+		<guid isPermaLink="false">https://news.antiwar.com/?p=175241</guid>
+
+					<description><![CDATA[US Southern Command (SOUTHCOM) announced it had targeted a suspected drug boat in the Caribbean Sea, and Green Berets conducted anti-drug operations in Ecuador. President Donald Trump ordered increased military operations in Central and South America against cartels.  “Joint Task Force Western Hemisphere executed a lethal kinetic strike on a go-fast vessel operating along established [&#8230;]]]></description>
+		
+					<wfw:commentRss>https://news.antiwar.com/2026/08/26/us-kills-four-on-suspected-drug-boat/feed/</wfw:commentRss>
+			<slash:comments>14</slash:comments>
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">175241</post-id>	</item>
+		<item>
 		<title>Board of Peace Chief Blasts Israel For Ignoring Gaza Truce</title>
 		<link>https://news.antiwar.com/2026/08/26/board-of-peace-chief-blasts-israel-for-ignoring-gaza-truce/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=board-of-peace-chief-blasts-israel-for-ignoring-gaza-truce</link>
 					<comments>https://news.antiwar.com/2026/08/26/board-of-peace-chief-blasts-israel-for-ignoring-gaza-truce/#comments</comments>
@@ -179,22 +196,5 @@
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">175219</post-id>	</item>
-		<item>
-		<title>US Special Forces Conducting Operations Inside Ecuador</title>
-		<link>https://news.antiwar.com/2026/08/25/us-special-forces-conducting-operations-inside-ecuador/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=us-special-forces-conducting-operations-inside-ecuador</link>
-					<comments>https://news.antiwar.com/2026/08/25/us-special-forces-conducting-operations-inside-ecuador/#comments</comments>
-		
-		<dc:creator><![CDATA[Kyle Anzalone]]></dc:creator>
-		<pubDate>Tue, 25 Aug 2026 23:20:57 +0000</pubDate>
-				<category><![CDATA[News]]></category>
-		<guid isPermaLink="false">https://news.antiwar.com/?p=175210</guid>
-
-					<description><![CDATA[An Ecuadorian official confirmed that US Green Berets were engaged in anti-cartel operations. Earlier this year, President Donald Trump formed a coalition, dubbed Shield of the Americas, that was aimed at combating cartels in Latin and South America.  A local official told AFP and UPI that US special forces have been conducting direct operations against [&#8230;]]]></description>
-		
-					<wfw:commentRss>https://news.antiwar.com/2026/08/25/us-special-forces-conducting-operations-inside-ecuador/feed/</wfw:commentRss>
-			<slash:comments>12</slash:comments>
-		
-		
-		<post-id xmlns="com-wordpress:feed-additions:1">175210</post-id>	</item>
 	</channel>
 </rss>

@@ -12,7 +12,7 @@
 	<atom:link href="https://news.antiwar.com/feed/?paged=53" rel="self" type="application/rss+xml" />
 	<link>https://news.antiwar.com</link>
 	<description>Original and up-to-date news</description>
-	<lastBuildDate>Sun, 06 Sep 2026 20:54:15 +0000</lastBuildDate>
+	<lastBuildDate>Sun, 06 Sep 2026 22:08:10 +0000</lastBuildDate>
 	<language>en-US</language>
 	<sy:updatePeriod>
 	hourly	</sy:updatePeriod>
@@ -20,6 +20,24 @@
 	1	</sy:updateFrequency>
 	<generator>https://wordpress.org/?v=7.1.5</generator>
 <site xmlns="com-wordpress:feed-additions:1">63342337</site>	<item>
+		<title>Over 300 Reported Killed in Days of Heavy Clashes in Yemen</title>
+		<link>https://news.antiwar.com/2026/09/06/over-300-reported-killed-in-days-of-heavy-clashes-in-yemen/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=over-300-reported-killed-in-days-of-heavy-clashes-in-yemen</link>
+					<comments>https://news.antiwar.com/2026/09/06/over-300-reported-killed-in-days-of-heavy-clashes-in-yemen/#comments</comments>
+		
+		<dc:creator><![CDATA[Dave DeCamp]]></dc:creator>
+		<pubDate>Sun, 06 Sep 2026 22:08:02 +0000</pubDate>
+				<category><![CDATA[News]]></category>
+		<category><![CDATA[Yemen]]></category>
+		<guid isPermaLink="false">https://news.antiwar.com/?p=175475</guid>
+
+					<description><![CDATA[Over 300 people have been killed in days of clashes in southwestern Yemen, causing many civilians to flee the area, AFP reported on Sunday, as the war in the country has reignited following escalations that began in the wake of Saudi Arabia&#8217;s July airstrikes that targeted the Sanaa International Airport. The report cited sources in [&#8230;]]]></description>
+		
+					<wfw:commentRss>https://news.antiwar.com/2026/09/06/over-300-reported-killed-in-days-of-heavy-clashes-in-yemen/feed/</wfw:commentRss>
+			<slash:comments>1</slash:comments>
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">175475</post-id>	</item>
+		<item>
 		<title>Witkoff and Kushner Visit Kyiv for First Time After Meeting Putin in Moscow</title>
 		<link>https://news.antiwar.com/2026/09/06/witkoff-and-kushner-visit-kyiv-for-first-time-after-meeting-putin-in-moscow/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=witkoff-and-kushner-visit-kyiv-for-first-time-after-meeting-putin-in-moscow</link>
 					<comments>https://news.antiwar.com/2026/09/06/witkoff-and-kushner-visit-kyiv-for-first-time-after-meeting-putin-in-moscow/#comments</comments>
@@ -188,23 +206,5 @@
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">175431</post-id>	</item>
-		<item>
-		<title>Iran Says It Launched Attacks on US Bases in Kuwait, UAE</title>
-		<link>https://news.antiwar.com/2026/09/03/iran-says-it-launched-attacks-on-us-bases-in-kuwait-uae/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=iran-says-it-launched-attacks-on-us-bases-in-kuwait-uae</link>
-					<comments>https://news.antiwar.com/2026/09/03/iran-says-it-launched-attacks-on-us-bases-in-kuwait-uae/#comments</comments>
-		
-		<dc:creator><![CDATA[Dave DeCamp]]></dc:creator>
-		<pubDate>Thu, 03 Sep 2026 18:52:27 +0000</pubDate>
-				<category><![CDATA[News]]></category>
-		<category><![CDATA[Iran]]></category>
-		<guid isPermaLink="false">https://news.antiwar.com/?p=175428</guid>
-
-					<description><![CDATA[The Iranian Army has announced that its forces launched missile and drone attacks targeting US bases in Kuwait and the UAE, attacks that it said were a response to the US strikes against Iran on Tuesday that killed civilians and soldiers. According to Iran&#8217;s PressTV, the Iranian Army, officially known as the Islamic Republic of [&#8230;]]]></description>
-		
-					<wfw:commentRss>https://news.antiwar.com/2026/09/03/iran-says-it-launched-attacks-on-us-bases-in-kuwait-uae/feed/</wfw:commentRss>
-			<slash:comments>25</slash:comments>
-		
-		
-		<post-id xmlns="com-wordpress:feed-additions:1">175428</post-id>	</item>
 	</channel>
 </rss>

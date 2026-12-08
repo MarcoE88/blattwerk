@@ -20,6 +20,24 @@
 	1	</sy:updateFrequency>
 	<generator>https://wordpress.org/?v=7.1.5</generator>
 <site xmlns="com-wordpress:feed-additions:1">63342337</site>	<item>
+		<title>Iran Says It Launched Attacks on US Bases in Kuwait, UAE</title>
+		<link>https://news.antiwar.com/2026/09/03/iran-says-it-launched-attacks-on-us-bases-in-kuwait-uae/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=iran-says-it-launched-attacks-on-us-bases-in-kuwait-uae</link>
+					<comments>https://news.antiwar.com/2026/09/03/iran-says-it-launched-attacks-on-us-bases-in-kuwait-uae/#comments</comments>
+		
+		<dc:creator><![CDATA[Dave DeCamp]]></dc:creator>
+		<pubDate>Thu, 03 Sep 2026 18:52:27 +0000</pubDate>
+				<category><![CDATA[News]]></category>
+		<category><![CDATA[Iran]]></category>
+		<guid isPermaLink="false">https://news.antiwar.com/?p=175428</guid>
+
+					<description><![CDATA[The Iranian Army has announced that its forces launched missile and drone attacks targeting US bases in Kuwait and the UAE, attacks that it said were a response to the US strikes against Iran on Tuesday that killed civilians and soldiers. According to Iran&#8217;s PressTV, the Iranian Army, officially known as the Islamic Republic of [&#8230;]]]></description>
+		
+					<wfw:commentRss>https://news.antiwar.com/2026/09/03/iran-says-it-launched-attacks-on-us-bases-in-kuwait-uae/feed/</wfw:commentRss>
+			<slash:comments>25</slash:comments>
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">175428</post-id>	</item>
+		<item>
 		<title>First of Five Lebanese Civilians Released by Israel After Nearly a Year in Detention</title>
 		<link>https://news.antiwar.com/2026/09/03/first-of-five-lebanese-civilians-released-by-israel-after-nearly-a-year-in-detention/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=first-of-five-lebanese-civilians-released-by-israel-after-nearly-a-year-in-detention</link>
 					<comments>https://news.antiwar.com/2026/09/03/first-of-five-lebanese-civilians-released-by-israel-after-nearly-a-year-in-detention/#comments</comments>
@@ -188,23 +206,5 @@
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">175396</post-id>	</item>
-		<item>
-		<title>US Strike Hits Wedding in Southern Iran, Killing at Least Five People: Deputy Governor</title>
-		<link>https://news.antiwar.com/2026/09/01/us-strike-hits-wedding-in-southern-iran-killing-at-least-five-people-deputy-governor/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=us-strike-hits-wedding-in-southern-iran-killing-at-least-five-people-deputy-governor</link>
-					<comments>https://news.antiwar.com/2026/09/01/us-strike-hits-wedding-in-southern-iran-killing-at-least-five-people-deputy-governor/#comments</comments>
-		
-		<dc:creator><![CDATA[Dave DeCamp]]></dc:creator>
-		<pubDate>Tue, 01 Sep 2026 22:58:21 +0000</pubDate>
-				<category><![CDATA[News]]></category>
-		<category><![CDATA[Iran]]></category>
-		<guid isPermaLink="false">https://news.antiwar.com/?p=175384</guid>
-
-					<description><![CDATA[A US strike in southern Iran on Tuesday hit a residential building where a wedding reception was taking place, according to local Iranian officials and the Iranian Red Crescent. Ahmad Nafisi, the deputy governor of Iran&#8217;s Hormozgan Province, told Iranian media the strike hit a home in the city of Kuhestak in Hormozgan&#8217;s Sirik county [&#8230;]]]></description>
-		
-					<wfw:commentRss>https://news.antiwar.com/2026/09/01/us-strike-hits-wedding-in-southern-iran-killing-at-least-five-people-deputy-governor/feed/</wfw:commentRss>
-			<slash:comments>23</slash:comments>
-		
-		
-		<post-id xmlns="com-wordpress:feed-additions:1">175384</post-id>	</item>
 	</channel>
 </rss>

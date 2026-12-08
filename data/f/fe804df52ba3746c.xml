@@ -12,7 +12,7 @@
 	<atom:link href="https://news.antiwar.com/feed/?paged=16" rel="self" type="application/rss+xml" />
 	<link>https://news.antiwar.com</link>
 	<description>Original and up-to-date news</description>
-	<lastBuildDate>Wed, 11 Nov 2026 18:42:08 +0000</lastBuildDate>
+	<lastBuildDate>Wed, 11 Nov 2026 18:44:55 +0000</lastBuildDate>
 	<language>en-US</language>
 	<sy:updatePeriod>
 	hourly	</sy:updatePeriod>
@@ -20,6 +20,25 @@
 	1	</sy:updateFrequency>
 	<generator>https://wordpress.org/?v=7.1.5</generator>
 <site xmlns="com-wordpress:feed-additions:1">63342337</site>	<item>
+		<title>Growing Food Insecurity in Lebanon: Over a Million Face Acute Shortages</title>
+		<link>https://news.antiwar.com/2026/11/11/growing-food-insecurity-in-lebanon-over-a-million-face-acute-shortages/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=growing-food-insecurity-in-lebanon-over-a-million-face-acute-shortages</link>
+					<comments>https://news.antiwar.com/2026/11/11/growing-food-insecurity-in-lebanon-over-a-million-face-acute-shortages/#respond</comments>
+		
+		<dc:creator><![CDATA[Jason Ditz]]></dc:creator>
+		<pubDate>Wed, 11 Nov 2026 18:44:55 +0000</pubDate>
+				<category><![CDATA[News]]></category>
+		<category><![CDATA[Israel]]></category>
+		<category><![CDATA[Lebanon]]></category>
+		<guid isPermaLink="false">https://news.antiwar.com/?p=177126</guid>
+
+					<description><![CDATA[Ongoing wars and occupations have left many in Lebanon in an increasingly precarious situation. Officials have reported that some 22.5% of all of Lebanon’s farmland has been damaged or burned over the course of the war, and that’s creating shortfalls in food supplies. The UN warned today that over a million people in Lebanon are [&#8230;]]]></description>
+		
+					<wfw:commentRss>https://news.antiwar.com/2026/11/11/growing-food-insecurity-in-lebanon-over-a-million-face-acute-shortages/feed/</wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">177126</post-id>	</item>
+		<item>
 		<title>Rezaei Says Iran Will Target &#8216;Distant American Bases&#8217; If the US Attacks Again</title>
 		<link>https://news.antiwar.com/2026/11/11/rezaei-says-iran-will-target-distant-american-bases-if-the-us-attacks-again/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=rezaei-says-iran-will-target-distant-american-bases-if-the-us-attacks-again</link>
 					<comments>https://news.antiwar.com/2026/11/11/rezaei-says-iran-will-target-distant-american-bases-if-the-us-attacks-again/#comments</comments>
@@ -184,25 +203,5 @@
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">177088</post-id>	</item>
-		<item>
-		<title>Israeli Troops Attack Journalists Covering Their Actions in Southwest Syria</title>
-		<link>https://news.antiwar.com/2026/11/10/israeli-troops-attack-journalists-covering-their-actions-in-southwest-syria/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=israeli-troops-attack-journalists-covering-their-actions-in-southwest-syria</link>
-					<comments>https://news.antiwar.com/2026/11/10/israeli-troops-attack-journalists-covering-their-actions-in-southwest-syria/#respond</comments>
-		
-		<dc:creator><![CDATA[Jason Ditz]]></dc:creator>
-		<pubDate>Tue, 10 Nov 2026 18:07:27 +0000</pubDate>
-				<category><![CDATA[News]]></category>
-		<category><![CDATA[Israel]]></category>
-		<category><![CDATA[Quneitra]]></category>
-		<category><![CDATA[Syria]]></category>
-		<guid isPermaLink="false">https://news.antiwar.com/?p=177083</guid>
-
-					<description><![CDATA[Israeli forces have been carrying out a growing number of operations across southwest Syria in recent weeks. 35 distinct incursions were documented against Quneitra and Daraa Governorates in the past week alone. That’s attracting a lot of attention and some journalists. Multiple journalists were covering the incursions from the villages of Bir Ajam and al-Buriqa, [&#8230;]]]></description>
-		
-					<wfw:commentRss>https://news.antiwar.com/2026/11/10/israeli-troops-attack-journalists-covering-their-actions-in-southwest-syria/feed/</wfw:commentRss>
-			<slash:comments>0</slash:comments>
-		
-		
-		<post-id xmlns="com-wordpress:feed-additions:1">177083</post-id>	</item>
 	</channel>
 </rss>

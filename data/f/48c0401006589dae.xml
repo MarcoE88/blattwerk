@@ -12,7 +12,7 @@
 	<atom:link href="https://news.antiwar.com/feed/?paged=7" rel="self" type="application/rss+xml" />
 	<link>https://news.antiwar.com</link>
 	<description>Original and up-to-date news</description>
-	<lastBuildDate>Sun, 29 Nov 2026 18:42:57 +0000</lastBuildDate>
+	<lastBuildDate>Sun, 29 Nov 2026 19:21:35 +0000</lastBuildDate>
 	<language>en-US</language>
 	<sy:updatePeriod>
 	hourly	</sy:updatePeriod>
@@ -20,6 +20,26 @@
 	1	</sy:updateFrequency>
 	<generator>https://wordpress.org/?v=7.1.5</generator>
 <site xmlns="com-wordpress:feed-additions:1">63342337</site>	<item>
+		<title>Lebanese Officials Support Extending UNIFIL Deadline Beyond December</title>
+		<link>https://news.antiwar.com/2026/11/29/lebanese-officials-support-extending-unifil-deadline-beyond-december/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=lebanese-officials-support-extending-unifil-deadline-beyond-december</link>
+					<comments>https://news.antiwar.com/2026/11/29/lebanese-officials-support-extending-unifil-deadline-beyond-december/#respond</comments>
+		
+		<dc:creator><![CDATA[Jason Ditz]]></dc:creator>
+		<pubDate>Sun, 29 Nov 2026 19:21:35 +0000</pubDate>
+				<category><![CDATA[News]]></category>
+		<category><![CDATA[Israel]]></category>
+		<category><![CDATA[Lebanon]]></category>
+		<category><![CDATA[UNIFIL]]></category>
+		<guid isPermaLink="false">https://news.antiwar.com/?p=177499</guid>
+
+					<description><![CDATA[As the last month of the UN Interim Force in Lebanon (UNIFIL) mandate gets underway, there is still no broad agreement on what exactly should replace the peacekeepers, who have been present in southern Lebanon since 1978. With less and less chance of an agreement being in place by the end of December, there are [&#8230;]]]></description>
+		
+					<wfw:commentRss>https://news.antiwar.com/2026/11/29/lebanese-officials-support-extending-unifil-deadline-beyond-december/feed/</wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">177499</post-id>	</item>
+		<item>
 		<title>Doctors Without Borders Condemns Israeli Strike That Killed Two of Its Staff in Gaza</title>
 		<link>https://news.antiwar.com/2026/11/29/doctors-without-borders-condemns-israeli-strike-that-killed-two-of-its-staff-in-gaza/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=doctors-without-borders-condemns-israeli-strike-that-killed-two-of-its-staff-in-gaza</link>
 					<comments>https://news.antiwar.com/2026/11/29/doctors-without-borders-condemns-israeli-strike-that-killed-two-of-its-staff-in-gaza/#comments</comments>
@@ -188,25 +208,5 @@
 		<enclosure url="https://news.antiwar.com/wp-content/uploads/2026/11/Libya-Drone.mp4" length="1983295" type="video/mp4" />
 
 		<post-id xmlns="com-wordpress:feed-additions:1">177462</post-id>	</item>
-		<item>
-		<title>Israel Releases Syrian Civilian Detained in Overnight Raid on Southwest Syria Town</title>
-		<link>https://news.antiwar.com/2026/11/25/israel-releases-syrian-civilian-detained-in-overnight-raid-on-southwest-syria-town/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=israel-releases-syrian-civilian-detained-in-overnight-raid-on-southwest-syria-town</link>
-					<comments>https://news.antiwar.com/2026/11/25/israel-releases-syrian-civilian-detained-in-overnight-raid-on-southwest-syria-town/#respond</comments>
-		
-		<dc:creator><![CDATA[Jason Ditz]]></dc:creator>
-		<pubDate>Wed, 25 Nov 2026 19:39:02 +0000</pubDate>
-				<category><![CDATA[News]]></category>
-		<category><![CDATA[Israel]]></category>
-		<category><![CDATA[Quneitra]]></category>
-		<category><![CDATA[Syria]]></category>
-		<guid isPermaLink="false">https://news.antiwar.com/?p=177459</guid>
-
-					<description><![CDATA[Israeli operations in southwestern Syria’s Quneitra Governorate have centered in the area around the town of Jbata al-Khashab over the past 48 hours, with the IDF establishing a checkpoint to search passersby on the road between Jbata al-Khashab and Ayn al-Bayda. Overnight, Israeli forces also raided Jbata al-Khashab to search homes, and captured one local [&#8230;]]]></description>
-		
-					<wfw:commentRss>https://news.antiwar.com/2026/11/25/israel-releases-syrian-civilian-detained-in-overnight-raid-on-southwest-syria-town/feed/</wfw:commentRss>
-			<slash:comments>0</slash:comments>
-		
-		
-		<post-id xmlns="com-wordpress:feed-additions:1">177459</post-id>	</item>
 	</channel>
 </rss>

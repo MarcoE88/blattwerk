@@ -20,6 +20,26 @@
 	1	</sy:updateFrequency>
 	<generator>https://wordpress.org/?v=7.1.5</generator>
 <site xmlns="com-wordpress:feed-additions:1">63342337</site>	<item>
+		<title>Israeli Strikes in Gaza Kill at Least Eight Palestinians Over Three Days as Relentless Attacks Continue</title>
+		<link>https://news.antiwar.com/2026/09/27/israeli-strikes-in-gaza-kill-at-least-eight-palestinians-over-three-days-as-relentless-attacks-continue/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=israeli-strikes-in-gaza-kill-at-least-eight-palestinians-over-three-days-as-relentless-attacks-continue</link>
+					<comments>https://news.antiwar.com/2026/09/27/israeli-strikes-in-gaza-kill-at-least-eight-palestinians-over-three-days-as-relentless-attacks-continue/#comments</comments>
+		
+		<dc:creator><![CDATA[Dave DeCamp]]></dc:creator>
+		<pubDate>Sun, 27 Sep 2026 18:58:00 +0000</pubDate>
+				<category><![CDATA[News]]></category>
+		<category><![CDATA[Gaza]]></category>
+		<category><![CDATA[Israel]]></category>
+		<category><![CDATA[Palestine]]></category>
+		<guid isPermaLink="false">https://news.antiwar.com/?p=175983</guid>
+
+					<description><![CDATA[Israeli attacks in Gaza have killed at least eight Palestinians over the past three days, according to the Gaza Health Ministry, as the IDF continues its constant violations of the so-called ceasefire deal that was signed in October 2025. The Health Ministry said on Saturday that at least six Palestinians were killed and 38 were [&#8230;]]]></description>
+		
+					<wfw:commentRss>https://news.antiwar.com/2026/09/27/israeli-strikes-in-gaza-kill-at-least-eight-palestinians-over-three-days-as-relentless-attacks-continue/feed/</wfw:commentRss>
+			<slash:comments>3</slash:comments>
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">175983</post-id>	</item>
+		<item>
 		<title>Israeli Strikes Surge Across Southern Lebanon in Latest Escalation</title>
 		<link>https://news.antiwar.com/2026/09/27/israeli-strikes-surge-across-southern-lebanon-in-latest-escalation/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=israeli-strikes-surge-across-southern-lebanon-in-latest-escalation</link>
 					<comments>https://news.antiwar.com/2026/09/27/israeli-strikes-surge-across-southern-lebanon-in-latest-escalation/#comments</comments>
@@ -187,24 +207,5 @@
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">175948</post-id>	</item>
-		<item>
-		<title>Israel Continues to Pound Southern Lebanon, But Reportedly Reduces Deployment of Ground Troops</title>
-		<link>https://news.antiwar.com/2026/09/24/israel-continues-to-pound-southern-lebanon-but-reportedly-reduces-deployment-of-ground-troops/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=israel-continues-to-pound-southern-lebanon-but-reportedly-reduces-deployment-of-ground-troops</link>
-					<comments>https://news.antiwar.com/2026/09/24/israel-continues-to-pound-southern-lebanon-but-reportedly-reduces-deployment-of-ground-troops/#comments</comments>
-		
-		<dc:creator><![CDATA[Jason Ditz]]></dc:creator>
-		<pubDate>Thu, 24 Sep 2026 17:37:07 +0000</pubDate>
-				<category><![CDATA[News]]></category>
-		<category><![CDATA[Israel]]></category>
-		<category><![CDATA[Lebanon]]></category>
-		<guid isPermaLink="false">https://news.antiwar.com/?p=175950</guid>
-
-					<description><![CDATA[Thursday’s reports appear like most other days with respect to Israeli operations in southern Lebanon. Artillery strikes were persistent across the region, and Israeli drones were attacking populated areas, including the area near a restaurant in Nabatieh al-Fawqa. But at the same time, Israeli Army Radio was reporting something that was more of a surprise, [&#8230;]]]></description>
-		
-					<wfw:commentRss>https://news.antiwar.com/2026/09/24/israel-continues-to-pound-southern-lebanon-but-reportedly-reduces-deployment-of-ground-troops/feed/</wfw:commentRss>
-			<slash:comments>2</slash:comments>
-		
-		
-		<post-id xmlns="com-wordpress:feed-additions:1">175950</post-id>	</item>
 	</channel>
 </rss>

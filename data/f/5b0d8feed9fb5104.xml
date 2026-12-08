@@ -12,7 +12,7 @@
 	<atom:link href="https://news.antiwar.com/feed/?paged=25" rel="self" type="application/rss+xml" />
 	<link>https://news.antiwar.com</link>
 	<description>Original and up-to-date news</description>
-	<lastBuildDate>Mon, 26 Oct 2026 22:36:58 +0000</lastBuildDate>
+	<lastBuildDate>Tue, 27 Oct 2026 00:39:15 +0000</lastBuildDate>
 	<language>en-US</language>
 	<sy:updatePeriod>
 	hourly	</sy:updatePeriod>
@@ -20,6 +20,25 @@
 	1	</sy:updateFrequency>
 	<generator>https://wordpress.org/?v=7.1.5</generator>
 <site xmlns="com-wordpress:feed-additions:1">63342337</site>	<item>
+		<title>Civilians Reported Killed by Jordanian Airstrikes in Syria</title>
+		<link>https://news.antiwar.com/2026/10/26/civilians-reported-killed-by-jordanian-airstrikes-in-syria/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=civilians-reported-killed-by-jordanian-airstrikes-in-syria</link>
+					<comments>https://news.antiwar.com/2026/10/26/civilians-reported-killed-by-jordanian-airstrikes-in-syria/#comments</comments>
+		
+		<dc:creator><![CDATA[Dave DeCamp]]></dc:creator>
+		<pubDate>Tue, 27 Oct 2026 00:39:07 +0000</pubDate>
+				<category><![CDATA[News]]></category>
+		<category><![CDATA[Jordan]]></category>
+		<category><![CDATA[Syria]]></category>
+		<guid isPermaLink="false">https://news.antiwar.com/?p=176722</guid>
+
+					<description><![CDATA[The Jordanian military on Monday launched airstrikes in southern Syria, a bombing that Amman framed as retaliation for the October 23 attack on St. George&#8217;s Orthodox Church in Jordan&#8217;s western Karak province, which killed nine Christians who were attending a funeral. The strikes hit multiple locations in Syria&#8217;s Suwayda and Daraa provinces, and according to [&#8230;]]]></description>
+		
+					<wfw:commentRss>https://news.antiwar.com/2026/10/26/civilians-reported-killed-by-jordanian-airstrikes-in-syria/feed/</wfw:commentRss>
+			<slash:comments>1</slash:comments>
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">176722</post-id>	</item>
+		<item>
 		<title>Ukrainian Drone Attack on Russian City of Voronezh Kills Three, Injures 29</title>
 		<link>https://news.antiwar.com/2026/10/26/ukrainian-drone-attack-on-russian-city-of-voronezh-kills-three-injures-29/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=ukrainian-drone-attack-on-russian-city-of-voronezh-kills-three-injures-29</link>
 					<comments>https://news.antiwar.com/2026/10/26/ukrainian-drone-attack-on-russian-city-of-voronezh-kills-three-injures-29/#comments</comments>
@@ -192,23 +211,5 @@
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">176687</post-id>	</item>
-		<item>
-		<title>Musk Says Ukraine Violated Starlink Terms of Service by Using It For Offensive Drone Attacks</title>
-		<link>https://news.antiwar.com/2026/10/25/musk-says-ukraine-violated-starlink-terms-of-service-by-using-it-for-offensive-drone-attacks/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=musk-says-ukraine-violated-starlink-terms-of-service-by-using-it-for-offensive-drone-attacks</link>
-					<comments>https://news.antiwar.com/2026/10/25/musk-says-ukraine-violated-starlink-terms-of-service-by-using-it-for-offensive-drone-attacks/#comments</comments>
-		
-		<dc:creator><![CDATA[Dave DeCamp]]></dc:creator>
-		<pubDate>Sun, 25 Oct 2026 19:30:24 +0000</pubDate>
-				<category><![CDATA[News]]></category>
-		<category><![CDATA[Ukraine]]></category>
-		<guid isPermaLink="false">https://news.antiwar.com/?p=176684</guid>
-
-					<description><![CDATA[SpaceX owner Elon Musk wrote in a post on X on Saturday that Ukraine had violated Starlink&#8217;s terms of service by using the satellite internet service for offensive drone attacks and said that the &#8220;loophole&#8221; allowing those attacks had been closed. &#8220;Ukraine military violated Starlink terms of service and used it for offensive drone strikes [&#8230;]]]></description>
-		
-					<wfw:commentRss>https://news.antiwar.com/2026/10/25/musk-says-ukraine-violated-starlink-terms-of-service-by-using-it-for-offensive-drone-attacks/feed/</wfw:commentRss>
-			<slash:comments>8</slash:comments>
-		
-		
-		<post-id xmlns="com-wordpress:feed-additions:1">176684</post-id>	</item>
 	</channel>
 </rss>

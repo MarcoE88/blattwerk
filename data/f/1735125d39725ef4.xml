@@ -20,6 +20,25 @@
 	1	</sy:updateFrequency>
 	<generator>https://wordpress.org/?v=7.1.5</generator>
 <site xmlns="com-wordpress:feed-additions:1">63342337</site>	<item>
+		<title>Israeli Helicopters Kill Six Men in Southwest Syria</title>
+		<link>https://news.antiwar.com/2026/12/06/israeli-helicopters-kill-six-men-in-southwest-syria/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=israeli-helicopters-kill-six-men-in-southwest-syria</link>
+					<comments>https://news.antiwar.com/2026/12/06/israeli-helicopters-kill-six-men-in-southwest-syria/#comments</comments>
+		
+		<dc:creator><![CDATA[Jason Ditz]]></dc:creator>
+		<pubDate>Sun, 06 Dec 2026 18:35:18 +0000</pubDate>
+				<category><![CDATA[News]]></category>
+		<category><![CDATA[Israel]]></category>
+		<category><![CDATA[Syria]]></category>
+		<guid isPermaLink="false">https://news.antiwar.com/?p=177682</guid>
+
+					<description><![CDATA[Israel launches incursions into southwest Syria several times daily, mostly damaging agricultural land, searching civilian homes, occasionally capturing a shepherd for interrogation. Casualties are relatively rare, however, with the last fatality coming around late October. This weekend though, the Israeli military carried out an operation against the Yarmouk River Basin in Daraa Governorate, with attack [&#8230;]]]></description>
+		
+					<wfw:commentRss>https://news.antiwar.com/2026/12/06/israeli-helicopters-kill-six-men-in-southwest-syria/feed/</wfw:commentRss>
+			<slash:comments>2</slash:comments>
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">177682</post-id>	</item>
+		<item>
 		<title>Yemenis Hold Funeral for 10 Girls Massacred by Saudi Attack in Yemen&#8217;s Saada</title>
 		<link>https://news.antiwar.com/2026/12/06/yemenis-hold-funeral-for-10-girls-massacred-by-saudi-attack-in-yemens-saada/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=yemenis-hold-funeral-for-10-girls-massacred-by-saudi-attack-in-yemens-saada</link>
 					<comments>https://news.antiwar.com/2026/12/06/yemenis-hold-funeral-for-10-girls-massacred-by-saudi-attack-in-yemens-saada/#comments</comments>
@@ -187,25 +206,5 @@
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">177639</post-id>	</item>
-		<item>
-		<title>Ansar Allah Strike on Saudi Arabia Kills Commander of Syrian Navy: Report</title>
-		<link>https://news.antiwar.com/2026/12/03/ansar-allah-strike-on-saudi-arabia-kills-commander-of-syrian-navy-report/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=ansar-allah-strike-on-saudi-arabia-kills-commander-of-syrian-navy-report</link>
-					<comments>https://news.antiwar.com/2026/12/03/ansar-allah-strike-on-saudi-arabia-kills-commander-of-syrian-navy-report/#comments</comments>
-		
-		<dc:creator><![CDATA[Dave DeCamp]]></dc:creator>
-		<pubDate>Thu, 03 Dec 2026 18:59:31 +0000</pubDate>
-				<category><![CDATA[News]]></category>
-		<category><![CDATA[Saudi Arabia]]></category>
-		<category><![CDATA[Syria]]></category>
-		<category><![CDATA[Yemen]]></category>
-		<guid isPermaLink="false">https://news.antiwar.com/?p=177638</guid>
-
-					<description><![CDATA[The commander of Syria&#8217;s navy and three other senior Syrian officers were killed by a strike on Saudi Arabia launched by Ansar Allah, also known as the Houthis, according to a report from The Associated Press. The Syrian and Saudi defense ministries claimed the officers were killed as a result of an accident during a [&#8230;]]]></description>
-		
-					<wfw:commentRss>https://news.antiwar.com/2026/12/03/ansar-allah-strike-on-saudi-arabia-kills-commander-of-syrian-navy-report/feed/</wfw:commentRss>
-			<slash:comments>8</slash:comments>
-		
-		
-		<post-id xmlns="com-wordpress:feed-additions:1">177638</post-id>	</item>
 	</channel>
 </rss>

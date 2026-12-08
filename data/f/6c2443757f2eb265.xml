@@ -20,6 +20,24 @@
 	1	</sy:updateFrequency>
 	<generator>https://wordpress.org/?v=7.1.5</generator>
 <site xmlns="com-wordpress:feed-additions:1">63342337</site>	<item>
+		<title>US Africa Command Launches 82nd Airstrike in Somalia Of the Year</title>
+		<link>https://news.antiwar.com/2026/09/15/us-africa-command-launches-82nd-airstrike-in-somalia-of-the-year/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=us-africa-command-launches-82nd-airstrike-in-somalia-of-the-year</link>
+					<comments>https://news.antiwar.com/2026/09/15/us-africa-command-launches-82nd-airstrike-in-somalia-of-the-year/#comments</comments>
+		
+		<dc:creator><![CDATA[Dave DeCamp]]></dc:creator>
+		<pubDate>Tue, 15 Sep 2026 21:28:43 +0000</pubDate>
+				<category><![CDATA[News]]></category>
+		<category><![CDATA[Somalia]]></category>
+		<guid isPermaLink="false">https://news.antiwar.com/?p=175687</guid>
+
+					<description><![CDATA[US Africa Command on Monday night announced that its forces launched another airstrike in Somalia, as the Trump administration continues its record-shattering bombing campaign in the country. AFRICOM said the strike targeted al-Shabaab in the vicinity of Saacow, a village in Somalia&#8217;s southern Lower Juba region. The command offered no other details about the attack, [&#8230;]]]></description>
+		
+					<wfw:commentRss>https://news.antiwar.com/2026/09/15/us-africa-command-launches-82nd-airstrike-in-somalia-of-the-year/feed/</wfw:commentRss>
+			<slash:comments>4</slash:comments>
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">175687</post-id>	</item>
+		<item>
 		<title>Israeli Attacks in Gaza Kill at Least Five Palestinians, Including Two Children</title>
 		<link>https://news.antiwar.com/2026/09/15/israeli-attacks-in-gaza-kill-at-least-five-palestinians-including-two-children/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=israeli-attacks-in-gaza-kill-at-least-five-palestinians-including-two-children</link>
 					<comments>https://news.antiwar.com/2026/09/15/israeli-attacks-in-gaza-kill-at-least-five-palestinians-including-two-children/#comments</comments>
@@ -186,24 +204,5 @@
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">175648</post-id>	</item>
-		<item>
-		<title>Israeli Attacks in Gaza Kill Two Palestinians, Injure More Than 20 as IDF Continues Constant Truce Violations</title>
-		<link>https://news.antiwar.com/2026/09/14/israeli-attacks-in-gaza-kill-two-palestinians-injure-more-than-20-as-idf-continues-constant-truce-violations/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=israeli-attacks-in-gaza-kill-two-palestinians-injure-more-than-20-as-idf-continues-constant-truce-violations</link>
-					<comments>https://news.antiwar.com/2026/09/14/israeli-attacks-in-gaza-kill-two-palestinians-injure-more-than-20-as-idf-continues-constant-truce-violations/#comments</comments>
-		
-		<dc:creator><![CDATA[Dave DeCamp]]></dc:creator>
-		<pubDate>Mon, 14 Sep 2026 17:49:11 +0000</pubDate>
-				<category><![CDATA[News]]></category>
-		<category><![CDATA[Gaza]]></category>
-		<category><![CDATA[Israel]]></category>
-		<guid isPermaLink="false">https://news.antiwar.com/?p=175644</guid>
-
-					<description><![CDATA[At least two Palestinians were killed, and more than 20 were injured by Israeli attacks in Gaza on Monday, according to reports from the Strip, as the IDF continues its constant violations of the US-backed ceasefire deal. The Palestinian news agency WAFA reported that an Israeli strike in Khan Younis, southern Gaza, killed one person [&#8230;]]]></description>
-		
-					<wfw:commentRss>https://news.antiwar.com/2026/09/14/israeli-attacks-in-gaza-kill-two-palestinians-injure-more-than-20-as-idf-continues-constant-truce-violations/feed/</wfw:commentRss>
-			<slash:comments>4</slash:comments>
-		
-		
-		<post-id xmlns="com-wordpress:feed-additions:1">175644</post-id>	</item>
 	</channel>
 </rss>

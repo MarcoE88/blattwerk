@@ -20,6 +20,24 @@
 	1	</sy:updateFrequency>
 	<generator>https://wordpress.org/?v=7.1.5</generator>
 <site xmlns="com-wordpress:feed-additions:1">63342337</site>	<item>
+		<title>US Strikes Iran&#8217;s Qeshm Island: Wall Street Journal</title>
+		<link>https://news.antiwar.com/2026/11/02/us-strikes-irans-qeshm-island-wall-street-journal/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=us-strikes-irans-qeshm-island-wall-street-journal</link>
+					<comments>https://news.antiwar.com/2026/11/02/us-strikes-irans-qeshm-island-wall-street-journal/#comments</comments>
+		
+		<dc:creator><![CDATA[Dave DeCamp]]></dc:creator>
+		<pubDate>Tue, 03 Nov 2026 01:29:25 +0000</pubDate>
+				<category><![CDATA[News]]></category>
+		<category><![CDATA[Iran]]></category>
+		<guid isPermaLink="false">https://news.antiwar.com/?p=176895</guid>
+
+					<description><![CDATA[The US bombed Iran&#8217;s Qeshm Island on Monday, The Wall Street Journal has reported, an attack that came as President Trump was downplaying the prospects of renewed full-scale war with the Islamic Republic ahead of the US midterm elections. Iranian media reported earlier in the day that five explosions were heard in Qeshm and that [&#8230;]]]></description>
+		
+					<wfw:commentRss>https://news.antiwar.com/2026/11/02/us-strikes-irans-qeshm-island-wall-street-journal/feed/</wfw:commentRss>
+			<slash:comments>16</slash:comments>
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">176895</post-id>	</item>
+		<item>
 		<title>Ahead of Midterms, Trump Touts Drop in Oil Prices, Says People &#8216;Feel Like There Will Not Be a War With Iran&#8217;</title>
 		<link>https://news.antiwar.com/2026/11/02/ahead-of-midterms-trump-touts-drop-in-oil-prices-says-people-feel-like-there-will-not-be-a-war-with-iran/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=ahead-of-midterms-trump-touts-drop-in-oil-prices-says-people-feel-like-there-will-not-be-a-war-with-iran</link>
 					<comments>https://news.antiwar.com/2026/11/02/ahead-of-midterms-trump-touts-drop-in-oil-prices-says-people-feel-like-there-will-not-be-a-war-with-iran/#comments</comments>
@@ -192,24 +210,5 @@
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">176853</post-id>	</item>
-		<item>
-		<title>Saudi Attacks in Yemen Have Killed 232 Civilians Since July: Health Ministry</title>
-		<link>https://news.antiwar.com/2026/11/01/saudi-attacks-in-yemen-have-killed-232-civilians-since-july-health-ministry/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=saudi-attacks-in-yemen-have-killed-232-civilians-since-july-health-ministry</link>
-					<comments>https://news.antiwar.com/2026/11/01/saudi-attacks-in-yemen-have-killed-232-civilians-since-july-health-ministry/#comments</comments>
-		
-		<dc:creator><![CDATA[Dave DeCamp]]></dc:creator>
-		<pubDate>Sun, 01 Nov 2026 21:21:09 +0000</pubDate>
-				<category><![CDATA[News]]></category>
-		<category><![CDATA[Saudi Arabia]]></category>
-		<category><![CDATA[Yemen]]></category>
-		<guid isPermaLink="false">https://news.antiwar.com/?p=176849</guid>
-
-					<description><![CDATA[Saudi attacks in Yemen have killed at least 232 civilians, including 68 children and 35 women, since Riyadh reignited the war by bombing the Sanaa International Airport on July 13, the Health Ministry within the Ansar Allah-led Yemeni government said on Saturday. On top of the deaths, the Health Ministry said that 536 civilians, including [&#8230;]]]></description>
-		
-					<wfw:commentRss>https://news.antiwar.com/2026/11/01/saudi-attacks-in-yemen-have-killed-232-civilians-since-july-health-ministry/feed/</wfw:commentRss>
-			<slash:comments>5</slash:comments>
-		
-		
-		<post-id xmlns="com-wordpress:feed-additions:1">176849</post-id>	</item>
 	</channel>
 </rss>

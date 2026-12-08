@@ -12,7 +12,7 @@
 	<atom:link href="https://news.antiwar.com/feed/?paged=13" rel="self" type="application/rss+xml" />
 	<link>https://news.antiwar.com</link>
 	<description>Original and up-to-date news</description>
-	<lastBuildDate>Tue, 17 Nov 2026 18:55:45 +0000</lastBuildDate>
+	<lastBuildDate>Tue, 17 Nov 2026 19:27:03 +0000</lastBuildDate>
 	<language>en-US</language>
 	<sy:updatePeriod>
 	hourly	</sy:updatePeriod>
@@ -20,6 +20,24 @@
 	1	</sy:updateFrequency>
 	<generator>https://wordpress.org/?v=7.1.5</generator>
 <site xmlns="com-wordpress:feed-additions:1">63342337</site>	<item>
+		<title>Iran Rejects CNN&#8217;s Report on &#8216;Dirty Bomb&#8217; Plot as &#8216;Baseless&#8217;</title>
+		<link>https://news.antiwar.com/2026/11/17/iran-rejects-cnns-report-on-dirty-bomb-plot-as-baseless/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=iran-rejects-cnns-report-on-dirty-bomb-plot-as-baseless</link>
+					<comments>https://news.antiwar.com/2026/11/17/iran-rejects-cnns-report-on-dirty-bomb-plot-as-baseless/#comments</comments>
+		
+		<dc:creator><![CDATA[Dave DeCamp]]></dc:creator>
+		<pubDate>Tue, 17 Nov 2026 19:01:02 +0000</pubDate>
+				<category><![CDATA[News]]></category>
+		<category><![CDATA[Iran]]></category>
+		<guid isPermaLink="false">https://news.antiwar.com/?p=177246</guid>
+
+					<description><![CDATA[The Iranian Foreign Ministry on Tuesday rejected a report from CNN that claimed US intelligence indicates Iran was developing plans for a &#8220;dirty bomb&#8221; or chemical weapons attack in Washington, DC, as &#8220;baseless.&#8221; In his statement, Esmaeil Baghaei also referenced a report from The New York Times that suggested Iranian dams may be linked to [&#8230;]]]></description>
+		
+					<wfw:commentRss>https://news.antiwar.com/2026/11/17/iran-rejects-cnns-report-on-dirty-bomb-plot-as-baseless/feed/</wfw:commentRss>
+			<slash:comments>39</slash:comments>
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">177246</post-id>	</item>
+		<item>
 		<title>France Wants to Replace UNIFIL Peacekeepers in Lebanon; Israel Aims to Block Plan</title>
 		<link>https://news.antiwar.com/2026/11/17/france-wants-to-replace-unifil-peacekeepers-in-lebanon-israel-aims-to-block-plan/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=france-wants-to-replace-unifil-peacekeepers-in-lebanon-israel-aims-to-block-plan</link>
 					<comments>https://news.antiwar.com/2026/11/17/france-wants-to-replace-unifil-peacekeepers-in-lebanon-israel-aims-to-block-plan/#comments</comments>
@@ -189,24 +207,5 @@
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">177209</post-id>	</item>
-		<item>
-		<title>Saudi Airstrikes in Yemen Kill Five Civilians, Injure 32 Over 24 Hours: Health Ministry</title>
-		<link>https://news.antiwar.com/2026/11/16/saudi-airstrikes-in-yemen-kill-five-civilians-injure-35-over-24-hours-health-ministry/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=saudi-airstrikes-in-yemen-kill-five-civilians-injure-35-over-24-hours-health-ministry</link>
-					<comments>https://news.antiwar.com/2026/11/16/saudi-airstrikes-in-yemen-kill-five-civilians-injure-35-over-24-hours-health-ministry/#comments</comments>
-		
-		<dc:creator><![CDATA[Dave DeCamp]]></dc:creator>
-		<pubDate>Mon, 16 Nov 2026 18:40:15 +0000</pubDate>
-				<category><![CDATA[News]]></category>
-		<category><![CDATA[Saudi Arabia]]></category>
-		<category><![CDATA[Yemen]]></category>
-		<guid isPermaLink="false">https://news.antiwar.com/?p=177208</guid>
-
-					<description><![CDATA[US-backed Saudi airstrikes in Yemen have killed at least five civilians and wounded 32 over 24 hours, the Health Ministry within the Ansar Allah-led Yemeni government said on Monday. The Health Ministry said on Telegram that the Saudi attacks &#8220;targeted civilian homes and service facilities in the capital, Sanaa, and the governorates of Taiz, Lahj, [&#8230;]]]></description>
-		
-					<wfw:commentRss>https://news.antiwar.com/2026/11/16/saudi-airstrikes-in-yemen-kill-five-civilians-injure-35-over-24-hours-health-ministry/feed/</wfw:commentRss>
-			<slash:comments>1</slash:comments>
-		
-		
-		<post-id xmlns="com-wordpress:feed-additions:1">177208</post-id>	</item>
 	</channel>
 </rss>
