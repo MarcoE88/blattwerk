@@ -1,0 +1,1008 @@
+<?xml version="1.0" encoding="UTF-8"?><rss version="2.0"
+	xmlns:content="http://purl.org/rss/1.0/modules/content/"
+	xmlns:wfw="http://wellformedweb.org/CommentAPI/"
+	xmlns:dc="http://purl.org/dc/elements/1.1/"
+	xmlns:atom="http://www.w3.org/2005/Atom"
+	xmlns:sy="http://purl.org/rss/1.0/modules/syndication/"
+	xmlns:slash="http://purl.org/rss/1.0/modules/slash/"
+	xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd"
+xmlns:podcast="https://podcastindex.org/namespace/1.0"
+xmlns:rawvoice="https://blubrry.com/developer/rawvoice-rss/"
+>
+
+<channel>
+	<title>Page 6 &#8211; The Last American Vagabond</title>
+	<atom:link href="https://www.thelastamericanvagabond.com/feed/?paged=6" rel="self" type="application/rss+xml" />
+	<link>https://www.thelastamericanvagabond.com</link>
+	<description>TRAVELING THE WORLD, WRITING WHAT THE PEOPLE NEED TO KNOW.</description>
+	<lastBuildDate>Fri, 15 May 2026 21:35:20 +0000</lastBuildDate>
+	<language>en-US</language>
+	<sy:updatePeriod>
+	hourly	</sy:updatePeriod>
+	<sy:updateFrequency>
+	1	</sy:updateFrequency>
+	
+
+<image>
+	<url>https://www.thelastamericanvagabond.com/wp-content/uploads/2022/08/cropped-Vagabond-Square-Logo-32x32.jpg</url>
+	<title>Page 6 &#8211; The Last American Vagabond</title>
+	<link>https://www.thelastamericanvagabond.com</link>
+	<width>32</width>
+	<height>32</height>
+</image> 
+	<atom:link rel="hub" href="https://pubsubhubbub.appspot.com/" />
+	<itunes:author>Ryan Cristián</itunes:author>
+	<itunes:explicit>false</itunes:explicit>
+	<itunes:image href="https://www.thelastamericanvagabond.com/wp-content/uploads/2020/10/Vagabond-Square-Logo-1400x1400_v2.jpg" />
+	<copyright>&#xA9; 2014 by Ryan Cristian All Rights Reserved</copyright>
+	<podcast:license>&#xA9; 2014 by Ryan Cristian All Rights Reserved</podcast:license>
+	<podcast:medium>podcast</podcast:medium>
+	<image>
+		<title>Page 6 &#8211; The Last American Vagabond</title>
+		<url>https://www.thelastamericanvagabond.com/wp-content/uploads/2020/10/Vagabond-Square-Logo-1400x1400_v2.jpg</url>
+		<link>https://www.thelastamericanvagabond.com</link>
+	</image>
+	<itunes:category text="Health &amp; Fitness">
+		<itunes:category text="Alternative Health" />
+	</itunes:category>
+	<itunes:category text="Society &amp; Culture">
+		<itunes:category text="Philosophy" />
+	</itunes:category>
+	<rawvoice:rating>TV-MA</rawvoice:rating>
+	<rawvoice:donate href="https://www.paypal.com/us/cgi-bin/webscr?cmd=_flow&amp;SESSION=QXdco5OmAEKSAlOapX2KHGO0-3dkod9COI6jj8r4A6sjXHBXtEKAEMcytWq&amp;dispatch=5885d80a13c0db1f8e263663d3faee8dcce3e160f5b9538489e17951d2c62172">Help Keep Us People Funded And Free Of Corporate Constraints</rawvoice:donate>
+	<podcast:funding url="https://www.paypal.com/us/cgi-bin/webscr?cmd=_flow&amp;SESSION=QXdco5OmAEKSAlOapX2KHGO0-3dkod9COI6jj8r4A6sjXHBXtEKAEMcytWq&amp;dispatch=5885d80a13c0db1f8e263663d3faee8dcce3e160f5b9538489e17951d2c62172">Help Keep Us People Funded And Free Of Corporate Constraints</podcast:funding>
+	<podcast:podping usesPodping="true" />
+	<rawvoice:subscribe feed="https://www.thelastamericanvagabond.com/feed/?paged=6" itunes="https://itunes.apple.com/us/podcast/the-last-american-vagabond/id1121126451?mt=2"></rawvoice:subscribe>
+<site xmlns="com-wordpress:feed-additions:1">107069710</site>	<item>
+		<title>HondurasGate &#038; The Technocratic Takeover Of South America</title>
+		<link>https://www.thelastamericanvagabond.com/honduras-gate-technocratic-takeover-south-america/</link>
+					<comments>https://www.thelastamericanvagabond.com/honduras-gate-technocratic-takeover-south-america/#comments</comments>
+		
+		<dc:creator><![CDATA[Ryan Cristián]]></dc:creator>
+		<pubDate>Thu, 14 May 2026 00:04:56 +0000</pubDate>
+				<category><![CDATA[Artificial Intelligence]]></category>
+		<category><![CDATA[Biometrics]]></category>
+		<category><![CDATA[Conspiracy]]></category>
+		<category><![CDATA[Daily Wrap Up]]></category>
+		<category><![CDATA[Domestic Policy]]></category>
+		<category><![CDATA[Foreign Policy]]></category>
+		<category><![CDATA[Geopolitics]]></category>
+		<category><![CDATA[Globalism]]></category>
+		<category><![CDATA[Government]]></category>
+		<category><![CDATA[Podcast]]></category>
+		<category><![CDATA[Police State]]></category>
+		<category><![CDATA[Politics]]></category>
+		<category><![CDATA[Propaganda]]></category>
+		<category><![CDATA[Psychological Operations]]></category>
+		<category><![CDATA[Regime Change]]></category>
+		<category><![CDATA[Revolution]]></category>
+		<category><![CDATA[Ryan Cristian]]></category>
+		<category><![CDATA[Social Change]]></category>
+		<category><![CDATA[Social Engineering]]></category>
+		<category><![CDATA[Surveillance]]></category>
+		<category><![CDATA[Technology]]></category>
+		<category><![CDATA[Top News]]></category>
+		<category><![CDATA[World]]></category>
+		<category><![CDATA[AI]]></category>
+		<category><![CDATA[China]]></category>
+		<category><![CDATA[Data Centers]]></category>
+		<category><![CDATA[Donald Trump]]></category>
+		<category><![CDATA[Honduras]]></category>
+		<category><![CDATA[HondurasGate]]></category>
+		<category><![CDATA[Israel]]></category>
+		<category><![CDATA[Juan Orlando Hernández]]></category>
+		<category><![CDATA[Network State]]></category>
+		<category><![CDATA[Prospera]]></category>
+		<category><![CDATA[regime change]]></category>
+		<category><![CDATA[technocracy]]></category>
+		<category><![CDATA[The Daily Wrap Up]]></category>
+		<category><![CDATA[ZEDE]]></category>
+		<guid isPermaLink="false">https://www.thelastamericanvagabond.com/?p=73189</guid>
+
+					<description><![CDATA[<p>Welcome to The Daily Wrap Up, an in-depth investigatory show dedicated to bringing you the most relevant independent news, as we see it, from the last 24 hours (5/13/26). As always, take the information discussed in the video below and research it for yourself, and come to your own conclusions. Anyone telling you what the<a class="read-more-link" href="https://www.thelastamericanvagabond.com/honduras-gate-technocratic-takeover-south-america/">  Read More...</a></p>
+<p>The post <a rel="nofollow" href="https://www.thelastamericanvagabond.com/honduras-gate-technocratic-takeover-south-america/">HondurasGate &#038; The Technocratic Takeover Of South America</a> appeared first on <a rel="nofollow" href="https://www.thelastamericanvagabond.com">The Last American Vagabond</a>.</p>
+]]></description>
+		
+					<wfw:commentRss>https://www.thelastamericanvagabond.com/honduras-gate-technocratic-takeover-south-america/feed/</wfw:commentRss>
+			<slash:comments>2</slash:comments>
+		
+				<enclosure url="https://media.blubrry.com/last_american_vagabond/ins.blubrry.com/last_american_vagabond/TDWU-5-13-26.m4a" length="142423948" type="audio/x-m4a" />
+
+				<itunes:episodeType>full</itunes:episodeType>
+<post-id xmlns="com-wordpress:feed-additions:1">73189</post-id>	</item>
+		<item>
+		<title>The Fauci That Got Away, Trump&#8217;s Iran Loss &#038; Accepting The Hard Truth That Israel Controls US Policy</title>
+		<link>https://www.thelastamericanvagabond.com/fauci-iran-israel-controls-us-policy/</link>
+					<comments>https://www.thelastamericanvagabond.com/fauci-iran-israel-controls-us-policy/#comments</comments>
+		
+		<dc:creator><![CDATA[Ryan Cristián]]></dc:creator>
+		<pubDate>Mon, 11 May 2026 22:40:56 +0000</pubDate>
+				<category><![CDATA[Conspiracy]]></category>
+		<category><![CDATA[Daily Wrap Up]]></category>
+		<category><![CDATA[Domestic Policy]]></category>
+		<category><![CDATA[Foreign Policy]]></category>
+		<category><![CDATA[Geopolitics]]></category>
+		<category><![CDATA[Globalism]]></category>
+		<category><![CDATA[Government]]></category>
+		<category><![CDATA[Human Rights]]></category>
+		<category><![CDATA[Military]]></category>
+		<category><![CDATA[Podcast]]></category>
+		<category><![CDATA[Politics]]></category>
+		<category><![CDATA[Propaganda]]></category>
+		<category><![CDATA[Psychological Operations]]></category>
+		<category><![CDATA[Regime Change]]></category>
+		<category><![CDATA[Ryan Cristian]]></category>
+		<category><![CDATA[Social Engineering]]></category>
+		<category><![CDATA[Top News]]></category>
+		<category><![CDATA[War Crimes]]></category>
+		<category><![CDATA[World]]></category>
+		<category><![CDATA[End Times]]></category>
+		<category><![CDATA[false flag]]></category>
+		<category><![CDATA[Fauci]]></category>
+		<category><![CDATA[Gaza]]></category>
+		<category><![CDATA[Hantavirus]]></category>
+		<category><![CDATA[Iran]]></category>
+		<category><![CDATA[Iraq]]></category>
+		<category><![CDATA[Israel]]></category>
+		<category><![CDATA[Lebanon]]></category>
+		<category><![CDATA[Netanyahu]]></category>
+		<category><![CDATA[Pete Hegseth]]></category>
+		<category><![CDATA[Strait of Hormuz]]></category>
+		<category><![CDATA[The Daily Wrap Up]]></category>
+		<category><![CDATA[Two Party Illusion]]></category>
+		<category><![CDATA[US foreign policy]]></category>
+		<guid isPermaLink="false">https://www.thelastamericanvagabond.com/?p=73163</guid>
+
+					<description><![CDATA[<p>Welcome to The Daily Wrap Up, an in-depth investigatory show dedicated to bringing you the most relevant independent news, as we see it, from the last 24 hours (5/11/26). As always, take the information discussed in the video below and research it for yourself, and come to your own conclusions. Anyone telling you what the<a class="read-more-link" href="https://www.thelastamericanvagabond.com/fauci-iran-israel-controls-us-policy/">  Read More...</a></p>
+<p>The post <a rel="nofollow" href="https://www.thelastamericanvagabond.com/fauci-iran-israel-controls-us-policy/">The Fauci That Got Away, Trump&#8217;s Iran Loss &#038; Accepting The Hard Truth That Israel Controls US Policy</a> appeared first on <a rel="nofollow" href="https://www.thelastamericanvagabond.com">The Last American Vagabond</a>.</p>
+]]></description>
+		
+					<wfw:commentRss>https://www.thelastamericanvagabond.com/fauci-iran-israel-controls-us-policy/feed/</wfw:commentRss>
+			<slash:comments>1</slash:comments>
+		
+				<enclosure url="https://media.blubrry.com/last_american_vagabond/ins.blubrry.com/last_american_vagabond/TDWU-5-11-16.m4a" length="229495160" type="audio/x-m4a" />
+
+				<itunes:episodeType>full</itunes:episodeType>
+<post-id xmlns="com-wordpress:feed-additions:1">73163</post-id>	</item>
+		<item>
+		<title>Israel Calls For Direct Strikes On Iranian Civilian Infrastructure As It Targets Lebanese Civilians</title>
+		<link>https://www.thelastamericanvagabond.com/israel-iran-infrastructure-lebanon/</link>
+					<comments>https://www.thelastamericanvagabond.com/israel-iran-infrastructure-lebanon/#comments</comments>
+		
+		<dc:creator><![CDATA[Ryan Cristián]]></dc:creator>
+		<pubDate>Sat, 09 May 2026 17:37:24 +0000</pubDate>
+				<category><![CDATA[Daily Wrap Up]]></category>
+		<category><![CDATA[Domestic Policy]]></category>
+		<category><![CDATA[Energy]]></category>
+		<category><![CDATA[Environment]]></category>
+		<category><![CDATA[Foreign Policy]]></category>
+		<category><![CDATA[Geopolitics]]></category>
+		<category><![CDATA[Globalism]]></category>
+		<category><![CDATA[Government]]></category>
+		<category><![CDATA[Human Rights]]></category>
+		<category><![CDATA[Military]]></category>
+		<category><![CDATA[Podcast]]></category>
+		<category><![CDATA[Politics]]></category>
+		<category><![CDATA[Propaganda]]></category>
+		<category><![CDATA[Psychological Operations]]></category>
+		<category><![CDATA[Regime Change]]></category>
+		<category><![CDATA[Ryan Cristian]]></category>
+		<category><![CDATA[Social Engineering]]></category>
+		<category><![CDATA[Top News]]></category>
+		<category><![CDATA[War Crimes]]></category>
+		<category><![CDATA[World]]></category>
+		<category><![CDATA[Iran]]></category>
+		<category><![CDATA[Israel]]></category>
+		<category><![CDATA[Kharg Island]]></category>
+		<category><![CDATA[Lebanon]]></category>
+		<category><![CDATA[Strait of Hormuz]]></category>
+		<category><![CDATA[The Daily Wrap Up]]></category>
+		<category><![CDATA[UFO]]></category>
+		<category><![CDATA[US foreign policy]]></category>
+		<guid isPermaLink="false">https://www.thelastamericanvagabond.com/?p=73120</guid>
+
+					<description><![CDATA[<p>Welcome to The Daily Wrap Up, an in-depth investigatory show dedicated to bringing you the most relevant independent news, as we see it, from the last 24 hours (5/6/26). As always, take the information discussed in the video below and research it for yourself, and come to your own conclusions. Anyone telling you what the<a class="read-more-link" href="https://www.thelastamericanvagabond.com/israel-iran-infrastructure-lebanon/">  Read More...</a></p>
+<p>The post <a rel="nofollow" href="https://www.thelastamericanvagabond.com/israel-iran-infrastructure-lebanon/">Israel Calls For Direct Strikes On Iranian Civilian Infrastructure As It Targets Lebanese Civilians</a> appeared first on <a rel="nofollow" href="https://www.thelastamericanvagabond.com">The Last American Vagabond</a>.</p>
+]]></description>
+		
+					<wfw:commentRss>https://www.thelastamericanvagabond.com/israel-iran-infrastructure-lebanon/feed/</wfw:commentRss>
+			<slash:comments>2</slash:comments>
+		
+				<enclosure url="https://media.blubrry.com/last_american_vagabond/ins.blubrry.com/last_american_vagabond/TDWU-5-9-26.m4a" length="76931330" type="audio/x-m4a" />
+
+				<itunes:episodeType>full</itunes:episodeType>
+<post-id xmlns="com-wordpress:feed-additions:1">73120</post-id>	</item>
+		<item>
+		<title>Hrvoje Morić Interview &#8211; Is A Multipolar World Order The Solution Or Just The Next Trap?</title>
+		<link>https://www.thelastamericanvagabond.com/hrvoje-moric-interview-5-7-26/</link>
+					<comments>https://www.thelastamericanvagabond.com/hrvoje-moric-interview-5-7-26/#respond</comments>
+		
+		<dc:creator><![CDATA[Ryan Cristián]]></dc:creator>
+		<pubDate>Fri, 08 May 2026 20:10:56 +0000</pubDate>
+				<category><![CDATA[Business]]></category>
+		<category><![CDATA[Conspiracy]]></category>
+		<category><![CDATA[Economy]]></category>
+		<category><![CDATA[Energy]]></category>
+		<category><![CDATA[Geopolitics]]></category>
+		<category><![CDATA[Globalism]]></category>
+		<category><![CDATA[Government]]></category>
+		<category><![CDATA[History]]></category>
+		<category><![CDATA[Interviews]]></category>
+		<category><![CDATA[Podcast]]></category>
+		<category><![CDATA[Politics]]></category>
+		<category><![CDATA[Propaganda]]></category>
+		<category><![CDATA[Psychological Operations]]></category>
+		<category><![CDATA[Ryan Cristian]]></category>
+		<category><![CDATA[Social Engineering]]></category>
+		<category><![CDATA[Technology]]></category>
+		<category><![CDATA[Top News]]></category>
+		<category><![CDATA[World]]></category>
+		<category><![CDATA[BRICS]]></category>
+		<category><![CDATA[Geopolitics & Empire]]></category>
+		<category><![CDATA[Hrvoje Morić]]></category>
+		<category><![CDATA[Iran]]></category>
+		<category><![CDATA[Mulitipolar]]></category>
+		<category><![CDATA[Network State]]></category>
+		<category><![CDATA[Strait of Hormuz]]></category>
+		<category><![CDATA[technocracy]]></category>
+		<category><![CDATA[The Great Reset]]></category>
+		<guid isPermaLink="false">https://www.thelastamericanvagabond.com/?p=73096</guid>
+
+					<description><![CDATA[<p>Joining me today is Hrvoje Morić, here to discuss the global power transition that appears to be taking place. We discuss his recent article,&#160;&#8220;Multipolarity As World Government 3.0 &#38; Its Pied Pipers,&#8221; and the possibility that the multipolar world order that is being presented as the solution to the current reality is nothing more than<a class="read-more-link" href="https://www.thelastamericanvagabond.com/hrvoje-moric-interview-5-7-26/">  Read More...</a></p>
+<p>The post <a rel="nofollow" href="https://www.thelastamericanvagabond.com/hrvoje-moric-interview-5-7-26/">Hrvoje Morić Interview &#8211; Is A Multipolar World Order The Solution Or Just The Next Trap?</a> appeared first on <a rel="nofollow" href="https://www.thelastamericanvagabond.com">The Last American Vagabond</a>.</p>
+]]></description>
+		
+					<wfw:commentRss>https://www.thelastamericanvagabond.com/hrvoje-moric-interview-5-7-26/feed/</wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+				<enclosure url="https://media.blubrry.com/last_american_vagabond/ins.blubrry.com/last_american_vagabond/Hrvoje_Moric_Interview-5-7-26.m4a" length="73332229" type="audio/x-m4a" />
+
+				<itunes:episodeType>full</itunes:episodeType>
+<post-id xmlns="com-wordpress:feed-additions:1">73096</post-id>	</item>
+		<item>
+		<title>Iran Destroyed Over 228 US Military Targets, The Failed False Flags &#038; Trump&#8217;s Insider Information</title>
+		<link>https://www.thelastamericanvagabond.com/iran-false-flag-trump-insider-info/</link>
+					<comments>https://www.thelastamericanvagabond.com/iran-false-flag-trump-insider-info/#comments</comments>
+		
+		<dc:creator><![CDATA[Ryan Cristián]]></dc:creator>
+		<pubDate>Wed, 06 May 2026 22:53:16 +0000</pubDate>
+				<category><![CDATA[Conspiracy]]></category>
+		<category><![CDATA[Constitutional Rights]]></category>
+		<category><![CDATA[Daily Wrap Up]]></category>
+		<category><![CDATA[Domestic Policy]]></category>
+		<category><![CDATA[Energy]]></category>
+		<category><![CDATA[Foreign Policy]]></category>
+		<category><![CDATA[Geopolitics]]></category>
+		<category><![CDATA[Globalism]]></category>
+		<category><![CDATA[Government]]></category>
+		<category><![CDATA[Health]]></category>
+		<category><![CDATA[Human Rights]]></category>
+		<category><![CDATA[Military]]></category>
+		<category><![CDATA[Podcast]]></category>
+		<category><![CDATA[Politics]]></category>
+		<category><![CDATA[Propaganda]]></category>
+		<category><![CDATA[Psychological Operations]]></category>
+		<category><![CDATA[Ryan Cristian]]></category>
+		<category><![CDATA[Social Engineering]]></category>
+		<category><![CDATA[Top News]]></category>
+		<category><![CDATA[War Crimes]]></category>
+		<category><![CDATA[World]]></category>
+		<category><![CDATA[Donald Trump]]></category>
+		<category><![CDATA[Eagles’ Wings]]></category>
+		<category><![CDATA[fake news]]></category>
+		<category><![CDATA[false flag]]></category>
+		<category><![CDATA[Fauci]]></category>
+		<category><![CDATA[Insider Information]]></category>
+		<category><![CDATA[Iran]]></category>
+		<category><![CDATA[Israel]]></category>
+		<category><![CDATA[MAM]]></category>
+		<category><![CDATA[Sen. Louise Lucas]]></category>
+		<category><![CDATA[The Daily Wrap Up]]></category>
+		<category><![CDATA[UAE]]></category>
+		<category><![CDATA[US foreign policy]]></category>
+		<category><![CDATA[Zionism]]></category>
+		<guid isPermaLink="false">https://www.thelastamericanvagabond.com/?p=73056</guid>
+
+					<description><![CDATA[<p>Welcome to The Daily Wrap Up, an in-depth investigatory show dedicated to bringing you the most relevant independent news, as we see it, from the last 24 hours (5/6/26). As always, take the information discussed in the video below and research it for yourself, and come to your own conclusions. Anyone telling you what the<a class="read-more-link" href="https://www.thelastamericanvagabond.com/iran-false-flag-trump-insider-info/">  Read More...</a></p>
+<p>The post <a rel="nofollow" href="https://www.thelastamericanvagabond.com/iran-false-flag-trump-insider-info/">Iran Destroyed Over 228 US Military Targets, The Failed False Flags &#038; Trump&#8217;s Insider Information</a> appeared first on <a rel="nofollow" href="https://www.thelastamericanvagabond.com">The Last American Vagabond</a>.</p>
+]]></description>
+		
+					<wfw:commentRss>https://www.thelastamericanvagabond.com/iran-false-flag-trump-insider-info/feed/</wfw:commentRss>
+			<slash:comments>3</slash:comments>
+		
+				<enclosure url="https://media.blubrry.com/last_american_vagabond/ins.blubrry.com/last_american_vagabond/TDWU-5-6-26.m4a" length="211019348" type="audio/x-m4a" />
+
+				<itunes:episodeType>full</itunes:episodeType>
+<post-id xmlns="com-wordpress:feed-additions:1">73056</post-id>	</item>
+		<item>
+		<title>IMA: How to Deal With Authorities – #SolutionsWatch</title>
+		<link>https://www.thelastamericanvagabond.com/ima-how-to-deal-with-authorities-solutionswatch/</link>
+					<comments>https://www.thelastamericanvagabond.com/ima-how-to-deal-with-authorities-solutionswatch/#respond</comments>
+		
+		<dc:creator><![CDATA[Ryan Cristián]]></dc:creator>
+		<pubDate>Wed, 06 May 2026 19:21:32 +0000</pubDate>
+				<category><![CDATA[Constitutional Rights]]></category>
+		<category><![CDATA[Derrick Broze]]></category>
+		<category><![CDATA[Domestic Policy]]></category>
+		<category><![CDATA[Government]]></category>
+		<category><![CDATA[Human Rights]]></category>
+		<category><![CDATA[Independent Media Alliance]]></category>
+		<category><![CDATA[Podcast]]></category>
+		<category><![CDATA[Police State]]></category>
+		<category><![CDATA[Politics]]></category>
+		<category><![CDATA[Privacy]]></category>
+		<category><![CDATA[Propaganda]]></category>
+		<category><![CDATA[Psychological Operations]]></category>
+		<category><![CDATA[Ryan Cristian]]></category>
+		<category><![CDATA[Social Change]]></category>
+		<category><![CDATA[Social Engineering]]></category>
+		<category><![CDATA[Top News]]></category>
+		<category><![CDATA[Anarchism]]></category>
+		<category><![CDATA[IMA]]></category>
+		<category><![CDATA[James Corbett]]></category>
+		<category><![CDATA[Libertarianism]]></category>
+		<category><![CDATA[Prospera]]></category>
+		<category><![CDATA[Solutions Watch]]></category>
+		<category><![CDATA[statism]]></category>
+		<category><![CDATA[Two Party Illusion]]></category>
+		<category><![CDATA[Voluntaryism]]></category>
+		<guid isPermaLink="false">https://www.thelastamericanvagabond.com/?p=73050</guid>
+
+					<description><![CDATA[<p>Today, the Independent Media Alliance (IMA) brings you a panel focused on solutions. A TLAV viewer reached out recently asking if we could set up such an IMA panel, and of course I thought of James Corbett and his outstanding #SolutionsWatch segment (we plan to make this overlap a regular occurrence). Today’s focus is guided<a class="read-more-link" href="https://www.thelastamericanvagabond.com/ima-how-to-deal-with-authorities-solutionswatch/">  Read More...</a></p>
+<p>The post <a rel="nofollow" href="https://www.thelastamericanvagabond.com/ima-how-to-deal-with-authorities-solutionswatch/">IMA: How to Deal With Authorities – #SolutionsWatch</a> appeared first on <a rel="nofollow" href="https://www.thelastamericanvagabond.com">The Last American Vagabond</a>.</p>
+]]></description>
+		
+					<wfw:commentRss>https://www.thelastamericanvagabond.com/ima-how-to-deal-with-authorities-solutionswatch/feed/</wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+				<enclosure url="https://media.blubrry.com/last_american_vagabond/ins.blubrry.com/last_american_vagabond/IMA-How_to_Deal_With_Authorities-5-5-26.m4a" length="96372713" type="audio/x-m4a" />
+
+				<itunes:episodeType>full</itunes:episodeType>
+<post-id xmlns="com-wordpress:feed-additions:1">73050</post-id>	</item>
+		<item>
+		<title>Derrick Broze Interview &#8211; The Zampolli-Melania Pact Allegations &#038; It&#8217;s Geopolitical Implications</title>
+		<link>https://www.thelastamericanvagabond.com/derrick-broze-interview-5-3-26/</link>
+					<comments>https://www.thelastamericanvagabond.com/derrick-broze-interview-5-3-26/#respond</comments>
+		
+		<dc:creator><![CDATA[Ryan Cristián]]></dc:creator>
+		<pubDate>Wed, 06 May 2026 17:11:20 +0000</pubDate>
+				<category><![CDATA[Conspiracy]]></category>
+		<category><![CDATA[Derrick Broze]]></category>
+		<category><![CDATA[Domestic Policy]]></category>
+		<category><![CDATA[Foreign Policy]]></category>
+		<category><![CDATA[Government]]></category>
+		<category><![CDATA[Interviews]]></category>
+		<category><![CDATA[Podcast]]></category>
+		<category><![CDATA[Politics]]></category>
+		<category><![CDATA[Propaganda]]></category>
+		<category><![CDATA[Ryan Cristian]]></category>
+		<category><![CDATA[Social Engineering]]></category>
+		<category><![CDATA[Top News]]></category>
+		<category><![CDATA[Amanda Ungaro]]></category>
+		<category><![CDATA[Donald Trump]]></category>
+		<category><![CDATA[epstein]]></category>
+		<category><![CDATA[Israel]]></category>
+		<category><![CDATA[Melania Trump]]></category>
+		<category><![CDATA[Paolo Zampolli]]></category>
+		<guid isPermaLink="false">https://www.thelastamericanvagabond.com/?p=73042</guid>
+
+					<description><![CDATA[<p>Joining me today is Derrick Broze, here to discuss his recent TLAV article entitled, &#8220;The Zampolli-Melania Pact: Amanda Ungaro, Epstein Connections, and the Leaked Phone Call,&#8221; and why it is relevant to the recent press conference held by Melania Trump. We also discuss the major US foreign and domestic policy implications of this alleged pact<a class="read-more-link" href="https://www.thelastamericanvagabond.com/derrick-broze-interview-5-3-26/">  Read More...</a></p>
+<p>The post <a rel="nofollow" href="https://www.thelastamericanvagabond.com/derrick-broze-interview-5-3-26/">Derrick Broze Interview &#8211; The Zampolli-Melania Pact Allegations &#038; It&#8217;s Geopolitical Implications</a> appeared first on <a rel="nofollow" href="https://www.thelastamericanvagabond.com">The Last American Vagabond</a>.</p>
+]]></description>
+		
+					<wfw:commentRss>https://www.thelastamericanvagabond.com/derrick-broze-interview-5-3-26/feed/</wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+				<enclosure url="https://media.blubrry.com/last_american_vagabond/ins.blubrry.com/last_american_vagabond/Derrick_Broze_Interview-5-3-26.m4a" length="64429785" type="audio/x-m4a" />
+
+				<itunes:episodeType>full</itunes:episodeType>
+<post-id xmlns="com-wordpress:feed-additions:1">73042</post-id>	</item>
+		<item>
+		<title>Trump Blusters, Lies, And Fails&#8230; Again &#038; The Impending Israeli False Flag</title>
+		<link>https://www.thelastamericanvagabond.com/trump-impending-israeli-false-flag/</link>
+					<comments>https://www.thelastamericanvagabond.com/trump-impending-israeli-false-flag/#comments</comments>
+		
+		<dc:creator><![CDATA[Ryan Cristián]]></dc:creator>
+		<pubDate>Mon, 04 May 2026 22:03:46 +0000</pubDate>
+				<category><![CDATA[Business]]></category>
+		<category><![CDATA[Conspiracy]]></category>
+		<category><![CDATA[Daily Wrap Up]]></category>
+		<category><![CDATA[Economy]]></category>
+		<category><![CDATA[Energy]]></category>
+		<category><![CDATA[Foreign Policy]]></category>
+		<category><![CDATA[Geopolitics]]></category>
+		<category><![CDATA[Globalism]]></category>
+		<category><![CDATA[Government]]></category>
+		<category><![CDATA[Human Rights]]></category>
+		<category><![CDATA[Military]]></category>
+		<category><![CDATA[Podcast]]></category>
+		<category><![CDATA[Politics]]></category>
+		<category><![CDATA[Propaganda]]></category>
+		<category><![CDATA[Psychological Operations]]></category>
+		<category><![CDATA[Regime Change]]></category>
+		<category><![CDATA[Ryan Cristian]]></category>
+		<category><![CDATA[Social Engineering]]></category>
+		<category><![CDATA[Top News]]></category>
+		<category><![CDATA[War Crimes]]></category>
+		<category><![CDATA[World]]></category>
+		<category><![CDATA[Donald Trump]]></category>
+		<category><![CDATA[false flag]]></category>
+		<category><![CDATA[Gaza]]></category>
+		<category><![CDATA[genocide]]></category>
+		<category><![CDATA[Iran]]></category>
+		<category><![CDATA[Israel]]></category>
+		<category><![CDATA[Lebanon]]></category>
+		<category><![CDATA[Strait of Hormuz]]></category>
+		<category><![CDATA[The Daily Wrap Up]]></category>
+		<guid isPermaLink="false">https://www.thelastamericanvagabond.com/?p=73037</guid>
+
+					<description><![CDATA[<p>Welcome to The Daily Wrap Up, an in-depth investigatory show dedicated to bringing you the most relevant independent news, as we see it, from the last 24 hours (5/4/26). As always, take the information discussed in the video below and research it for yourself, and come to your own conclusions. Anyone telling you what the<a class="read-more-link" href="https://www.thelastamericanvagabond.com/trump-impending-israeli-false-flag/">  Read More...</a></p>
+<p>The post <a rel="nofollow" href="https://www.thelastamericanvagabond.com/trump-impending-israeli-false-flag/">Trump Blusters, Lies, And Fails&#8230; Again &#038; The Impending Israeli False Flag</a> appeared first on <a rel="nofollow" href="https://www.thelastamericanvagabond.com">The Last American Vagabond</a>.</p>
+]]></description>
+		
+					<wfw:commentRss>https://www.thelastamericanvagabond.com/trump-impending-israeli-false-flag/feed/</wfw:commentRss>
+			<slash:comments>3</slash:comments>
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">73037</post-id>	</item>
+		<item>
+		<title>Trump Says Iran War &#8220;Terminated&#8221; As Illegal Iran War Continues &#038; The Zampolli-Melania Pact</title>
+		<link>https://www.thelastamericanvagabond.com/trump-iran-war-zampolli-melania-pact/</link>
+					<comments>https://www.thelastamericanvagabond.com/trump-iran-war-zampolli-melania-pact/#comments</comments>
+		
+		<dc:creator><![CDATA[Ryan Cristián]]></dc:creator>
+		<pubDate>Fri, 01 May 2026 23:35:59 +0000</pubDate>
+				<category><![CDATA[Conspiracy]]></category>
+		<category><![CDATA[Daily Wrap Up]]></category>
+		<category><![CDATA[Foreign Policy]]></category>
+		<category><![CDATA[Geopolitics]]></category>
+		<category><![CDATA[Globalism]]></category>
+		<category><![CDATA[Government]]></category>
+		<category><![CDATA[Human Rights]]></category>
+		<category><![CDATA[Military]]></category>
+		<category><![CDATA[Podcast]]></category>
+		<category><![CDATA[Politics]]></category>
+		<category><![CDATA[Propaganda]]></category>
+		<category><![CDATA[Psychological Operations]]></category>
+		<category><![CDATA[Regime Change]]></category>
+		<category><![CDATA[Ryan Cristian]]></category>
+		<category><![CDATA[Social Engineering]]></category>
+		<category><![CDATA[Top News]]></category>
+		<category><![CDATA[War Crimes]]></category>
+		<category><![CDATA[World]]></category>
+		<category><![CDATA[Amanda Ungaro]]></category>
+		<category><![CDATA[Donald Trump]]></category>
+		<category><![CDATA[epstein]]></category>
+		<category><![CDATA[Iran]]></category>
+		<category><![CDATA[Israel]]></category>
+		<category><![CDATA[Lebanon]]></category>
+		<category><![CDATA[Melania Trump]]></category>
+		<category><![CDATA[Paolo Zampolli]]></category>
+		<category><![CDATA[Strait of Hormuz]]></category>
+		<category><![CDATA[The Daily Wrap Up]]></category>
+		<category><![CDATA[US foreign policy]]></category>
+		<category><![CDATA[War Powers Act]]></category>
+		<guid isPermaLink="false">https://www.thelastamericanvagabond.com/?p=73005</guid>
+
+					<description><![CDATA[<p>Welcome to The Daily Wrap Up, an in-depth investigatory show dedicated to bringing you the most relevant independent news, as we see it, from the last 24 hours (5/1/26). As always, take the information discussed in the video below and research it for yourself, and come to your own conclusions. Anyone telling you what the<a class="read-more-link" href="https://www.thelastamericanvagabond.com/trump-iran-war-zampolli-melania-pact/">  Read More...</a></p>
+<p>The post <a rel="nofollow" href="https://www.thelastamericanvagabond.com/trump-iran-war-zampolli-melania-pact/">Trump Says Iran War &#8220;Terminated&#8221; As Illegal Iran War Continues &#038; The Zampolli-Melania Pact</a> appeared first on <a rel="nofollow" href="https://www.thelastamericanvagabond.com">The Last American Vagabond</a>.</p>
+]]></description>
+		
+					<wfw:commentRss>https://www.thelastamericanvagabond.com/trump-iran-war-zampolli-melania-pact/feed/</wfw:commentRss>
+			<slash:comments>1</slash:comments>
+		
+				<enclosure url="https://media.blubrry.com/last_american_vagabond/ins.blubrry.com/last_american_vagabond/TDWU-5-1-26.m4a" length="134333860" type="audio/x-m4a" />
+
+				<itunes:episodeType>full</itunes:episodeType>
+<post-id xmlns="com-wordpress:feed-additions:1">73005</post-id>	</item>
+		<item>
+		<title>The Zampolli-Melania Pact: Amanda Ungaro, Epstein Connections, and the Leaked Phone Call</title>
+		<link>https://www.thelastamericanvagabond.com/zampolli-melania-amanda/</link>
+					<comments>https://www.thelastamericanvagabond.com/zampolli-melania-amanda/#comments</comments>
+		
+		<dc:creator><![CDATA[Derrick Broze]]></dc:creator>
+		<pubDate>Fri, 01 May 2026 21:00:05 +0000</pubDate>
+				<category><![CDATA[Conspiracy]]></category>
+		<category><![CDATA[Derrick Broze]]></category>
+		<category><![CDATA[Government]]></category>
+		<category><![CDATA[Immigration]]></category>
+		<category><![CDATA[Legal]]></category>
+		<category><![CDATA[Politics]]></category>
+		<category><![CDATA[Top News]]></category>
+		<category><![CDATA[Amanda Ungaro]]></category>
+		<category><![CDATA[David Venturella]]></category>
+		<category><![CDATA[Donald Trump]]></category>
+		<category><![CDATA[epstein]]></category>
+		<category><![CDATA[ICE]]></category>
+		<category><![CDATA[Israel]]></category>
+		<category><![CDATA[Melania Trump]]></category>
+		<category><![CDATA[Paolo Zampolli]]></category>
+		<guid isPermaLink="false">https://www.thelastamericanvagabond.com/?p=72957</guid>
+
+					<description><![CDATA[<p>After First Lady Melania Trump held a press conference distancing herself from Jeffrey Epstein and Ghislaine Maxwell, onlookers began asking why she chose to speak up. New reports from Italian media may explain why. &#8220;I am not Epstein&#8217;s victim. Epstein did not introduce me to Donald Trump.&#8221; First Lady Melania Trump&#8217;s words rang out during<a class="read-more-link" href="https://www.thelastamericanvagabond.com/zampolli-melania-amanda/">  Read More...</a></p>
+<p>The post <a rel="nofollow" href="https://www.thelastamericanvagabond.com/zampolli-melania-amanda/">The Zampolli-Melania Pact: Amanda Ungaro, Epstein Connections, and the Leaked Phone Call</a> appeared first on <a rel="nofollow" href="https://www.thelastamericanvagabond.com">The Last American Vagabond</a>.</p>
+]]></description>
+		
+					<wfw:commentRss>https://www.thelastamericanvagabond.com/zampolli-melania-amanda/feed/</wfw:commentRss>
+			<slash:comments>1</slash:comments>
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">72957</post-id>	</item>
+		<item>
+		<title>What The Hell Is Happening? w/ Charlie Robinson (4/30/26)</title>
+		<link>https://www.thelastamericanvagabond.com/what-the-hell-is-happening-4-30-26/</link>
+					<comments>https://www.thelastamericanvagabond.com/what-the-hell-is-happening-4-30-26/#comments</comments>
+		
+		<dc:creator><![CDATA[Ryan Cristián]]></dc:creator>
+		<pubDate>Thu, 30 Apr 2026 16:41:44 +0000</pubDate>
+				<category><![CDATA[Artificial Intelligence]]></category>
+		<category><![CDATA[Biometrics]]></category>
+		<category><![CDATA[Biowarfare]]></category>
+		<category><![CDATA[Charlie Robinson]]></category>
+		<category><![CDATA[Conspiracy]]></category>
+		<category><![CDATA[Domestic Policy]]></category>
+		<category><![CDATA[Foreign Policy]]></category>
+		<category><![CDATA[Interviews]]></category>
+		<category><![CDATA[Podcast]]></category>
+		<category><![CDATA[Regime Change]]></category>
+		<category><![CDATA[Ryan Cristian]]></category>
+		<category><![CDATA[Top News]]></category>
+		<category><![CDATA[What The Hell Is Happening?]]></category>
+		<category><![CDATA[What The Hell Is Happening]]></category>
+		<guid isPermaLink="false">https://www.thelastamericanvagabond.com/?p=72970</guid>
+
+					<description><![CDATA[<p>Joining me today is Charlie Robinson, here once again to discuss the madness that is partisan politics, and the chaotic nature of the world today. Charlie will be periodically joining Ryan to discuss current events, political machinations, foreign policy blunders, and just good old fashioned two-party illusion naivety. Our conversations will be focused on whatever<a class="read-more-link" href="https://www.thelastamericanvagabond.com/what-the-hell-is-happening-4-30-26/">  Read More...</a></p>
+<p>The post <a rel="nofollow" href="https://www.thelastamericanvagabond.com/what-the-hell-is-happening-4-30-26/">What The Hell Is Happening? w/ Charlie Robinson (4/30/26)</a> appeared first on <a rel="nofollow" href="https://www.thelastamericanvagabond.com">The Last American Vagabond</a>.</p>
+]]></description>
+		
+					<wfw:commentRss>https://www.thelastamericanvagabond.com/what-the-hell-is-happening-4-30-26/feed/</wfw:commentRss>
+			<slash:comments>1</slash:comments>
+		
+				<enclosure url="https://media.blubrry.com/last_american_vagabond/ins.blubrry.com/last_american_vagabond/WTHH-4-30-26.m4a" length="71259088" type="audio/x-m4a" />
+
+				<itunes:episodeType>full</itunes:episodeType>
+<post-id xmlns="com-wordpress:feed-additions:1">72970</post-id>	</item>
+		<item>
+		<title>More Indictments Designed To Fail, Palantir Further Consolidates Control &#038; Iran Calls Trump&#8217;s Bluff</title>
+		<link>https://www.thelastamericanvagabond.com/indictments-palantir-iran-calls-trumps-bluff/</link>
+					<comments>https://www.thelastamericanvagabond.com/indictments-palantir-iran-calls-trumps-bluff/#comments</comments>
+		
+		<dc:creator><![CDATA[Ryan Cristián]]></dc:creator>
+		<pubDate>Wed, 29 Apr 2026 23:34:22 +0000</pubDate>
+				<category><![CDATA[Artificial Intelligence]]></category>
+		<category><![CDATA[Biometrics]]></category>
+		<category><![CDATA[Business]]></category>
+		<category><![CDATA[Conspiracy]]></category>
+		<category><![CDATA[Constitutional Rights]]></category>
+		<category><![CDATA[Daily Wrap Up]]></category>
+		<category><![CDATA[Domestic Policy]]></category>
+		<category><![CDATA[Energy]]></category>
+		<category><![CDATA[Environment]]></category>
+		<category><![CDATA[Foreign Policy]]></category>
+		<category><![CDATA[Geopolitics]]></category>
+		<category><![CDATA[Globalism]]></category>
+		<category><![CDATA[Government]]></category>
+		<category><![CDATA[Health]]></category>
+		<category><![CDATA[Human Rights]]></category>
+		<category><![CDATA[Military]]></category>
+		<category><![CDATA[Podcast]]></category>
+		<category><![CDATA[Politics]]></category>
+		<category><![CDATA[Propaganda]]></category>
+		<category><![CDATA[Psychological Operations]]></category>
+		<category><![CDATA[Regime Change]]></category>
+		<category><![CDATA[Ryan Cristian]]></category>
+		<category><![CDATA[Social Engineering]]></category>
+		<category><![CDATA[Surveillance]]></category>
+		<category><![CDATA[Technology]]></category>
+		<category><![CDATA[Top News]]></category>
+		<category><![CDATA[War Crimes]]></category>
+		<category><![CDATA[World]]></category>
+		<category><![CDATA[AI]]></category>
+		<category><![CDATA[Digital ID]]></category>
+		<category><![CDATA[Dr. David Morens]]></category>
+		<category><![CDATA[FISA]]></category>
+		<category><![CDATA[Iran]]></category>
+		<category><![CDATA[James Comey]]></category>
+		<category><![CDATA[Lebanon]]></category>
+		<category><![CDATA[National Science Foundation]]></category>
+		<category><![CDATA[Nuclear]]></category>
+		<category><![CDATA[palantir]]></category>
+		<category><![CDATA[Strait of Hormuz]]></category>
+		<category><![CDATA[The Daily Wrap Up]]></category>
+		<category><![CDATA[Two Party Illusion]]></category>
+		<category><![CDATA[US foreign policy]]></category>
+		<guid isPermaLink="false">https://www.thelastamericanvagabond.com/?p=72959</guid>
+
+					<description><![CDATA[<p>Welcome to The Daily Wrap Up, an in-depth investigatory show dedicated to bringing you the most relevant independent news, as we see it, from the last 24 hours (4/29/26). As always, take the information discussed in the video below and research it for yourself, and come to your own conclusions. Anyone telling you what the<a class="read-more-link" href="https://www.thelastamericanvagabond.com/indictments-palantir-iran-calls-trumps-bluff/">  Read More...</a></p>
+<p>The post <a rel="nofollow" href="https://www.thelastamericanvagabond.com/indictments-palantir-iran-calls-trumps-bluff/">More Indictments Designed To Fail, Palantir Further Consolidates Control &#038; Iran Calls Trump&#8217;s Bluff</a> appeared first on <a rel="nofollow" href="https://www.thelastamericanvagabond.com">The Last American Vagabond</a>.</p>
+]]></description>
+		
+					<wfw:commentRss>https://www.thelastamericanvagabond.com/indictments-palantir-iran-calls-trumps-bluff/feed/</wfw:commentRss>
+			<slash:comments>1</slash:comments>
+		
+				<enclosure url="https://media.blubrry.com/last_american_vagabond/ins.blubrry.com/last_american_vagabond/TDWU-4-29-26.m4a" length="215046827" type="audio/x-m4a" />
+
+				<itunes:episodeType>full</itunes:episodeType>
+<post-id xmlns="com-wordpress:feed-additions:1">72959</post-id>	</item>
+		<item>
+		<title>Bibhu Dev Misra Interview &#8211; Do World Leaders Expect A Cataclysm &#038; Is There A Shift Underway?</title>
+		<link>https://www.thelastamericanvagabond.com/bibhu-dev-misra-interview-4-24-26/</link>
+					<comments>https://www.thelastamericanvagabond.com/bibhu-dev-misra-interview-4-24-26/#comments</comments>
+		
+		<dc:creator><![CDATA[Ryan Cristián]]></dc:creator>
+		<pubDate>Tue, 28 Apr 2026 19:46:33 +0000</pubDate>
+				<category><![CDATA[Conspiracy]]></category>
+		<category><![CDATA[Energy]]></category>
+		<category><![CDATA[Geopolitics]]></category>
+		<category><![CDATA[Government]]></category>
+		<category><![CDATA[Interviews]]></category>
+		<category><![CDATA[Out of This World]]></category>
+		<category><![CDATA[Outside the Box]]></category>
+		<category><![CDATA[Podcast]]></category>
+		<category><![CDATA[Psychological Operations]]></category>
+		<category><![CDATA[Ryan Cristian]]></category>
+		<category><![CDATA[Science]]></category>
+		<category><![CDATA[Social Change]]></category>
+		<category><![CDATA[Spirituality]]></category>
+		<category><![CDATA[Top News]]></category>
+		<category><![CDATA[World]]></category>
+		<category><![CDATA[Bibhu Dev Misra]]></category>
+		<category><![CDATA[Cataclysm]]></category>
+		<category><![CDATA[Donald Trump]]></category>
+		<category><![CDATA[Kali Yuga]]></category>
+		<category><![CDATA[Pole Shifts]]></category>
+		<category><![CDATA[Yuga Cycle]]></category>
+		<category><![CDATA[Yuga Shift]]></category>
+		<guid isPermaLink="false">https://www.thelastamericanvagabond.com/?p=72948</guid>
+
+					<description><![CDATA[<p>Joining me once again today is Bibhu Dev Misra, author of Yuga Shift, here to follow up on the conversation from our&#160;last interview and discuss what has happened since with the Trump administration and whether these tumultuous times are just coincidental or exactly what Bibhu predicted would be taking place. We discuss the general idea<a class="read-more-link" href="https://www.thelastamericanvagabond.com/bibhu-dev-misra-interview-4-24-26/">  Read More...</a></p>
+<p>The post <a rel="nofollow" href="https://www.thelastamericanvagabond.com/bibhu-dev-misra-interview-4-24-26/">Bibhu Dev Misra Interview &#8211; Do World Leaders Expect A Cataclysm &#038; Is There A Shift Underway?</a> appeared first on <a rel="nofollow" href="https://www.thelastamericanvagabond.com">The Last American Vagabond</a>.</p>
+]]></description>
+		
+					<wfw:commentRss>https://www.thelastamericanvagabond.com/bibhu-dev-misra-interview-4-24-26/feed/</wfw:commentRss>
+			<slash:comments>1</slash:comments>
+		
+				<enclosure url="https://media.blubrry.com/last_american_vagabond/ins.blubrry.com/last_american_vagabond/Bibhu_Dev_Misra_Interview-4-24-26.m4a" length="55208678" type="audio/x-m4a" />
+
+				<itunes:episodeType>full</itunes:episodeType>
+<post-id xmlns="com-wordpress:feed-additions:1">72948</post-id>	</item>
+		<item>
+		<title>Iain Davis Interview &#8211; The Technocratic Dark State &#038; The Network State Agenda</title>
+		<link>https://www.thelastamericanvagabond.com/iain-davis-interview-4-27-26/</link>
+					<comments>https://www.thelastamericanvagabond.com/iain-davis-interview-4-27-26/#respond</comments>
+		
+		<dc:creator><![CDATA[Ryan Cristián]]></dc:creator>
+		<pubDate>Mon, 27 Apr 2026 20:08:59 +0000</pubDate>
+				<category><![CDATA[Artificial Intelligence]]></category>
+		<category><![CDATA[Biometrics]]></category>
+		<category><![CDATA[CBDC]]></category>
+		<category><![CDATA[Conspiracy]]></category>
+		<category><![CDATA[Constitutional Rights]]></category>
+		<category><![CDATA[Domestic Policy]]></category>
+		<category><![CDATA[Energy]]></category>
+		<category><![CDATA[Finance]]></category>
+		<category><![CDATA[Geopolitics]]></category>
+		<category><![CDATA[Globalism]]></category>
+		<category><![CDATA[Government]]></category>
+		<category><![CDATA[Interviews]]></category>
+		<category><![CDATA[Podcast]]></category>
+		<category><![CDATA[Politics]]></category>
+		<category><![CDATA[Propaganda]]></category>
+		<category><![CDATA[Psychological Operations]]></category>
+		<category><![CDATA[Revolution]]></category>
+		<category><![CDATA[Ryan Cristian]]></category>
+		<category><![CDATA[Social Engineering]]></category>
+		<category><![CDATA[Top News]]></category>
+		<category><![CDATA[World]]></category>
+		<category><![CDATA[Curtis Yarvin]]></category>
+		<category><![CDATA[Iain Davis]]></category>
+		<category><![CDATA[Network State]]></category>
+		<category><![CDATA[Peter Thiel]]></category>
+		<category><![CDATA[Strait of Hormuz]]></category>
+		<category><![CDATA[technocracy]]></category>
+		<category><![CDATA[The Dark Enlightenment Movement]]></category>
+		<category><![CDATA[The Great Reset]]></category>
+		<category><![CDATA[The Technocratic Dark State]]></category>
+		<guid isPermaLink="false">https://www.thelastamericanvagabond.com/?p=72934</guid>
+
+					<description><![CDATA[<p>Joining me today is Iain Davis, here to discuss his new book, The Technocratic Dark State. We discuss the Dark Enlightenment movement, the Network State agenda, and what appears to be a forced transition of society into a new style of governance and control structure. Unlike the push for such a transition under the Biden<a class="read-more-link" href="https://www.thelastamericanvagabond.com/iain-davis-interview-4-27-26/">  Read More...</a></p>
+<p>The post <a rel="nofollow" href="https://www.thelastamericanvagabond.com/iain-davis-interview-4-27-26/">Iain Davis Interview &#8211; The Technocratic Dark State &#038; The Network State Agenda</a> appeared first on <a rel="nofollow" href="https://www.thelastamericanvagabond.com">The Last American Vagabond</a>.</p>
+]]></description>
+		
+					<wfw:commentRss>https://www.thelastamericanvagabond.com/iain-davis-interview-4-27-26/feed/</wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+				<enclosure url="https://media.blubrry.com/last_american_vagabond/ins.blubrry.com/last_american_vagabond/Ian_Davis_Interview-4-27-26.m4a" length="69568563" type="audio/x-m4a" />
+
+				<itunes:episodeType>full</itunes:episodeType>
+<post-id xmlns="com-wordpress:feed-additions:1">72934</post-id>	</item>
+		<item>
+		<title>Trump&#8217;s N̶e̶w̶ B̶a̶l̶l̶r̶o̶o̶m̶ WHCD Shooting, Gaza Strategy For Lebanon &#038; Trump Has Lost In Iran</title>
+		<link>https://www.thelastamericanvagabond.com/trump-whcd-shooting-iran-lebanon/</link>
+					<comments>https://www.thelastamericanvagabond.com/trump-whcd-shooting-iran-lebanon/#comments</comments>
+		
+		<dc:creator><![CDATA[Ryan Cristián]]></dc:creator>
+		<pubDate>Sun, 26 Apr 2026 21:42:32 +0000</pubDate>
+				<category><![CDATA[Artificial Intelligence]]></category>
+		<category><![CDATA[Conspiracy]]></category>
+		<category><![CDATA[Daily Wrap Up]]></category>
+		<category><![CDATA[Domestic Policy]]></category>
+		<category><![CDATA[Foreign Policy]]></category>
+		<category><![CDATA[Geopolitics]]></category>
+		<category><![CDATA[Globalism]]></category>
+		<category><![CDATA[Government]]></category>
+		<category><![CDATA[Human Rights]]></category>
+		<category><![CDATA[Military]]></category>
+		<category><![CDATA[Podcast]]></category>
+		<category><![CDATA[Politics]]></category>
+		<category><![CDATA[Propaganda]]></category>
+		<category><![CDATA[Psychological Operations]]></category>
+		<category><![CDATA[Regime Change]]></category>
+		<category><![CDATA[Ryan Cristian]]></category>
+		<category><![CDATA[Social Engineering]]></category>
+		<category><![CDATA[Top News]]></category>
+		<category><![CDATA[War Crimes]]></category>
+		<category><![CDATA[World]]></category>
+		<category><![CDATA[Donald Trump]]></category>
+		<category><![CDATA[Iran]]></category>
+		<category><![CDATA[Israel]]></category>
+		<category><![CDATA[Lebanon]]></category>
+		<category><![CDATA[SPLC]]></category>
+		<category><![CDATA[The Daily Wrap Up]]></category>
+		<category><![CDATA[Two Party Illusion]]></category>
+		<category><![CDATA[White House Ball Room]]></category>
+		<category><![CDATA[White House Correspondents’ dinner]]></category>
+		<guid isPermaLink="false">https://www.thelastamericanvagabond.com/?p=72923</guid>
+
+					<description><![CDATA[<p>Welcome to The Daily Wrap Up, an in-depth investigatory show dedicated to bringing you the most relevant independent news, as we see it, from the last 24 hours (4/26/26). As always, take the information discussed in the video below and research it for yourself, and come to your own conclusions. Anyone telling you what the<a class="read-more-link" href="https://www.thelastamericanvagabond.com/trump-whcd-shooting-iran-lebanon/">  Read More...</a></p>
+<p>The post <a rel="nofollow" href="https://www.thelastamericanvagabond.com/trump-whcd-shooting-iran-lebanon/">Trump&#8217;s N̶e̶w̶ B̶a̶l̶l̶r̶o̶o̶m̶ WHCD Shooting, Gaza Strategy For Lebanon &#038; Trump Has Lost In Iran</a> appeared first on <a rel="nofollow" href="https://www.thelastamericanvagabond.com">The Last American Vagabond</a>.</p>
+]]></description>
+		
+					<wfw:commentRss>https://www.thelastamericanvagabond.com/trump-whcd-shooting-iran-lebanon/feed/</wfw:commentRss>
+			<slash:comments>5</slash:comments>
+		
+				<enclosure url="https://media.blubrry.com/last_american_vagabond/ins.blubrry.com/last_american_vagabond/TDWU-4-26-26.m4a" length="183797385" type="audio/x-m4a" />
+
+				<itunes:episodeType>full</itunes:episodeType>
+<post-id xmlns="com-wordpress:feed-additions:1">72923</post-id>	</item>
+		<item>
+		<title>Israel&#8217;s Plot To Turn Lebanon Into A Failed State May Backfire Enormously</title>
+		<link>https://www.thelastamericanvagabond.com/israel-plot-lebanon-failed-state/</link>
+					<comments>https://www.thelastamericanvagabond.com/israel-plot-lebanon-failed-state/#respond</comments>
+		
+		<dc:creator><![CDATA[Robert Inlakesh]]></dc:creator>
+		<pubDate>Sun, 26 Apr 2026 18:59:01 +0000</pubDate>
+				<category><![CDATA[Foreign Policy]]></category>
+		<category><![CDATA[Geopolitics]]></category>
+		<category><![CDATA[Globalism]]></category>
+		<category><![CDATA[Government]]></category>
+		<category><![CDATA[Human Rights]]></category>
+		<category><![CDATA[Military]]></category>
+		<category><![CDATA[Politics]]></category>
+		<category><![CDATA[Propaganda]]></category>
+		<category><![CDATA[Psychological Operations]]></category>
+		<category><![CDATA[Regime Change]]></category>
+		<category><![CDATA[Revolution]]></category>
+		<category><![CDATA[Robert Inlakesh]]></category>
+		<category><![CDATA[Social Engineering]]></category>
+		<category><![CDATA[Top News]]></category>
+		<category><![CDATA[War Crimes]]></category>
+		<category><![CDATA[World]]></category>
+		<category><![CDATA[civil war]]></category>
+		<category><![CDATA[Dahiyeh Doctrine]]></category>
+		<category><![CDATA[Ethnic Cleansing]]></category>
+		<category><![CDATA[Hezbollah]]></category>
+		<category><![CDATA[international law]]></category>
+		<category><![CDATA[Iran]]></category>
+		<category><![CDATA[Israel]]></category>
+		<category><![CDATA[Lebanon]]></category>
+		<category><![CDATA[Shia]]></category>
+		<guid isPermaLink="false">https://www.thelastamericanvagabond.com/?p=72884</guid>
+
+					<description><![CDATA[<p>Israel&#8217;s plot to turn Lebanon into a failed state is decades in the making, but the methods with which it is now aiming to do so are new and frightening. If Israel continues on its current trajectory, the Gaza strategy may be enacted on a Lebanese population—which is much larger in size—in addition to an<a class="read-more-link" href="https://www.thelastamericanvagabond.com/israel-plot-lebanon-failed-state/">  Read More...</a></p>
+<p>The post <a rel="nofollow" href="https://www.thelastamericanvagabond.com/israel-plot-lebanon-failed-state/">Israel&#8217;s Plot To Turn Lebanon Into A Failed State May Backfire Enormously</a> appeared first on <a rel="nofollow" href="https://www.thelastamericanvagabond.com">The Last American Vagabond</a>.</p>
+]]></description>
+		
+					<wfw:commentRss>https://www.thelastamericanvagabond.com/israel-plot-lebanon-failed-state/feed/</wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">72884</post-id>	</item>
+		<item>
+		<title>The Cannabis Reclassification Deception, The SPLC Deflection &#038; Trump&#8217;s Ineffectual War Effort</title>
+		<link>https://www.thelastamericanvagabond.com/cannabis-splc-trumps-losing-war/</link>
+					<comments>https://www.thelastamericanvagabond.com/cannabis-splc-trumps-losing-war/#comments</comments>
+		
+		<dc:creator><![CDATA[Ryan Cristián]]></dc:creator>
+		<pubDate>Thu, 23 Apr 2026 22:45:22 +0000</pubDate>
+				<category><![CDATA[Activism]]></category>
+		<category><![CDATA[Conspiracy]]></category>
+		<category><![CDATA[Constitutional Rights]]></category>
+		<category><![CDATA[Daily Wrap Up]]></category>
+		<category><![CDATA[Domestic Policy]]></category>
+		<category><![CDATA[Foreign Policy]]></category>
+		<category><![CDATA[Geopolitics]]></category>
+		<category><![CDATA[Globalism]]></category>
+		<category><![CDATA[Government]]></category>
+		<category><![CDATA[Health]]></category>
+		<category><![CDATA[Human Rights]]></category>
+		<category><![CDATA[Marijuana Movement]]></category>
+		<category><![CDATA[Medical Fraud]]></category>
+		<category><![CDATA[Military]]></category>
+		<category><![CDATA[Podcast]]></category>
+		<category><![CDATA[Politics]]></category>
+		<category><![CDATA[Propaganda]]></category>
+		<category><![CDATA[Psychological Operations]]></category>
+		<category><![CDATA[Regime Change]]></category>
+		<category><![CDATA[Ryan Cristian]]></category>
+		<category><![CDATA[Social Engineering]]></category>
+		<category><![CDATA[Surveillance]]></category>
+		<category><![CDATA[Top News]]></category>
+		<category><![CDATA[War Crimes]]></category>
+		<category><![CDATA[World]]></category>
+		<category><![CDATA[Azov Movement]]></category>
+		<category><![CDATA[cannabis]]></category>
+		<category><![CDATA[Donald Trump]]></category>
+		<category><![CDATA[Iran]]></category>
+		<category><![CDATA[Israel]]></category>
+		<category><![CDATA[Lebanon]]></category>
+		<category><![CDATA[palantir]]></category>
+		<category><![CDATA[Patriot Front]]></category>
+		<category><![CDATA[Southern Poverty Law Center]]></category>
+		<category><![CDATA[SPLC]]></category>
+		<category><![CDATA[The Daily Wrap Up]]></category>
+		<category><![CDATA[Two Party Illusion]]></category>
+		<guid isPermaLink="false">https://www.thelastamericanvagabond.com/?p=72896</guid>
+
+					<description><![CDATA[<p>Welcome to The Daily Wrap Up, an in-depth investigatory show dedicated to bringing you the most relevant independent news, as we see it, from the last 24 hours (4/23/26). As always, take the information discussed in the video below and research it for yourself, and come to your own conclusions. Anyone telling you what the<a class="read-more-link" href="https://www.thelastamericanvagabond.com/cannabis-splc-trumps-losing-war/">  Read More...</a></p>
+<p>The post <a rel="nofollow" href="https://www.thelastamericanvagabond.com/cannabis-splc-trumps-losing-war/">The Cannabis Reclassification Deception, The SPLC Deflection &#038; Trump&#8217;s Ineffectual War Effort</a> appeared first on <a rel="nofollow" href="https://www.thelastamericanvagabond.com">The Last American Vagabond</a>.</p>
+]]></description>
+		
+					<wfw:commentRss>https://www.thelastamericanvagabond.com/cannabis-splc-trumps-losing-war/feed/</wfw:commentRss>
+			<slash:comments>4</slash:comments>
+		
+				<enclosure url="https://media.blubrry.com/last_american_vagabond/ins.blubrry.com/last_american_vagabond/TDWU-4-23-26.m4a" length="192559717" type="audio/x-m4a" />
+
+				<itunes:episodeType>full</itunes:episodeType>
+<post-id xmlns="com-wordpress:feed-additions:1">72896</post-id>	</item>
+		<item>
+		<title>Dennis Kucinich Interview &#8211; Trump&#8217;s Iran War Blunder &#038; Its Threat To The American Way Of Life</title>
+		<link>https://www.thelastamericanvagabond.com/dennis-kucinich-interview-4-22-26/</link>
+					<comments>https://www.thelastamericanvagabond.com/dennis-kucinich-interview-4-22-26/#respond</comments>
+		
+		<dc:creator><![CDATA[Ryan Cristián]]></dc:creator>
+		<pubDate>Wed, 22 Apr 2026 20:10:37 +0000</pubDate>
+				<category><![CDATA[Domestic Policy]]></category>
+		<category><![CDATA[Foreign Policy]]></category>
+		<category><![CDATA[Geopolitics]]></category>
+		<category><![CDATA[Globalism]]></category>
+		<category><![CDATA[Government]]></category>
+		<category><![CDATA[Human Rights]]></category>
+		<category><![CDATA[Interviews]]></category>
+		<category><![CDATA[Legal]]></category>
+		<category><![CDATA[Military]]></category>
+		<category><![CDATA[Podcast]]></category>
+		<category><![CDATA[Politics]]></category>
+		<category><![CDATA[Propaganda]]></category>
+		<category><![CDATA[Psychological Operations]]></category>
+		<category><![CDATA[Regime Change]]></category>
+		<category><![CDATA[Ryan Cristian]]></category>
+		<category><![CDATA[Social Engineering]]></category>
+		<category><![CDATA[Top News]]></category>
+		<category><![CDATA[War Crimes]]></category>
+		<category><![CDATA[World]]></category>
+		<category><![CDATA[America]]></category>
+		<category><![CDATA[America First]]></category>
+		<category><![CDATA[BRICS]]></category>
+		<category><![CDATA[Dennis Kucinich]]></category>
+		<category><![CDATA[Donald Trump]]></category>
+		<category><![CDATA[international law]]></category>
+		<category><![CDATA[Iran]]></category>
+		<category><![CDATA[Israel]]></category>
+		<category><![CDATA[Strait of Hormuz]]></category>
+		<category><![CDATA[Two Party Illusion]]></category>
+		<category><![CDATA[Zionism]]></category>
+		<guid isPermaLink="false">https://www.thelastamericanvagabond.com/?p=72885</guid>
+
+					<description><![CDATA[<p>Joining me today is Dennis Kucinich, here to discuss the US government&#8217;s ongoing war against Iran, the illegal nature of the attacks, and the role that Israel, Netanyahu personally, and Zionism played in the creation and elongation of this war. We also discuss the possibility that there may be a larger design behind the war,<a class="read-more-link" href="https://www.thelastamericanvagabond.com/dennis-kucinich-interview-4-22-26/">  Read More...</a></p>
+<p>The post <a rel="nofollow" href="https://www.thelastamericanvagabond.com/dennis-kucinich-interview-4-22-26/">Dennis Kucinich Interview &#8211; Trump&#8217;s Iran War Blunder &#038; Its Threat To The American Way Of Life</a> appeared first on <a rel="nofollow" href="https://www.thelastamericanvagabond.com">The Last American Vagabond</a>.</p>
+]]></description>
+		
+					<wfw:commentRss>https://www.thelastamericanvagabond.com/dennis-kucinich-interview-4-22-26/feed/</wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+				<enclosure url="https://media.blubrry.com/last_american_vagabond/ins.blubrry.com/last_american_vagabond/Dennis_Kucinich_Interview-4-22-26.m4a" length="47489922" type="audio/x-m4a" />
+
+				<itunes:episodeType>full</itunes:episodeType>
+<post-id xmlns="com-wordpress:feed-additions:1">72885</post-id>	</item>
+		<item>
+		<title>Animal Activists Arrested Attempting to Rescue Tortured Beagles While RFK Jr. Claims Ignorance</title>
+		<link>https://www.thelastamericanvagabond.com/activists-beagles-rfkjr/</link>
+					<comments>https://www.thelastamericanvagabond.com/activists-beagles-rfkjr/#comments</comments>
+		
+		<dc:creator><![CDATA[Derrick Broze]]></dc:creator>
+		<pubDate>Mon, 20 Apr 2026 20:09:49 +0000</pubDate>
+				<category><![CDATA[Activism]]></category>
+		<category><![CDATA[Business]]></category>
+		<category><![CDATA[Derrick Broze]]></category>
+		<category><![CDATA[Health]]></category>
+		<category><![CDATA[Politics]]></category>
+		<category><![CDATA[Science]]></category>
+		<category><![CDATA[Top News]]></category>
+		<category><![CDATA[Animal Cruelty]]></category>
+		<category><![CDATA[Dane County Sheriff's Office]]></category>
+		<category><![CDATA[Dane4Dogs]]></category>
+		<category><![CDATA[FDA]]></category>
+		<category><![CDATA[MAHA]]></category>
+		<category><![CDATA[RFK jr]]></category>
+		<category><![CDATA[Ridglan Farms]]></category>
+		<category><![CDATA[USDA]]></category>
+		<category><![CDATA[Wayne Hsiung]]></category>
+		<guid isPermaLink="false">https://www.thelastamericanvagabond.com/?p=72836</guid>
+
+					<description><![CDATA[<p>Animal activists swarmed a Wisconsin animal research facility on Saturday in an attempt to free 2,000 beagles from experimentation that continues under the Trump administration. On Saturday morning, around 1,000 animal rights activists descended upon Blue Mounds, Wisconsin, hoping to free 2,000 beagles from Ridglan Farms—a USDA Class A dog breeder, and USDA-licensed research facility<a class="read-more-link" href="https://www.thelastamericanvagabond.com/activists-beagles-rfkjr/">  Read More...</a></p>
+<p>The post <a rel="nofollow" href="https://www.thelastamericanvagabond.com/activists-beagles-rfkjr/">Animal Activists Arrested Attempting to Rescue Tortured Beagles While RFK Jr. Claims Ignorance</a> appeared first on <a rel="nofollow" href="https://www.thelastamericanvagabond.com">The Last American Vagabond</a>.</p>
+]]></description>
+		
+					<wfw:commentRss>https://www.thelastamericanvagabond.com/activists-beagles-rfkjr/feed/</wfw:commentRss>
+			<slash:comments>1</slash:comments>
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">72836</post-id>	</item>
+		<item>
+		<title>FISA Extended, Kash Spins Out &#038; Trump Seems To Deliberately Sabotage/Lie About Dealings With Iran</title>
+		<link>https://www.thelastamericanvagabond.com/fisa-kash-trump-iran-lies-sabotage/</link>
+					<comments>https://www.thelastamericanvagabond.com/fisa-kash-trump-iran-lies-sabotage/#comments</comments>
+		
+		<dc:creator><![CDATA[Ryan Cristián]]></dc:creator>
+		<pubDate>Sat, 18 Apr 2026 22:38:45 +0000</pubDate>
+				<category><![CDATA[Business]]></category>
+		<category><![CDATA[Conspiracy]]></category>
+		<category><![CDATA[Daily Wrap Up]]></category>
+		<category><![CDATA[Domestic Policy]]></category>
+		<category><![CDATA[Economy]]></category>
+		<category><![CDATA[Foreign Policy]]></category>
+		<category><![CDATA[Geopolitics]]></category>
+		<category><![CDATA[Globalism]]></category>
+		<category><![CDATA[Government]]></category>
+		<category><![CDATA[Human Rights]]></category>
+		<category><![CDATA[Military]]></category>
+		<category><![CDATA[Podcast]]></category>
+		<category><![CDATA[Police State]]></category>
+		<category><![CDATA[Politics]]></category>
+		<category><![CDATA[Privacy]]></category>
+		<category><![CDATA[Propaganda]]></category>
+		<category><![CDATA[Regime Change]]></category>
+		<category><![CDATA[Ryan Cristian]]></category>
+		<category><![CDATA[Social Engineering]]></category>
+		<category><![CDATA[Surveillance]]></category>
+		<category><![CDATA[Top News]]></category>
+		<category><![CDATA[War Crimes]]></category>
+		<category><![CDATA[World]]></category>
+		<category><![CDATA[Board Of Peace]]></category>
+		<category><![CDATA[Ceasefire]]></category>
+		<category><![CDATA[Donald Trump]]></category>
+		<category><![CDATA[FISA]]></category>
+		<category><![CDATA[Iran]]></category>
+		<category><![CDATA[Israel]]></category>
+		<category><![CDATA[Kash Patel]]></category>
+		<category><![CDATA[Lebanon]]></category>
+		<category><![CDATA[regime change]]></category>
+		<category><![CDATA[Strait of Hormuz]]></category>
+		<category><![CDATA[The Daily Wrap Up]]></category>
+		<category><![CDATA[Two Party Illusion]]></category>
+		<guid isPermaLink="false">https://www.thelastamericanvagabond.com/?p=72825</guid>
+
+					<description><![CDATA[<p>Welcome to The Daily Wrap Up, an in-depth investigatory show dedicated to bringing you the most relevant independent news, as we see it, from the last 24 hours (4/18/26). As always, take the information discussed in the video below and research it for yourself, and come to your own conclusions. Anyone telling you what the<a class="read-more-link" href="https://www.thelastamericanvagabond.com/fisa-kash-trump-iran-lies-sabotage/">  Read More...</a></p>
+<p>The post <a rel="nofollow" href="https://www.thelastamericanvagabond.com/fisa-kash-trump-iran-lies-sabotage/">FISA Extended, Kash Spins Out &#038; Trump Seems To Deliberately Sabotage/Lie About Dealings With Iran</a> appeared first on <a rel="nofollow" href="https://www.thelastamericanvagabond.com">The Last American Vagabond</a>.</p>
+]]></description>
+		
+					<wfw:commentRss>https://www.thelastamericanvagabond.com/fisa-kash-trump-iran-lies-sabotage/feed/</wfw:commentRss>
+			<slash:comments>2</slash:comments>
+		
+				<enclosure url="https://media.blubrry.com/last_american_vagabond/ins.blubrry.com/last_american_vagabond/TDWU-4-18-26.m4a" length="179321574" type="audio/x-m4a" />
+
+				<itunes:episodeType>full</itunes:episodeType>
+<post-id xmlns="com-wordpress:feed-additions:1">72825</post-id>	</item>
+	</channel>
+</rss>

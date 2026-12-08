@@ -1,0 +1,276 @@
+<?xml version="1.0" encoding="UTF-8"?><rss version="2.0"
+	xmlns:content="http://purl.org/rss/1.0/modules/content/"
+	xmlns:wfw="http://wellformedweb.org/CommentAPI/"
+	xmlns:dc="http://purl.org/dc/elements/1.1/"
+	xmlns:atom="http://www.w3.org/2005/Atom"
+	xmlns:sy="http://purl.org/rss/1.0/modules/syndication/"
+	xmlns:slash="http://purl.org/rss/1.0/modules/slash/"
+	xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd"
+xmlns:podcast="https://podcastindex.org/namespace/1.0"
+xmlns:rawvoice="https://blubrry.com/developer/rawvoice-rss/"
+>
+
+<channel>
+	<title>Page 12 &#8211; The Corbett Report</title>
+	<atom:link href="https://corbettreport.com/feed/?paged=12" rel="self" type="application/rss+xml" />
+	<link>https://corbettreport.com</link>
+	<description>Open Source Intelligence News</description>
+	<lastBuildDate>Tue, 05 May 2026 05:15:52 +0000</lastBuildDate>
+	<language>en-US</language>
+	<sy:updatePeriod>
+	hourly	</sy:updatePeriod>
+	<sy:updateFrequency>
+	1	</sy:updateFrequency>
+	
+
+<image>
+	<url>https://corbettreport.com/wp-content/uploads/2016/10/cropped-podcastlogonewnew-32x32.jpg</url>
+	<title>Page 12 &#8211; The Corbett Report</title>
+	<link>https://corbettreport.com</link>
+	<width>32</width>
+	<height>32</height>
+</image> 
+	<atom:link rel="hub" href="https://pubsubhubbub.appspot.com/" />
+	<itunes:author>James Corbett</itunes:author>
+	<itunes:explicit>false</itunes:explicit>
+	<itunes:image href="https://corbettreport.com/wp-content/uploads/2024/02/podcastlogo2024.jpg" />
+	<itunes:owner>
+		<itunes:name>James Corbett</itunes:name>
+		<itunes:email>corbett@corbettreport.com</itunes:email>
+	</itunes:owner>
+	<copyright>The Corbett Report</copyright>
+	<podcast:license>The Corbett Report</podcast:license>
+	<podcast:medium>podcast</podcast:medium>
+	<image>
+		<title>Page 12 &#8211; The Corbett Report</title>
+		<url>https://corbettreport.com/wp-content/uploads/2024/02/podcastlogo2024.jpg</url>
+		<link>https://corbettreport.com</link>
+	</image>
+	<podcast:podping usesPodping="true" />
+	<item>
+		<title>Interview 2013 &#8211; Freemasonic Hitmen Snuffing Mossad Agents!? (NWNW #627)</title>
+		<link>https://corbettreport.com/nwnw627/</link>
+					<comments>https://corbettreport.com/nwnw627/#comments</comments>
+		
+		<dc:creator><![CDATA[Corbett]]></dc:creator>
+		<pubDate>Thu, 23 Apr 2026 21:51:40 +0000</pubDate>
+				<category><![CDATA[Interviews]]></category>
+		<category><![CDATA[NWNW]]></category>
+		<category><![CDATA[Videos]]></category>
+		<category><![CDATA[freemasonry]]></category>
+		<category><![CDATA[mossad]]></category>
+		<category><![CDATA[palantir]]></category>
+		<guid isPermaLink="false">https://corbettreport.com/?p=276582</guid>
+
+					<description><![CDATA[This week on New World Next Week: Palantir issues a creepy corporate manifesto; Freemasons on trial in France; and UK bans smoking for everyone born after 2008.]]></description>
+		
+					<wfw:commentRss>https://corbettreport.com/nwnw627/feed/</wfw:commentRss>
+			<slash:comments>21</slash:comments>
+		
+				<enclosure url="https://www.corbettreport.com/mp3/2026-04-23_James_Evan_Pilato.mp3" length="15410596" type="audio/mpeg" />
+
+				<itunes:episodeType>full</itunes:episodeType>
+		<itunes:duration>21:16</itunes:duration>
+	</item>
+		<item>
+		<title>The Return of Film, Literature and the New World Order</title>
+		<link>https://corbettreport.com/the-return-of-film-literature-and-the-new-world-order/</link>
+					<comments>https://corbettreport.com/the-return-of-film-literature-and-the-new-world-order/#comments</comments>
+		
+		<dc:creator><![CDATA[Corbett]]></dc:creator>
+		<pubDate>Wed, 22 Apr 2026 23:06:44 +0000</pubDate>
+				<category><![CDATA[Film, Literature & The New World Order]]></category>
+		<category><![CDATA[Videos]]></category>
+		<category><![CDATA[books]]></category>
+		<guid isPermaLink="false">https://corbettreport.com/?p=276577</guid>
+
+					<description><![CDATA[Film, Literature and the New World Order is back! Happy reading!]]></description>
+		
+					<wfw:commentRss>https://corbettreport.com/the-return-of-film-literature-and-the-new-world-order/feed/</wfw:commentRss>
+			<slash:comments>34</slash:comments>
+		
+				<enclosure url="https://www.corbettreport.com/mp3/flnwo-return.mp3" length="3049989" type="audio/mpeg" />
+
+				<itunes:episodeType>full</itunes:episodeType>
+		<itunes:duration>4:18</itunes:duration>
+	</item>
+		<item>
+		<title>Episode 499 &#8211; The Purpose Of a System Is What It Does</title>
+		<link>https://corbettreport.com/the-purpose-of-a-system-is-what-it-does/</link>
+					<comments>https://corbettreport.com/the-purpose-of-a-system-is-what-it-does/#comments</comments>
+		
+		<dc:creator><![CDATA[Corbett]]></dc:creator>
+		<pubDate>Tue, 21 Apr 2026 12:24:55 +0000</pubDate>
+				<category><![CDATA[Podcasts]]></category>
+		<category><![CDATA[Videos]]></category>
+		<guid isPermaLink="false">https://corbettreport.com/?p=276483</guid>
+
+					<description><![CDATA[The purpose of a system is what it does. But what does this deceptively simply aphorism mean?]]></description>
+		
+					<wfw:commentRss>https://corbettreport.com/the-purpose-of-a-system-is-what-it-does/feed/</wfw:commentRss>
+			<slash:comments>73</slash:comments>
+		
+				<enclosure url="https://www.corbettreport.com/mp3/episode499_posiwid.mp3" length="23613770" type="audio/mpeg" />
+
+				<itunes:episodeType>full</itunes:episodeType>
+		<itunes:duration>32:48</itunes:duration>
+	</item>
+		<item>
+		<title>Declaring Health Sovereignty &#8211; #SolutionsWatch</title>
+		<link>https://corbettreport.com/declaring-health-sovereignty/</link>
+					<comments>https://corbettreport.com/declaring-health-sovereignty/#comments</comments>
+		
+		<dc:creator><![CDATA[Corbett]]></dc:creator>
+		<pubDate>Mon, 20 Apr 2026 11:59:34 +0000</pubDate>
+				<category><![CDATA[Solutions Watch]]></category>
+		<category><![CDATA[Videos]]></category>
+		<category><![CDATA[health]]></category>
+		<category><![CDATA[who]]></category>
+		<guid isPermaLink="false">https://corbettreport.com/?p=276418</guid>
+
+					<description><![CDATA[Today on Solutions Watch, James talks to members of the International Health Reform Project about their new report on The Right to Health Sovereignty and lays out his own thoughts about health sovereignty and how to achieve it.]]></description>
+		
+					<wfw:commentRss>https://corbettreport.com/declaring-health-sovereignty/feed/</wfw:commentRss>
+			<slash:comments>36</slash:comments>
+		
+				<enclosure url="https://www.corbettreport.com/mp3/solutionswatch-iho.mp3" length="38226315" type="audio/mpeg" />
+
+				<itunes:episodeType>full</itunes:episodeType>
+		<itunes:duration>54:35</itunes:duration>
+	</item>
+		<item>
+		<title>The Story of Freedom Day</title>
+		<link>https://corbettreport.com/the-story-of-freedom-day/</link>
+					<comments>https://corbettreport.com/the-story-of-freedom-day/#comments</comments>
+		
+		<dc:creator><![CDATA[Corbett]]></dc:creator>
+		<pubDate>Sun, 19 Apr 2026 12:45:20 +0000</pubDate>
+				<category><![CDATA[Newsletter]]></category>
+		<category><![CDATA[political philosophy]]></category>
+		<guid isPermaLink="false">https://corbettreport.com/?p=276453</guid>
+
+					<description><![CDATA[I asked Grandma to tell me the story of Freedom Day. She cracked the hefty tome and began to read...]]></description>
+		
+					<wfw:commentRss>https://corbettreport.com/the-story-of-freedom-day/feed/</wfw:commentRss>
+			<slash:comments>22</slash:comments>
+		
+		
+			</item>
+		<item>
+		<title>Interview 2012 &#8211; US Nuke Scientists Are Mysteriously Disappearing! (NWNW #626)</title>
+		<link>https://corbettreport.com/nwnw626/</link>
+					<comments>https://corbettreport.com/nwnw626/#comments</comments>
+		
+		<dc:creator><![CDATA[Corbett]]></dc:creator>
+		<pubDate>Thu, 16 Apr 2026 21:37:38 +0000</pubDate>
+				<category><![CDATA[Interviews]]></category>
+		<category><![CDATA[NWNW]]></category>
+		<category><![CDATA[Videos]]></category>
+		<category><![CDATA[ai]]></category>
+		<category><![CDATA[ufos]]></category>
+		<guid isPermaLink="false">https://corbettreport.com/?p=276449</guid>
+
+					<description><![CDATA[This week on New World Next Week: Anthropic's new AI finding exploits humans can't; US nuke scientists are disappearing; and Ye is banned from the UK.]]></description>
+		
+					<wfw:commentRss>https://corbettreport.com/nwnw626/feed/</wfw:commentRss>
+			<slash:comments>36</slash:comments>
+		
+				<enclosure url="https://www.corbettreport.com/mp3/2026-04-16_James_Evan_Pilato.mp3" length="17584472" type="audio/mpeg" />
+
+				<itunes:episodeType>full</itunes:episodeType>
+		<itunes:duration>24:19</itunes:duration>
+	</item>
+		<item>
+		<title>Interview 2011 &#8211; The Great Iran Reset on The Last American Vagabond</title>
+		<link>https://corbettreport.com/the-great-iran-reset-on-the-last-american-vagabond/</link>
+					<comments>https://corbettreport.com/the-great-iran-reset-on-the-last-american-vagabond/#comments</comments>
+		
+		<dc:creator><![CDATA[Corbett]]></dc:creator>
+		<pubDate>Wed, 15 Apr 2026 10:55:14 +0000</pubDate>
+				<category><![CDATA[Interviews]]></category>
+		<category><![CDATA[globalism]]></category>
+		<category><![CDATA[iran]]></category>
+		<category><![CDATA[petrodollar]]></category>
+		<category><![CDATA[technocracy]]></category>
+		<category><![CDATA[war]]></category>
+		<guid isPermaLink="false">https://corbettreport.com/?p=276437</guid>
+
+					<description><![CDATA[Today on The Last American Vagabond, James talks to Ryan Cristian about the war in Iran and the moves toward technocratic world order.]]></description>
+		
+					<wfw:commentRss>https://corbettreport.com/the-great-iran-reset-on-the-last-american-vagabond/feed/</wfw:commentRss>
+			<slash:comments>18</slash:comments>
+		
+				<enclosure url="https://www.corbettreport.com/mp3/2026-04-14_TLAV_Reset.mp3" length="47561915" type="audio/mpeg" />
+
+				<itunes:episodeType>full</itunes:episodeType>
+		<itunes:duration>1:07:22</itunes:duration>
+	</item>
+		<item>
+		<title>Episode 498 &#8211; How To Stage A Cover-Up</title>
+		<link>https://corbettreport.com/how-to-stage-a-cover-up/</link>
+					<comments>https://corbettreport.com/how-to-stage-a-cover-up/#comments</comments>
+		
+		<dc:creator><![CDATA[Corbett]]></dc:creator>
+		<pubDate>Tue, 14 Apr 2026 10:18:04 +0000</pubDate>
+				<category><![CDATA[Podcasts]]></category>
+		<category><![CDATA[Videos]]></category>
+		<category><![CDATA[cover]]></category>
+		<category><![CDATA[false flag]]></category>
+		<guid isPermaLink="false">https://corbettreport.com/?p=276397</guid>
+
+					<description><![CDATA[Today on The Corbett Report, James presents you with a handy-dandy primer on how to stage a cover-up.]]></description>
+		
+					<wfw:commentRss>https://corbettreport.com/how-to-stage-a-cover-up/feed/</wfw:commentRss>
+			<slash:comments>21</slash:comments>
+		
+				<enclosure url="https://www.corbettreport.com/mp3/episode498_cover_up.mp3" length="42854937" type="audio/mpeg" />
+
+				<itunes:episodeType>full</itunes:episodeType>
+		<itunes:duration>58:46</itunes:duration>
+	</item>
+		<item>
+		<title>WTF Happened in 1971?</title>
+		<link>https://corbettreport.com/wtf-happened-in-1971/</link>
+					<comments>https://corbettreport.com/wtf-happened-in-1971/#comments</comments>
+		
+		<dc:creator><![CDATA[Corbett]]></dc:creator>
+		<pubDate>Sun, 12 Apr 2026 12:46:07 +0000</pubDate>
+				<category><![CDATA[Newsletter]]></category>
+		<category><![CDATA[dollar]]></category>
+		<category><![CDATA[gold]]></category>
+		<category><![CDATA[petrodollar]]></category>
+		<guid isPermaLink="false">https://corbettreport.com/?p=276186</guid>
+
+					<description><![CDATA[It seems the normies are finally catching on to the fact that 1971 was the year of peak everything. So, who's going to tell them what happened (and what's coming next)?]]></description>
+		
+					<wfw:commentRss>https://corbettreport.com/wtf-happened-in-1971/feed/</wfw:commentRss>
+			<slash:comments>22</slash:comments>
+		
+		
+			</item>
+		<item>
+		<title>How to Start A Revolution &#8211; #SolutionsWatch</title>
+		<link>https://corbettreport.com/how-to-start-a-revolution/</link>
+					<comments>https://corbettreport.com/how-to-start-a-revolution/#comments</comments>
+		
+		<dc:creator><![CDATA[Corbett]]></dc:creator>
+		<pubDate>Thu, 09 Apr 2026 22:03:32 +0000</pubDate>
+				<category><![CDATA[Solutions Watch]]></category>
+		<category><![CDATA[Videos]]></category>
+		<category><![CDATA[activism]]></category>
+		<category><![CDATA[food]]></category>
+		<category><![CDATA[revolution]]></category>
+		<guid isPermaLink="false">https://corbettreport.com/?p=276347</guid>
+
+					<description><![CDATA[Today on Solutions Watch, James talks to Keith McHenry about the history of Food Not Bombs and how to build a successful revolutionary movement.]]></description>
+		
+					<wfw:commentRss>https://corbettreport.com/how-to-start-a-revolution/feed/</wfw:commentRss>
+			<slash:comments>24</slash:comments>
+		
+				<enclosure url="https://www.corbettreport.com/mp3/solutionswatch-revolution.mp3" length="39144032" type="audio/mpeg" />
+
+				<itunes:episodeType>full</itunes:episodeType>
+		<itunes:duration>58:52</itunes:duration>
+	</item>
+	</channel>
+</rss>

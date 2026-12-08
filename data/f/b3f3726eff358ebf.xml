@@ -1,0 +1,960 @@
+<?xml version="1.0" encoding="UTF-8"?><rss version="2.0"
+	xmlns:content="http://purl.org/rss/1.0/modules/content/"
+	xmlns:wfw="http://wellformedweb.org/CommentAPI/"
+	xmlns:dc="http://purl.org/dc/elements/1.1/"
+	xmlns:atom="http://www.w3.org/2005/Atom"
+	xmlns:sy="http://purl.org/rss/1.0/modules/syndication/"
+	xmlns:slash="http://purl.org/rss/1.0/modules/slash/"
+	xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd"
+xmlns:podcast="https://podcastindex.org/namespace/1.0"
+xmlns:rawvoice="https://blubrry.com/developer/rawvoice-rss/"
+>
+
+<channel>
+	<title>The Last American Vagabond</title>
+	<atom:link href="https://www.thelastamericanvagabond.com/feed/" rel="self" type="application/rss+xml" />
+	<link>https://www.thelastamericanvagabond.com</link>
+	<description>TRAVELING THE WORLD, WRITING WHAT THE PEOPLE NEED TO KNOW.</description>
+	<lastBuildDate>Mon, 07 Dec 2026 22:38:55 +0000</lastBuildDate>
+	<language>en-US</language>
+	<sy:updatePeriod>
+	hourly	</sy:updatePeriod>
+	<sy:updateFrequency>
+	1	</sy:updateFrequency>
+	
+
+<image>
+	<url>https://www.thelastamericanvagabond.com/wp-content/uploads/2022/08/cropped-Vagabond-Square-Logo-32x32.jpg</url>
+	<title>The Last American Vagabond</title>
+	<link>https://www.thelastamericanvagabond.com</link>
+	<width>32</width>
+	<height>32</height>
+</image> 
+	<atom:link rel="hub" href="https://pubsubhubbub.appspot.com/" />
+	<itunes:author>Ryan Cristián</itunes:author>
+	<itunes:explicit>false</itunes:explicit>
+	<itunes:image href="https://www.thelastamericanvagabond.com/wp-content/uploads/2020/10/Vagabond-Square-Logo-1400x1400_v2.jpg" />
+	<copyright>&#xA9; 2014 by Ryan Cristian All Rights Reserved</copyright>
+	<podcast:license>&#xA9; 2014 by Ryan Cristian All Rights Reserved</podcast:license>
+	<podcast:medium>podcast</podcast:medium>
+	<image>
+		<title>The Last American Vagabond</title>
+		<url>https://www.thelastamericanvagabond.com/wp-content/uploads/2020/10/Vagabond-Square-Logo-1400x1400_v2.jpg</url>
+		<link>https://www.thelastamericanvagabond.com</link>
+	</image>
+	<itunes:category text="Health &amp; Fitness">
+		<itunes:category text="Alternative Health" />
+	</itunes:category>
+	<itunes:category text="Society &amp; Culture">
+		<itunes:category text="Philosophy" />
+	</itunes:category>
+	<rawvoice:rating>TV-MA</rawvoice:rating>
+	<rawvoice:donate href="https://www.paypal.com/us/cgi-bin/webscr?cmd=_flow&amp;SESSION=QXdco5OmAEKSAlOapX2KHGO0-3dkod9COI6jj8r4A6sjXHBXtEKAEMcytWq&amp;dispatch=5885d80a13c0db1f8e263663d3faee8dcce3e160f5b9538489e17951d2c62172">Help Keep Us People Funded And Free Of Corporate Constraints</rawvoice:donate>
+	<podcast:funding url="https://www.paypal.com/us/cgi-bin/webscr?cmd=_flow&amp;SESSION=QXdco5OmAEKSAlOapX2KHGO0-3dkod9COI6jj8r4A6sjXHBXtEKAEMcytWq&amp;dispatch=5885d80a13c0db1f8e263663d3faee8dcce3e160f5b9538489e17951d2c62172">Help Keep Us People Funded And Free Of Corporate Constraints</podcast:funding>
+	<podcast:podping usesPodping="true" />
+	<rawvoice:subscribe feed="https://www.thelastamericanvagabond.com/feed/" itunes="https://itunes.apple.com/us/podcast/the-last-american-vagabond/id1121126451?mt=2"></rawvoice:subscribe>
+<site xmlns="com-wordpress:feed-additions:1">107069710</site>	<item>
+		<title>As U.N. Warns of Neurotechnology Dangers, Wearable Use Is Rising</title>
+		<link>https://www.thelastamericanvagabond.com/neurotechnology-warning/</link>
+					<comments>https://www.thelastamericanvagabond.com/neurotechnology-warning/#respond</comments>
+		
+		<dc:creator><![CDATA[Derrick Broze]]></dc:creator>
+		<pubDate>Mon, 07 Dec 2026 22:38:55 +0000</pubDate>
+				<category><![CDATA[Artificial Intelligence]]></category>
+		<category><![CDATA[Biometrics]]></category>
+		<category><![CDATA[Business]]></category>
+		<category><![CDATA[Conspiracy]]></category>
+		<category><![CDATA[Constitutional Rights]]></category>
+		<category><![CDATA[Derrick Broze]]></category>
+		<category><![CDATA[Government]]></category>
+		<category><![CDATA[Health]]></category>
+		<category><![CDATA[Privacy]]></category>
+		<category><![CDATA[Surveillance]]></category>
+		<category><![CDATA[Technology]]></category>
+		<category><![CDATA[Top News]]></category>
+		<category><![CDATA[AI]]></category>
+		<category><![CDATA[BlackRock]]></category>
+		<category><![CDATA[EEG Devices]]></category>
+		<category><![CDATA[Founders Fund]]></category>
+		<category><![CDATA[Meta]]></category>
+		<category><![CDATA[Neuralink]]></category>
+		<category><![CDATA[Neurotechnology]]></category>
+		<category><![CDATA[Peter Thiel]]></category>
+		<category><![CDATA[United Nations]]></category>
+		<category><![CDATA[Wearables]]></category>
+		<guid isPermaLink="false">https://www.thelastamericanvagabond.com/?p=75332</guid>
+
+					<description><![CDATA[<p>The United Nations released a report detailing the inherent dangers posed by the expansion of wearable neurotechnology and how the data could be used against the public. During October&#8217;s 81st United Nations General Assembly, a new report by the UN Secretary-General warned about the potential dangers posed by neurotechnology, the massive amounts of neural data<a class="read-more-link" href="https://www.thelastamericanvagabond.com/neurotechnology-warning/">  Read More...</a></p>
+<p>The post <a rel="nofollow" href="https://www.thelastamericanvagabond.com/neurotechnology-warning/">As U.N. Warns of Neurotechnology Dangers, Wearable Use Is Rising</a> appeared first on <a rel="nofollow" href="https://www.thelastamericanvagabond.com">The Last American Vagabond</a>.</p>
+]]></description>
+		
+					<wfw:commentRss>https://www.thelastamericanvagabond.com/neurotechnology-warning/feed/</wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">75332</post-id>	</item>
+		<item>
+		<title>US Government Experimentation, Manipulation &#038; Unconstitutional Surveillance (Past, Present &#038; Future)</title>
+		<link>https://www.thelastamericanvagabond.com/us-government-experimentation/</link>
+					<comments>https://www.thelastamericanvagabond.com/us-government-experimentation/#respond</comments>
+		
+		<dc:creator><![CDATA[Ryan Cristián]]></dc:creator>
+		<pubDate>Sun, 06 Dec 2026 22:43:30 +0000</pubDate>
+				<category><![CDATA[Artificial Intelligence]]></category>
+		<category><![CDATA[Biometrics]]></category>
+		<category><![CDATA[Biowarfare]]></category>
+		<category><![CDATA[Censorship]]></category>
+		<category><![CDATA[Conspiracy]]></category>
+		<category><![CDATA[Constitutional Rights]]></category>
+		<category><![CDATA[cyberwarfare]]></category>
+		<category><![CDATA[Daily Wrap Up]]></category>
+		<category><![CDATA[Domestic Policy]]></category>
+		<category><![CDATA[Foreign Policy]]></category>
+		<category><![CDATA[Geopolitics]]></category>
+		<category><![CDATA[Globalism]]></category>
+		<category><![CDATA[Government]]></category>
+		<category><![CDATA[Human Rights]]></category>
+		<category><![CDATA[Military]]></category>
+		<category><![CDATA[Podcast]]></category>
+		<category><![CDATA[Police State]]></category>
+		<category><![CDATA[Politics]]></category>
+		<category><![CDATA[Propaganda]]></category>
+		<category><![CDATA[Psychological Operations]]></category>
+		<category><![CDATA[Regime Change]]></category>
+		<category><![CDATA[Revolution]]></category>
+		<category><![CDATA[Ryan Cristian]]></category>
+		<category><![CDATA[Social Change]]></category>
+		<category><![CDATA[Social Engineering]]></category>
+		<category><![CDATA[Top News]]></category>
+		<category><![CDATA[War Crimes]]></category>
+		<category><![CDATA[World]]></category>
+		<category><![CDATA[Alpha Gal]]></category>
+		<category><![CDATA[Havana Syndrome]]></category>
+		<category><![CDATA[Human Experimentation]]></category>
+		<category><![CDATA[ICE]]></category>
+		<category><![CDATA[Iran]]></category>
+		<category><![CDATA[Israel]]></category>
+		<category><![CDATA[Stargate Project]]></category>
+		<category><![CDATA[The Daily Wrap Up]]></category>
+		<category><![CDATA[US Government]]></category>
+		<guid isPermaLink="false">https://www.thelastamericanvagabond.com/?p=75787</guid>
+
+					<description><![CDATA[<p>Welcome to The Daily Wrap Up, an in-depth investigatory show dedicated to bringing you the most relevant independent news, as we see it, from the last 24 hours (12/6/26). As always, take the information discussed in the video below and research it for yourself, and come to your own conclusions. Anyone telling you what the<a class="read-more-link" href="https://www.thelastamericanvagabond.com/us-government-experimentation/">  Read More...</a></p>
+<p>The post <a rel="nofollow" href="https://www.thelastamericanvagabond.com/us-government-experimentation/">US Government Experimentation, Manipulation &#038; Unconstitutional Surveillance (Past, Present &#038; Future)</a> appeared first on <a rel="nofollow" href="https://www.thelastamericanvagabond.com">The Last American Vagabond</a>.</p>
+]]></description>
+		
+					<wfw:commentRss>https://www.thelastamericanvagabond.com/us-government-experimentation/feed/</wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+				<enclosure url="https://media.blubrry.com/last_american_vagabond/ins.blubrry.com/last_american_vagabond/TDWU-12-6-26.m4a" length="195638015" type="audio/x-m4a" />
+
+				<itunes:episodeType>full</itunes:episodeType>
+<post-id xmlns="com-wordpress:feed-additions:1">75787</post-id>	</item>
+		<item>
+		<title>TLAV Is Back &#8211; Let&#8217;s Get Caught Up</title>
+		<link>https://www.thelastamericanvagabond.com/tlav-back-lets-get-caught-up/</link>
+					<comments>https://www.thelastamericanvagabond.com/tlav-back-lets-get-caught-up/#comments</comments>
+		
+		<dc:creator><![CDATA[Ryan Cristián]]></dc:creator>
+		<pubDate>Sat, 05 Dec 2026 20:55:54 +0000</pubDate>
+				<category><![CDATA[Artificial Intelligence]]></category>
+		<category><![CDATA[Biometrics]]></category>
+		<category><![CDATA[Conspiracy]]></category>
+		<category><![CDATA[Constitutional Rights]]></category>
+		<category><![CDATA[Daily Wrap Up]]></category>
+		<category><![CDATA[Domestic Policy]]></category>
+		<category><![CDATA[Foreign Policy]]></category>
+		<category><![CDATA[Geopolitics]]></category>
+		<category><![CDATA[Globalism]]></category>
+		<category><![CDATA[Government]]></category>
+		<category><![CDATA[Human Rights]]></category>
+		<category><![CDATA[Military]]></category>
+		<category><![CDATA[Podcast]]></category>
+		<category><![CDATA[Politics]]></category>
+		<category><![CDATA[Propaganda]]></category>
+		<category><![CDATA[Psychological Operations]]></category>
+		<category><![CDATA[Regime Change]]></category>
+		<category><![CDATA[Revolution]]></category>
+		<category><![CDATA[Ryan Cristian]]></category>
+		<category><![CDATA[Social Engineering]]></category>
+		<category><![CDATA[Top News]]></category>
+		<category><![CDATA[War Crimes]]></category>
+		<category><![CDATA[World]]></category>
+		<category><![CDATA[Encryption]]></category>
+		<category><![CDATA[epstein]]></category>
+		<category><![CDATA[Iowa]]></category>
+		<category><![CDATA[Iran]]></category>
+		<category><![CDATA[Israel]]></category>
+		<category><![CDATA[Network State]]></category>
+		<category><![CDATA[NSA]]></category>
+		<category><![CDATA[Russia]]></category>
+		<category><![CDATA[Syria]]></category>
+		<category><![CDATA[The Daily Wrap Up]]></category>
+		<category><![CDATA[Two Party Illusion]]></category>
+		<guid isPermaLink="false">https://www.thelastamericanvagabond.com/?p=75777</guid>
+
+					<description><![CDATA[<p>Welcome to The Daily Wrap Up, an in-depth investigatory show dedicated to bringing you the most relevant independent news, as we see it, from the last 24 hours (12/5/26). As always, take the information discussed in the video below and research it for yourself, and come to your own conclusions. Anyone telling you what the<a class="read-more-link" href="https://www.thelastamericanvagabond.com/tlav-back-lets-get-caught-up/">  Read More...</a></p>
+<p>The post <a rel="nofollow" href="https://www.thelastamericanvagabond.com/tlav-back-lets-get-caught-up/">TLAV Is Back &#8211; Let&#8217;s Get Caught Up</a> appeared first on <a rel="nofollow" href="https://www.thelastamericanvagabond.com">The Last American Vagabond</a>.</p>
+]]></description>
+		
+					<wfw:commentRss>https://www.thelastamericanvagabond.com/tlav-back-lets-get-caught-up/feed/</wfw:commentRss>
+			<slash:comments>2</slash:comments>
+		
+				<enclosure url="https://media.blubrry.com/last_american_vagabond/ins.blubrry.com/last_american_vagabond/TDWU-12-5-26.m4a" length="153573767" type="audio/x-m4a" />
+
+				<itunes:episodeType>full</itunes:episodeType>
+<post-id xmlns="com-wordpress:feed-additions:1">75777</post-id>	</item>
+		<item>
+		<title>What The Hell Is Happening w/ Charlie Robinson (12/3/26)</title>
+		<link>https://www.thelastamericanvagabond.com/what-the-hell-is-happening-12-3-26/</link>
+					<comments>https://www.thelastamericanvagabond.com/what-the-hell-is-happening-12-3-26/#comments</comments>
+		
+		<dc:creator><![CDATA[Ryan Cristián]]></dc:creator>
+		<pubDate>Thu, 03 Dec 2026 18:39:44 +0000</pubDate>
+				<category><![CDATA[5G/6G]]></category>
+		<category><![CDATA[Artificial Intelligence]]></category>
+		<category><![CDATA[Biometrics]]></category>
+		<category><![CDATA[Business]]></category>
+		<category><![CDATA[Charlie Robinson]]></category>
+		<category><![CDATA[Conspiracy]]></category>
+		<category><![CDATA[Domestic Policy]]></category>
+		<category><![CDATA[Government]]></category>
+		<category><![CDATA[Podcast]]></category>
+		<category><![CDATA[Politics]]></category>
+		<category><![CDATA[Propaganda]]></category>
+		<category><![CDATA[Psychological Operations]]></category>
+		<category><![CDATA[Revolution]]></category>
+		<category><![CDATA[Ryan Cristian]]></category>
+		<category><![CDATA[Social Engineering]]></category>
+		<category><![CDATA[Top News]]></category>
+		<category><![CDATA[What The Hell Is Happening?]]></category>
+		<category><![CDATA[World]]></category>
+		<category><![CDATA[AI]]></category>
+		<category><![CDATA[epstein]]></category>
+		<category><![CDATA[What The Hell Is Happening]]></category>
+		<guid isPermaLink="false">https://www.thelastamericanvagabond.com/?p=75750</guid>
+
+					<description><![CDATA[<p>Twice a month Charlie Robinson and Ryan Cristián join forces to discuss the madness that is partisan politics, and the chaotic nature of the world today. They discuss current events, political machinations, foreign policy blunders, and just good old fashioned two-party illusion naivety. The conversations will be focused on whatever is most current in their<a class="read-more-link" href="https://www.thelastamericanvagabond.com/what-the-hell-is-happening-12-3-26/">  Read More...</a></p>
+<p>The post <a rel="nofollow" href="https://www.thelastamericanvagabond.com/what-the-hell-is-happening-12-3-26/">What The Hell Is Happening w/ Charlie Robinson (12/3/26)</a> appeared first on <a rel="nofollow" href="https://www.thelastamericanvagabond.com">The Last American Vagabond</a>.</p>
+]]></description>
+		
+					<wfw:commentRss>https://www.thelastamericanvagabond.com/what-the-hell-is-happening-12-3-26/feed/</wfw:commentRss>
+			<slash:comments>1</slash:comments>
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">75750</post-id>	</item>
+		<item>
+		<title>Competing Narratives: How The Epstein Network&#8217;s Abuse Became a Fight About Trump</title>
+		<link>https://www.thelastamericanvagabond.com/epstein-narratives/</link>
+					<comments>https://www.thelastamericanvagabond.com/epstein-narratives/#respond</comments>
+		
+		<dc:creator><![CDATA[Derrick Broze]]></dc:creator>
+		<pubDate>Wed, 02 Dec 2026 20:18:33 +0000</pubDate>
+				<category><![CDATA[Censorship]]></category>
+		<category><![CDATA[Conspiracy]]></category>
+		<category><![CDATA[Government]]></category>
+		<category><![CDATA[Politics]]></category>
+		<category><![CDATA[Propaganda]]></category>
+		<category><![CDATA[Psychological Operations]]></category>
+		<category><![CDATA[Social Engineering]]></category>
+		<category><![CDATA[Top News]]></category>
+		<category><![CDATA[Congress]]></category>
+		<category><![CDATA[Derrick Broze]]></category>
+		<category><![CDATA[DOJ]]></category>
+		<category><![CDATA[Donald Trump]]></category>
+		<category><![CDATA[epstein]]></category>
+		<category><![CDATA[Mega Group]]></category>
+		<category><![CDATA[Paolo Zampolli]]></category>
+		<category><![CDATA[Two Party Illusion]]></category>
+		<category><![CDATA[Zorro Ranch]]></category>
+		<guid isPermaLink="false">https://www.thelastamericanvagabond.com/?p=75573</guid>
+
+					<description><![CDATA[<p>Dueling congressional reports offer starkly different narratives of the Epstein network: one claims US President Donald Trump was involved and the DOJ covered for him; the other cites systemic failures and says it found no evidence implicating him. In late October, the Democrats on the House Judiciary Committee released a report arguing the Justice Department<a class="read-more-link" href="https://www.thelastamericanvagabond.com/epstein-narratives/">  Read More...</a></p>
+<p>The post <a rel="nofollow" href="https://www.thelastamericanvagabond.com/epstein-narratives/">Competing Narratives: How The Epstein Network&#8217;s Abuse Became a Fight About Trump</a> appeared first on <a rel="nofollow" href="https://www.thelastamericanvagabond.com">The Last American Vagabond</a>.</p>
+]]></description>
+		
+					<wfw:commentRss>https://www.thelastamericanvagabond.com/epstein-narratives/feed/</wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">75573</post-id>	</item>
+		<item>
+		<title>How Israel and the United States Are Using Al-Qaeda, Again</title>
+		<link>https://www.thelastamericanvagabond.com/israel-united-states-use-al-qaeda/</link>
+					<comments>https://www.thelastamericanvagabond.com/israel-united-states-use-al-qaeda/#respond</comments>
+		
+		<dc:creator><![CDATA[Robert Inlakesh]]></dc:creator>
+		<pubDate>Sun, 22 Nov 2026 19:32:29 +0000</pubDate>
+				<category><![CDATA[Foreign Policy]]></category>
+		<category><![CDATA[Foreign Policy with Robert Inlakesh]]></category>
+		<category><![CDATA[Geopolitics]]></category>
+		<category><![CDATA[Government]]></category>
+		<category><![CDATA[Human Rights]]></category>
+		<category><![CDATA[Military]]></category>
+		<category><![CDATA[Podcast]]></category>
+		<category><![CDATA[Politics]]></category>
+		<category><![CDATA[Propaganda]]></category>
+		<category><![CDATA[Psychological Operations]]></category>
+		<category><![CDATA[Top News]]></category>
+		<category><![CDATA[al-Qaeda]]></category>
+		<category><![CDATA[Iraq]]></category>
+		<category><![CDATA[ISIS]]></category>
+		<category><![CDATA[Israel]]></category>
+		<category><![CDATA[Robert Inlakesh]]></category>
+		<category><![CDATA[Saudi Arabia]]></category>
+		<category><![CDATA[US foreign policy]]></category>
+		<category><![CDATA[Yemen]]></category>
+		<guid isPermaLink="false">https://www.thelastamericanvagabond.com/?p=75659</guid>
+
+					<description><![CDATA[<p>In the latest episode of Foreign Policy, Robert Inlakesh exposes how Al-Qaeda and its ideology are once again being used by the US and Israel. The Israeli-backed Saudi war effort against Yemen is utilizing Al-Qaeda militants to fight Ansarallah. Israel is using ex-Al-Qaeda militants in Gaza, while ISIS has begun launching attacks in Iraq—conveniently right<a class="read-more-link" href="https://www.thelastamericanvagabond.com/israel-united-states-use-al-qaeda/">  Read More...</a></p>
+<p>The post <a rel="nofollow" href="https://www.thelastamericanvagabond.com/israel-united-states-use-al-qaeda/">How Israel and the United States Are Using Al-Qaeda, Again</a> appeared first on <a rel="nofollow" href="https://www.thelastamericanvagabond.com">The Last American Vagabond</a>.</p>
+]]></description>
+		
+					<wfw:commentRss>https://www.thelastamericanvagabond.com/israel-united-states-use-al-qaeda/feed/</wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">75659</post-id>	</item>
+		<item>
+		<title>Israel Wins Again As Democrats Take House and Senate</title>
+		<link>https://www.thelastamericanvagabond.com/israel-wins-democrats-house-senate/</link>
+					<comments>https://www.thelastamericanvagabond.com/israel-wins-democrats-house-senate/#comments</comments>
+		
+		<dc:creator><![CDATA[Ryan Cristián]]></dc:creator>
+		<pubDate>Thu, 05 Nov 2026 00:01:39 +0000</pubDate>
+				<category><![CDATA[Conspiracy]]></category>
+		<category><![CDATA[Constitutional Rights]]></category>
+		<category><![CDATA[Daily Wrap Up]]></category>
+		<category><![CDATA[Domestic Policy]]></category>
+		<category><![CDATA[Foreign Policy]]></category>
+		<category><![CDATA[Geopolitics]]></category>
+		<category><![CDATA[Globalism]]></category>
+		<category><![CDATA[Government]]></category>
+		<category><![CDATA[Podcast]]></category>
+		<category><![CDATA[Politics]]></category>
+		<category><![CDATA[Propaganda]]></category>
+		<category><![CDATA[Psychological Operations]]></category>
+		<category><![CDATA[Regime Change]]></category>
+		<category><![CDATA[Ryan Cristian]]></category>
+		<category><![CDATA[Social Engineering]]></category>
+		<category><![CDATA[Top News]]></category>
+		<category><![CDATA[World]]></category>
+		<category><![CDATA[David Barnea]]></category>
+		<category><![CDATA[epstein]]></category>
+		<category><![CDATA[Iran]]></category>
+		<category><![CDATA[Israel]]></category>
+		<category><![CDATA[Kushner]]></category>
+		<category><![CDATA[midterms]]></category>
+		<category><![CDATA[NDAA 2027]]></category>
+		<category><![CDATA[The Daily Wrap Up]]></category>
+		<guid isPermaLink="false">https://www.thelastamericanvagabond.com/?p=75481</guid>
+
+					<description><![CDATA[<p>Welcome to The Daily Wrap Up, an in-depth investigatory show dedicated to bringing you the most relevant independent news, as we see it, from the last 24 hours (11/4/26). As always, take the information discussed in the video below and research it for yourself, and come to your own conclusions. Anyone telling you what the<a class="read-more-link" href="https://www.thelastamericanvagabond.com/israel-wins-democrats-house-senate/">  Read More...</a></p>
+<p>The post <a rel="nofollow" href="https://www.thelastamericanvagabond.com/israel-wins-democrats-house-senate/">Israel Wins Again As Democrats Take House and Senate</a> appeared first on <a rel="nofollow" href="https://www.thelastamericanvagabond.com">The Last American Vagabond</a>.</p>
+]]></description>
+		
+					<wfw:commentRss>https://www.thelastamericanvagabond.com/israel-wins-democrats-house-senate/feed/</wfw:commentRss>
+			<slash:comments>7</slash:comments>
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">75481</post-id>	</item>
+		<item>
+		<title>The Greater Israel Project Is Actually Destroying Israel</title>
+		<link>https://www.thelastamericanvagabond.com/greater-israel-destroying-israel/</link>
+					<comments>https://www.thelastamericanvagabond.com/greater-israel-destroying-israel/#respond</comments>
+		
+		<dc:creator><![CDATA[Robert Inlakesh]]></dc:creator>
+		<pubDate>Mon, 02 Nov 2026 17:18:03 +0000</pubDate>
+				<category><![CDATA[Conspiracy]]></category>
+		<category><![CDATA[Foreign Policy]]></category>
+		<category><![CDATA[Foreign Policy with Robert Inlakesh]]></category>
+		<category><![CDATA[Geopolitics]]></category>
+		<category><![CDATA[Globalism]]></category>
+		<category><![CDATA[Government]]></category>
+		<category><![CDATA[Human Rights]]></category>
+		<category><![CDATA[Immigration]]></category>
+		<category><![CDATA[Military]]></category>
+		<category><![CDATA[Podcast]]></category>
+		<category><![CDATA[Politics]]></category>
+		<category><![CDATA[Psychological Operations]]></category>
+		<category><![CDATA[Regime Change]]></category>
+		<category><![CDATA[Robert Inlakesh]]></category>
+		<category><![CDATA[Social Engineering]]></category>
+		<category><![CDATA[Top News]]></category>
+		<category><![CDATA[War Crimes]]></category>
+		<category><![CDATA[World]]></category>
+		<category><![CDATA[Foreign Policy With Robert Inlakesh]]></category>
+		<category><![CDATA[Greater Israel]]></category>
+		<category><![CDATA[Iran]]></category>
+		<category><![CDATA[Israel]]></category>
+		<category><![CDATA[US foreign policy]]></category>
+		<guid isPermaLink="false">https://www.thelastamericanvagabond.com/?p=75431</guid>
+
+					<description><![CDATA[<p>In this episode of Foreign Policy, Robert Inlakesh looks at how Tel Aviv’s pursuit of a “Greater Israel” is leading to the inevitable collapse of the state altogether.&#160; Waging never-ending wars on all fronts, it may appear from afar as if the Israelis are getting precisely what they want. However, when you evaluate the details,<a class="read-more-link" href="https://www.thelastamericanvagabond.com/greater-israel-destroying-israel/">  Read More...</a></p>
+<p>The post <a rel="nofollow" href="https://www.thelastamericanvagabond.com/greater-israel-destroying-israel/">The Greater Israel Project Is Actually Destroying Israel</a> appeared first on <a rel="nofollow" href="https://www.thelastamericanvagabond.com">The Last American Vagabond</a>.</p>
+]]></description>
+		
+					<wfw:commentRss>https://www.thelastamericanvagabond.com/greater-israel-destroying-israel/feed/</wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+				<enclosure url="https://media.blubrry.com/last_american_vagabond/ins.blubrry.com/last_american_vagabond/FPRI-11-2-26.m4a" length="24437396" type="audio/x-m4a" />
+
+				<itunes:episodeType>full</itunes:episodeType>
+<post-id xmlns="com-wordpress:feed-additions:1">75431</post-id>	</item>
+		<item>
+		<title>What The Hell Is Happening w/ Charlie Robinson (10/30/26)</title>
+		<link>https://www.thelastamericanvagabond.com/what-the-hell-is-happening-w-charlie-robinson-10-30-26/</link>
+					<comments>https://www.thelastamericanvagabond.com/what-the-hell-is-happening-w-charlie-robinson-10-30-26/#comments</comments>
+		
+		<dc:creator><![CDATA[Ryan Cristián]]></dc:creator>
+		<pubDate>Fri, 30 Oct 2026 17:11:21 +0000</pubDate>
+				<category><![CDATA[Charlie Robinson]]></category>
+		<category><![CDATA[Conspiracy]]></category>
+		<category><![CDATA[Cryptocurrency]]></category>
+		<category><![CDATA[Domestic Policy]]></category>
+		<category><![CDATA[Government]]></category>
+		<category><![CDATA[Health]]></category>
+		<category><![CDATA[Human Rights]]></category>
+		<category><![CDATA[Podcast]]></category>
+		<category><![CDATA[Politics]]></category>
+		<category><![CDATA[Propaganda]]></category>
+		<category><![CDATA[Psychological Operations]]></category>
+		<category><![CDATA[Ryan Cristian]]></category>
+		<category><![CDATA[Social Engineering]]></category>
+		<category><![CDATA[Top News]]></category>
+		<category><![CDATA[What The Hell Is Happening?]]></category>
+		<category><![CDATA[apple]]></category>
+		<category><![CDATA[Israel]]></category>
+		<category><![CDATA[Texas]]></category>
+		<category><![CDATA[transgender]]></category>
+		<category><![CDATA[Two Party Illusion]]></category>
+		<category><![CDATA[What The Hell Is Happening]]></category>
+		<guid isPermaLink="false">https://www.thelastamericanvagabond.com/?p=75403</guid>
+
+					<description><![CDATA[<p>Twice a month Charlie Robinson and Ryan Cristián join forces to discuss the madness that is partisan politics, and the chaotic nature of the world today. They discuss current events, political machinations, foreign policy blunders, and just good old fashioned two-party illusion naivety. The conversations will be focused on whatever is most current in their<a class="read-more-link" href="https://www.thelastamericanvagabond.com/what-the-hell-is-happening-w-charlie-robinson-10-30-26/">  Read More...</a></p>
+<p>The post <a rel="nofollow" href="https://www.thelastamericanvagabond.com/what-the-hell-is-happening-w-charlie-robinson-10-30-26/">What The Hell Is Happening w/ Charlie Robinson (10/30/26)</a> appeared first on <a rel="nofollow" href="https://www.thelastamericanvagabond.com">The Last American Vagabond</a>.</p>
+]]></description>
+		
+					<wfw:commentRss>https://www.thelastamericanvagabond.com/what-the-hell-is-happening-w-charlie-robinson-10-30-26/feed/</wfw:commentRss>
+			<slash:comments>1</slash:comments>
+		
+				<enclosure url="https://media.blubrry.com/last_american_vagabond/ins.blubrry.com/last_american_vagabond/WTHH-10-30-26.m4a" length="69685217" type="audio/x-m4a" />
+
+				<itunes:episodeType>full</itunes:episodeType>
+<post-id xmlns="com-wordpress:feed-additions:1">75403</post-id>	</item>
+		<item>
+		<title>Starlink Exploited To Surveil Users, Israel&#8217;s Election Exposes Ingrained Racism &#038; The Serbia Model</title>
+		<link>https://www.thelastamericanvagabond.com/starlink-israel-election-serbia/</link>
+					<comments>https://www.thelastamericanvagabond.com/starlink-israel-election-serbia/#comments</comments>
+		
+		<dc:creator><![CDATA[Ryan Cristián]]></dc:creator>
+		<pubDate>Wed, 28 Oct 2026 23:17:22 +0000</pubDate>
+				<category><![CDATA[Business]]></category>
+		<category><![CDATA[Conspiracy]]></category>
+		<category><![CDATA[Daily Wrap Up]]></category>
+		<category><![CDATA[Domestic Policy]]></category>
+		<category><![CDATA[Foreign Policy]]></category>
+		<category><![CDATA[Geopolitics]]></category>
+		<category><![CDATA[Globalism]]></category>
+		<category><![CDATA[Government]]></category>
+		<category><![CDATA[Human Rights]]></category>
+		<category><![CDATA[Podcast]]></category>
+		<category><![CDATA[Politics]]></category>
+		<category><![CDATA[Propaganda]]></category>
+		<category><![CDATA[Psychological Operations]]></category>
+		<category><![CDATA[Regime Change]]></category>
+		<category><![CDATA[Ryan Cristian]]></category>
+		<category><![CDATA[Social Engineering]]></category>
+		<category><![CDATA[Surveillance]]></category>
+		<category><![CDATA[Top News]]></category>
+		<category><![CDATA[World]]></category>
+		<category><![CDATA[Brazil]]></category>
+		<category><![CDATA[Erik Prince]]></category>
+		<category><![CDATA[Haftar]]></category>
+		<category><![CDATA[Israel]]></category>
+		<category><![CDATA[Jared Kushner]]></category>
+		<category><![CDATA[Libya]]></category>
+		<category><![CDATA[Netanyahu]]></category>
+		<category><![CDATA[Rayzone]]></category>
+		<category><![CDATA[spyware]]></category>
+		<category><![CDATA[Stargetz]]></category>
+		<category><![CDATA[Starlink]]></category>
+		<category><![CDATA[TargetTeam]]></category>
+		<category><![CDATA[The Daily Wrap Up]]></category>
+		<guid isPermaLink="false">https://www.thelastamericanvagabond.com/?p=75391</guid>
+
+					<description><![CDATA[<p>Welcome to The Daily Wrap Up, an in-depth investigatory show dedicated to bringing you the most relevant independent news, as we see it, from the last 24 hours (10/28/26). As always, take the information discussed in the video below and research it for yourself, and come to your own conclusions. Anyone telling you what the<a class="read-more-link" href="https://www.thelastamericanvagabond.com/starlink-israel-election-serbia/">  Read More...</a></p>
+<p>The post <a rel="nofollow" href="https://www.thelastamericanvagabond.com/starlink-israel-election-serbia/">Starlink Exploited To Surveil Users, Israel&#8217;s Election Exposes Ingrained Racism &#038; The Serbia Model</a> appeared first on <a rel="nofollow" href="https://www.thelastamericanvagabond.com">The Last American Vagabond</a>.</p>
+]]></description>
+		
+					<wfw:commentRss>https://www.thelastamericanvagabond.com/starlink-israel-election-serbia/feed/</wfw:commentRss>
+			<slash:comments>5</slash:comments>
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">75391</post-id>	</item>
+		<item>
+		<title>Cognyte, Kushner &#038; Shomrim: Israel&#8217;s Infiltration Of The US Government Is On Full Display</title>
+		<link>https://www.thelastamericanvagabond.com/cognyte-kushner-shomrim-israel-us/</link>
+					<comments>https://www.thelastamericanvagabond.com/cognyte-kushner-shomrim-israel-us/#comments</comments>
+		
+		<dc:creator><![CDATA[Ryan Cristián]]></dc:creator>
+		<pubDate>Mon, 26 Oct 2026 23:46:49 +0000</pubDate>
+				<category><![CDATA[Artificial Intelligence]]></category>
+		<category><![CDATA[Conspiracy]]></category>
+		<category><![CDATA[Constitutional Rights]]></category>
+		<category><![CDATA[cyberwarfare]]></category>
+		<category><![CDATA[Daily Wrap Up]]></category>
+		<category><![CDATA[Domestic Policy]]></category>
+		<category><![CDATA[Government]]></category>
+		<category><![CDATA[Hacktivism]]></category>
+		<category><![CDATA[Podcast]]></category>
+		<category><![CDATA[Police State]]></category>
+		<category><![CDATA[Politics]]></category>
+		<category><![CDATA[Privacy]]></category>
+		<category><![CDATA[Propaganda]]></category>
+		<category><![CDATA[Ryan Cristian]]></category>
+		<category><![CDATA[Surveillance]]></category>
+		<category><![CDATA[Top News]]></category>
+		<category><![CDATA[Congnyte]]></category>
+		<category><![CDATA[FORTRESS America]]></category>
+		<category><![CDATA[Gaza]]></category>
+		<category><![CDATA[Israel]]></category>
+		<category><![CDATA[Jared Kushner]]></category>
+		<category><![CDATA[Microgrid]]></category>
+		<category><![CDATA[NSO]]></category>
+		<category><![CDATA[Shomrim]]></category>
+		<category><![CDATA[spyware]]></category>
+		<category><![CDATA[The Daily Wrap Up]]></category>
+		<guid isPermaLink="false">https://www.thelastamericanvagabond.com/?p=75375</guid>
+
+					<description><![CDATA[<p>Welcome to The Daily Wrap Up, an in-depth investigatory show dedicated to bringing you the most relevant independent news, as we see it, from the last 24 hours (10/26/26). As always, take the information discussed in the video below and research it for yourself, and come to your own conclusions. Anyone telling you what the<a class="read-more-link" href="https://www.thelastamericanvagabond.com/cognyte-kushner-shomrim-israel-us/">  Read More...</a></p>
+<p>The post <a rel="nofollow" href="https://www.thelastamericanvagabond.com/cognyte-kushner-shomrim-israel-us/">Cognyte, Kushner &#038; Shomrim: Israel&#8217;s Infiltration Of The US Government Is On Full Display</a> appeared first on <a rel="nofollow" href="https://www.thelastamericanvagabond.com">The Last American Vagabond</a>.</p>
+]]></description>
+		
+					<wfw:commentRss>https://www.thelastamericanvagabond.com/cognyte-kushner-shomrim-israel-us/feed/</wfw:commentRss>
+			<slash:comments>1</slash:comments>
+		
+				<enclosure url="https://media.blubrry.com/last_american_vagabond/ins.blubrry.com/last_american_vagabond/TDWU-10-26-26.m4a" length="162878791" type="audio/x-m4a" />
+
+				<itunes:episodeType>full</itunes:episodeType>
+<post-id xmlns="com-wordpress:feed-additions:1">75375</post-id>	</item>
+		<item>
+		<title>New Biotech Data Centers Use Lab-Grown Human Neurons &#038; &#8220;Close your Eyes We&#8217;ll Immunize&#8221;</title>
+		<link>https://www.thelastamericanvagabond.com/biotech-data-centers-human-neurons/</link>
+					<comments>https://www.thelastamericanvagabond.com/biotech-data-centers-human-neurons/#comments</comments>
+		
+		<dc:creator><![CDATA[Ryan Cristián]]></dc:creator>
+		<pubDate>Fri, 23 Oct 2026 21:49:27 +0000</pubDate>
+				<category><![CDATA[Artificial Intelligence]]></category>
+		<category><![CDATA[Biowarfare]]></category>
+		<category><![CDATA[Daily Wrap Up]]></category>
+		<category><![CDATA[Energy]]></category>
+		<category><![CDATA[Genomics]]></category>
+		<category><![CDATA[Government]]></category>
+		<category><![CDATA[Health]]></category>
+		<category><![CDATA[Human Rights]]></category>
+		<category><![CDATA[Medical Fraud]]></category>
+		<category><![CDATA[Military]]></category>
+		<category><![CDATA[Podcast]]></category>
+		<category><![CDATA[Politics]]></category>
+		<category><![CDATA[Ryan Cristian]]></category>
+		<category><![CDATA[Science]]></category>
+		<category><![CDATA[Technology]]></category>
+		<category><![CDATA[Top News]]></category>
+		<category><![CDATA[World]]></category>
+		<category><![CDATA[biotech]]></category>
+		<category><![CDATA[Close Your Eyes We'll Immunize]]></category>
+		<category><![CDATA[Cortical Labs]]></category>
+		<category><![CDATA[Data Centers]]></category>
+		<category><![CDATA[Informed Consent]]></category>
+		<category><![CDATA[Israel]]></category>
+		<category><![CDATA[Koniku]]></category>
+		<category><![CDATA[mRNA]]></category>
+		<category><![CDATA[The Daily Wrap Up]]></category>
+		<category><![CDATA[Vaccines]]></category>
+		<category><![CDATA[Weizmann Institute]]></category>
+		<guid isPermaLink="false">https://www.thelastamericanvagabond.com/?p=75348</guid>
+
+					<description><![CDATA[<p>Welcome to The Daily Wrap Up, an in-depth investigatory show dedicated to bringing you the most relevant independent news, as we see it, from the last 24 hours (10/23/26). As always, take the information discussed in the video below and research it for yourself, and come to your own conclusions. Anyone telling you what the<a class="read-more-link" href="https://www.thelastamericanvagabond.com/biotech-data-centers-human-neurons/">  Read More...</a></p>
+<p>The post <a rel="nofollow" href="https://www.thelastamericanvagabond.com/biotech-data-centers-human-neurons/">New Biotech Data Centers Use Lab-Grown Human Neurons &#038; &#8220;Close your Eyes We&#8217;ll Immunize&#8221;</a> appeared first on <a rel="nofollow" href="https://www.thelastamericanvagabond.com">The Last American Vagabond</a>.</p>
+]]></description>
+		
+					<wfw:commentRss>https://www.thelastamericanvagabond.com/biotech-data-centers-human-neurons/feed/</wfw:commentRss>
+			<slash:comments>4</slash:comments>
+		
+				<enclosure url="https://media.blubrry.com/last_american_vagabond/ins.blubrry.com/last_american_vagabond/TDWU-10-23-26.m4a" length="135066866" type="audio/x-m4a" />
+
+				<itunes:episodeType>full</itunes:episodeType>
+<post-id xmlns="com-wordpress:feed-additions:1">75348</post-id>	</item>
+		<item>
+		<title>The Highly Documented Anti-Religious And Extremist History Of Zionism</title>
+		<link>https://www.thelastamericanvagabond.com/anti-religious-history-of-zionism/</link>
+					<comments>https://www.thelastamericanvagabond.com/anti-religious-history-of-zionism/#respond</comments>
+		
+		<dc:creator><![CDATA[Ryan Cristián]]></dc:creator>
+		<pubDate>Thu, 22 Oct 2026 22:17:08 +0000</pubDate>
+				<category><![CDATA[Conspiracy]]></category>
+		<category><![CDATA[Daily Wrap Up]]></category>
+		<category><![CDATA[Domestic Policy]]></category>
+		<category><![CDATA[Foreign Policy]]></category>
+		<category><![CDATA[Geopolitics]]></category>
+		<category><![CDATA[Globalism]]></category>
+		<category><![CDATA[Government]]></category>
+		<category><![CDATA[Podcast]]></category>
+		<category><![CDATA[Politics]]></category>
+		<category><![CDATA[Propaganda]]></category>
+		<category><![CDATA[Psychological Operations]]></category>
+		<category><![CDATA[Regime Change]]></category>
+		<category><![CDATA[Revolution]]></category>
+		<category><![CDATA[Ryan Cristian]]></category>
+		<category><![CDATA[Social Engineering]]></category>
+		<category><![CDATA[Top News]]></category>
+		<category><![CDATA[War Crimes]]></category>
+		<category><![CDATA[World]]></category>
+		<category><![CDATA[AIPAC]]></category>
+		<category><![CDATA[American Zionist Committee for Public Affairs]]></category>
+		<category><![CDATA[American Zionist Council]]></category>
+		<category><![CDATA[Azov Movement]]></category>
+		<category><![CDATA[Haganah]]></category>
+		<category><![CDATA[Israel]]></category>
+		<category><![CDATA[Judaism]]></category>
+		<category><![CDATA[Lehi]]></category>
+		<category><![CDATA[Palestine]]></category>
+		<category><![CDATA[Stern Gang]]></category>
+		<category><![CDATA[The Daily Wrap Up]]></category>
+		<category><![CDATA[Zionism]]></category>
+		<guid isPermaLink="false">https://www.thelastamericanvagabond.com/?p=75329</guid>
+
+					<description><![CDATA[<p>Welcome to The Daily Wrap Up, an in-depth investigatory show dedicated to bringing you the most relevant independent news, as we see it, from the last 24 hours (10/22/26). As always, take the information discussed in the video below and research it for yourself, and come to your own conclusions. Anyone telling you what the<a class="read-more-link" href="https://www.thelastamericanvagabond.com/anti-religious-history-of-zionism/">  Read More...</a></p>
+<p>The post <a rel="nofollow" href="https://www.thelastamericanvagabond.com/anti-religious-history-of-zionism/">The Highly Documented Anti-Religious And Extremist History Of Zionism</a> appeared first on <a rel="nofollow" href="https://www.thelastamericanvagabond.com">The Last American Vagabond</a>.</p>
+]]></description>
+		
+					<wfw:commentRss>https://www.thelastamericanvagabond.com/anti-religious-history-of-zionism/feed/</wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+				<enclosure url="https://media.blubrry.com/last_american_vagabond/ins.blubrry.com/last_american_vagabond/TDWU-10-22-26.m4a" length="106905216" type="audio/x-m4a" />
+
+				<itunes:episodeType>full</itunes:episodeType>
+<post-id xmlns="com-wordpress:feed-additions:1">75329</post-id>	</item>
+		<item>
+		<title>Yet Another Israeli Tech Company Caught Running &#8220;Vast Spy Operation&#8221; With Zero-Click Spyware</title>
+		<link>https://www.thelastamericanvagabond.com/israel-tech-spy-zero-click-spyware/</link>
+					<comments>https://www.thelastamericanvagabond.com/israel-tech-spy-zero-click-spyware/#comments</comments>
+		
+		<dc:creator><![CDATA[Ryan Cristián]]></dc:creator>
+		<pubDate>Sat, 17 Oct 2026 21:39:45 +0000</pubDate>
+				<category><![CDATA[Activism]]></category>
+		<category><![CDATA[Artificial Intelligence]]></category>
+		<category><![CDATA[Censorship]]></category>
+		<category><![CDATA[Conspiracy]]></category>
+		<category><![CDATA[Daily Wrap Up]]></category>
+		<category><![CDATA[Domestic Policy]]></category>
+		<category><![CDATA[Foreign Policy]]></category>
+		<category><![CDATA[Geopolitics]]></category>
+		<category><![CDATA[Globalism]]></category>
+		<category><![CDATA[Government]]></category>
+		<category><![CDATA[Health]]></category>
+		<category><![CDATA[Human Rights]]></category>
+		<category><![CDATA[Military]]></category>
+		<category><![CDATA[Podcast]]></category>
+		<category><![CDATA[Politics]]></category>
+		<category><![CDATA[Privacy]]></category>
+		<category><![CDATA[Propaganda]]></category>
+		<category><![CDATA[Psychological Operations]]></category>
+		<category><![CDATA[Ryan Cristian]]></category>
+		<category><![CDATA[Surveillance]]></category>
+		<category><![CDATA[Top News]]></category>
+		<category><![CDATA[War Crimes]]></category>
+		<category><![CDATA[World]]></category>
+		<category><![CDATA[AI]]></category>
+		<category><![CDATA[Candiru]]></category>
+		<category><![CDATA[coup]]></category>
+		<category><![CDATA[Discover-Tech]]></category>
+		<category><![CDATA[Election interference]]></category>
+		<category><![CDATA[false flag]]></category>
+		<category><![CDATA[Gaza]]></category>
+		<category><![CDATA[Heidi Levine]]></category>
+		<category><![CDATA[Israel]]></category>
+		<category><![CDATA[mRNA]]></category>
+		<category><![CDATA[Operation Warp Speed]]></category>
+		<category><![CDATA[spyware]]></category>
+		<category><![CDATA[The Daily Wrap Up]]></category>
+		<category><![CDATA[West Bank]]></category>
+		<guid isPermaLink="false">https://www.thelastamericanvagabond.com/?p=75281</guid>
+
+					<description><![CDATA[<p>Welcome to The Daily Wrap Up, an in-depth investigatory show dedicated to bringing you the most relevant independent news, as we see it, from the last 24 hours (10/17/26). As always, take the information discussed in the video below and research it for yourself, and come to your own conclusions. Anyone telling you what the<a class="read-more-link" href="https://www.thelastamericanvagabond.com/israel-tech-spy-zero-click-spyware/">  Read More...</a></p>
+<p>The post <a rel="nofollow" href="https://www.thelastamericanvagabond.com/israel-tech-spy-zero-click-spyware/">Yet Another Israeli Tech Company Caught Running &#8220;Vast Spy Operation&#8221; With Zero-Click Spyware</a> appeared first on <a rel="nofollow" href="https://www.thelastamericanvagabond.com">The Last American Vagabond</a>.</p>
+]]></description>
+		
+					<wfw:commentRss>https://www.thelastamericanvagabond.com/israel-tech-spy-zero-click-spyware/feed/</wfw:commentRss>
+			<slash:comments>6</slash:comments>
+		
+				<enclosure url="https://media.blubrry.com/last_american_vagabond/ins.blubrry.com/last_american_vagabond/TDWU-10-17-26.m4a" length="141043629" type="audio/x-m4a" />
+
+				<itunes:episodeType>full</itunes:episodeType>
+<post-id xmlns="com-wordpress:feed-additions:1">75281</post-id>	</item>
+		<item>
+		<title>The Mexican Government Is Close to Approving a Law Aimed at Removing the Use of Cash</title>
+		<link>https://www.thelastamericanvagabond.com/mexico-cash-limits/</link>
+					<comments>https://www.thelastamericanvagabond.com/mexico-cash-limits/#respond</comments>
+		
+		<dc:creator><![CDATA[Derrick Broze]]></dc:creator>
+		<pubDate>Fri, 16 Oct 2026 18:41:03 +0000</pubDate>
+				<category><![CDATA[Business]]></category>
+		<category><![CDATA[Derrick Broze]]></category>
+		<category><![CDATA[Economy]]></category>
+		<category><![CDATA[Finance]]></category>
+		<category><![CDATA[Government]]></category>
+		<category><![CDATA[Politics]]></category>
+		<category><![CDATA[Privacy]]></category>
+		<category><![CDATA[Social Engineering]]></category>
+		<category><![CDATA[Surveillance]]></category>
+		<category><![CDATA[Technology]]></category>
+		<category><![CDATA[Top News]]></category>
+		<category><![CDATA[World]]></category>
+		<category><![CDATA[cashless society]]></category>
+		<category><![CDATA[Claudia Sheinbaum]]></category>
+		<category><![CDATA[Digital Economy Law]]></category>
+		<category><![CDATA[Digital ID]]></category>
+		<category><![CDATA[mexico]]></category>
+		<guid isPermaLink="false">https://www.thelastamericanvagabond.com/?p=74887</guid>
+
+					<description><![CDATA[<p>Will an effort to limit and eventually ban cash payments work in a nation where 80 to 90 percent of payments are made in cash? On Wednesday, the Mexican government inched closer to passing a law that would begin the process of phasing out cash payments and requiring digital payments. The &#8220;Digital Economy Law&#8221; was<a class="read-more-link" href="https://www.thelastamericanvagabond.com/mexico-cash-limits/">  Read More...</a></p>
+<p>The post <a rel="nofollow" href="https://www.thelastamericanvagabond.com/mexico-cash-limits/">The Mexican Government Is Close to Approving a Law Aimed at Removing the Use of Cash</a> appeared first on <a rel="nofollow" href="https://www.thelastamericanvagabond.com">The Last American Vagabond</a>.</p>
+]]></description>
+		
+					<wfw:commentRss>https://www.thelastamericanvagabond.com/mexico-cash-limits/feed/</wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">74887</post-id>	</item>
+		<item>
+		<title>How Yemen Defeated US Air Defenses To Dismantle Saudi Oil</title>
+		<link>https://www.thelastamericanvagabond.com/yemen-defeated-us-dismantle-saudi/</link>
+					<comments>https://www.thelastamericanvagabond.com/yemen-defeated-us-dismantle-saudi/#respond</comments>
+		
+		<dc:creator><![CDATA[Robert Inlakesh]]></dc:creator>
+		<pubDate>Fri, 16 Oct 2026 17:25:30 +0000</pubDate>
+				<category><![CDATA[Foreign Policy]]></category>
+		<category><![CDATA[Foreign Policy with Robert Inlakesh]]></category>
+		<category><![CDATA[Geopolitics]]></category>
+		<category><![CDATA[Globalism]]></category>
+		<category><![CDATA[Government]]></category>
+		<category><![CDATA[Military]]></category>
+		<category><![CDATA[Podcast]]></category>
+		<category><![CDATA[Politics]]></category>
+		<category><![CDATA[Propaganda]]></category>
+		<category><![CDATA[Revolution]]></category>
+		<category><![CDATA[Robert Inlakesh]]></category>
+		<category><![CDATA[Top News]]></category>
+		<category><![CDATA[War Crimes]]></category>
+		<category><![CDATA[World]]></category>
+		<category><![CDATA[Foreign Policy With Robert Inlakesh]]></category>
+		<category><![CDATA[Greater Israel]]></category>
+		<category><![CDATA[Israel]]></category>
+		<category><![CDATA[Saudi Arabia]]></category>
+		<category><![CDATA[US foreign policy]]></category>
+		<category><![CDATA[Yemen]]></category>
+		<guid isPermaLink="false">https://www.thelastamericanvagabond.com/?p=75263</guid>
+
+					<description><![CDATA[<p>In this episode of Foreign Policy, we look at the context behind Yemen’s strikes on Saudi Arabia’s airports—the context the media hides—and how US air defenses have collapsed under the weight of Yemeni missiles and drones. What does the dismantling of Saudi infrastructure mean for the global economy, US regional hegemony, and the Greater Israel<a class="read-more-link" href="https://www.thelastamericanvagabond.com/yemen-defeated-us-dismantle-saudi/">  Read More...</a></p>
+<p>The post <a rel="nofollow" href="https://www.thelastamericanvagabond.com/yemen-defeated-us-dismantle-saudi/">How Yemen Defeated US Air Defenses To Dismantle Saudi Oil</a> appeared first on <a rel="nofollow" href="https://www.thelastamericanvagabond.com">The Last American Vagabond</a>.</p>
+]]></description>
+		
+					<wfw:commentRss>https://www.thelastamericanvagabond.com/yemen-defeated-us-dismantle-saudi/feed/</wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+				<enclosure url="https://media.blubrry.com/last_american_vagabond/ins.blubrry.com/last_american_vagabond/FPRI-10-16-26.m4a" length="23296034" type="audio/x-m4a" />
+
+				<itunes:episodeType>full</itunes:episodeType>
+<post-id xmlns="com-wordpress:feed-additions:1">75263</post-id>	</item>
+		<item>
+		<title>What The Hell Is Happening w/ Charlie Robinson (10/15/26)</title>
+		<link>https://www.thelastamericanvagabond.com/what-the-hell-is-happening-10-15-26/</link>
+					<comments>https://www.thelastamericanvagabond.com/what-the-hell-is-happening-10-15-26/#comments</comments>
+		
+		<dc:creator><![CDATA[Ryan Cristián]]></dc:creator>
+		<pubDate>Thu, 15 Oct 2026 16:13:46 +0000</pubDate>
+				<category><![CDATA[Artificial Intelligence]]></category>
+		<category><![CDATA[Business]]></category>
+		<category><![CDATA[Censorship]]></category>
+		<category><![CDATA[Charlie Robinson]]></category>
+		<category><![CDATA[Conspiracy]]></category>
+		<category><![CDATA[Constitutional Rights]]></category>
+		<category><![CDATA[Domestic Policy]]></category>
+		<category><![CDATA[Government]]></category>
+		<category><![CDATA[Human Rights]]></category>
+		<category><![CDATA[Podcast]]></category>
+		<category><![CDATA[Politics]]></category>
+		<category><![CDATA[Psychological Operations]]></category>
+		<category><![CDATA[Ryan Cristian]]></category>
+		<category><![CDATA[Social Engineering]]></category>
+		<category><![CDATA[Top News]]></category>
+		<category><![CDATA[What The Hell Is Happening?]]></category>
+		<category><![CDATA[World]]></category>
+		<category><![CDATA[AI]]></category>
+		<category><![CDATA[epstein]]></category>
+		<category><![CDATA[Ilhan Omar]]></category>
+		<category><![CDATA[Israel]]></category>
+		<category><![CDATA[What The Hell Is Happening]]></category>
+		<guid isPermaLink="false">https://www.thelastamericanvagabond.com/?p=75231</guid>
+
+					<description><![CDATA[<p>Twice a month Charlie Robinson and Ryan Cristián join forces to discuss the madness that is partisan politics, and the chaotic nature of the world today. They discuss current events, political machinations, foreign policy blunders, and just good old fashioned two-party illusion naivety. The conversations will be focused on whatever is most current in their<a class="read-more-link" href="https://www.thelastamericanvagabond.com/what-the-hell-is-happening-10-15-26/">  Read More...</a></p>
+<p>The post <a rel="nofollow" href="https://www.thelastamericanvagabond.com/what-the-hell-is-happening-10-15-26/">What The Hell Is Happening w/ Charlie Robinson (10/15/26)</a> appeared first on <a rel="nofollow" href="https://www.thelastamericanvagabond.com">The Last American Vagabond</a>.</p>
+]]></description>
+		
+					<wfw:commentRss>https://www.thelastamericanvagabond.com/what-the-hell-is-happening-10-15-26/feed/</wfw:commentRss>
+			<slash:comments>3</slash:comments>
+		
+				<enclosure url="https://media.blubrry.com/last_american_vagabond/ins.blubrry.com/last_american_vagabond/WTHH-10-15-26.m4a" length="70836712" type="audio/x-m4a" />
+
+				<itunes:episodeType>full</itunes:episodeType>
+<post-id xmlns="com-wordpress:feed-additions:1">75231</post-id>	</item>
+		<item>
+		<title>Derrick Broze Interview &#8211; The Intelligence-Tied Israeli Company At The Center Of Rogue AI Incidents</title>
+		<link>https://www.thelastamericanvagabond.com/derrick-broze-interview-10-11-26/</link>
+					<comments>https://www.thelastamericanvagabond.com/derrick-broze-interview-10-11-26/#respond</comments>
+		
+		<dc:creator><![CDATA[Ryan Cristián]]></dc:creator>
+		<pubDate>Sun, 11 Oct 2026 18:18:55 +0000</pubDate>
+				<category><![CDATA[Artificial Intelligence]]></category>
+		<category><![CDATA[Business]]></category>
+		<category><![CDATA[Conspiracy]]></category>
+		<category><![CDATA[Derrick Broze]]></category>
+		<category><![CDATA[Government]]></category>
+		<category><![CDATA[Interviews]]></category>
+		<category><![CDATA[Podcast]]></category>
+		<category><![CDATA[Politics]]></category>
+		<category><![CDATA[Propaganda]]></category>
+		<category><![CDATA[Psychological Operations]]></category>
+		<category><![CDATA[Ryan Cristian]]></category>
+		<category><![CDATA[Social Engineering]]></category>
+		<category><![CDATA[Surveillance]]></category>
+		<category><![CDATA[Technology]]></category>
+		<category><![CDATA[Top News]]></category>
+		<category><![CDATA[Irregular]]></category>
+		<category><![CDATA[Israel]]></category>
+		<category><![CDATA[Rogue AI]]></category>
+		<category><![CDATA[Talpiot]]></category>
+		<category><![CDATA[Unit 81]]></category>
+		<category><![CDATA[Unit 8200]]></category>
+		<guid isPermaLink="false">https://www.thelastamericanvagabond.com/?p=75181</guid>
+
+					<description><![CDATA[<p>Joining me today is lead writer/investigator for The Last American Vagabond and founder and editor of The Conscious Resistance Network, Derrick Broze, here to discuss his recent TLAV investigation into the &#8220;rogue AI&#8221; incidents and the Israeli company at the heart of the story, Irregular. We discuss the intelligence connections to this company, as well<a class="read-more-link" href="https://www.thelastamericanvagabond.com/derrick-broze-interview-10-11-26/">  Read More...</a></p>
+<p>The post <a rel="nofollow" href="https://www.thelastamericanvagabond.com/derrick-broze-interview-10-11-26/">Derrick Broze Interview &#8211; The Intelligence-Tied Israeli Company At The Center Of Rogue AI Incidents</a> appeared first on <a rel="nofollow" href="https://www.thelastamericanvagabond.com">The Last American Vagabond</a>.</p>
+]]></description>
+		
+					<wfw:commentRss>https://www.thelastamericanvagabond.com/derrick-broze-interview-10-11-26/feed/</wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+				<enclosure url="https://media.blubrry.com/last_american_vagabond/ins.blubrry.com/last_american_vagabond/Derrick_Broze_Interview-10-11-26.m4a" length="56237336" type="audio/x-m4a" />
+
+				<itunes:episodeType>full</itunes:episodeType>
+<post-id xmlns="com-wordpress:feed-additions:1">75181</post-id>	</item>
+		<item>
+		<title>US Diplomat Under Huckabee Caught Suppressing/Altering Critical Reports Of Israel (Mark Levin&#8217;s Son)</title>
+		<link>https://www.thelastamericanvagabond.com/us-diplomat-hiding-israel-reports/</link>
+					<comments>https://www.thelastamericanvagabond.com/us-diplomat-hiding-israel-reports/#comments</comments>
+		
+		<dc:creator><![CDATA[Ryan Cristián]]></dc:creator>
+		<pubDate>Sat, 10 Oct 2026 20:53:00 +0000</pubDate>
+				<category><![CDATA[Censorship]]></category>
+		<category><![CDATA[Conspiracy]]></category>
+		<category><![CDATA[Constitutional Rights]]></category>
+		<category><![CDATA[Daily Wrap Up]]></category>
+		<category><![CDATA[Domestic Policy]]></category>
+		<category><![CDATA[Foreign Policy]]></category>
+		<category><![CDATA[Geopolitics]]></category>
+		<category><![CDATA[Globalism]]></category>
+		<category><![CDATA[Government]]></category>
+		<category><![CDATA[Podcast]]></category>
+		<category><![CDATA[Politics]]></category>
+		<category><![CDATA[Propaganda]]></category>
+		<category><![CDATA[Revolution]]></category>
+		<category><![CDATA[Ryan Cristian]]></category>
+		<category><![CDATA[Social Engineering]]></category>
+		<category><![CDATA[Top News]]></category>
+		<category><![CDATA[World]]></category>
+		<category><![CDATA[David Milstein]]></category>
+		<category><![CDATA[DR Congo]]></category>
+		<category><![CDATA[Erik Prince]]></category>
+		<category><![CDATA[espionage]]></category>
+		<category><![CDATA[free speech]]></category>
+		<category><![CDATA[Israel]]></category>
+		<category><![CDATA[Mark Levin]]></category>
+		<category><![CDATA[Matthew Arndt]]></category>
+		<category><![CDATA[Mike Huckabee]]></category>
+		<category><![CDATA[Mossad]]></category>
+		<category><![CDATA[The Daily Wrap Up]]></category>
+		<category><![CDATA[Zionism]]></category>
+		<guid isPermaLink="false">https://www.thelastamericanvagabond.com/?p=75167</guid>
+
+					<description><![CDATA[<p>Welcome to The Daily Wrap Up, an in-depth investigatory show dedicated to bringing you the most relevant independent news, as we see it, from the last 24 hours (10/10/26). As always, take the information discussed in the video below and research it for yourself, and come to your own conclusions. Anyone telling you what the<a class="read-more-link" href="https://www.thelastamericanvagabond.com/us-diplomat-hiding-israel-reports/">  Read More...</a></p>
+<p>The post <a rel="nofollow" href="https://www.thelastamericanvagabond.com/us-diplomat-hiding-israel-reports/">US Diplomat Under Huckabee Caught Suppressing/Altering Critical Reports Of Israel (Mark Levin&#8217;s Son)</a> appeared first on <a rel="nofollow" href="https://www.thelastamericanvagabond.com">The Last American Vagabond</a>.</p>
+]]></description>
+		
+					<wfw:commentRss>https://www.thelastamericanvagabond.com/us-diplomat-hiding-israel-reports/feed/</wfw:commentRss>
+			<slash:comments>3</slash:comments>
+		
+				<enclosure url="https://media.blubrry.com/last_american_vagabond/ins.blubrry.com/last_american_vagabond/TDWU-10-10-26.m4a" length="180843483" type="audio/x-m4a" />
+
+				<itunes:episodeType>full</itunes:episodeType>
+<post-id xmlns="com-wordpress:feed-additions:1">75167</post-id>	</item>
+		<item>
+		<title>October 7 Awakened The World To Israel&#8217;s True Nature &#038; False Flag Tendencies</title>
+		<link>https://www.thelastamericanvagabond.com/october-7-false-flag-tendencies/</link>
+					<comments>https://www.thelastamericanvagabond.com/october-7-false-flag-tendencies/#comments</comments>
+		
+		<dc:creator><![CDATA[Ryan Cristián]]></dc:creator>
+		<pubDate>Wed, 07 Oct 2026 23:46:03 +0000</pubDate>
+				<category><![CDATA[Censorship]]></category>
+		<category><![CDATA[Conspiracy]]></category>
+		<category><![CDATA[Constitutional Rights]]></category>
+		<category><![CDATA[Daily Wrap Up]]></category>
+		<category><![CDATA[Domestic Policy]]></category>
+		<category><![CDATA[Foreign Policy]]></category>
+		<category><![CDATA[Geopolitics]]></category>
+		<category><![CDATA[Globalism]]></category>
+		<category><![CDATA[Government]]></category>
+		<category><![CDATA[Human Rights]]></category>
+		<category><![CDATA[Military]]></category>
+		<category><![CDATA[Podcast]]></category>
+		<category><![CDATA[Politics]]></category>
+		<category><![CDATA[Propaganda]]></category>
+		<category><![CDATA[Psychological Operations]]></category>
+		<category><![CDATA[Regime Change]]></category>
+		<category><![CDATA[Revolution]]></category>
+		<category><![CDATA[Ryan Cristian]]></category>
+		<category><![CDATA[Social Engineering]]></category>
+		<category><![CDATA[Surveillance]]></category>
+		<category><![CDATA[Top News]]></category>
+		<category><![CDATA[War Crimes]]></category>
+		<category><![CDATA[World]]></category>
+		<category><![CDATA[Anduril]]></category>
+		<category><![CDATA[Donald Trump]]></category>
+		<category><![CDATA[false flag]]></category>
+		<category><![CDATA[FBI]]></category>
+		<category><![CDATA[hate speech]]></category>
+		<category><![CDATA[ISIS]]></category>
+		<category><![CDATA[Israel]]></category>
+		<category><![CDATA[Larry Ellison]]></category>
+		<category><![CDATA[October 7]]></category>
+		<category><![CDATA[Palmer Lucky]]></category>
+		<category><![CDATA[Skydance]]></category>
+		<category><![CDATA[The Daily Wrap Up]]></category>
+		<category><![CDATA[Zionism]]></category>
+		<guid isPermaLink="false">https://www.thelastamericanvagabond.com/?p=75126</guid>
+
+					<description><![CDATA[<p>Welcome to The Daily Wrap Up, an in-depth investigatory show dedicated to bringing you the most relevant independent news, as we see it, from the last 24 hours (10/7/26). As always, take the information discussed in the video below and research it for yourself, and come to your own conclusions. Anyone telling you what the<a class="read-more-link" href="https://www.thelastamericanvagabond.com/october-7-false-flag-tendencies/">  Read More...</a></p>
+<p>The post <a rel="nofollow" href="https://www.thelastamericanvagabond.com/october-7-false-flag-tendencies/">October 7 Awakened The World To Israel&#8217;s True Nature &#038; False Flag Tendencies</a> appeared first on <a rel="nofollow" href="https://www.thelastamericanvagabond.com">The Last American Vagabond</a>.</p>
+]]></description>
+		
+					<wfw:commentRss>https://www.thelastamericanvagabond.com/october-7-false-flag-tendencies/feed/</wfw:commentRss>
+			<slash:comments>3</slash:comments>
+		
+				<enclosure url="https://media.blubrry.com/last_american_vagabond/ins.blubrry.com/last_american_vagabond/TDWU-10-7-26.m4a" length="212397062" type="audio/x-m4a" />
+
+				<itunes:episodeType>full</itunes:episodeType>
+<post-id xmlns="com-wordpress:feed-additions:1">75126</post-id>	</item>
+	</channel>
+</rss>

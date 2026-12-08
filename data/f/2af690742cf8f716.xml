@@ -1,0 +1,962 @@
+<?xml version="1.0" encoding="UTF-8"?><rss version="2.0"
+	xmlns:content="http://purl.org/rss/1.0/modules/content/"
+	xmlns:wfw="http://wellformedweb.org/CommentAPI/"
+	xmlns:dc="http://purl.org/dc/elements/1.1/"
+	xmlns:atom="http://www.w3.org/2005/Atom"
+	xmlns:sy="http://purl.org/rss/1.0/modules/syndication/"
+	xmlns:slash="http://purl.org/rss/1.0/modules/slash/"
+	xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd"
+xmlns:podcast="https://podcastindex.org/namespace/1.0"
+xmlns:rawvoice="https://blubrry.com/developer/rawvoice-rss/"
+>
+
+<channel>
+	<title>Page 10 &#8211; The Last American Vagabond</title>
+	<atom:link href="https://www.thelastamericanvagabond.com/feed/?paged=10" rel="self" type="application/rss+xml" />
+	<link>https://www.thelastamericanvagabond.com</link>
+	<description>TRAVELING THE WORLD, WRITING WHAT THE PEOPLE NEED TO KNOW.</description>
+	<lastBuildDate>Tue, 03 Feb 2026 18:13:42 +0000</lastBuildDate>
+	<language>en-US</language>
+	<sy:updatePeriod>
+	hourly	</sy:updatePeriod>
+	<sy:updateFrequency>
+	1	</sy:updateFrequency>
+	
+
+<image>
+	<url>https://www.thelastamericanvagabond.com/wp-content/uploads/2022/08/cropped-Vagabond-Square-Logo-32x32.jpg</url>
+	<title>Page 10 &#8211; The Last American Vagabond</title>
+	<link>https://www.thelastamericanvagabond.com</link>
+	<width>32</width>
+	<height>32</height>
+</image> 
+	<atom:link rel="hub" href="https://pubsubhubbub.appspot.com/" />
+	<itunes:author>Ryan Cristián</itunes:author>
+	<itunes:explicit>false</itunes:explicit>
+	<itunes:image href="https://www.thelastamericanvagabond.com/wp-content/uploads/2020/10/Vagabond-Square-Logo-1400x1400_v2.jpg" />
+	<copyright>&#xA9; 2014 by Ryan Cristian All Rights Reserved</copyright>
+	<podcast:license>&#xA9; 2014 by Ryan Cristian All Rights Reserved</podcast:license>
+	<podcast:medium>podcast</podcast:medium>
+	<image>
+		<title>Page 10 &#8211; The Last American Vagabond</title>
+		<url>https://www.thelastamericanvagabond.com/wp-content/uploads/2020/10/Vagabond-Square-Logo-1400x1400_v2.jpg</url>
+		<link>https://www.thelastamericanvagabond.com</link>
+	</image>
+	<itunes:category text="Health &amp; Fitness">
+		<itunes:category text="Alternative Health" />
+	</itunes:category>
+	<itunes:category text="Society &amp; Culture">
+		<itunes:category text="Philosophy" />
+	</itunes:category>
+	<rawvoice:rating>TV-MA</rawvoice:rating>
+	<rawvoice:donate href="https://www.paypal.com/us/cgi-bin/webscr?cmd=_flow&amp;SESSION=QXdco5OmAEKSAlOapX2KHGO0-3dkod9COI6jj8r4A6sjXHBXtEKAEMcytWq&amp;dispatch=5885d80a13c0db1f8e263663d3faee8dcce3e160f5b9538489e17951d2c62172">Help Keep Us People Funded And Free Of Corporate Constraints</rawvoice:donate>
+	<podcast:funding url="https://www.paypal.com/us/cgi-bin/webscr?cmd=_flow&amp;SESSION=QXdco5OmAEKSAlOapX2KHGO0-3dkod9COI6jj8r4A6sjXHBXtEKAEMcytWq&amp;dispatch=5885d80a13c0db1f8e263663d3faee8dcce3e160f5b9538489e17951d2c62172">Help Keep Us People Funded And Free Of Corporate Constraints</podcast:funding>
+	<podcast:podping usesPodping="true" />
+	<rawvoice:subscribe feed="https://www.thelastamericanvagabond.com/feed/?paged=10" itunes="https://itunes.apple.com/us/podcast/the-last-american-vagabond/id1121126451?mt=2"></rawvoice:subscribe>
+<site xmlns="com-wordpress:feed-additions:1">107069710</site>	<item>
+		<title>Gaza&#8217;s &#8220;Board Of Peace&#8221; Seeks To Reimagine The International Order</title>
+		<link>https://www.thelastamericanvagabond.com/gaza-board-international-order/</link>
+					<comments>https://www.thelastamericanvagabond.com/gaza-board-international-order/#comments</comments>
+		
+		<dc:creator><![CDATA[Ryan Cristián]]></dc:creator>
+		<pubDate>Thu, 22 Jan 2026 20:56:49 +0000</pubDate>
+				<category><![CDATA[Artificial Intelligence]]></category>
+		<category><![CDATA[Censorship]]></category>
+		<category><![CDATA[Conspiracy]]></category>
+		<category><![CDATA[Constitutional Rights]]></category>
+		<category><![CDATA[Daily Wrap Up]]></category>
+		<category><![CDATA[Domestic Policy]]></category>
+		<category><![CDATA[Foreign Policy]]></category>
+		<category><![CDATA[Geopolitics]]></category>
+		<category><![CDATA[Globalism]]></category>
+		<category><![CDATA[Government]]></category>
+		<category><![CDATA[Human Rights]]></category>
+		<category><![CDATA[Military]]></category>
+		<category><![CDATA[Podcast]]></category>
+		<category><![CDATA[Politics]]></category>
+		<category><![CDATA[Propaganda]]></category>
+		<category><![CDATA[Psychological Operations]]></category>
+		<category><![CDATA[Regime Change]]></category>
+		<category><![CDATA[Revolution]]></category>
+		<category><![CDATA[Ryan Cristian]]></category>
+		<category><![CDATA[Social Engineering]]></category>
+		<category><![CDATA[Surveillance]]></category>
+		<category><![CDATA[Top News]]></category>
+		<category><![CDATA[War Crimes]]></category>
+		<category><![CDATA[World]]></category>
+		<category><![CDATA[Gaza]]></category>
+		<category><![CDATA[Gaza Peace Board]]></category>
+		<category><![CDATA[Greenland]]></category>
+		<category><![CDATA[ICE]]></category>
+		<category><![CDATA[Israel]]></category>
+		<category><![CDATA[Minnesota]]></category>
+		<category><![CDATA[Network State]]></category>
+		<category><![CDATA[New World Order]]></category>
+		<category><![CDATA[Rafah]]></category>
+		<category><![CDATA[Somalia]]></category>
+		<category><![CDATA[technocracy]]></category>
+		<category><![CDATA[The Daily Wrap Up]]></category>
+		<category><![CDATA[The Great Reset]]></category>
+		<category><![CDATA[WEF]]></category>
+		<guid isPermaLink="false">https://www.thelastamericanvagabond.com/?p=71633</guid>
+
+					<description><![CDATA[<p>Welcome to The Daily Wrap Up, an in-depth investigatory show dedicated to bringing you the most relevant independent news, as we see it, from the last 24 hours (1/22/26). As always, take the information discussed in the video below and research it for yourself, and come to your own conclusions. Anyone telling you what the<a class="read-more-link" href="https://www.thelastamericanvagabond.com/gaza-board-international-order/">  Read More...</a></p>
+<p>The post <a rel="nofollow" href="https://www.thelastamericanvagabond.com/gaza-board-international-order/">Gaza&#8217;s &#8220;Board Of Peace&#8221; Seeks To Reimagine The International Order</a> appeared first on <a rel="nofollow" href="https://www.thelastamericanvagabond.com">The Last American Vagabond</a>.</p>
+]]></description>
+		
+					<wfw:commentRss>https://www.thelastamericanvagabond.com/gaza-board-international-order/feed/</wfw:commentRss>
+			<slash:comments>1</slash:comments>
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">71633</post-id>	</item>
+		<item>
+		<title>Trump At Davos: Globalism Is Dead. Long Live Globalism.</title>
+		<link>https://www.thelastamericanvagabond.com/trump-at-davos-globalism-is-dead-long-live-globalism/</link>
+					<comments>https://www.thelastamericanvagabond.com/trump-at-davos-globalism-is-dead-long-live-globalism/#comments</comments>
+		
+		<dc:creator><![CDATA[Ryan Cristián]]></dc:creator>
+		<pubDate>Wed, 21 Jan 2026 22:37:17 +0000</pubDate>
+				<category><![CDATA[Censorship]]></category>
+		<category><![CDATA[Conspiracy]]></category>
+		<category><![CDATA[Daily Wrap Up]]></category>
+		<category><![CDATA[Domestic Policy]]></category>
+		<category><![CDATA[Foreign Policy]]></category>
+		<category><![CDATA[Geopolitics]]></category>
+		<category><![CDATA[Globalism]]></category>
+		<category><![CDATA[Government]]></category>
+		<category><![CDATA[Human Rights]]></category>
+		<category><![CDATA[Military]]></category>
+		<category><![CDATA[Podcast]]></category>
+		<category><![CDATA[Police State]]></category>
+		<category><![CDATA[Politics]]></category>
+		<category><![CDATA[Privacy]]></category>
+		<category><![CDATA[Propaganda]]></category>
+		<category><![CDATA[Psychological Operations]]></category>
+		<category><![CDATA[Revolution]]></category>
+		<category><![CDATA[Ryan Cristian]]></category>
+		<category><![CDATA[Social Engineering]]></category>
+		<category><![CDATA[Surveillance]]></category>
+		<category><![CDATA[Top News]]></category>
+		<category><![CDATA[World]]></category>
+		<category><![CDATA[Bill Gates]]></category>
+		<category><![CDATA[Donald Trump]]></category>
+		<category><![CDATA[Freedom Cities]]></category>
+		<category><![CDATA[Iran]]></category>
+		<category><![CDATA[Larry Fink]]></category>
+		<category><![CDATA[Network State]]></category>
+		<category><![CDATA[The Daily Wrap Up]]></category>
+		<category><![CDATA[The Great Reset]]></category>
+		<category><![CDATA[WEF]]></category>
+		<guid isPermaLink="false">https://www.thelastamericanvagabond.com/?p=71624</guid>
+
+					<description><![CDATA[<p>Welcome to The Daily Wrap Up, an in-depth investigatory show dedicated to bringing you the most relevant independent news, as we see it, from the last 24 hours (1/21/26). As always, take the information discussed in the video below and research it for yourself, and come to your own conclusions. Anyone telling you what the<a class="read-more-link" href="https://www.thelastamericanvagabond.com/trump-at-davos-globalism-is-dead-long-live-globalism/">  Read More...</a></p>
+<p>The post <a rel="nofollow" href="https://www.thelastamericanvagabond.com/trump-at-davos-globalism-is-dead-long-live-globalism/">Trump At Davos: Globalism Is Dead. Long Live Globalism.</a> appeared first on <a rel="nofollow" href="https://www.thelastamericanvagabond.com">The Last American Vagabond</a>.</p>
+]]></description>
+		
+					<wfw:commentRss>https://www.thelastamericanvagabond.com/trump-at-davos-globalism-is-dead-long-live-globalism/feed/</wfw:commentRss>
+			<slash:comments>2</slash:comments>
+		
+				<enclosure url="https://media.blubrry.com/last_american_vagabond/content.blubrry.com/last_american_vagabond/TDWU-1-21-26-FINAL.mp3" length="150161487" type="audio/mpeg" />
+
+				<itunes:episodeType>full</itunes:episodeType>
+		<itunes:duration>2:36:25</itunes:duration>
+<post-id xmlns="com-wordpress:feed-additions:1">71624</post-id>	</item>
+		<item>
+		<title>Trump&#8217;s Bait and Switch Administration Now Fully Exposed &#038; ICE&#8217;s Social Credit Score</title>
+		<link>https://www.thelastamericanvagabond.com/trump-bait-switch-ice-socialcredit/</link>
+					<comments>https://www.thelastamericanvagabond.com/trump-bait-switch-ice-socialcredit/#respond</comments>
+		
+		<dc:creator><![CDATA[Ryan Cristián]]></dc:creator>
+		<pubDate>Sun, 18 Jan 2026 23:53:01 +0000</pubDate>
+				<category><![CDATA[Activism]]></category>
+		<category><![CDATA[Biometrics]]></category>
+		<category><![CDATA[Censorship]]></category>
+		<category><![CDATA[Conspiracy]]></category>
+		<category><![CDATA[Constitutional Rights]]></category>
+		<category><![CDATA[Daily Wrap Up]]></category>
+		<category><![CDATA[Domestic Policy]]></category>
+		<category><![CDATA[Globalism]]></category>
+		<category><![CDATA[Government]]></category>
+		<category><![CDATA[Human Rights]]></category>
+		<category><![CDATA[Immigration]]></category>
+		<category><![CDATA[Martial Law]]></category>
+		<category><![CDATA[Military]]></category>
+		<category><![CDATA[Podcast]]></category>
+		<category><![CDATA[Police State]]></category>
+		<category><![CDATA[Politics]]></category>
+		<category><![CDATA[Privacy]]></category>
+		<category><![CDATA[Propaganda]]></category>
+		<category><![CDATA[Psychological Operations]]></category>
+		<category><![CDATA[Revolution]]></category>
+		<category><![CDATA[Ryan Cristian]]></category>
+		<category><![CDATA[Social Engineering]]></category>
+		<category><![CDATA[Surveillance]]></category>
+		<category><![CDATA[Top News]]></category>
+		<category><![CDATA[epstein]]></category>
+		<category><![CDATA[ICE]]></category>
+		<category><![CDATA[Israel]]></category>
+		<category><![CDATA[Minnesota]]></category>
+		<category><![CDATA[New World Order]]></category>
+		<category><![CDATA[Renee Good]]></category>
+		<category><![CDATA[technocracy]]></category>
+		<category><![CDATA[The Daily Wrap Up]]></category>
+		<category><![CDATA[The Great Reset]]></category>
+		<category><![CDATA[Two Party Illusion]]></category>
+		<guid isPermaLink="false">https://www.thelastamericanvagabond.com/?p=71591</guid>
+
+					<description><![CDATA[<p>Welcome to The Daily Wrap Up, an in-depth investigatory show dedicated to bringing you the most relevant independent news, as we see it, from the last 24 hours (1/13/26). As always, take the information discussed in the video below and research it for yourself, and come to your own conclusions. Anyone telling you what the<a class="read-more-link" href="https://www.thelastamericanvagabond.com/trump-bait-switch-ice-socialcredit/">  Read More...</a></p>
+<p>The post <a rel="nofollow" href="https://www.thelastamericanvagabond.com/trump-bait-switch-ice-socialcredit/">Trump&#8217;s Bait and Switch Administration Now Fully Exposed &#038; ICE&#8217;s Social Credit Score</a> appeared first on <a rel="nofollow" href="https://www.thelastamericanvagabond.com">The Last American Vagabond</a>.</p>
+]]></description>
+		
+					<wfw:commentRss>https://www.thelastamericanvagabond.com/trump-bait-switch-ice-socialcredit/feed/</wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+				<enclosure url="https://media.blubrry.com/last_american_vagabond/content.blubrry.com/last_american_vagabond/TDWU-1-18-26-FINAL.mp3" length="277894411" type="audio/mpeg" />
+
+				<itunes:episodeType>full</itunes:episodeType>
+		<itunes:duration>4:49:28</itunes:duration>
+<post-id xmlns="com-wordpress:feed-additions:1">71591</post-id>	</item>
+		<item>
+		<title>The Last American Vagabond/Conscious Resistance Fundraiser 1/16/26</title>
+		<link>https://www.thelastamericanvagabond.com/last-american-vagabond-conscious-resistance-fundraiser-1-16-26/</link>
+					<comments>https://www.thelastamericanvagabond.com/last-american-vagabond-conscious-resistance-fundraiser-1-16-26/#comments</comments>
+		
+		<dc:creator><![CDATA[Ryan Cristián]]></dc:creator>
+		<pubDate>Fri, 16 Jan 2026 14:00:41 +0000</pubDate>
+				<category><![CDATA[Censorship]]></category>
+		<category><![CDATA[Derrick Broze]]></category>
+		<category><![CDATA[Government]]></category>
+		<category><![CDATA[Human Rights]]></category>
+		<category><![CDATA[Interviews]]></category>
+		<category><![CDATA[Podcast]]></category>
+		<category><![CDATA[Politics]]></category>
+		<category><![CDATA[Privacy]]></category>
+		<category><![CDATA[Propaganda]]></category>
+		<category><![CDATA[Ryan Cristian]]></category>
+		<category><![CDATA[Top News]]></category>
+		<category><![CDATA[World]]></category>
+		<category><![CDATA[fundraiser]]></category>
+		<category><![CDATA[The Conscious Resistance]]></category>
+		<category><![CDATA[The Last American Vagabond]]></category>
+		<guid isPermaLink="false">https://www.thelastamericanvagabond.com/?p=71449</guid>
+
+					<description><![CDATA[<p>Due to the unprecedented level of censorship, financial suppression, and lawfare, Ryan Cristian, founder and editor of The Last American Vagabond, and Derrick Broze, founder and editor of The Conscious Resistance Network and lead writer for The Last American Vagabond, are conducting a fundraiser on January 16, 2025 at 12pm CT. We are sending out<a class="read-more-link" href="https://www.thelastamericanvagabond.com/last-american-vagabond-conscious-resistance-fundraiser-1-16-26/">  Read More...</a></p>
+<p>The post <a rel="nofollow" href="https://www.thelastamericanvagabond.com/last-american-vagabond-conscious-resistance-fundraiser-1-16-26/">The Last American Vagabond/Conscious Resistance Fundraiser 1/16/26</a> appeared first on <a rel="nofollow" href="https://www.thelastamericanvagabond.com">The Last American Vagabond</a>.</p>
+]]></description>
+		
+					<wfw:commentRss>https://www.thelastamericanvagabond.com/last-american-vagabond-conscious-resistance-fundraiser-1-16-26/feed/</wfw:commentRss>
+			<slash:comments>4</slash:comments>
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">71449</post-id>	</item>
+		<item>
+		<title>EXCLUSIVE: Former United Nations Employee Warns of the Dangers of the UN Digital ID Program</title>
+		<link>https://www.thelastamericanvagabond.com/exclusive-un-digital-id/</link>
+					<comments>https://www.thelastamericanvagabond.com/exclusive-un-digital-id/#comments</comments>
+		
+		<dc:creator><![CDATA[Derrick Broze]]></dc:creator>
+		<pubDate>Wed, 14 Jan 2026 23:00:11 +0000</pubDate>
+				<category><![CDATA[Biometrics]]></category>
+		<category><![CDATA[Constitutional Rights]]></category>
+		<category><![CDATA[Derrick Broze]]></category>
+		<category><![CDATA[Government]]></category>
+		<category><![CDATA[Human Rights]]></category>
+		<category><![CDATA[Privacy]]></category>
+		<category><![CDATA[Social Engineering]]></category>
+		<category><![CDATA[Surveillance]]></category>
+		<category><![CDATA[Technology]]></category>
+		<category><![CDATA[Top News]]></category>
+		<category><![CDATA[World]]></category>
+		<category><![CDATA[Alexander Ray]]></category>
+		<category><![CDATA[Control Grid]]></category>
+		<category><![CDATA[Digital ID]]></category>
+		<category><![CDATA[Massimiliano Merelli]]></category>
+		<category><![CDATA[United Nations]]></category>
+		<guid isPermaLink="false">https://www.thelastamericanvagabond.com/?p=71319</guid>
+
+					<description><![CDATA[<p>A former United Nations employee is speaking out regarding his concerns about the UN&#8217;s internal digital ID program, as well as what it means for digital ID initiatives being rolled out around the world. &#8220;My biggest concern on the internal rollout is that the UN is establishing an extremely risky and invasive technology without transparent<a class="read-more-link" href="https://www.thelastamericanvagabond.com/exclusive-un-digital-id/">  Read More...</a></p>
+<p>The post <a rel="nofollow" href="https://www.thelastamericanvagabond.com/exclusive-un-digital-id/">EXCLUSIVE: Former United Nations Employee Warns of the Dangers of the UN Digital ID Program</a> appeared first on <a rel="nofollow" href="https://www.thelastamericanvagabond.com">The Last American Vagabond</a>.</p>
+]]></description>
+		
+					<wfw:commentRss>https://www.thelastamericanvagabond.com/exclusive-un-digital-id/feed/</wfw:commentRss>
+			<slash:comments>3</slash:comments>
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">71319</post-id>	</item>
+		<item>
+		<title>The Shooting Of Renee Good Was A Breaking Point &#038; Iran Regime Change Effort Under Way, Again</title>
+		<link>https://www.thelastamericanvagabond.com/renee-good-iran-regime-change/</link>
+					<comments>https://www.thelastamericanvagabond.com/renee-good-iran-regime-change/#comments</comments>
+		
+		<dc:creator><![CDATA[Ryan Cristián]]></dc:creator>
+		<pubDate>Wed, 14 Jan 2026 01:04:17 +0000</pubDate>
+				<category><![CDATA[Conspiracy]]></category>
+		<category><![CDATA[Constitutional Rights]]></category>
+		<category><![CDATA[Daily Wrap Up]]></category>
+		<category><![CDATA[Domestic Policy]]></category>
+		<category><![CDATA[Foreign Policy]]></category>
+		<category><![CDATA[Geopolitics]]></category>
+		<category><![CDATA[Globalism]]></category>
+		<category><![CDATA[Government]]></category>
+		<category><![CDATA[Human Rights]]></category>
+		<category><![CDATA[Military]]></category>
+		<category><![CDATA[Podcast]]></category>
+		<category><![CDATA[Police State]]></category>
+		<category><![CDATA[Politics]]></category>
+		<category><![CDATA[Propaganda]]></category>
+		<category><![CDATA[Psychological Operations]]></category>
+		<category><![CDATA[Regime Change]]></category>
+		<category><![CDATA[Revolution]]></category>
+		<category><![CDATA[Ryan Cristian]]></category>
+		<category><![CDATA[Social Change]]></category>
+		<category><![CDATA[Social Engineering]]></category>
+		<category><![CDATA[Surveillance]]></category>
+		<category><![CDATA[Top News]]></category>
+		<category><![CDATA[War Crimes]]></category>
+		<category><![CDATA[World]]></category>
+		<category><![CDATA[Donald Trump]]></category>
+		<category><![CDATA[ICE]]></category>
+		<category><![CDATA[IDF]]></category>
+		<category><![CDATA[Iran]]></category>
+		<category><![CDATA[Israel]]></category>
+		<category><![CDATA[Mossad]]></category>
+		<category><![CDATA[regime change]]></category>
+		<category><![CDATA[Renee Good]]></category>
+		<category><![CDATA[The Daily Wrap Up]]></category>
+		<category><![CDATA[Two Party Illusion]]></category>
+		<category><![CDATA[Venezuela]]></category>
+		<guid isPermaLink="false">https://www.thelastamericanvagabond.com/?p=71476</guid>
+
+					<description><![CDATA[<p>Welcome to The Daily Wrap Up, an in-depth investigatory show dedicated to bringing you the most relevant independent news, as we see it, from the last 24 hours (1/13/26). As always, take the information discussed in the video below and research it for yourself, and come to your own conclusions. Anyone telling you what the<a class="read-more-link" href="https://www.thelastamericanvagabond.com/renee-good-iran-regime-change/">  Read More...</a></p>
+<p>The post <a rel="nofollow" href="https://www.thelastamericanvagabond.com/renee-good-iran-regime-change/">The Shooting Of Renee Good Was A Breaking Point &#038; Iran Regime Change Effort Under Way, Again</a> appeared first on <a rel="nofollow" href="https://www.thelastamericanvagabond.com">The Last American Vagabond</a>.</p>
+]]></description>
+		
+					<wfw:commentRss>https://www.thelastamericanvagabond.com/renee-good-iran-regime-change/feed/</wfw:commentRss>
+			<slash:comments>3</slash:comments>
+		
+				<enclosure url="https://media.blubrry.com/last_american_vagabond/content.blubrry.com/last_american_vagabond/TDWU-1-13-26-FINAL.mp3" length="194340609" type="audio/mpeg" />
+
+				<itunes:episodeType>full</itunes:episodeType>
+		<itunes:duration>3:22:26</itunes:duration>
+<post-id xmlns="com-wordpress:feed-additions:1">71476</post-id>	</item>
+		<item>
+		<title>Charlie Robinson Interview – What The Hell Is Happening? (1/9/26)</title>
+		<link>https://www.thelastamericanvagabond.com/charlie-robinson-interview-1-9-26/</link>
+					<comments>https://www.thelastamericanvagabond.com/charlie-robinson-interview-1-9-26/#comments</comments>
+		
+		<dc:creator><![CDATA[Ryan Cristián]]></dc:creator>
+		<pubDate>Sun, 11 Jan 2026 21:18:07 +0000</pubDate>
+				<category><![CDATA[Activism]]></category>
+		<category><![CDATA[Conspiracy]]></category>
+		<category><![CDATA[Domestic Policy]]></category>
+		<category><![CDATA[Government]]></category>
+		<category><![CDATA[Human Rights]]></category>
+		<category><![CDATA[Interviews]]></category>
+		<category><![CDATA[Podcast]]></category>
+		<category><![CDATA[Police State]]></category>
+		<category><![CDATA[Politics]]></category>
+		<category><![CDATA[Propaganda]]></category>
+		<category><![CDATA[Psychological Operations]]></category>
+		<category><![CDATA[Revolution]]></category>
+		<category><![CDATA[Ryan Cristian]]></category>
+		<category><![CDATA[Social Engineering]]></category>
+		<category><![CDATA[Top News]]></category>
+		<category><![CDATA[What The Hell Is Happening?]]></category>
+		<category><![CDATA[Charlie Robinson]]></category>
+		<category><![CDATA[ICE]]></category>
+		<category><![CDATA[Minnesota]]></category>
+		<category><![CDATA[Renee Good]]></category>
+		<category><![CDATA[Somalia]]></category>
+		<category><![CDATA[Team Sport Politics]]></category>
+		<category><![CDATA[Two Party Illusion]]></category>
+		<category><![CDATA[Venezuela]]></category>
+		<guid isPermaLink="false">https://www.thelastamericanvagabond.com/?p=71432</guid>
+
+					<description><![CDATA[<p>Joining me today is Charlie Robinson, here once again to discuss the madness that is partisan politics, and the chaotic nature of the world today. Charlie will be periodically joining Ryan to discuss current events, political machinations, foreign policy blunders, and just good old fashioned two-party illusion naivety. Our conversations will be focused on whatever<a class="read-more-link" href="https://www.thelastamericanvagabond.com/charlie-robinson-interview-1-9-26/">  Read More...</a></p>
+<p>The post <a rel="nofollow" href="https://www.thelastamericanvagabond.com/charlie-robinson-interview-1-9-26/">Charlie Robinson Interview – What The Hell Is Happening? (1/9/26)</a> appeared first on <a rel="nofollow" href="https://www.thelastamericanvagabond.com">The Last American Vagabond</a>.</p>
+]]></description>
+		
+					<wfw:commentRss>https://www.thelastamericanvagabond.com/charlie-robinson-interview-1-9-26/feed/</wfw:commentRss>
+			<slash:comments>3</slash:comments>
+		
+				<enclosure url="https://media.blubrry.com/last_american_vagabond/content.blubrry.com/last_american_vagabond/Charlie_Roboinson_Interview-1-9-26-FINAL.mp3" length="71497895" type="audio/mpeg" />
+
+				<itunes:episodeType>full</itunes:episodeType>
+		<itunes:duration>1:14:29</itunes:duration>
+		<podcast:transcript url="https://transcripts.blubrry.com/last_american_vagabond/151380879-67476.srt" language="en" type="application/srt" rel="captions" />
+<post-id xmlns="com-wordpress:feed-additions:1">71432</post-id>	</item>
+		<item>
+		<title>The Venezuela Technocracy Connection</title>
+		<link>https://www.thelastamericanvagabond.com/venezuela-technocracy/</link>
+					<comments>https://www.thelastamericanvagabond.com/venezuela-technocracy/#comments</comments>
+		
+		<dc:creator><![CDATA[Derrick Broze]]></dc:creator>
+		<pubDate>Sat, 10 Jan 2026 22:33:26 +0000</pubDate>
+				<category><![CDATA[Business]]></category>
+		<category><![CDATA[Conspiracy]]></category>
+		<category><![CDATA[Derrick Broze]]></category>
+		<category><![CDATA[Domestic Policy]]></category>
+		<category><![CDATA[Foreign Policy]]></category>
+		<category><![CDATA[Geopolitics]]></category>
+		<category><![CDATA[Globalism]]></category>
+		<category><![CDATA[Government]]></category>
+		<category><![CDATA[Politics]]></category>
+		<category><![CDATA[Psychological Operations]]></category>
+		<category><![CDATA[Social Engineering]]></category>
+		<category><![CDATA[Top News]]></category>
+		<category><![CDATA[World]]></category>
+		<category><![CDATA[BlackRock]]></category>
+		<category><![CDATA[Cartel de los Soles]]></category>
+		<category><![CDATA[CITGO]]></category>
+		<category><![CDATA[Donald Trump]]></category>
+		<category><![CDATA[Greenland]]></category>
+		<category><![CDATA[Larry Fink]]></category>
+		<category><![CDATA[Maduro]]></category>
+		<category><![CDATA[oil]]></category>
+		<category><![CDATA[Paul Singer]]></category>
+		<category><![CDATA[PDVSA]]></category>
+		<category><![CDATA[Technate]]></category>
+		<category><![CDATA[technocracy]]></category>
+		<category><![CDATA[Technocracy Incorporated]]></category>
+		<category><![CDATA[Venezuela]]></category>
+		<guid isPermaLink="false">https://www.thelastamericanvagabond.com/?p=71346</guid>
+
+					<description><![CDATA[<p>The US bombing of Venezuela and capture of Nicolás Maduro cannot be rationally explained as a drug enforcement operation, or even solely about recovering oil. The bigger picture is Technocracy. In the early morning hours of January 3, 2026, the United States military launched military strikes on Venezuela and captured President Nicolás Maduro and his<a class="read-more-link" href="https://www.thelastamericanvagabond.com/venezuela-technocracy/">  Read More...</a></p>
+<p>The post <a rel="nofollow" href="https://www.thelastamericanvagabond.com/venezuela-technocracy/">The Venezuela Technocracy Connection</a> appeared first on <a rel="nofollow" href="https://www.thelastamericanvagabond.com">The Last American Vagabond</a>.</p>
+]]></description>
+		
+					<wfw:commentRss>https://www.thelastamericanvagabond.com/venezuela-technocracy/feed/</wfw:commentRss>
+			<slash:comments>1</slash:comments>
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">71346</post-id>	</item>
+		<item>
+		<title>ICE Kills US Citizen &#038; The Creation Of A New World Order Under The Guise Of Fighting It</title>
+		<link>https://www.thelastamericanvagabond.com/ice-kills-us-citizen-new-world-order/</link>
+					<comments>https://www.thelastamericanvagabond.com/ice-kills-us-citizen-new-world-order/#comments</comments>
+		
+		<dc:creator><![CDATA[Ryan Cristián]]></dc:creator>
+		<pubDate>Thu, 08 Jan 2026 23:47:57 +0000</pubDate>
+				<category><![CDATA[Conspiracy]]></category>
+		<category><![CDATA[Constitutional Rights]]></category>
+		<category><![CDATA[Daily Wrap Up]]></category>
+		<category><![CDATA[Domestic Policy]]></category>
+		<category><![CDATA[Foreign Policy]]></category>
+		<category><![CDATA[Geopolitics]]></category>
+		<category><![CDATA[Globalism]]></category>
+		<category><![CDATA[Government]]></category>
+		<category><![CDATA[Human Rights]]></category>
+		<category><![CDATA[Podcast]]></category>
+		<category><![CDATA[Propaganda]]></category>
+		<category><![CDATA[Psychological Operations]]></category>
+		<category><![CDATA[Regime Change]]></category>
+		<category><![CDATA[Revolution]]></category>
+		<category><![CDATA[Ryan Cristian]]></category>
+		<category><![CDATA[Social Engineering]]></category>
+		<category><![CDATA[Top News]]></category>
+		<category><![CDATA[War Crimes]]></category>
+		<category><![CDATA[World]]></category>
+		<category><![CDATA[ICE]]></category>
+		<category><![CDATA[Iran]]></category>
+		<category><![CDATA[Israel]]></category>
+		<category><![CDATA[regime change]]></category>
+		<category><![CDATA[The Daily Wrap Up]]></category>
+		<category><![CDATA[Venezuela]]></category>
+		<guid isPermaLink="false">https://www.thelastamericanvagabond.com/?p=71352</guid>
+
+					<description><![CDATA[<p>Welcome to The Daily Wrap Up, an in-depth investigatory show dedicated to bringing you the most relevant independent news, as we see it, from the last 24 hours (1/8/26). As always, take the information discussed in the video below and research it for yourself, and come to your own conclusions. Anyone telling you what the<a class="read-more-link" href="https://www.thelastamericanvagabond.com/ice-kills-us-citizen-new-world-order/">  Read More...</a></p>
+<p>The post <a rel="nofollow" href="https://www.thelastamericanvagabond.com/ice-kills-us-citizen-new-world-order/">ICE Kills US Citizen &#038; The Creation Of A New World Order Under The Guise Of Fighting It</a> appeared first on <a rel="nofollow" href="https://www.thelastamericanvagabond.com">The Last American Vagabond</a>.</p>
+]]></description>
+		
+					<wfw:commentRss>https://www.thelastamericanvagabond.com/ice-kills-us-citizen-new-world-order/feed/</wfw:commentRss>
+			<slash:comments>5</slash:comments>
+		
+				<enclosure url="https://media.blubrry.com/last_american_vagabond/content.blubrry.com/last_american_vagabond/TDWU-1-8-26-FINAL.mp3" length="211764070" type="audio/mpeg" />
+
+				<itunes:episodeType>full</itunes:episodeType>
+		<itunes:duration>3:40:35</itunes:duration>
+		<podcast:transcript url="https://transcripts.blubrry.com/last_american_vagabond/151343361-67363.srt" language="en" type="application/srt" rel="captions" />
+<post-id xmlns="com-wordpress:feed-additions:1">71352</post-id>	</item>
+		<item>
+		<title>From Caracas to Tehran: How Trump&#8217;s Venezuela Invasion Serves Israel&#8217;s Geopolitical Agenda</title>
+		<link>https://www.thelastamericanvagabond.com/from-caracas-to-tehran-how-trumps-venezuela-invasion-serves-israels-geopolitical-agenda/</link>
+					<comments>https://www.thelastamericanvagabond.com/from-caracas-to-tehran-how-trumps-venezuela-invasion-serves-israels-geopolitical-agenda/#respond</comments>
+		
+		<dc:creator><![CDATA[Robert Inlakesh]]></dc:creator>
+		<pubDate>Thu, 08 Jan 2026 20:48:48 +0000</pubDate>
+				<category><![CDATA[Conspiracy]]></category>
+		<category><![CDATA[Finance]]></category>
+		<category><![CDATA[Foreign Policy]]></category>
+		<category><![CDATA[Foreign Policy with Robert Inlakesh]]></category>
+		<category><![CDATA[Geopolitics]]></category>
+		<category><![CDATA[Globalism]]></category>
+		<category><![CDATA[Government]]></category>
+		<category><![CDATA[Military]]></category>
+		<category><![CDATA[Politics]]></category>
+		<category><![CDATA[Propaganda]]></category>
+		<category><![CDATA[Psychological Operations]]></category>
+		<category><![CDATA[Regime Change]]></category>
+		<category><![CDATA[Revolution]]></category>
+		<category><![CDATA[Robert Inlakesh]]></category>
+		<category><![CDATA[Social Engineering]]></category>
+		<category><![CDATA[Top News]]></category>
+		<category><![CDATA[War Crimes]]></category>
+		<category><![CDATA[World]]></category>
+		<category><![CDATA[Iran]]></category>
+		<category><![CDATA[Isaac Accords]]></category>
+		<category><![CDATA[Israel]]></category>
+		<category><![CDATA[oil]]></category>
+		<category><![CDATA[regime change]]></category>
+		<category><![CDATA[US foreign policy]]></category>
+		<category><![CDATA[Venezuela]]></category>
+		<guid isPermaLink="false">https://www.thelastamericanvagabond.com/?p=71315</guid>
+
+					<description><![CDATA[<p>At first glance, regime change in Caracas through the abduction of Venezuela&#8217;s sitting President, Nicolás Maduro, may not appear directly linked to Israel. Yet, this undertaking by the US Trump administration has major geostrategic implications and fits into a much broader scheme, including the coming war against Iran and much more. Officials in Washington, the<a class="read-more-link" href="https://www.thelastamericanvagabond.com/from-caracas-to-tehran-how-trumps-venezuela-invasion-serves-israels-geopolitical-agenda/">  Read More...</a></p>
+<p>The post <a rel="nofollow" href="https://www.thelastamericanvagabond.com/from-caracas-to-tehran-how-trumps-venezuela-invasion-serves-israels-geopolitical-agenda/">From Caracas to Tehran: How Trump&#8217;s Venezuela Invasion Serves Israel&#8217;s Geopolitical Agenda</a> appeared first on <a rel="nofollow" href="https://www.thelastamericanvagabond.com">The Last American Vagabond</a>.</p>
+]]></description>
+		
+					<wfw:commentRss>https://www.thelastamericanvagabond.com/from-caracas-to-tehran-how-trumps-venezuela-invasion-serves-israels-geopolitical-agenda/feed/</wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">71315</post-id>	</item>
+		<item>
+		<title>Venezuela Fire Sale &#8211; Was There A Deal Made With Maduro &#038; Is Delcy Rodriguez Playing Trump?</title>
+		<link>https://www.thelastamericanvagabond.com/venezuela-maduro-rodriguez-trump/</link>
+					<comments>https://www.thelastamericanvagabond.com/venezuela-maduro-rodriguez-trump/#comments</comments>
+		
+		<dc:creator><![CDATA[Ryan Cristián]]></dc:creator>
+		<pubDate>Tue, 06 Jan 2026 22:07:47 +0000</pubDate>
+				<category><![CDATA[Conspiracy]]></category>
+		<category><![CDATA[Daily Wrap Up]]></category>
+		<category><![CDATA[Foreign Policy]]></category>
+		<category><![CDATA[Geopolitics]]></category>
+		<category><![CDATA[Globalism]]></category>
+		<category><![CDATA[Government]]></category>
+		<category><![CDATA[Human Rights]]></category>
+		<category><![CDATA[Military]]></category>
+		<category><![CDATA[Podcast]]></category>
+		<category><![CDATA[Politics]]></category>
+		<category><![CDATA[Propaganda]]></category>
+		<category><![CDATA[Psychological Operations]]></category>
+		<category><![CDATA[Regime Change]]></category>
+		<category><![CDATA[Revolution]]></category>
+		<category><![CDATA[Ryan Cristian]]></category>
+		<category><![CDATA[Social Engineering]]></category>
+		<category><![CDATA[Top News]]></category>
+		<category><![CDATA[War Crimes]]></category>
+		<category><![CDATA[World]]></category>
+		<category><![CDATA[China]]></category>
+		<category><![CDATA[Delcy Rodriguez]]></category>
+		<category><![CDATA[Israel]]></category>
+		<category><![CDATA[Maduro]]></category>
+		<category><![CDATA[Mark Lutter]]></category>
+		<category><![CDATA[Network State]]></category>
+		<category><![CDATA[oil]]></category>
+		<category><![CDATA[regime change]]></category>
+		<category><![CDATA[The Daily Wrap Up]]></category>
+		<category><![CDATA[uranium]]></category>
+		<category><![CDATA[Venezuela]]></category>
+		<guid isPermaLink="false">https://www.thelastamericanvagabond.com/?p=71305</guid>
+
+					<description><![CDATA[<p>Welcome to The Daily Wrap Up, an in-depth investigatory show dedicated to bringing you the most relevant independent news, as we see it, from the last 24 hours (1/6/26). As always, take the information discussed in the video below and research it for yourself, and come to your own conclusions. Anyone telling you what the<a class="read-more-link" href="https://www.thelastamericanvagabond.com/venezuela-maduro-rodriguez-trump/">  Read More...</a></p>
+<p>The post <a rel="nofollow" href="https://www.thelastamericanvagabond.com/venezuela-maduro-rodriguez-trump/">Venezuela Fire Sale &#8211; Was There A Deal Made With Maduro &#038; Is Delcy Rodriguez Playing Trump?</a> appeared first on <a rel="nofollow" href="https://www.thelastamericanvagabond.com">The Last American Vagabond</a>.</p>
+]]></description>
+		
+					<wfw:commentRss>https://www.thelastamericanvagabond.com/venezuela-maduro-rodriguez-trump/feed/</wfw:commentRss>
+			<slash:comments>1</slash:comments>
+		
+				<enclosure url="https://media.blubrry.com/last_american_vagabond/content.blubrry.com/last_american_vagabond/TDWU-1-6-25-FINAL.mp3" length="221011834" type="audio/mpeg" />
+
+				<itunes:episodeType>full</itunes:episodeType>
+		<itunes:duration>3:50:13</itunes:duration>
+		<podcast:transcript url="https://transcripts.blubrry.com/last_american_vagabond/151313242-67289.srt" language="en" type="application/srt" rel="captions" />
+<post-id xmlns="com-wordpress:feed-additions:1">71305</post-id>	</item>
+		<item>
+		<title>Trump Admin Illegally Attacks Venezuela/Arrests Maduro While Further Pushing Regime Change In Iran</title>
+		<link>https://www.thelastamericanvagabond.com/trump-venezuela-regime-change-iran/</link>
+					<comments>https://www.thelastamericanvagabond.com/trump-venezuela-regime-change-iran/#comments</comments>
+		
+		<dc:creator><![CDATA[Ryan Cristián]]></dc:creator>
+		<pubDate>Sat, 03 Jan 2026 23:16:54 +0000</pubDate>
+				<category><![CDATA[Conspiracy]]></category>
+		<category><![CDATA[Daily Wrap Up]]></category>
+		<category><![CDATA[Foreign Policy]]></category>
+		<category><![CDATA[Geopolitics]]></category>
+		<category><![CDATA[Globalism]]></category>
+		<category><![CDATA[Government]]></category>
+		<category><![CDATA[Human Rights]]></category>
+		<category><![CDATA[Military]]></category>
+		<category><![CDATA[Podcast]]></category>
+		<category><![CDATA[Politics]]></category>
+		<category><![CDATA[Propaganda]]></category>
+		<category><![CDATA[Psychological Operations]]></category>
+		<category><![CDATA[Regime Change]]></category>
+		<category><![CDATA[Revolution]]></category>
+		<category><![CDATA[Ryan Cristian]]></category>
+		<category><![CDATA[Social Engineering]]></category>
+		<category><![CDATA[Top News]]></category>
+		<category><![CDATA[War Crimes]]></category>
+		<category><![CDATA[World]]></category>
+		<category><![CDATA[FBI]]></category>
+		<category><![CDATA[Iran]]></category>
+		<category><![CDATA[ISIS]]></category>
+		<category><![CDATA[Israel]]></category>
+		<category><![CDATA[Maduro]]></category>
+		<category><![CDATA[regime change]]></category>
+		<category><![CDATA[The Daily Wrap Up]]></category>
+		<category><![CDATA[Venezuela]]></category>
+		<guid isPermaLink="false">https://www.thelastamericanvagabond.com/?p=71288</guid>
+
+					<description><![CDATA[<p>Welcome to The Daily Wrap Up, an in-depth investigatory show dedicated to bringing you the most relevant independent news, as we see it, from the last 24 hours (1/3/26). As always, take the information discussed in the video below and research it for yourself, and come to your own conclusions. Anyone telling you what the<a class="read-more-link" href="https://www.thelastamericanvagabond.com/trump-venezuela-regime-change-iran/">  Read More...</a></p>
+<p>The post <a rel="nofollow" href="https://www.thelastamericanvagabond.com/trump-venezuela-regime-change-iran/">Trump Admin Illegally Attacks Venezuela/Arrests Maduro While Further Pushing Regime Change In Iran</a> appeared first on <a rel="nofollow" href="https://www.thelastamericanvagabond.com">The Last American Vagabond</a>.</p>
+]]></description>
+		
+					<wfw:commentRss>https://www.thelastamericanvagabond.com/trump-venezuela-regime-change-iran/feed/</wfw:commentRss>
+			<slash:comments>1</slash:comments>
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">71288</post-id>	</item>
+		<item>
+		<title>Israel Launches Its Latest “Iranian Revolution” As Trump Threatens War</title>
+		<link>https://www.thelastamericanvagabond.com/israels-iran-revolution-trump-war/</link>
+					<comments>https://www.thelastamericanvagabond.com/israels-iran-revolution-trump-war/#respond</comments>
+		
+		<dc:creator><![CDATA[Robert Inlakesh]]></dc:creator>
+		<pubDate>Fri, 02 Jan 2026 23:34:18 +0000</pubDate>
+				<category><![CDATA[Conspiracy]]></category>
+		<category><![CDATA[Foreign Policy]]></category>
+		<category><![CDATA[Foreign Policy with Robert Inlakesh]]></category>
+		<category><![CDATA[Regime Change]]></category>
+		<category><![CDATA[Revolution]]></category>
+		<category><![CDATA[Robert Inlakesh]]></category>
+		<category><![CDATA[Top News]]></category>
+		<category><![CDATA[Iran]]></category>
+		<category><![CDATA[Israel]]></category>
+		<category><![CDATA[regime change]]></category>
+		<category><![CDATA[US foreign policy]]></category>
+		<guid isPermaLink="false">https://www.thelastamericanvagabond.com/?p=71263</guid>
+
+					<description><![CDATA[<p>Israel is currently spearheading an online disinformation campaign against Iran with the intent of creating civil unrest. Agent provocateurs on the ground have weaponized peaceful protests to turn the situation violent. Across social media, AI-generated images and dated riot footage are being used to claim that a revolution has begun, as US President Donald Trump<a class="read-more-link" href="https://www.thelastamericanvagabond.com/israels-iran-revolution-trump-war/">  Read More...</a></p>
+<p>The post <a rel="nofollow" href="https://www.thelastamericanvagabond.com/israels-iran-revolution-trump-war/">Israel Launches Its Latest “Iranian Revolution” As Trump Threatens War</a> appeared first on <a rel="nofollow" href="https://www.thelastamericanvagabond.com">The Last American Vagabond</a>.</p>
+]]></description>
+		
+					<wfw:commentRss>https://www.thelastamericanvagabond.com/israels-iran-revolution-trump-war/feed/</wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">71263</post-id>	</item>
+		<item>
+		<title>The Somali Fraud Pivot, The US/Israeli Iran Plot &#038; The Mass Awakening Of The American People</title>
+		<link>https://www.thelastamericanvagabond.com/somali-fraud-pivot-iran-awakening/</link>
+					<comments>https://www.thelastamericanvagabond.com/somali-fraud-pivot-iran-awakening/#comments</comments>
+		
+		<dc:creator><![CDATA[Ryan Cristián]]></dc:creator>
+		<pubDate>Thu, 01 Jan 2026 21:46:08 +0000</pubDate>
+				<category><![CDATA[Conspiracy]]></category>
+		<category><![CDATA[Daily Wrap Up]]></category>
+		<category><![CDATA[Domestic Policy]]></category>
+		<category><![CDATA[Geopolitics]]></category>
+		<category><![CDATA[Globalism]]></category>
+		<category><![CDATA[Government]]></category>
+		<category><![CDATA[Human Rights]]></category>
+		<category><![CDATA[Immigration]]></category>
+		<category><![CDATA[Military]]></category>
+		<category><![CDATA[Podcast]]></category>
+		<category><![CDATA[Police State]]></category>
+		<category><![CDATA[Politics]]></category>
+		<category><![CDATA[Propaganda]]></category>
+		<category><![CDATA[Psychological Operations]]></category>
+		<category><![CDATA[Regime Change]]></category>
+		<category><![CDATA[Revolution]]></category>
+		<category><![CDATA[Ryan Cristian]]></category>
+		<category><![CDATA[Social Engineering]]></category>
+		<category><![CDATA[Top News]]></category>
+		<category><![CDATA[War Crimes]]></category>
+		<category><![CDATA[World]]></category>
+		<category><![CDATA[epstein]]></category>
+		<category><![CDATA[Iran]]></category>
+		<category><![CDATA[regime change]]></category>
+		<category><![CDATA[Somalia]]></category>
+		<category><![CDATA[Somaliland]]></category>
+		<category><![CDATA[taxes]]></category>
+		<category><![CDATA[The Daily Wrap Up]]></category>
+		<category><![CDATA[US foreign policy]]></category>
+		<category><![CDATA[Venezuela]]></category>
+		<category><![CDATA[Zionism]]></category>
+		<guid isPermaLink="false">https://www.thelastamericanvagabond.com/?p=71257</guid>
+
+					<description><![CDATA[<p>Welcome to The Daily Wrap Up, an in-depth investigatory show dedicated to bringing you the most relevant independent news, as we see it, from the last 24 hours (1/1/26). As always, take the information discussed in the video below and research it for yourself, and come to your own conclusions. Anyone telling you what the<a class="read-more-link" href="https://www.thelastamericanvagabond.com/somali-fraud-pivot-iran-awakening/">  Read More...</a></p>
+<p>The post <a rel="nofollow" href="https://www.thelastamericanvagabond.com/somali-fraud-pivot-iran-awakening/">The Somali Fraud Pivot, The US/Israeli Iran Plot &#038; The Mass Awakening Of The American People</a> appeared first on <a rel="nofollow" href="https://www.thelastamericanvagabond.com">The Last American Vagabond</a>.</p>
+]]></description>
+		
+					<wfw:commentRss>https://www.thelastamericanvagabond.com/somali-fraud-pivot-iran-awakening/feed/</wfw:commentRss>
+			<slash:comments>1</slash:comments>
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">71257</post-id>	</item>
+		<item>
+		<title>As Mexico&#8217;s Biometric ID Draws Closer, Implementation Remains Uncertain</title>
+		<link>https://www.thelastamericanvagabond.com/mexico-biometric-id-implementation/</link>
+					<comments>https://www.thelastamericanvagabond.com/mexico-biometric-id-implementation/#respond</comments>
+		
+		<dc:creator><![CDATA[Derrick Broze]]></dc:creator>
+		<pubDate>Tue, 30 Dec 2025 22:33:03 +0000</pubDate>
+				<category><![CDATA[Biometrics]]></category>
+		<category><![CDATA[Derrick Broze]]></category>
+		<category><![CDATA[Government]]></category>
+		<category><![CDATA[Human Rights]]></category>
+		<category><![CDATA[Police State]]></category>
+		<category><![CDATA[Privacy]]></category>
+		<category><![CDATA[Surveillance]]></category>
+		<category><![CDATA[Technology]]></category>
+		<category><![CDATA[Top News]]></category>
+		<category><![CDATA[World]]></category>
+		<category><![CDATA[Biometric ID]]></category>
+		<category><![CDATA[CURP]]></category>
+		<category><![CDATA[Digital ID]]></category>
+		<category><![CDATA[mexico]]></category>
+		<category><![CDATA[Network in Defense of Digital Rights]]></category>
+		<category><![CDATA[R3D]]></category>
+		<guid isPermaLink="false">https://www.thelastamericanvagabond.com/?p=71226</guid>
+
+					<description><![CDATA[<p>Looking toward 2026, Mexicans and foreigners residing in Mexico are preparing to navigate an uncertain future regarding new laws that require biometric identification for certain services. In July 2025, several new laws took effect in Mexico that greatly increase opportunities for government surveillance and coerce the population into registering for a biometric program required to<a class="read-more-link" href="https://www.thelastamericanvagabond.com/mexico-biometric-id-implementation/">  Read More...</a></p>
+<p>The post <a rel="nofollow" href="https://www.thelastamericanvagabond.com/mexico-biometric-id-implementation/">As Mexico&#8217;s Biometric ID Draws Closer, Implementation Remains Uncertain</a> appeared first on <a rel="nofollow" href="https://www.thelastamericanvagabond.com">The Last American Vagabond</a>.</p>
+]]></description>
+		
+					<wfw:commentRss>https://www.thelastamericanvagabond.com/mexico-biometric-id-implementation/feed/</wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">71226</post-id>	</item>
+		<item>
+		<title>Epstein Debacle Reveals Trump DOJ Targeting Journalists &#038; The Zionist-Driven US War Focus</title>
+		<link>https://www.thelastamericanvagabond.com/epstein-trump-doj-zionist-wars/</link>
+					<comments>https://www.thelastamericanvagabond.com/epstein-trump-doj-zionist-wars/#comments</comments>
+		
+		<dc:creator><![CDATA[Ryan Cristián]]></dc:creator>
+		<pubDate>Mon, 29 Dec 2025 22:35:47 +0000</pubDate>
+				<category><![CDATA[Artificial Intelligence]]></category>
+		<category><![CDATA[Censorship]]></category>
+		<category><![CDATA[Conspiracy]]></category>
+		<category><![CDATA[Constitutional Rights]]></category>
+		<category><![CDATA[Daily Wrap Up]]></category>
+		<category><![CDATA[Domestic Policy]]></category>
+		<category><![CDATA[Foreign Policy]]></category>
+		<category><![CDATA[Geopolitics]]></category>
+		<category><![CDATA[Globalism]]></category>
+		<category><![CDATA[Government]]></category>
+		<category><![CDATA[Human Rights]]></category>
+		<category><![CDATA[Martial Law]]></category>
+		<category><![CDATA[Military]]></category>
+		<category><![CDATA[Podcast]]></category>
+		<category><![CDATA[Police State]]></category>
+		<category><![CDATA[Politics]]></category>
+		<category><![CDATA[Propaganda]]></category>
+		<category><![CDATA[Psychological Operations]]></category>
+		<category><![CDATA[Regime Change]]></category>
+		<category><![CDATA[Revolution]]></category>
+		<category><![CDATA[Ryan Cristian]]></category>
+		<category><![CDATA[Social Engineering]]></category>
+		<category><![CDATA[Surveillance]]></category>
+		<category><![CDATA[Top News]]></category>
+		<category><![CDATA[War Crimes]]></category>
+		<category><![CDATA[World]]></category>
+		<category><![CDATA[AI]]></category>
+		<category><![CDATA[Bill Gates]]></category>
+		<category><![CDATA[epstein]]></category>
+		<category><![CDATA[Gaza]]></category>
+		<category><![CDATA[ICE]]></category>
+		<category><![CDATA[Iran]]></category>
+		<category><![CDATA[ISIS]]></category>
+		<category><![CDATA[Israel]]></category>
+		<category><![CDATA[Minnesota]]></category>
+		<category><![CDATA[National guard]]></category>
+		<category><![CDATA[Nigeria]]></category>
+		<category><![CDATA[Somalia]]></category>
+		<category><![CDATA[Syria]]></category>
+		<category><![CDATA[The Daily Wrap Up]]></category>
+		<category><![CDATA[Ukraine]]></category>
+		<category><![CDATA[Vault 7]]></category>
+		<category><![CDATA[Venezuela]]></category>
+		<guid isPermaLink="false">https://www.thelastamericanvagabond.com/?p=71217</guid>
+
+					<description><![CDATA[<p>Welcome to The Daily Wrap Up, an in-depth investigatory show dedicated to bringing you the most relevant independent news, as we see it, from the last 24 hours (12/29/25). As always, take the information discussed in the video below and research it for yourself, and come to your own conclusions. Anyone telling you what the<a class="read-more-link" href="https://www.thelastamericanvagabond.com/epstein-trump-doj-zionist-wars/">  Read More...</a></p>
+<p>The post <a rel="nofollow" href="https://www.thelastamericanvagabond.com/epstein-trump-doj-zionist-wars/">Epstein Debacle Reveals Trump DOJ Targeting Journalists &#038; The Zionist-Driven US War Focus</a> appeared first on <a rel="nofollow" href="https://www.thelastamericanvagabond.com">The Last American Vagabond</a>.</p>
+]]></description>
+		
+					<wfw:commentRss>https://www.thelastamericanvagabond.com/epstein-trump-doj-zionist-wars/feed/</wfw:commentRss>
+			<slash:comments>5</slash:comments>
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">71217</post-id>	</item>
+		<item>
+		<title>The Epstein Incompetence, Trump Bombs Nigeria &#038; The Gaza Genocide Continues</title>
+		<link>https://www.thelastamericanvagabond.com/epstein-incompetence-nigeria-gaza/</link>
+					<comments>https://www.thelastamericanvagabond.com/epstein-incompetence-nigeria-gaza/#respond</comments>
+		
+		<dc:creator><![CDATA[Ryan Cristián]]></dc:creator>
+		<pubDate>Sat, 27 Dec 2025 23:39:00 +0000</pubDate>
+				<category><![CDATA[Conspiracy]]></category>
+		<category><![CDATA[Constitutional Rights]]></category>
+		<category><![CDATA[Daily Wrap Up]]></category>
+		<category><![CDATA[Domestic Policy]]></category>
+		<category><![CDATA[Foreign Policy]]></category>
+		<category><![CDATA[Geopolitics]]></category>
+		<category><![CDATA[Globalism]]></category>
+		<category><![CDATA[Government]]></category>
+		<category><![CDATA[Human Rights]]></category>
+		<category><![CDATA[Immigration]]></category>
+		<category><![CDATA[Military]]></category>
+		<category><![CDATA[Podcast]]></category>
+		<category><![CDATA[Police State]]></category>
+		<category><![CDATA[Politics]]></category>
+		<category><![CDATA[Propaganda]]></category>
+		<category><![CDATA[Psychological Operations]]></category>
+		<category><![CDATA[Revolution]]></category>
+		<category><![CDATA[Ryan Cristian]]></category>
+		<category><![CDATA[Social Engineering]]></category>
+		<category><![CDATA[Surveillance]]></category>
+		<category><![CDATA[Top News]]></category>
+		<category><![CDATA[War Crimes]]></category>
+		<category><![CDATA[World]]></category>
+		<category><![CDATA[ADL]]></category>
+		<category><![CDATA[Donald Trump]]></category>
+		<category><![CDATA[epstein]]></category>
+		<category><![CDATA[Gaza]]></category>
+		<category><![CDATA[ICE]]></category>
+		<category><![CDATA[ISIS]]></category>
+		<category><![CDATA[Israel]]></category>
+		<category><![CDATA[Nigeria]]></category>
+		<category><![CDATA[palantir]]></category>
+		<category><![CDATA[The Daily Wrap Up]]></category>
+		<category><![CDATA[Zionism]]></category>
+		<guid isPermaLink="false">https://www.thelastamericanvagabond.com/?p=71202</guid>
+
+					<description><![CDATA[<p>Welcome to The Daily Wrap Up, an in-depth investigatory show dedicated to bringing you the most relevant independent news, as we see it, from the last 24 hours (12/27/25). As always, take the information discussed in the video below and research it for yourself, and come to your own conclusions. Anyone telling you what the<a class="read-more-link" href="https://www.thelastamericanvagabond.com/epstein-incompetence-nigeria-gaza/">  Read More...</a></p>
+<p>The post <a rel="nofollow" href="https://www.thelastamericanvagabond.com/epstein-incompetence-nigeria-gaza/">The Epstein Incompetence, Trump Bombs Nigeria &#038; The Gaza Genocide Continues</a> appeared first on <a rel="nofollow" href="https://www.thelastamericanvagabond.com">The Last American Vagabond</a>.</p>
+]]></description>
+		
+					<wfw:commentRss>https://www.thelastamericanvagabond.com/epstein-incompetence-nigeria-gaza/feed/</wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">71202</post-id>	</item>
+		<item>
+		<title>Vanessa Beeley Interview &#8211; Weaponized Immigration &#038; The Unfolding Of The Zionist&#8217;s Globalist Plan</title>
+		<link>https://www.thelastamericanvagabond.com/vanessa-beeley-interview-12-21-25/</link>
+					<comments>https://www.thelastamericanvagabond.com/vanessa-beeley-interview-12-21-25/#comments</comments>
+		
+		<dc:creator><![CDATA[Ryan Cristián]]></dc:creator>
+		<pubDate>Sun, 21 Dec 2025 22:31:21 +0000</pubDate>
+				<category><![CDATA[Censorship]]></category>
+		<category><![CDATA[Conspiracy]]></category>
+		<category><![CDATA[Domestic Policy]]></category>
+		<category><![CDATA[Foreign Policy]]></category>
+		<category><![CDATA[Geopolitics]]></category>
+		<category><![CDATA[Globalism]]></category>
+		<category><![CDATA[Government]]></category>
+		<category><![CDATA[Human Rights]]></category>
+		<category><![CDATA[Immigration]]></category>
+		<category><![CDATA[Podcast]]></category>
+		<category><![CDATA[Politics]]></category>
+		<category><![CDATA[Propaganda]]></category>
+		<category><![CDATA[Psychological Operations]]></category>
+		<category><![CDATA[Revolution]]></category>
+		<category><![CDATA[Ryan Cristian]]></category>
+		<category><![CDATA[Social Engineering]]></category>
+		<category><![CDATA[Top News]]></category>
+		<category><![CDATA[War Crimes]]></category>
+		<category><![CDATA[World]]></category>
+		<category><![CDATA[al-Qaeda]]></category>
+		<category><![CDATA[Divide and conquer]]></category>
+		<category><![CDATA[epstein]]></category>
+		<category><![CDATA[ISIS]]></category>
+		<category><![CDATA[Islam]]></category>
+		<category><![CDATA[Vanessa Beeley]]></category>
+		<category><![CDATA[Zionism]]></category>
+		<guid isPermaLink="false">https://www.thelastamericanvagabond.com/?p=71168</guid>
+
+					<description><![CDATA[<p>Joining me once again is Vanessa Beeley, here to follow up yesterday&#8217;s interview with a more in-depth discussion on those issues as well the topics of censorship, Epstein, and the transgender movement. Overall, we focus on the rapidly encroaching globalist agenda, but without ignoring one of the most relevant, influential, and often omitted aspects of<a class="read-more-link" href="https://www.thelastamericanvagabond.com/vanessa-beeley-interview-12-21-25/">  Read More...</a></p>
+<p>The post <a rel="nofollow" href="https://www.thelastamericanvagabond.com/vanessa-beeley-interview-12-21-25/">Vanessa Beeley Interview &#8211; Weaponized Immigration &#038; The Unfolding Of The Zionist&#8217;s Globalist Plan</a> appeared first on <a rel="nofollow" href="https://www.thelastamericanvagabond.com">The Last American Vagabond</a>.</p>
+]]></description>
+		
+					<wfw:commentRss>https://www.thelastamericanvagabond.com/vanessa-beeley-interview-12-21-25/feed/</wfw:commentRss>
+			<slash:comments>5</slash:comments>
+		
+				<enclosure url="https://media.blubrry.com/last_american_vagabond/content.blubrry.com/last_american_vagabond/Vanessa_Beeley_Interview-12-21-25-FINAL.mp3" length="91344265" type="audio/mpeg" />
+
+				<itunes:episodeType>full</itunes:episodeType>
+		<itunes:duration>1:35:09</itunes:duration>
+<post-id xmlns="com-wordpress:feed-additions:1">71168</post-id>	</item>
+		<item>
+		<title>Epstein Colleague Les Wexner Can&#8217;t Escape the Spotlight</title>
+		<link>https://www.thelastamericanvagabond.com/les-wexner-epstein-spotlight/</link>
+					<comments>https://www.thelastamericanvagabond.com/les-wexner-epstein-spotlight/#comments</comments>
+		
+		<dc:creator><![CDATA[Derrick Broze]]></dc:creator>
+		<pubDate>Thu, 18 Dec 2025 23:05:43 +0000</pubDate>
+				<category><![CDATA[Activism]]></category>
+		<category><![CDATA[Conspiracy]]></category>
+		<category><![CDATA[Derrick Broze]]></category>
+		<category><![CDATA[Government]]></category>
+		<category><![CDATA[Top News]]></category>
+		<category><![CDATA[epstein]]></category>
+		<category><![CDATA[Ghislaine Maxwell]]></category>
+		<category><![CDATA[Israel]]></category>
+		<category><![CDATA[Les Wexner]]></category>
+		<category><![CDATA[Mega Group]]></category>
+		<category><![CDATA[Ohio State University]]></category>
+		<guid isPermaLink="false">https://www.thelastamericanvagabond.com/?p=71096</guid>
+
+					<description><![CDATA[<p>Les Wexner, the American billionaire and former close associate of Jeffrey Epstein, is back in the spotlight as new emails reveal he lied about his relationship with Epstein, and former Ohio State University athletes seek to subpoena him in an ongoing legal dispute. Jeffrey Epstein&#8217;s recently leaked Yahoo emails reveal previously unknown communications between the<a class="read-more-link" href="https://www.thelastamericanvagabond.com/les-wexner-epstein-spotlight/">  Read More...</a></p>
+<p>The post <a rel="nofollow" href="https://www.thelastamericanvagabond.com/les-wexner-epstein-spotlight/">Epstein Colleague Les Wexner Can&#8217;t Escape the Spotlight</a> appeared first on <a rel="nofollow" href="https://www.thelastamericanvagabond.com">The Last American Vagabond</a>.</p>
+]]></description>
+		
+					<wfw:commentRss>https://www.thelastamericanvagabond.com/les-wexner-epstein-spotlight/feed/</wfw:commentRss>
+			<slash:comments>1</slash:comments>
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">71096</post-id>	</item>
+		<item>
+		<title>Fearmongering For Phase Two: Israel&#8217;s Baseless Claims Of Hamas Attacks In Europe</title>
+		<link>https://www.thelastamericanvagabond.com/fearmongering-israel-attack-europe/</link>
+					<comments>https://www.thelastamericanvagabond.com/fearmongering-israel-attack-europe/#respond</comments>
+		
+		<dc:creator><![CDATA[Robert Inlakesh]]></dc:creator>
+		<pubDate>Thu, 18 Dec 2025 21:33:21 +0000</pubDate>
+				<category><![CDATA[Conspiracy]]></category>
+		<category><![CDATA[Foreign Policy]]></category>
+		<category><![CDATA[Foreign Policy with Robert Inlakesh]]></category>
+		<category><![CDATA[Geopolitics]]></category>
+		<category><![CDATA[Government]]></category>
+		<category><![CDATA[Military]]></category>
+		<category><![CDATA[Politics]]></category>
+		<category><![CDATA[Propaganda]]></category>
+		<category><![CDATA[Psychological Operations]]></category>
+		<category><![CDATA[Regime Change]]></category>
+		<category><![CDATA[Robert Inlakesh]]></category>
+		<category><![CDATA[Social Engineering]]></category>
+		<category><![CDATA[Top News]]></category>
+		<category><![CDATA[World]]></category>
+		<category><![CDATA[Ceasefire]]></category>
+		<category><![CDATA[Donald Trump]]></category>
+		<category><![CDATA[Europe]]></category>
+		<category><![CDATA[Gaza]]></category>
+		<category><![CDATA[Hamas]]></category>
+		<category><![CDATA[Israel]]></category>
+		<category><![CDATA[MSM]]></category>
+		<category><![CDATA[Noa Marciano]]></category>
+		<guid isPermaLink="false">https://www.thelastamericanvagabond.com/?p=71088</guid>
+
+					<description><![CDATA[<p>As the second phase of the Gaza Ceasefire is said to soon come into effect, Israel has been busy using its returned captives as propaganda and creating fact-free conspiracy theories about a potential Hamas attack plot inside Europe. Some of the same media outlets that peddled Israel&#8217;s &#8220;40 beheaded babies&#8221; hoax are again uncritically publishing<a class="read-more-link" href="https://www.thelastamericanvagabond.com/fearmongering-israel-attack-europe/">  Read More...</a></p>
+<p>The post <a rel="nofollow" href="https://www.thelastamericanvagabond.com/fearmongering-israel-attack-europe/">Fearmongering For Phase Two: Israel&#8217;s Baseless Claims Of Hamas Attacks In Europe</a> appeared first on <a rel="nofollow" href="https://www.thelastamericanvagabond.com">The Last American Vagabond</a>.</p>
+]]></description>
+		
+					<wfw:commentRss>https://www.thelastamericanvagabond.com/fearmongering-israel-attack-europe/feed/</wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">71088</post-id>	</item>
+	</channel>
+</rss>

@@ -1,0 +1,269 @@
+<?xml version="1.0" encoding="UTF-8"?><rss version="2.0"
+	xmlns:content="http://purl.org/rss/1.0/modules/content/"
+	xmlns:wfw="http://wellformedweb.org/CommentAPI/"
+	xmlns:dc="http://purl.org/dc/elements/1.1/"
+	xmlns:atom="http://www.w3.org/2005/Atom"
+	xmlns:sy="http://purl.org/rss/1.0/modules/syndication/"
+	xmlns:slash="http://purl.org/rss/1.0/modules/slash/"
+	xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd"
+xmlns:podcast="https://podcastindex.org/namespace/1.0"
+xmlns:rawvoice="https://blubrry.com/developer/rawvoice-rss/"
+>
+
+<channel>
+	<title>Page 7 &#8211; The Corbett Report</title>
+	<atom:link href="https://corbettreport.com/feed/?paged=7" rel="self" type="application/rss+xml" />
+	<link>https://corbettreport.com</link>
+	<description>Open Source Intelligence News</description>
+	<lastBuildDate>Fri, 04 Sep 2026 02:52:48 +0000</lastBuildDate>
+	<language>en-US</language>
+	<sy:updatePeriod>
+	hourly	</sy:updatePeriod>
+	<sy:updateFrequency>
+	1	</sy:updateFrequency>
+	
+
+<image>
+	<url>https://corbettreport.com/wp-content/uploads/2016/10/cropped-podcastlogonewnew-32x32.jpg</url>
+	<title>Page 7 &#8211; The Corbett Report</title>
+	<link>https://corbettreport.com</link>
+	<width>32</width>
+	<height>32</height>
+</image> 
+	<atom:link rel="hub" href="https://pubsubhubbub.appspot.com/" />
+	<itunes:author>James Corbett</itunes:author>
+	<itunes:explicit>false</itunes:explicit>
+	<itunes:image href="https://corbettreport.com/wp-content/uploads/2024/02/podcastlogo2024.jpg" />
+	<itunes:owner>
+		<itunes:name>James Corbett</itunes:name>
+		<itunes:email>corbett@corbettreport.com</itunes:email>
+	</itunes:owner>
+	<copyright>The Corbett Report</copyright>
+	<podcast:license>The Corbett Report</podcast:license>
+	<podcast:medium>podcast</podcast:medium>
+	<image>
+		<title>Page 7 &#8211; The Corbett Report</title>
+		<url>https://corbettreport.com/wp-content/uploads/2024/02/podcastlogo2024.jpg</url>
+		<link>https://corbettreport.com</link>
+	</image>
+	<podcast:podping usesPodping="true" />
+	<item>
+		<title>The Stunning Collapse of the Climate Scam, Documented</title>
+		<link>https://corbettreport.com/the-stunning-collapse-of-the-climate-scam-documented/</link>
+					<comments>https://corbettreport.com/the-stunning-collapse-of-the-climate-scam-documented/#comments</comments>
+		
+		<dc:creator><![CDATA[Corbett]]></dc:creator>
+		<pubDate>Sat, 18 Jul 2026 22:37:56 +0000</pubDate>
+				<category><![CDATA[Newsletter]]></category>
+		<guid isPermaLink="false">https://corbettreport.com/?p=277376</guid>
+
+					<description><![CDATA[How did we go from a world where the climate apocalypse was touted as an existential threat to a world where it isn't even on the radar anymore?]]></description>
+		
+					<wfw:commentRss>https://corbettreport.com/the-stunning-collapse-of-the-climate-scam-documented/feed/</wfw:commentRss>
+			<slash:comments>38</slash:comments>
+		
+		
+			</item>
+		<item>
+		<title>Interview 2029 &#8211; Was Lindsay Graham Assassinated? (NWNW #637)</title>
+		<link>https://corbettreport.com/nwnw637/</link>
+					<comments>https://corbettreport.com/nwnw637/#comments</comments>
+		
+		<dc:creator><![CDATA[Corbett]]></dc:creator>
+		<pubDate>Thu, 16 Jul 2026 21:57:03 +0000</pubDate>
+				<category><![CDATA[Interviews]]></category>
+		<category><![CDATA[NWNW]]></category>
+		<category><![CDATA[Videos]]></category>
+		<category><![CDATA[ai]]></category>
+		<category><![CDATA[assassination]]></category>
+		<category><![CDATA[iran]]></category>
+		<category><![CDATA[protests]]></category>
+		<guid isPermaLink="false">https://corbettreport.com/?p=277408</guid>
+
+					<description><![CDATA[This week on New World Next Week: Was Lindsay Graham assassinated?; Are Politicians Leading the data centre parade?; And Is Ahmadinejad working for Mossad?]]></description>
+		
+					<wfw:commentRss>https://corbettreport.com/nwnw637/feed/</wfw:commentRss>
+			<slash:comments>25</slash:comments>
+		
+				<enclosure url="https://www.corbettreport.com/mp3/2026-07-16_James_Evan_Pilato.mp3" length="22737124" type="audio/mpeg" />
+
+				<itunes:episodeType>full</itunes:episodeType>
+		<itunes:duration>25:25</itunes:duration>
+	</item>
+		<item>
+		<title>Interview 2028 &#8211; Money, War and False Flags on Gold Standard Economics</title>
+		<link>https://corbettreport.com/money-war-and-false-flags-on-gold-standard-economics/</link>
+					<comments>https://corbettreport.com/money-war-and-false-flags-on-gold-standard-economics/#comments</comments>
+		
+		<dc:creator><![CDATA[Corbett]]></dc:creator>
+		<pubDate>Wed, 15 Jul 2026 02:12:41 +0000</pubDate>
+				<category><![CDATA[Interviews]]></category>
+		<category><![CDATA[economics]]></category>
+		<category><![CDATA[finance]]></category>
+		<guid isPermaLink="false">https://corbettreport.com/?p=277379</guid>
+
+					<description><![CDATA[James Corbett examines the financial incentives, geopolitical strategy, and monetary systems that he argues often lie beneath the official narratives surrounding major conflicts]]></description>
+		
+					<wfw:commentRss>https://corbettreport.com/money-war-and-false-flags-on-gold-standard-economics/feed/</wfw:commentRss>
+			<slash:comments>18</slash:comments>
+		
+				<enclosure url="https://www.corbettreport.com/mp3/2026-07-15_Gold_Standard_Economics.mp3" length="37976587" type="audio/mpeg" />
+
+				<itunes:episodeType>full</itunes:episodeType>
+		<itunes:duration>37:32</itunes:duration>
+	</item>
+		<item>
+		<title>Interview 2027 &#8211; Wikipedia Has Indefinitely Blocked Larry Sanger</title>
+		<link>https://corbettreport.com/wikipedia-has-indefinitely-blocked-larry-sanger/</link>
+					<comments>https://corbettreport.com/wikipedia-has-indefinitely-blocked-larry-sanger/#comments</comments>
+		
+		<dc:creator><![CDATA[Corbett]]></dc:creator>
+		<pubDate>Mon, 13 Jul 2026 06:43:56 +0000</pubDate>
+				<category><![CDATA[Interviews]]></category>
+		<category><![CDATA[Videos]]></category>
+		<guid isPermaLink="false">https://corbettreport.com/?p=277309</guid>
+
+					<description><![CDATA[Larry Sanger, co-founder of Wikipedia, has been indefinitely blocked from editing Wikipedia. Today, Larry Sanger joins me to discuss why.]]></description>
+		
+					<wfw:commentRss>https://corbettreport.com/wikipedia-has-indefinitely-blocked-larry-sanger/feed/</wfw:commentRss>
+			<slash:comments>31</slash:comments>
+		
+				<enclosure url="https://www.corbettreport.com/mp3/2026-07-13_Larry_Sanger.mp3" length="55000146" type="audio/mpeg" />
+
+				<itunes:episodeType>full</itunes:episodeType>
+		<itunes:duration>1:06:49</itunes:duration>
+	</item>
+		<item>
+		<title>Where Is The Empire Moving?</title>
+		<link>https://corbettreport.com/where-is-the-empire-moving/</link>
+					<comments>https://corbettreport.com/where-is-the-empire-moving/#comments</comments>
+		
+		<dc:creator><![CDATA[Corbett]]></dc:creator>
+		<pubDate>Sat, 11 Jul 2026 22:54:33 +0000</pubDate>
+				<category><![CDATA[Newsletter]]></category>
+		<category><![CDATA[global governance]]></category>
+		<guid isPermaLink="false">https://corbettreport.com/?p=277296</guid>
+
+					<description><![CDATA[Today I offer some possibilities about where the Empire might go once it abandons the USA.]]></description>
+		
+					<wfw:commentRss>https://corbettreport.com/where-is-the-empire-moving/feed/</wfw:commentRss>
+			<slash:comments>24</slash:comments>
+		
+		
+			</item>
+		<item>
+		<title>Interview 2026 &#8211; Who Wants to Live Forever? (NWNW #636)</title>
+		<link>https://corbettreport.com/nwnw636/</link>
+					<comments>https://corbettreport.com/nwnw636/#comments</comments>
+		
+		<dc:creator><![CDATA[Corbett]]></dc:creator>
+		<pubDate>Thu, 09 Jul 2026 21:14:37 +0000</pubDate>
+				<category><![CDATA[Interviews]]></category>
+		<category><![CDATA[NWNW]]></category>
+		<category><![CDATA[Videos]]></category>
+		<category><![CDATA[assassination]]></category>
+		<category><![CDATA[nato]]></category>
+		<guid isPermaLink="false">https://corbettreport.com/?p=277327</guid>
+
+					<description><![CDATA[This week on New World Next Week: NATO racketeers descend on Ankara; the Tyler Robinson spectacle captivates America; and anti-aging biohacker gets incurable disease.]]></description>
+		
+					<wfw:commentRss>https://corbettreport.com/nwnw636/feed/</wfw:commentRss>
+			<slash:comments>32</slash:comments>
+		
+				<enclosure url="https://www.corbettreport.com/mp3/2026-07-09_James_Evan_Pilato.mp3" length="19092783" type="audio/mpeg" />
+
+				<itunes:episodeType>full</itunes:episodeType>
+		<itunes:duration>22:09</itunes:duration>
+	</item>
+		<item>
+		<title>Interview 2025 &#8211; Dr. Michael Antoniou on the Dangers of Glyphosate</title>
+		<link>https://corbettreport.com/michael-antoniou-on-the-dangers-of-glyphosate/</link>
+					<comments>https://corbettreport.com/michael-antoniou-on-the-dangers-of-glyphosate/#comments</comments>
+		
+		<dc:creator><![CDATA[Corbett]]></dc:creator>
+		<pubDate>Wed, 08 Jul 2026 13:29:20 +0000</pubDate>
+				<category><![CDATA[Interviews]]></category>
+		<category><![CDATA[Videos]]></category>
+		<category><![CDATA[bayer]]></category>
+		<category><![CDATA[gmo]]></category>
+		<category><![CDATA[health]]></category>
+		<category><![CDATA[monsanto]]></category>
+		<guid isPermaLink="false">https://corbettreport.com/?p=277280</guid>
+
+					<description><![CDATA[The Supreme Court has sided with Trump in protecting Monsanto from legal immunity over Roundup-caused cancer. But what does it all mean?]]></description>
+		
+					<wfw:commentRss>https://corbettreport.com/michael-antoniou-on-the-dangers-of-glyphosate/feed/</wfw:commentRss>
+			<slash:comments>17</slash:comments>
+		
+				<enclosure url="https://www.corbettreport.com/mp3/2026-07-08_Michael_Antoniou.mp3" length="43401243" type="audio/mpeg" />
+
+				<itunes:episodeType>full</itunes:episodeType>
+		<itunes:duration>1:00:42</itunes:duration>
+	</item>
+		<item>
+		<title>Interview 2024 &#8211; Trita Parsi on Why the Iran War Isn&#8217;t Over Yet</title>
+		<link>https://corbettreport.com/trita-parsi-on-why-the-iran-war-isnt-over-yet/</link>
+					<comments>https://corbettreport.com/trita-parsi-on-why-the-iran-war-isnt-over-yet/#comments</comments>
+		
+		<dc:creator><![CDATA[Corbett]]></dc:creator>
+		<pubDate>Tue, 07 Jul 2026 09:47:27 +0000</pubDate>
+				<category><![CDATA[Interviews]]></category>
+		<category><![CDATA[Videos]]></category>
+		<category><![CDATA[geopolitics]]></category>
+		<category><![CDATA[iran]]></category>
+		<category><![CDATA[israel]]></category>
+		<category><![CDATA[middle east]]></category>
+		<category><![CDATA[us]]></category>
+		<guid isPermaLink="false">https://corbettreport.com/?p=277292</guid>
+
+					<description><![CDATA[Today James talks to Trita Parsi about his recent reporting on why Iran believes Israel will attack again before October]]></description>
+		
+					<wfw:commentRss>https://corbettreport.com/trita-parsi-on-why-the-iran-war-isnt-over-yet/feed/</wfw:commentRss>
+			<slash:comments>12</slash:comments>
+		
+				<enclosure url="https://www.corbettreport.com/mp3/2026-07-07_Trita_Parsi.mp3" length="25080155" type="audio/mpeg" />
+
+				<itunes:episodeType>full</itunes:episodeType>
+		<itunes:duration>31:35</itunes:duration>
+	</item>
+		<item>
+		<title>Community Through Commerce and Conference &#8211; #SolutionsWatch</title>
+		<link>https://corbettreport.com/community-through-commerce-and-conference/</link>
+					<comments>https://corbettreport.com/community-through-commerce-and-conference/#comments</comments>
+		
+		<dc:creator><![CDATA[Corbett]]></dc:creator>
+		<pubDate>Mon, 06 Jul 2026 08:04:51 +0000</pubDate>
+				<category><![CDATA[Solutions Watch]]></category>
+		<category><![CDATA[Videos]]></category>
+		<guid isPermaLink="false">https://corbettreport.com/?p=277267</guid>
+
+					<description><![CDATA[James is back with yet more ideas in the continuing series of #SolutionsWatch episodes on how to make friends and build community.]]></description>
+		
+					<wfw:commentRss>https://corbettreport.com/community-through-commerce-and-conference/feed/</wfw:commentRss>
+			<slash:comments>22</slash:comments>
+		
+				<enclosure url="https://www.corbettreport.com/mp3/solutionswatch-commerce.mp3" length="36891837" type="audio/mpeg" />
+
+				<itunes:episodeType>full</itunes:episodeType>
+		<itunes:duration>42:54</itunes:duration>
+	</item>
+		<item>
+		<title>July Open Thread and New Comment System (2026)</title>
+		<link>https://corbettreport.com/july-open-thread-and-new-comment-system-2026/</link>
+					<comments>https://corbettreport.com/july-open-thread-and-new-comment-system-2026/#comments</comments>
+		
+		<dc:creator><![CDATA[Corbett]]></dc:creator>
+		<pubDate>Sun, 05 Jul 2026 01:32:03 +0000</pubDate>
+				<category><![CDATA[Articles]]></category>
+		<category><![CDATA[open thread]]></category>
+		<guid isPermaLink="false">https://corbettreport.com/?p=277257</guid>
+
+					<description><![CDATA[Corbett Report members can log in to the site and use the open thread below to converse with fellow Corbetteers]]></description>
+		
+					<wfw:commentRss>https://corbettreport.com/july-open-thread-and-new-comment-system-2026/feed/</wfw:commentRss>
+			<slash:comments>125</slash:comments>
+		
+		
+			</item>
+	</channel>
+</rss>

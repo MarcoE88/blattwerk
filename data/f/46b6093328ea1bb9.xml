@@ -1,0 +1,1591 @@
+<?xml version="1.0" encoding="UTF-8"?><rss version="2.0"
+	xmlns:content="http://purl.org/rss/1.0/modules/content/"
+	xmlns:wfw="http://wellformedweb.org/CommentAPI/"
+	xmlns:dc="http://purl.org/dc/elements/1.1/"
+	xmlns:atom="http://www.w3.org/2005/Atom"
+	xmlns:sy="http://purl.org/rss/1.0/modules/syndication/"
+	xmlns:slash="http://purl.org/rss/1.0/modules/slash/"
+	xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd"
+xmlns:podcast="https://podcastindex.org/namespace/1.0"
+xmlns:rawvoice="https://blubrry.com/developer/rawvoice-rss/"
+>
+
+<channel>
+	<title>Page 6 &#8211; Media Monarchy</title>
+	<atom:link href="https://mediamonarchy.com/feed/?paged=6" rel="self" type="application/rss+xml" />
+	<link>https://mediamonarchy.com</link>
+	<description>Since 2005</description>
+	<lastBuildDate>Fri, 27 Nov 2026 05:58:35 +0000</lastBuildDate>
+	<language>en-US</language>
+	<sy:updatePeriod>
+	hourly	</sy:updatePeriod>
+	<sy:updateFrequency>
+	1	</sy:updateFrequency>
+	<generator>https://wordpress.org/?v=7.1.5</generator>
+
+<image>
+	<url>https://mediamonarchy.com/wp-content/uploads/2015/09/cropped-mm_star_logo-copy-1-32x32.jpg</url>
+	<title>Page 6 &#8211; Media Monarchy</title>
+	<link>https://mediamonarchy.com</link>
+	<width>32</width>
+	<height>32</height>
+</image> 
+	<atom:link rel="hub" href="https://pubsubhubbub.appspot.com/" />
+	<itunes:author>Media Monarchy</itunes:author>
+	<itunes:explicit>true</itunes:explicit>
+	<itunes:image href="https://mediamonarchy.com/wp-content/uploads/powerpress/20160708_MM_3000x3000-min.jpg" />
+	<itunes:type>episodic</itunes:type>
+	<itunes:owner>
+		<itunes:name>Media Monarchy</itunes:name>
+		<itunes:email>mediamonarchy@gmail.com</itunes:email>
+	</itunes:owner>
+	<copyright>All Wrongs Reversed</copyright>
+	<podcast:license>All Wrongs Reversed</podcast:license>
+	<podcast:medium>podcast</podcast:medium>
+	<image>
+		<title>Page 6 &#8211; Media Monarchy</title>
+		<url>https://mediamonarchy.com/wp-content/uploads/powerpress/20160708_MM_3000x3000-min.jpg</url>
+		<link>https://mediamonarchy.com</link>
+	</image>
+	<itunes:category text="News">
+		<itunes:category text="Entertainment News" />
+	</itunes:category>
+	<rawvoice:location>Santa Fe, NM</rawvoice:location>
+	<podcast:location rel="subject">Santa Fe, NM</podcast:location>
+	<rawvoice:donate href="https://www.mediamonarchy.com/join">Join the Media Monarchy Community!</rawvoice:donate>
+	<podcast:funding url="https://www.mediamonarchy.com/join">Join the Media Monarchy Community!</podcast:funding>
+	<podcast:podping usesPodping="true" />
+<site xmlns="com-wordpress:feed-additions:1">152532594</site>	<item>
+		<title>#MorningMonarchy: March 4, 2026</title>
+		<link>https://mediamonarchy.com/20260304morningmonarchy/</link>
+		
+		<dc:creator><![CDATA[James Evan Pilato]]></dc:creator>
+		<pubDate>Wed, 04 Mar 2026 18:31:59 +0000</pubDate>
+				<category><![CDATA[@MediaMonarchy]]></category>
+		<category><![CDATA[#FoodWorldOrder]]></category>
+		<category><![CDATA[#MorningMonarchy]]></category>
+		<category><![CDATA[Alternative News]]></category>
+		<category><![CDATA[Food World Order]]></category>
+		<category><![CDATA[Media Monarchy]]></category>
+		<category><![CDATA[Morning Monarchy]]></category>
+		<category><![CDATA[MP3]]></category>
+		<category><![CDATA[Podcast]]></category>
+		<category><![CDATA[Song Of The Day]]></category>
+		<category><![CDATA[This Day In History]]></category>
+		<guid isPermaLink="false">https://mediamonarchy.com/?p=112007</guid>
+
+					<description><![CDATA[Spicy Chileans, whataburglar and the age of the ram + this day in history w/internet overtakes print and our song of the day by Fast Heart Mart on your #MorningMonarchy for March 4, 2026.]]></description>
+		
+		
+				<enclosure url="https://mediamonarchy.com/wp-content/uploads/2026/03/20260304_MorningMonarchy.mp3" length="43464208" type="audio/mpeg" />
+
+				<itunes:episodeType>full</itunes:episodeType>
+		<itunes:explicit>false</itunes:explicit>
+		<itunes:duration>1:00:13</itunes:duration>
+<post-id xmlns="com-wordpress:feed-additions:1">112007</post-id>	</item>
+		<item>
+		<title>#PumpUpThaVolume: March 3, 2026 ♬</title>
+		<link>https://mediamonarchy.com/20260303pumpupthavolume/</link>
+		
+		<dc:creator><![CDATA[Producer Shawn]]></dc:creator>
+		<pubDate>Tue, 03 Mar 2026 21:11:00 +0000</pubDate>
+				<category><![CDATA[@MediaMonarchy]]></category>
+		<category><![CDATA[#CyberSpaceWar]]></category>
+		<category><![CDATA[#PumpUpThaVolume]]></category>
+		<category><![CDATA[A Guy Called Gerald]]></category>
+		<category><![CDATA[Alternative News]]></category>
+		<category><![CDATA[Aphex Twin]]></category>
+		<category><![CDATA[Chapman Pond Music]]></category>
+		<category><![CDATA[Cosmic Gate]]></category>
+		<category><![CDATA[cyber space war]]></category>
+		<category><![CDATA[danny brown]]></category>
+		<category><![CDATA[Fred Again.]]></category>
+		<category><![CDATA[Hamdi]]></category>
+		<category><![CDATA[JPEGMAFIA]]></category>
+		<category><![CDATA[Justice]]></category>
+		<category><![CDATA[Lilly Palmer]]></category>
+		<category><![CDATA[Media Monarchy]]></category>
+		<category><![CDATA[MP3]]></category>
+		<category><![CDATA[Music]]></category>
+		<category><![CDATA[Orbital]]></category>
+		<category><![CDATA[Podcast]]></category>
+		<category><![CDATA[Pretty Pink]]></category>
+		<category><![CDATA[Ragger]]></category>
+		<category><![CDATA[Scan 7]]></category>
+		<category><![CDATA[Video Village]]></category>
+		<category><![CDATA[Vinyl]]></category>
+		<guid isPermaLink="false">https://mediamonarchy.com/?p=111945</guid>
+
+					<description><![CDATA[Media Monarchy plays Fred Again. x Danny Brown, Cosmic Gate x Pretty Pink, Lilly Palmer x Space 92 and more on #PumpUpThaVolume for March 3, 2026. ♬]]></description>
+		
+		
+				<enclosure url="https://mediamonarchy.com/wp-content/uploads/2026/03/20260303_PumpUpThaVolume.mp3" length="45240267" type="audio/mpeg" />
+
+				<itunes:episodeType>full</itunes:episodeType>
+		<itunes:explicit>false</itunes:explicit>
+		<itunes:duration>1:02:41</itunes:duration>
+<post-id xmlns="com-wordpress:feed-additions:1">111945</post-id>	</item>
+		<item>
+		<title>#MorningMonarchy: March 3, 2026</title>
+		<link>https://mediamonarchy.com/20260303morningmonarchy/</link>
+		
+		<dc:creator><![CDATA[James Evan Pilato]]></dc:creator>
+		<pubDate>Tue, 03 Mar 2026 18:30:48 +0000</pubDate>
+				<category><![CDATA[@MediaMonarchy]]></category>
+		<category><![CDATA[#CyberSpaceWar]]></category>
+		<category><![CDATA[#MorningMonarchy]]></category>
+		<category><![CDATA[Alternative News]]></category>
+		<category><![CDATA[cyber space war]]></category>
+		<category><![CDATA[Kobie Dee]]></category>
+		<category><![CDATA[Media Monarchy]]></category>
+		<category><![CDATA[Morning Monarchy]]></category>
+		<category><![CDATA[MP3]]></category>
+		<category><![CDATA[Oddisee]]></category>
+		<category><![CDATA[Podcast]]></category>
+		<category><![CDATA[Song Of The Day]]></category>
+		<category><![CDATA[This Day In History]]></category>
+		<guid isPermaLink="false">https://mediamonarchy.com/?p=112006</guid>
+
+					<description><![CDATA[PesoPal, the legend of darknut and accidentally gaining control of 7,000 robot vacuums + this day in history w/ideas for a television show about conspiracy theories and our song of the day by Kobie Dee x Oddisee on your #MorningMonarchy for March 3, 2026.]]></description>
+		
+		
+				<enclosure url="https://mediamonarchy.com/wp-content/uploads/2026/03/20260303_MorningMonarchy.mp3" length="43316694" type="audio/mpeg" />
+
+				<itunes:episodeType>full</itunes:episodeType>
+		<itunes:explicit>false</itunes:explicit>
+		<itunes:duration>1:00:04</itunes:duration>
+<post-id xmlns="com-wordpress:feed-additions:1">112006</post-id>	</item>
+		<item>
+		<title>#PumpUpThaVolume: March 2, 2026 ♬</title>
+		<link>https://mediamonarchy.com/20260302pumpupthavolume/</link>
+		
+		<dc:creator><![CDATA[Producer Shawn]]></dc:creator>
+		<pubDate>Mon, 02 Mar 2026 21:11:00 +0000</pubDate>
+				<category><![CDATA[@MediaMonarchy]]></category>
+		<category><![CDATA[#Geopolitiks]]></category>
+		<category><![CDATA[#PumpUpThaVolume]]></category>
+		<category><![CDATA[Alternative News]]></category>
+		<category><![CDATA[Geopolitiks]]></category>
+		<category><![CDATA[Media Monarchy]]></category>
+		<category><![CDATA[MP3]]></category>
+		<category><![CDATA[Music]]></category>
+		<category><![CDATA[Podcast]]></category>
+		<guid isPermaLink="false">https://mediamonarchy.com/?p=111973</guid>
+
+					<description><![CDATA[Media Monarchy plays Melvins x Napalm Death, Michael Monroe, Hoaxed and more on #PumpUpThaVolume for March 2, 2026. ♬]]></description>
+		
+		
+				<enclosure url="https://mediamonarchy.com/wp-content/uploads/2026/03/20260302_PumpUpThaVolume.mp3" length="43789510" type="audio/mpeg" />
+
+				<itunes:episodeType>full</itunes:episodeType>
+		<itunes:explicit>false</itunes:explicit>
+		<itunes:duration>1:00:40</itunes:duration>
+<post-id xmlns="com-wordpress:feed-additions:1">111973</post-id>	</item>
+		<item>
+		<title>#MorningMonarchy: March 2, 2026</title>
+		<link>https://mediamonarchy.com/20260302morningmonarchy/</link>
+		
+		<dc:creator><![CDATA[James Evan Pilato]]></dc:creator>
+		<pubDate>Mon, 02 Mar 2026 18:29:55 +0000</pubDate>
+				<category><![CDATA[@MediaMonarchy]]></category>
+		<category><![CDATA[#Geopolitiks]]></category>
+		<category><![CDATA[#MorningMonarchy]]></category>
+		<category><![CDATA[Alternative News]]></category>
+		<category><![CDATA[Geopolitiks]]></category>
+		<category><![CDATA[Media Monarchy]]></category>
+		<category><![CDATA[Morning Monarchy]]></category>
+		<category><![CDATA[MP3]]></category>
+		<category><![CDATA[Podcast]]></category>
+		<category><![CDATA[Song Of The Day]]></category>
+		<category><![CDATA[The Kunts]]></category>
+		<category><![CDATA[This Day In History]]></category>
+		<guid isPermaLink="false">https://mediamonarchy.com/?p=112005</guid>
+
+					<description><![CDATA[State of the nation, operation epic fury and new power generation cartel + this day in history w/Giuliani runs for president of 9/11 and our song of the day by The Kunts on your #MorningMonarchy for March 2, 2026.]]></description>
+		
+		
+				<enclosure url="https://mediamonarchy.com/wp-content/uploads/2026/03/20260302_MorningMonarchy.mp3" length="43571200" type="audio/mpeg" />
+
+				<itunes:episodeType>full</itunes:episodeType>
+		<itunes:explicit>false</itunes:explicit>
+		<itunes:duration>1:00:26</itunes:duration>
+<post-id xmlns="com-wordpress:feed-additions:1">112005</post-id>	</item>
+		<item>
+		<title>#PumpUpThaVolume: February 20, 2026 ♬</title>
+		<link>https://mediamonarchy.com/20260220pumpupthavolume/</link>
+		
+		<dc:creator><![CDATA[Producer Shawn]]></dc:creator>
+		<pubDate>Fri, 20 Feb 2026 21:38:29 +0000</pubDate>
+				<category><![CDATA[@MediaMonarchy]]></category>
+		<category><![CDATA[#MediaMemes]]></category>
+		<category><![CDATA[#PumpUpThaVolume]]></category>
+		<category><![CDATA[Alternative News]]></category>
+		<category><![CDATA[Bill McClintock]]></category>
+		<category><![CDATA[Brigitte Calls Me Baby]]></category>
+		<category><![CDATA[Charli xcx]]></category>
+		<category><![CDATA[Damon Albarn]]></category>
+		<category><![CDATA[Fontaines D.C.]]></category>
+		<category><![CDATA[J. Cole]]></category>
+		<category><![CDATA[Julie Brown]]></category>
+		<category><![CDATA[Kate Tempest]]></category>
+		<category><![CDATA[Louis Tomlinson]]></category>
+		<category><![CDATA[media memes]]></category>
+		<category><![CDATA[Media Monarchy]]></category>
+		<category><![CDATA[MP3]]></category>
+		<category><![CDATA[Music]]></category>
+		<category><![CDATA[People's Choice]]></category>
+		<category><![CDATA[Podcast]]></category>
+		<category><![CDATA[Sky Ferreira]]></category>
+		<category><![CDATA[The New Pornographers]]></category>
+		<category><![CDATA[They Might Be Giants]]></category>
+		<category><![CDATA[Three Doors Down]]></category>
+		<category><![CDATA[Tom Petty]]></category>
+		<category><![CDATA[Violent Femmes]]></category>
+		<guid isPermaLink="false">https://mediamonarchy.com/?p=111760</guid>
+
+					<description><![CDATA[Media Monarchy plays Damon Albarn, Charli xcx, J. Cole and more on #PumpUpThaVolume for February 20, 2026. ♬]]></description>
+		
+		
+				<enclosure url="https://mediamonarchy.com/wp-content/uploads/2026/02/20260220_PumpUpThaVolume.mp3" length="47828584" type="audio/mpeg" />
+
+				<itunes:episodeType>full</itunes:episodeType>
+		<itunes:explicit>false</itunes:explicit>
+		<itunes:duration>1:06:15</itunes:duration>
+<post-id xmlns="com-wordpress:feed-additions:1">111760</post-id>	</item>
+		<item>
+		<title>#MorningMonarchy: February 20, 2026</title>
+		<link>https://mediamonarchy.com/20260220morningmonarchy/</link>
+		
+		<dc:creator><![CDATA[James Evan Pilato]]></dc:creator>
+		<pubDate>Fri, 20 Feb 2026 18:42:31 +0000</pubDate>
+				<category><![CDATA[@MediaMonarchy]]></category>
+		<category><![CDATA[#MediaMemes]]></category>
+		<category><![CDATA[#MorningMonarchy]]></category>
+		<category><![CDATA[Alternative News]]></category>
+		<category><![CDATA[media memes]]></category>
+		<category><![CDATA[Media Monarchy]]></category>
+		<category><![CDATA[Morning Monarchy]]></category>
+		<category><![CDATA[MP3]]></category>
+		<category><![CDATA[Podcast]]></category>
+		<category><![CDATA[Remy]]></category>
+		<category><![CDATA[Song Of The Day]]></category>
+		<category><![CDATA[This Day In History]]></category>
+		<guid isPermaLink="false">https://mediamonarchy.com/?p=111734</guid>
+
+					<description><![CDATA[God's away on business, ask about CP3 and don't ask me about my business + this day in history w/more troops to guard Afghan heroin that props up banks and our song of the day by Remy on your #MorningMonarchy for February 20, 2026.]]></description>
+		
+		
+				<enclosure url="https://mediamonarchy.com/wp-content/uploads/2026/02/20260220_MorningMonarchy.mp3" length="50768090" type="audio/mpeg" />
+
+				<itunes:episodeType>full</itunes:episodeType>
+		<itunes:explicit>false</itunes:explicit>
+		<itunes:duration>1:10:22</itunes:duration>
+<post-id xmlns="com-wordpress:feed-additions:1">111734</post-id>	</item>
+		<item>
+		<title>#NewWorldNextWeek: Disclosure Day Is Coming! (Video)</title>
+		<link>https://mediamonarchy.com/nwnw620-video/</link>
+		
+		<dc:creator><![CDATA[James Evan Pilato]]></dc:creator>
+		<pubDate>Fri, 20 Feb 2026 01:18:00 +0000</pubDate>
+				<category><![CDATA[@MediaMonarchy]]></category>
+		<category><![CDATA[#NewWorldNextWeek]]></category>
+		<category><![CDATA[Alternative News]]></category>
+		<category><![CDATA[Corbett Report]]></category>
+		<category><![CDATA[Media Monarchy]]></category>
+		<category><![CDATA[New World Next Week]]></category>
+		<category><![CDATA[Podcast]]></category>
+		<category><![CDATA[Video]]></category>
+		<guid isPermaLink="false">https://mediamonarchy.com/?p=111879</guid>
+
+					<description><![CDATA[The Epstein headcount keeps rising; Uncle Sam is doxxing ICE dissidents; and Obama previews Disclosure Day.]]></description>
+		
+		
+				<enclosure url="https://mediamonarchy.com/wp-content/uploads/2026/02/20260219_NewWorldNextWeek620.mp4" length="82173168" type="video/mp4" />
+
+				<itunes:episodeType>full</itunes:episodeType>
+		<itunes:explicit>false</itunes:explicit>
+<post-id xmlns="com-wordpress:feed-additions:1">111879</post-id>	</item>
+		<item>
+		<title>#NewWorldNextWeek: Epstein Workforce Reduction, ICE Critics Online, Aliens Exist But (Audio)</title>
+		<link>https://mediamonarchy.com/nwnw620-audio/</link>
+		
+		<dc:creator><![CDATA[James Evan Pilato]]></dc:creator>
+		<pubDate>Fri, 20 Feb 2026 01:17:00 +0000</pubDate>
+				<category><![CDATA[@MediaMonarchy]]></category>
+		<category><![CDATA[#NewWorldNextWeek]]></category>
+		<category><![CDATA[Alternative News]]></category>
+		<category><![CDATA[Corbett Report]]></category>
+		<category><![CDATA[Media Monarchy]]></category>
+		<category><![CDATA[MP3]]></category>
+		<category><![CDATA[New World Next Week]]></category>
+		<category><![CDATA[Podcast]]></category>
+		<guid isPermaLink="false">https://mediamonarchy.com/?p=111951</guid>
+
+					<description><![CDATA[The Epstein headcount keeps rising; Uncle Sam is doxxing ICE dissidents; and Obama previews Disclosure Day.]]></description>
+		
+		
+				<enclosure url="https://mediamonarchy.com/wp-content/uploads/2026/02/20260219_NewWorldNextWeek620.mp3" length="27912818" type="audio/mpeg" />
+
+				<itunes:episodeType>full</itunes:episodeType>
+		<itunes:explicit>false</itunes:explicit>
+		<itunes:duration>28:57</itunes:duration>
+<post-id xmlns="com-wordpress:feed-additions:1">111951</post-id>	</item>
+		<item>
+		<title>#PumpUpThaVolume: February 19, 2026 ♬</title>
+		<link>https://mediamonarchy.com/20260219pumpupthavolume/</link>
+		
+		<dc:creator><![CDATA[Producer Shawn]]></dc:creator>
+		<pubDate>Thu, 19 Feb 2026 21:38:32 +0000</pubDate>
+				<category><![CDATA[@MediaMonarchy]]></category>
+		<category><![CDATA[#HolyHexes]]></category>
+		<category><![CDATA[#PumpUpThaVolume]]></category>
+		<category><![CDATA[Alternative News]]></category>
+		<category><![CDATA[Holy Hexes]]></category>
+		<category><![CDATA[Media Monarchy]]></category>
+		<category><![CDATA[MP3]]></category>
+		<category><![CDATA[Music]]></category>
+		<category><![CDATA[Podcast]]></category>
+		<guid isPermaLink="false">https://mediamonarchy.com/?p=111716</guid>
+
+					<description><![CDATA[Media Monarchy plays Jeff Russo, Jill Scott x Too $hort, The Slackers and more on #PumpUpThaVolume for February 19, 2026. ♬]]></description>
+		
+		
+				<enclosure url="https://mediamonarchy.com/wp-content/uploads/2026/02/20260219_PumpUpThaVolume.mp3" length="46264578" type="audio/mpeg" />
+
+				<itunes:episodeType>full</itunes:episodeType>
+		<itunes:explicit>false</itunes:explicit>
+		<itunes:duration>1:04:05</itunes:duration>
+<post-id xmlns="com-wordpress:feed-additions:1">111716</post-id>	</item>
+		<item>
+		<title>#MorningMonarchy: February 19, 2026</title>
+		<link>https://mediamonarchy.com/20260219morningmonarchy/</link>
+		
+		<dc:creator><![CDATA[James Evan Pilato]]></dc:creator>
+		<pubDate>Thu, 19 Feb 2026 18:35:17 +0000</pubDate>
+				<category><![CDATA[@MediaMonarchy]]></category>
+		<category><![CDATA[#HolyHexes]]></category>
+		<category><![CDATA[#MorningMonarchy]]></category>
+		<category><![CDATA[Alternative News]]></category>
+		<category><![CDATA[Holy Hexes]]></category>
+		<category><![CDATA[Media Monarchy]]></category>
+		<category><![CDATA[Morning Monarchy]]></category>
+		<category><![CDATA[MP3]]></category>
+		<category><![CDATA[Podcast]]></category>
+		<category><![CDATA[Seb Lowe]]></category>
+		<category><![CDATA[Song Of The Day]]></category>
+		<category><![CDATA[This Day In History]]></category>
+		<category><![CDATA[Zodiacal Zeitgeist]]></category>
+		<guid isPermaLink="false">https://mediamonarchy.com/?p=111733</guid>
+
+					<description><![CDATA[Secret knuckle sandwich society, Aries ups the ante and Randy Andy arrested + this day in history w/Cyber ShockWave and our song of the day by Seb Lowe on your #MorningMonarchy for February 19, 2026.]]></description>
+		
+		
+				<enclosure url="https://mediamonarchy.com/wp-content/uploads/2026/02/20260219_MorningMonarchy.mp3" length="44777044" type="audio/mpeg" />
+
+				<itunes:episodeType>full</itunes:episodeType>
+		<itunes:explicit>false</itunes:explicit>
+		<itunes:duration>1:01:58</itunes:duration>
+<post-id xmlns="com-wordpress:feed-additions:1">111733</post-id>	</item>
+		<item>
+		<title>#PumpUpThaVolume: February 18, 2026 ♬</title>
+		<link>https://mediamonarchy.com/20260218pumpupthavolume/</link>
+		
+		<dc:creator><![CDATA[Producer Shawn]]></dc:creator>
+		<pubDate>Wed, 18 Feb 2026 21:40:24 +0000</pubDate>
+				<category><![CDATA[@MediaMonarchy]]></category>
+		<category><![CDATA[#FoodWorldOrder]]></category>
+		<category><![CDATA[#PumpUpThaVolume]]></category>
+		<category><![CDATA[Alternative News]]></category>
+		<category><![CDATA[Food World Order]]></category>
+		<category><![CDATA[Media Monarchy]]></category>
+		<category><![CDATA[MP3]]></category>
+		<category><![CDATA[Music]]></category>
+		<category><![CDATA[Podcast]]></category>
+		<guid isPermaLink="false">https://mediamonarchy.com/?p=111656</guid>
+
+					<description><![CDATA[Media Monarchy plays Old 97's, Hiss Golden Messenger, 49 Winchester and more on #PumpUpThaVolume for February 18, 2026. ♬]]></description>
+		
+		
+				<enclosure url="https://mediamonarchy.com/wp-content/uploads/2026/02/20260218_PumpUpThaVolume.mp3" length="44206558" type="audio/mpeg" />
+
+				<itunes:episodeType>full</itunes:episodeType>
+		<itunes:explicit>false</itunes:explicit>
+		<itunes:duration>1:01:15</itunes:duration>
+<post-id xmlns="com-wordpress:feed-additions:1">111656</post-id>	</item>
+		<item>
+		<title>#MorningMonarchy: February 18, 2026</title>
+		<link>https://mediamonarchy.com/20260218morningmonarchy/</link>
+		
+		<dc:creator><![CDATA[James Evan Pilato]]></dc:creator>
+		<pubDate>Wed, 18 Feb 2026 18:11:00 +0000</pubDate>
+				<category><![CDATA[@MediaMonarchy]]></category>
+		<category><![CDATA[#FoodWorldOrder]]></category>
+		<category><![CDATA[#MorningMonarchy]]></category>
+		<category><![CDATA[#WeedWorldOrder]]></category>
+		<category><![CDATA[Alternative News]]></category>
+		<category><![CDATA[Food World Order]]></category>
+		<category><![CDATA[Larry Fleet]]></category>
+		<category><![CDATA[Media Monarchy]]></category>
+		<category><![CDATA[Morning Monarchy]]></category>
+		<category><![CDATA[MP3]]></category>
+		<category><![CDATA[Podcast]]></category>
+		<category><![CDATA[Song Of The Day]]></category>
+		<category><![CDATA[This Day In History]]></category>
+		<category><![CDATA[weed world order]]></category>
+		<guid isPermaLink="false">https://mediamonarchy.com/?p=111732</guid>
+
+					<description><![CDATA[Countering wellness pseudoscience, consuming a quarter of a million pints a night and weed ash Wednesday + this day in history w/media &#038; the message and our song of the day by Larry Fleet on your #MorningMonarchy for February 18, 2026.]]></description>
+		
+		
+				<enclosure url="https://mediamonarchy.com/wp-content/uploads/2026/02/20260218_MorningMonarchy.mp3" length="45006034" type="audio/mpeg" />
+
+				<itunes:episodeType>full</itunes:episodeType>
+		<itunes:explicit>false</itunes:explicit>
+		<itunes:duration>1:02:20</itunes:duration>
+<post-id xmlns="com-wordpress:feed-additions:1">111732</post-id>	</item>
+		<item>
+		<title>#PumpUpThaVolume: February 17, 2026 ♬</title>
+		<link>https://mediamonarchy.com/20260217pumpupthavolume/</link>
+		
+		<dc:creator><![CDATA[Producer Shawn]]></dc:creator>
+		<pubDate>Tue, 17 Feb 2026 21:34:11 +0000</pubDate>
+				<category><![CDATA[@MediaMonarchy]]></category>
+		<category><![CDATA[#CyberSpaceWar]]></category>
+		<category><![CDATA[#PumpUpThaVolume]]></category>
+		<category><![CDATA[Alternative News]]></category>
+		<category><![CDATA[cyber space war]]></category>
+		<category><![CDATA[Media Monarchy]]></category>
+		<category><![CDATA[MP3]]></category>
+		<category><![CDATA[Music]]></category>
+		<category><![CDATA[Podcast]]></category>
+		<category><![CDATA[Rev Run]]></category>
+		<guid isPermaLink="false">https://mediamonarchy.com/?p=111619</guid>
+
+					<description><![CDATA[Media Monarchy plays Kim Gordon, Tobacco, Junior Senior and more on #PumpUpThaVolume for February 17, 2026. ♬]]></description>
+		
+		
+				<enclosure url="https://mediamonarchy.com/wp-content/uploads/2026/02/20260217_PumpUpThaVolume.mp3" length="43870048" type="audio/mpeg" />
+
+				<itunes:episodeType>full</itunes:episodeType>
+		<itunes:explicit>false</itunes:explicit>
+		<itunes:duration>1:00:46</itunes:duration>
+<post-id xmlns="com-wordpress:feed-additions:1">111619</post-id>	</item>
+		<item>
+		<title>#MorningMonarchy: February 17, 2026</title>
+		<link>https://mediamonarchy.com/20260217morningmonarchy/</link>
+		
+		<dc:creator><![CDATA[James Evan Pilato]]></dc:creator>
+		<pubDate>Tue, 17 Feb 2026 18:35:41 +0000</pubDate>
+				<category><![CDATA[@MediaMonarchy]]></category>
+		<category><![CDATA[#CyberSpaceWar]]></category>
+		<category><![CDATA[#MorningMonarchy]]></category>
+		<category><![CDATA[Alternative News]]></category>
+		<category><![CDATA[Blooded The Brave]]></category>
+		<category><![CDATA[cyber space war]]></category>
+		<category><![CDATA[Media Monarchy]]></category>
+		<category><![CDATA[Morning Monarchy]]></category>
+		<category><![CDATA[MP3]]></category>
+		<category><![CDATA[Podcast]]></category>
+		<category><![CDATA[Song Of The Day]]></category>
+		<category><![CDATA[This Day In History]]></category>
+		<guid isPermaLink="false">https://mediamonarchy.com/?p=111731</guid>
+
+					<description><![CDATA[The mall's planned closure, a screengrab of an article about the guy that's running Dicsord and how AI is ruining the electric grid + this day in history w/presidential emergency alerts and our song of the day by Blooded The Brave on your #MorningMonarchy for February 17, 2026.]]></description>
+		
+		
+				<enclosure url="https://mediamonarchy.com/wp-content/uploads/2026/02/20260217_MorningMonarchy.mp3" length="46010523" type="audio/mpeg" />
+
+				<itunes:episodeType>full</itunes:episodeType>
+		<itunes:explicit>false</itunes:explicit>
+		<itunes:duration>1:03:36</itunes:duration>
+<post-id xmlns="com-wordpress:feed-additions:1">111731</post-id>	</item>
+		<item>
+		<title>#PumpUpThaVolume: February 16, 2026 ♬</title>
+		<link>https://mediamonarchy.com/20260216pumpupthavolume/</link>
+		
+		<dc:creator><![CDATA[Producer Shawn]]></dc:creator>
+		<pubDate>Mon, 16 Feb 2026 21:43:04 +0000</pubDate>
+				<category><![CDATA[@MediaMonarchy]]></category>
+		<category><![CDATA[#Geopolitiks]]></category>
+		<category><![CDATA[#PumpUpThaVolume]]></category>
+		<category><![CDATA[Alternative News]]></category>
+		<category><![CDATA[Angel Du$t]]></category>
+		<category><![CDATA[Arctic Monkeys]]></category>
+		<category><![CDATA[Crater Snakes]]></category>
+		<category><![CDATA[FOOTBALLHEAD]]></category>
+		<category><![CDATA[Geopolitiks]]></category>
+		<category><![CDATA[Ghost]]></category>
+		<category><![CDATA[Grade 2]]></category>
+		<category><![CDATA[Kiss the Scientist]]></category>
+		<category><![CDATA[LAPÊCHE]]></category>
+		<category><![CDATA[Media Monarchy]]></category>
+		<category><![CDATA[MP3]]></category>
+		<category><![CDATA[Music]]></category>
+		<category><![CDATA[Palette Knife]]></category>
+		<category><![CDATA[Podcast]]></category>
+		<category><![CDATA[Poor Bambi]]></category>
+		<category><![CDATA[Snail Mail]]></category>
+		<category><![CDATA[The Maharajas]]></category>
+		<category><![CDATA[The Molotovs]]></category>
+		<guid isPermaLink="false">https://mediamonarchy.com/?p=111582</guid>
+
+					<description><![CDATA[Media Monarchy plays Angel Du$t, Grade 2, Ghost and more on #PumpUpThaVolume for February 16, 2026. ♬]]></description>
+		
+		
+				<enclosure url="https://mediamonarchy.com/wp-content/uploads/2026/02/20260216_PumpUpThaVolume.mp3" length="43376329" type="audio/mpeg" />
+
+				<itunes:episodeType>full</itunes:episodeType>
+		<itunes:explicit>false</itunes:explicit>
+		<itunes:duration>1:00:05</itunes:duration>
+<post-id xmlns="com-wordpress:feed-additions:1">111582</post-id>	</item>
+		<item>
+		<title>#MorningMonarchy: February 16, 2026</title>
+		<link>https://mediamonarchy.com/20260216morningmonarchy/</link>
+		
+		<dc:creator><![CDATA[James Evan Pilato]]></dc:creator>
+		<pubDate>Mon, 16 Feb 2026 18:30:38 +0000</pubDate>
+				<category><![CDATA[@MediaMonarchy]]></category>
+		<category><![CDATA[#Geopolitiks]]></category>
+		<category><![CDATA[#MorningMonarchy]]></category>
+		<category><![CDATA[Alternative News]]></category>
+		<category><![CDATA[Geopolitiks]]></category>
+		<category><![CDATA[Media Monarchy]]></category>
+		<category><![CDATA[Moon Walker]]></category>
+		<category><![CDATA[Morning Monarchy]]></category>
+		<category><![CDATA[MP3]]></category>
+		<category><![CDATA[Podcast]]></category>
+		<category><![CDATA[Song Of The Day]]></category>
+		<category><![CDATA[This Day In History]]></category>
+		<guid isPermaLink="false">https://mediamonarchy.com/?p=111730</guid>
+
+					<description><![CDATA[Anti-ICE applause, woking without pay and miscommunication at the highest levels + this day in history w/Cheney's Plamegate and our song of the day by Moon Walker on your #MorningMonarchy for February 16, 2026.]]></description>
+		
+		
+				<enclosure url="https://mediamonarchy.com/wp-content/uploads/2026/02/20260216_MorningMonarchy.mp3" length="45454281" type="audio/mpeg" />
+
+				<itunes:episodeType>full</itunes:episodeType>
+		<itunes:explicit>false</itunes:explicit>
+		<itunes:duration>1:02:57</itunes:duration>
+<post-id xmlns="com-wordpress:feed-additions:1">111730</post-id>	</item>
+		<item>
+		<title>#PumpUpThaVolume: February 13, 2026 ♬</title>
+		<link>https://mediamonarchy.com/20260213pumpupthavolume/</link>
+		
+		<dc:creator><![CDATA[Producer Shawn]]></dc:creator>
+		<pubDate>Fri, 13 Feb 2026 21:34:11 +0000</pubDate>
+				<category><![CDATA[@MediaMonarchy]]></category>
+		<category><![CDATA[#MediaMemes]]></category>
+		<category><![CDATA[#PumpUpThaVolume]]></category>
+		<category><![CDATA[Alternative News]]></category>
+		<category><![CDATA[Annabella Konietzko]]></category>
+		<category><![CDATA[B Rich]]></category>
+		<category><![CDATA[Bruno Mars]]></category>
+		<category><![CDATA[Jennie]]></category>
+		<category><![CDATA[Jessie Ware]]></category>
+		<category><![CDATA[KMFDM]]></category>
+		<category><![CDATA[Ladytron]]></category>
+		<category><![CDATA[Maisie Peters]]></category>
+		<category><![CDATA[media memes]]></category>
+		<category><![CDATA[Media Monarchy]]></category>
+		<category><![CDATA[Melanie Martinez]]></category>
+		<category><![CDATA[morrissey]]></category>
+		<category><![CDATA[MP3]]></category>
+		<category><![CDATA[Music]]></category>
+		<category><![CDATA[Podcast]]></category>
+		<category><![CDATA[Sombr]]></category>
+		<category><![CDATA[Tame Impala]]></category>
+		<category><![CDATA[The Black Keys]]></category>
+		<category><![CDATA[Tom Petty]]></category>
+		<guid isPermaLink="false">https://mediamonarchy.com/?p=111526</guid>
+
+					<description><![CDATA[Media Monarchy plays Morrissey, KMFDM, Tame Impala and more on #PumpUpThaVolume for February 13, 2026. ♬]]></description>
+		
+		
+				<enclosure url="https://mediamonarchy.com/wp-content/uploads/2026/02/20260213_PumpUpThaVolume.mp3" length="46042520" type="audio/mpeg" />
+
+				<itunes:episodeType>full</itunes:episodeType>
+		<itunes:explicit>false</itunes:explicit>
+		<itunes:duration>1:03:48</itunes:duration>
+<post-id xmlns="com-wordpress:feed-additions:1">111526</post-id>	</item>
+		<item>
+		<title>#MorningMonarchy: February 13, 2026</title>
+		<link>https://mediamonarchy.com/20260213morningmonarchy/</link>
+		
+		<dc:creator><![CDATA[James Evan Pilato]]></dc:creator>
+		<pubDate>Fri, 13 Feb 2026 18:56:12 +0000</pubDate>
+				<category><![CDATA[@MediaMonarchy]]></category>
+		<category><![CDATA[#MediaMemes]]></category>
+		<category><![CDATA[#MorningMonarchy]]></category>
+		<category><![CDATA[Alternative News]]></category>
+		<category><![CDATA[media memes]]></category>
+		<category><![CDATA[Media Monarchy]]></category>
+		<category><![CDATA[Morning Monarchy]]></category>
+		<category><![CDATA[MP3]]></category>
+		<category><![CDATA[Podcast]]></category>
+		<category><![CDATA[Song Of The Day]]></category>
+		<category><![CDATA[This Day In History]]></category>
+		<guid isPermaLink="false">https://mediamonarchy.com/?p=111513</guid>
+
+					<description><![CDATA[The casket Zorro, selling Music Millennium and the aviator + this day in history w/biowarfare &#038; the JFK assassination and our song of the day by Negativland on your #MorningMonarchy for February 13, 2026.]]></description>
+		
+		
+				<enclosure url="https://mediamonarchy.com/wp-content/uploads/2026/02/20260213_MorningMonarchy.mp3" length="59873834" type="audio/mpeg" />
+
+				<itunes:episodeType>full</itunes:episodeType>
+		<itunes:explicit>false</itunes:explicit>
+		<itunes:duration>1:22:57</itunes:duration>
+<post-id xmlns="com-wordpress:feed-additions:1">111513</post-id>	</item>
+		<item>
+		<title>#NewWorldNextWeek: Bezos&#8217; Ring of Power Surveilling Everyone! (Video)</title>
+		<link>https://mediamonarchy.com/nwnw619-video/</link>
+		
+		<dc:creator><![CDATA[James Evan Pilato]]></dc:creator>
+		<pubDate>Fri, 13 Feb 2026 01:18:00 +0000</pubDate>
+				<category><![CDATA[@MediaMonarchy]]></category>
+		<category><![CDATA[#NewWorldNextWeek]]></category>
+		<category><![CDATA[Alternative News]]></category>
+		<category><![CDATA[Corbett Report]]></category>
+		<category><![CDATA[Media Monarchy]]></category>
+		<category><![CDATA[New World Next Week]]></category>
+		<category><![CDATA[Podcast]]></category>
+		<category><![CDATA[Video]]></category>
+		<guid isPermaLink="false">https://mediamonarchy.com/?p=111660</guid>
+
+					<description><![CDATA[The Washington Post is dying; the EPA is repealing the CO2 endangerment finding; and Ring can track your grandma...and your pet...and you!]]></description>
+		
+		
+				<enclosure url="https://mediamonarchy.com/wp-content/uploads/2026/02/20260212_NewWorldNextWeek619.mp4" length="66308687" type="video/mp4" />
+
+				<itunes:episodeType>full</itunes:episodeType>
+		<itunes:explicit>false</itunes:explicit>
+<post-id xmlns="com-wordpress:feed-additions:1">111660</post-id>	</item>
+		<item>
+		<title>#NewWorldNextWeek: Mainstream Media Meltdown, Climate Regs Rollback, Ransomware Ring Cameras (Audio)</title>
+		<link>https://mediamonarchy.com/nwnw619-audio/</link>
+		
+		<dc:creator><![CDATA[James Evan Pilato]]></dc:creator>
+		<pubDate>Fri, 13 Feb 2026 01:17:00 +0000</pubDate>
+				<category><![CDATA[@MediaMonarchy]]></category>
+		<category><![CDATA[#NewWorldNextWeek]]></category>
+		<category><![CDATA[Alternative News]]></category>
+		<category><![CDATA[Corbett Report]]></category>
+		<category><![CDATA[Media Monarchy]]></category>
+		<category><![CDATA[MP3]]></category>
+		<category><![CDATA[New World Next Week]]></category>
+		<category><![CDATA[Podcast]]></category>
+		<guid isPermaLink="false">https://mediamonarchy.com/?p=111715</guid>
+
+					<description><![CDATA[The Washington Post is dying; the EPA is repealing the CO2 endangerment finding; and Ring can track your grandma...and your pet...and you!]]></description>
+		
+		
+				<enclosure url="https://mediamonarchy.com/wp-content/uploads/2026/02/20260212_NewWorldNextWeek619.mp3" length="23491443" type="audio/mpeg" />
+
+				<itunes:episodeType>full</itunes:episodeType>
+		<itunes:explicit>false</itunes:explicit>
+		<itunes:duration>23:25</itunes:duration>
+<post-id xmlns="com-wordpress:feed-additions:1">111715</post-id>	</item>
+		<item>
+		<title>#PumpUpThaVolume: February 12, 2026 ♬</title>
+		<link>https://mediamonarchy.com/20260212pumpupthavolume/</link>
+		
+		<dc:creator><![CDATA[Producer Shawn]]></dc:creator>
+		<pubDate>Thu, 12 Feb 2026 21:40:42 +0000</pubDate>
+				<category><![CDATA[@MediaMonarchy]]></category>
+		<category><![CDATA[#HolyHexes]]></category>
+		<category><![CDATA[#PumpUpThaVolume]]></category>
+		<category><![CDATA[Alternative News]]></category>
+		<category><![CDATA[Cosmique Hypnotique]]></category>
+		<category><![CDATA[Danny Elfman]]></category>
+		<category><![CDATA[Hernán Gonzáles Villamil]]></category>
+		<category><![CDATA[Holy Hexes]]></category>
+		<category><![CDATA[Joy Ngiaw]]></category>
+		<category><![CDATA[Julie Brown]]></category>
+		<category><![CDATA[Media Monarchy]]></category>
+		<category><![CDATA[MP3]]></category>
+		<category><![CDATA[Music]]></category>
+		<category><![CDATA[Peter Frampton]]></category>
+		<category><![CDATA[Podcast]]></category>
+		<category><![CDATA[Ricky Dillard]]></category>
+		<category><![CDATA[Ron Carter]]></category>
+		<category><![CDATA[Samm Henshaw]]></category>
+		<category><![CDATA[Soothsayers]]></category>
+		<category><![CDATA[YĪN YĪN]]></category>
+		<guid isPermaLink="false">https://mediamonarchy.com/?p=111496</guid>
+
+					<description><![CDATA[Media Monarchy plays Danny Elfman, Ron Carter, Peter Frampton and more on #PumpUpThaVolume for February 12, 2026. ♬]]></description>
+		
+		
+				<enclosure url="https://mediamonarchy.com/wp-content/uploads/2026/02/20260212_PumpUpThaVolume.mp3" length="44071755" type="audio/mpeg" />
+
+				<itunes:episodeType>full</itunes:episodeType>
+		<itunes:explicit>false</itunes:explicit>
+		<itunes:duration>1:01:03</itunes:duration>
+<post-id xmlns="com-wordpress:feed-additions:1">111496</post-id>	</item>
+		<item>
+		<title>#MorningMonarchy: February 12, 2026</title>
+		<link>https://mediamonarchy.com/20260212morningmonarchy/</link>
+		
+		<dc:creator><![CDATA[James Evan Pilato]]></dc:creator>
+		<pubDate>Thu, 12 Feb 2026 18:47:14 +0000</pubDate>
+				<category><![CDATA[@MediaMonarchy]]></category>
+		<category><![CDATA[#HolyHexes]]></category>
+		<category><![CDATA[#MorningMonarchy]]></category>
+		<category><![CDATA[Alternative News]]></category>
+		<category><![CDATA[Corook]]></category>
+		<category><![CDATA[Holy Hexes]]></category>
+		<category><![CDATA[Media Monarchy]]></category>
+		<category><![CDATA[Morning Monarchy]]></category>
+		<category><![CDATA[MP3]]></category>
+		<category><![CDATA[Podcast]]></category>
+		<category><![CDATA[Song Of The Day]]></category>
+		<category><![CDATA[This Day In History]]></category>
+		<guid isPermaLink="false">https://mediamonarchy.com/?p=111512</guid>
+
+					<description><![CDATA[Unhinged nurse, gun person and a black-pilled planet + this day in history w/Pentagon witness to planes and our song of the day by Corook on your #MorningMonarchy for February 12, 2026.]]></description>
+		
+		
+				<enclosure url="https://mediamonarchy.com/wp-content/uploads/2026/02/20260212_MorningMonarchy.mp3" length="54889503" type="audio/mpeg" />
+
+				<itunes:episodeType>full</itunes:episodeType>
+		<itunes:explicit>false</itunes:explicit>
+		<itunes:duration>1:16:00</itunes:duration>
+<post-id xmlns="com-wordpress:feed-additions:1">111512</post-id>	</item>
+		<item>
+		<title>#PumpUpThaVolume: February 11, 2026 ♬</title>
+		<link>https://mediamonarchy.com/20260211pumpupthavolume/</link>
+		
+		<dc:creator><![CDATA[Producer Shawn]]></dc:creator>
+		<pubDate>Wed, 11 Feb 2026 21:38:44 +0000</pubDate>
+				<category><![CDATA[@MediaMonarchy]]></category>
+		<category><![CDATA[#FoodWorldOrder]]></category>
+		<category><![CDATA[#PumpUpThaVolume]]></category>
+		<category><![CDATA[Alternative News]]></category>
+		<category><![CDATA[Billy Vaughn]]></category>
+		<category><![CDATA[Brandon Lake]]></category>
+		<category><![CDATA[Ella Langley]]></category>
+		<category><![CDATA[Ernest]]></category>
+		<category><![CDATA[Food World Order]]></category>
+		<category><![CDATA[george jones]]></category>
+		<category><![CDATA[Jamey Johnson]]></category>
+		<category><![CDATA[John R. Miller]]></category>
+		<category><![CDATA[Mark Bishop]]></category>
+		<category><![CDATA[Media Monarchy]]></category>
+		<category><![CDATA[MP3]]></category>
+		<category><![CDATA[Music]]></category>
+		<category><![CDATA[Natalie Del Carmen]]></category>
+		<category><![CDATA[Podcast]]></category>
+		<category><![CDATA[Porter Wagoner]]></category>
+		<category><![CDATA[Stonewall Jackson]]></category>
+		<category><![CDATA[The Barlow]]></category>
+		<category><![CDATA[Tyler Branden]]></category>
+		<guid isPermaLink="false">https://mediamonarchy.com/?p=111423</guid>
+
+					<description><![CDATA[Media Monarchy plays Tyler Branden, Jamey Johnson, Ella Langley and more on #PumpUpThaVolume for February 11, 2026. ♬]]></description>
+		
+		
+				<enclosure url="https://mediamonarchy.com/wp-content/uploads/2026/02/20260211_PumpUpThaVolume.mp3" length="43402179" type="audio/mpeg" />
+
+				<itunes:episodeType>full</itunes:episodeType>
+		<itunes:explicit>false</itunes:explicit>
+		<itunes:duration>1:00:07</itunes:duration>
+<post-id xmlns="com-wordpress:feed-additions:1">111423</post-id>	</item>
+		<item>
+		<title>#MorningMonarchy: February 11, 2026</title>
+		<link>https://mediamonarchy.com/20260211morningmonarchy/</link>
+		
+		<dc:creator><![CDATA[James Evan Pilato]]></dc:creator>
+		<pubDate>Wed, 11 Feb 2026 18:30:12 +0000</pubDate>
+				<category><![CDATA[@MediaMonarchy]]></category>
+		<category><![CDATA[#FoodWorldOrder]]></category>
+		<category><![CDATA[#MorningMonarchy]]></category>
+		<category><![CDATA[Alternative News]]></category>
+		<category><![CDATA[Food World Order]]></category>
+		<category><![CDATA[Langhorne Slim]]></category>
+		<category><![CDATA[Media Monarchy]]></category>
+		<category><![CDATA[Morning Monarchy]]></category>
+		<category><![CDATA[Mounsey Minute]]></category>
+		<category><![CDATA[MP3]]></category>
+		<category><![CDATA[Podcast]]></category>
+		<category><![CDATA[Song Of The Day]]></category>
+		<category><![CDATA[This Day In History]]></category>
+		<guid isPermaLink="false">https://mediamonarchy.com/?p=111511</guid>
+
+					<description><![CDATA[Popular imposters, the eggplant wizard and showbiz pizza + this day in history w/USDA deregs GMO sugar beets and our song of the day by Langhorne Slim on your #MorningMonarchy for February 11, 2026.]]></description>
+		
+		
+				<enclosure url="https://mediamonarchy.com/wp-content/uploads/2026/02/20260211_MorningMonarchy.mp3" length="41488266" type="audio/mpeg" />
+
+				<itunes:episodeType>full</itunes:episodeType>
+		<itunes:explicit>false</itunes:explicit>
+		<itunes:duration>57:29</itunes:duration>
+<post-id xmlns="com-wordpress:feed-additions:1">111511</post-id>	</item>
+		<item>
+		<title>#PumpUpThaVolume: February 10, 2026 ♬</title>
+		<link>https://mediamonarchy.com/20260210pumpupthavolume/</link>
+		
+		<dc:creator><![CDATA[Producer Shawn]]></dc:creator>
+		<pubDate>Tue, 10 Feb 2026 21:45:19 +0000</pubDate>
+				<category><![CDATA[@MediaMonarchy]]></category>
+		<category><![CDATA[#CyberSpaceWar]]></category>
+		<category><![CDATA[#PumpUpThaVolume]]></category>
+		<category><![CDATA[Alternative News]]></category>
+		<category><![CDATA[Boy George]]></category>
+		<category><![CDATA[cyber space war]]></category>
+		<category><![CDATA[DJ Shadow]]></category>
+		<category><![CDATA[Heavy D. & The Boyz]]></category>
+		<category><![CDATA[Lateef The Truthspeaker]]></category>
+		<category><![CDATA[Lemon Jelly]]></category>
+		<category><![CDATA[Massive Ego]]></category>
+		<category><![CDATA[Media Monarchy]]></category>
+		<category><![CDATA[MP3]]></category>
+		<category><![CDATA[Music]]></category>
+		<category><![CDATA[Nation Of Language]]></category>
+		<category><![CDATA[No Such Error]]></category>
+		<category><![CDATA[Podcast]]></category>
+		<category><![CDATA[Pole]]></category>
+		<category><![CDATA[Saloop]]></category>
+		<category><![CDATA[Tom Sharkett]]></category>
+		<category><![CDATA[Xylitol]]></category>
+		<guid isPermaLink="false">https://mediamonarchy.com/?p=111391</guid>
+
+					<description><![CDATA[Media Monarchy plays Nation Of Language, Xylitol, Massive Ego x Boy George and more on #PumpUpThaVolume for February 10, 2026. ♬]]></description>
+		
+		
+				<enclosure url="https://mediamonarchy.com/wp-content/uploads/2026/02/20260210_PumpUpThaVolume.mp3" length="44830309" type="audio/mpeg" />
+
+				<itunes:episodeType>full</itunes:episodeType>
+		<itunes:explicit>false</itunes:explicit>
+		<itunes:duration>1:02:06</itunes:duration>
+<post-id xmlns="com-wordpress:feed-additions:1">111391</post-id>	</item>
+		<item>
+		<title>#MorningMonarchy: February 10, 2026</title>
+		<link>https://mediamonarchy.com/20260210morningmonarchy/</link>
+		
+		<dc:creator><![CDATA[James Evan Pilato]]></dc:creator>
+		<pubDate>Tue, 10 Feb 2026 18:31:37 +0000</pubDate>
+				<category><![CDATA[@MediaMonarchy]]></category>
+		<category><![CDATA[#CyberSpaceWar]]></category>
+		<category><![CDATA[#MorningMonarchy]]></category>
+		<category><![CDATA[Alternative News]]></category>
+		<category><![CDATA[cyber space war]]></category>
+		<category><![CDATA[Jo-DBL]]></category>
+		<category><![CDATA[Media Monarchy]]></category>
+		<category><![CDATA[Morning Monarchy]]></category>
+		<category><![CDATA[MP3]]></category>
+		<category><![CDATA[Podcast]]></category>
+		<category><![CDATA[Song Of The Day]]></category>
+		<category><![CDATA[This Day In History]]></category>
+		<guid isPermaLink="false">https://mediamonarchy.com/?p=111510</guid>
+
+					<description><![CDATA[High-speed rail costs, always space for you and crypto urgency + this day in history w/Portland professor accuses student of being FBI provocateur and our song of the day by Mos Def on your #MorningMonarchy for February 10, 2026.]]></description>
+		
+		
+				<enclosure url="https://mediamonarchy.com/wp-content/uploads/2026/02/20260210_MorningMonarchy.mp3" length="46064461" type="audio/mpeg" />
+
+				<itunes:episodeType>full</itunes:episodeType>
+		<itunes:explicit>false</itunes:explicit>
+		<itunes:duration>1:03:48</itunes:duration>
+<post-id xmlns="com-wordpress:feed-additions:1">111510</post-id>	</item>
+		<item>
+		<title>#PumpUpThaVolume: February 9, 2026 ♬</title>
+		<link>https://mediamonarchy.com/20260209pumpupthavolume/</link>
+		
+		<dc:creator><![CDATA[Producer Shawn]]></dc:creator>
+		<pubDate>Mon, 09 Feb 2026 21:39:58 +0000</pubDate>
+				<category><![CDATA[@MediaMonarchy]]></category>
+		<category><![CDATA[#Geopolitiks]]></category>
+		<category><![CDATA[#PumpUpThaVolume]]></category>
+		<category><![CDATA[Alternative News]]></category>
+		<category><![CDATA[Crimson Riot]]></category>
+		<category><![CDATA[Eaves Wilder]]></category>
+		<category><![CDATA[Fai Laci]]></category>
+		<category><![CDATA[Geopolitiks]]></category>
+		<category><![CDATA[Gogol Bordello]]></category>
+		<category><![CDATA[Keegan Powell]]></category>
+		<category><![CDATA[Lime Garden]]></category>
+		<category><![CDATA[Marc Valentine]]></category>
+		<category><![CDATA[Media Monarchy]]></category>
+		<category><![CDATA[Melonball]]></category>
+		<category><![CDATA[Miesha & The Spanks]]></category>
+		<category><![CDATA[MP3]]></category>
+		<category><![CDATA[Music]]></category>
+		<category><![CDATA[Podcast]]></category>
+		<category><![CDATA[Sloan]]></category>
+		<category><![CDATA[Station Model Violence]]></category>
+		<category><![CDATA[The Just Joans]]></category>
+		<category><![CDATA[UltraBomb]]></category>
+		<guid isPermaLink="false">https://mediamonarchy.com/?p=111353</guid>
+
+					<description><![CDATA[Media Monarchy plays Sloan, Fai Laci, Gogol Bordello and more on #PumpUpThaVolume for February 9, 2026. ♬]]></description>
+		
+		
+				<enclosure url="https://mediamonarchy.com/wp-content/uploads/2026/02/20260209_PumpUpThaVolume.mp3" length="43683031" type="audio/mpeg" />
+
+				<itunes:episodeType>full</itunes:episodeType>
+		<itunes:explicit>false</itunes:explicit>
+		<itunes:duration>1:00:30</itunes:duration>
+<post-id xmlns="com-wordpress:feed-additions:1">111353</post-id>	</item>
+		<item>
+		<title>#MorningMonarchy: February 9, 2026</title>
+		<link>https://mediamonarchy.com/20260209morningmonarchy/</link>
+		
+		<dc:creator><![CDATA[James Evan Pilato]]></dc:creator>
+		<pubDate>Mon, 09 Feb 2026 18:23:39 +0000</pubDate>
+				<category><![CDATA[@MediaMonarchy]]></category>
+		<category><![CDATA[#Geopolitiks]]></category>
+		<category><![CDATA[#MorningMonarchy]]></category>
+		<category><![CDATA[Alternative News]]></category>
+		<category><![CDATA[American Thought Criminals]]></category>
+		<category><![CDATA[Geopolitiks]]></category>
+		<category><![CDATA[Media Monarchy]]></category>
+		<category><![CDATA[Morning Monarchy]]></category>
+		<category><![CDATA[MP3]]></category>
+		<category><![CDATA[Podcast]]></category>
+		<category><![CDATA[Song Of The Day]]></category>
+		<category><![CDATA[This Day In History]]></category>
+		<guid isPermaLink="false">https://mediamonarchy.com/?p=111509</guid>
+
+					<description><![CDATA[The one-second sports dome ad contest, a day with ICE and there's definitely a new world order + this day in history w/Lou Dobbs and the North American Union and our song of the day by American Thought Criminals on your #MorningMonarchy for February 9, 2026.]]></description>
+		
+		
+				<enclosure url="https://mediamonarchy.com/wp-content/uploads/2026/02/20260209_MorningMonarchy.mp3" length="44007027" type="audio/mpeg" />
+
+				<itunes:episodeType>full</itunes:episodeType>
+		<itunes:explicit>false</itunes:explicit>
+		<itunes:duration>1:00:59</itunes:duration>
+<post-id xmlns="com-wordpress:feed-additions:1">111509</post-id>	</item>
+		<item>
+		<title>#PumpUpThaVolume: February 6, 2026 ♬</title>
+		<link>https://mediamonarchy.com/20260206pumpupthavolume/</link>
+		
+		<dc:creator><![CDATA[Producer Shawn]]></dc:creator>
+		<pubDate>Fri, 06 Feb 2026 21:45:32 +0000</pubDate>
+				<category><![CDATA[@MediaMonarchy]]></category>
+		<category><![CDATA[#MediaMemes]]></category>
+		<category><![CDATA[#PumpUpThaVolume]]></category>
+		<category><![CDATA[A$AP Rocky]]></category>
+		<category><![CDATA[Alabama Shakes]]></category>
+		<category><![CDATA[Alternative News]]></category>
+		<category><![CDATA[Enoch Light]]></category>
+		<category><![CDATA[Father John Misty]]></category>
+		<category><![CDATA[Florence + the Machine]]></category>
+		<category><![CDATA[franz ferdinand]]></category>
+		<category><![CDATA[Jonny Polonsky]]></category>
+		<category><![CDATA[Lil Yachty]]></category>
+		<category><![CDATA[media memes]]></category>
+		<category><![CDATA[Media Monarchy]]></category>
+		<category><![CDATA[MP3]]></category>
+		<category><![CDATA[Music]]></category>
+		<category><![CDATA[Noah Kahan]]></category>
+		<category><![CDATA[Podcast]]></category>
+		<category><![CDATA[Sublime]]></category>
+		<category><![CDATA[The Olympians]]></category>
+		<category><![CDATA[Thundercat]]></category>
+		<category><![CDATA[Tom Petty]]></category>
+		<guid isPermaLink="false">https://mediamonarchy.com/?p=111285</guid>
+
+					<description><![CDATA[Media Monarchy plays A$AP Rocky, Sublime, Alabama Shakes and more on #PumpUpThaVolume for February 6, 2026. ♬]]></description>
+		
+		
+				<enclosure url="https://mediamonarchy.com/wp-content/uploads/2026/02/20260206_PumpUpThaVolume.mp3" length="46365648" type="audio/mpeg" />
+
+				<itunes:episodeType>full</itunes:episodeType>
+		<itunes:explicit>false</itunes:explicit>
+		<itunes:duration>1:04:14</itunes:duration>
+<post-id xmlns="com-wordpress:feed-additions:1">111285</post-id>	</item>
+		<item>
+		<title>#MorningMonarchy: February 6, 2026</title>
+		<link>https://mediamonarchy.com/20260206morningmonarchy/</link>
+		
+		<dc:creator><![CDATA[James Evan Pilato]]></dc:creator>
+		<pubDate>Fri, 06 Feb 2026 18:48:17 +0000</pubDate>
+				<category><![CDATA[@MediaMonarchy]]></category>
+		<category><![CDATA[#MagazineTime]]></category>
+		<category><![CDATA[#MediaMemes]]></category>
+		<category><![CDATA[#MorningMonarchy]]></category>
+		<category><![CDATA[Alternative News]]></category>
+		<category><![CDATA[Kneecap]]></category>
+		<category><![CDATA[media memes]]></category>
+		<category><![CDATA[Media Monarchy]]></category>
+		<category><![CDATA[Morning Monarchy]]></category>
+		<category><![CDATA[MP3]]></category>
+		<category><![CDATA[Podcast]]></category>
+		<category><![CDATA[Song Of The Day]]></category>
+		<category><![CDATA[This Day In History]]></category>
+		<guid isPermaLink="false">https://mediamonarchy.com/?p=111276</guid>
+
+					<description><![CDATA[Sold you an alibi, the puppet and I bet you look good on the dancefloor + this day in history w/the digital TV conversion deadline and our song of the day by Kneecap on your #MorningMonarchy for February 6, 2026.]]></description>
+		
+		
+				<enclosure url="https://mediamonarchy.com/wp-content/uploads/2026/02/20260206_MorningMonarchy.mp3" length="55163009" type="audio/mpeg" />
+
+				<itunes:episodeType>full</itunes:episodeType>
+		<itunes:explicit>false</itunes:explicit>
+		<itunes:duration>1:16:27</itunes:duration>
+<post-id xmlns="com-wordpress:feed-additions:1">111276</post-id>	</item>
+		<item>
+		<title>#NewWorldNextWeek: Rare Earths And Iran Attacks On Road To WWIII + Epstein Nuclear (Video)</title>
+		<link>https://mediamonarchy.com/nwnw618-video/</link>
+		
+		<dc:creator><![CDATA[James Evan Pilato]]></dc:creator>
+		<pubDate>Fri, 06 Feb 2026 01:18:00 +0000</pubDate>
+				<category><![CDATA[@MediaMonarchy]]></category>
+		<category><![CDATA[#NewWorldNextWeek]]></category>
+		<category><![CDATA[Alternative News]]></category>
+		<category><![CDATA[Corbett Report]]></category>
+		<category><![CDATA[Media Monarchy]]></category>
+		<category><![CDATA[New World Next Week]]></category>
+		<category><![CDATA[Podcast]]></category>
+		<category><![CDATA[Video]]></category>
+		<guid isPermaLink="false">https://mediamonarchy.com/?p=111425</guid>
+
+					<description><![CDATA[The Clintons get ready to testify as the Epstein dump continues; the rare earth war heats up in Cold War 2.0; and the US holds off on Iran attack...for now.]]></description>
+		
+		
+				<enclosure url="https://mediamonarchy.com/wp-content/uploads/2026/02/20260205_NewWorldNextWeek618.mp4" length="62507528" type="video/mp4" />
+
+				<itunes:episodeType>full</itunes:episodeType>
+		<itunes:explicit>false</itunes:explicit>
+<post-id xmlns="com-wordpress:feed-additions:1">111425</post-id>	</item>
+		<item>
+		<title>#NewWorldNextWeek: Epstein Nuclear, Mineral Stockpile, Drone Approaching (Audio)</title>
+		<link>https://mediamonarchy.com/nwnw618-audio/</link>
+		
+		<dc:creator><![CDATA[James Evan Pilato]]></dc:creator>
+		<pubDate>Fri, 06 Feb 2026 01:17:00 +0000</pubDate>
+				<category><![CDATA[@MediaMonarchy]]></category>
+		<category><![CDATA[#NewWorldNextWeek]]></category>
+		<category><![CDATA[Alternative News]]></category>
+		<category><![CDATA[Corbett Report]]></category>
+		<category><![CDATA[Media Monarchy]]></category>
+		<category><![CDATA[MP3]]></category>
+		<category><![CDATA[New World Next Week]]></category>
+		<category><![CDATA[Podcast]]></category>
+		<guid isPermaLink="false">https://mediamonarchy.com/?p=111498</guid>
+
+					<description><![CDATA[The Clintons get ready to testify as the Epstein dump continues; the rare earth war heats up in Cold War 2.0; and the US holds off on Iran attack...for now.]]></description>
+		
+		
+				<enclosure url="https://mediamonarchy.com/wp-content/uploads/2026/02/20260205_NewWorldNextWeek618.mp3" length="22295361" type="audio/mpeg" />
+
+				<itunes:episodeType>full</itunes:episodeType>
+		<itunes:explicit>false</itunes:explicit>
+		<itunes:duration>22:04</itunes:duration>
+<post-id xmlns="com-wordpress:feed-additions:1">111498</post-id>	</item>
+		<item>
+		<title>#PumpUpThaVolume: February 5, 2026 ♬</title>
+		<link>https://mediamonarchy.com/20260205pumpupthavolume/</link>
+		
+		<dc:creator><![CDATA[Producer Shawn]]></dc:creator>
+		<pubDate>Thu, 05 Feb 2026 21:43:27 +0000</pubDate>
+				<category><![CDATA[@MediaMonarchy]]></category>
+		<category><![CDATA[#HolyHexes]]></category>
+		<category><![CDATA[#PumpUpThaVolume]]></category>
+		<category><![CDATA[Alternative News]]></category>
+		<category><![CDATA[Anne Nikitin]]></category>
+		<category><![CDATA[Carl Perkins]]></category>
+		<category><![CDATA[Dames Brown]]></category>
+		<category><![CDATA[Grupo Um]]></category>
+		<category><![CDATA[Holy Hexes]]></category>
+		<category><![CDATA[Ian Arber]]></category>
+		<category><![CDATA[Joel Ross]]></category>
+		<category><![CDATA[Kristen Wiig]]></category>
+		<category><![CDATA[Lucía]]></category>
+		<category><![CDATA[Marva Von Theo]]></category>
+		<category><![CDATA[Media Monarchy]]></category>
+		<category><![CDATA[Michelle David & The True-tones]]></category>
+		<category><![CDATA[MP3]]></category>
+		<category><![CDATA[Music]]></category>
+		<category><![CDATA[Podcast]]></category>
+		<category><![CDATA[Ruby and The Clumsy Dollies]]></category>
+		<category><![CDATA[The Beckley Gospel Belles]]></category>
+		<guid isPermaLink="false">https://mediamonarchy.com/?p=111256</guid>
+
+					<description><![CDATA[Media Monarchy plays Kristen Wiig, Dames Brown, Grupo Um and more on #PumpUpThaVolume for February 5, 2026. ♬]]></description>
+		
+		
+				<enclosure url="https://mediamonarchy.com/wp-content/uploads/2026/02/20260205_PumpUpThaVolume.mp3" length="44938601" type="audio/mpeg" />
+
+				<itunes:episodeType>full</itunes:episodeType>
+		<itunes:explicit>false</itunes:explicit>
+		<itunes:duration>1:02:15</itunes:duration>
+<post-id xmlns="com-wordpress:feed-additions:1">111256</post-id>	</item>
+		<item>
+		<title>#MorningMonarchy: February 5, 2026</title>
+		<link>https://mediamonarchy.com/20261231morningmonarchy/</link>
+		
+		<dc:creator><![CDATA[James Evan Pilato]]></dc:creator>
+		<pubDate>Thu, 05 Feb 2026 18:30:38 +0000</pubDate>
+				<category><![CDATA[@MediaMonarchy]]></category>
+		<category><![CDATA[#HolyHexes]]></category>
+		<category><![CDATA[#MorningMonarchy]]></category>
+		<category><![CDATA[Alternative News]]></category>
+		<category><![CDATA[Holy Hexes]]></category>
+		<category><![CDATA[Israel Vibration]]></category>
+		<category><![CDATA[Media Monarchy]]></category>
+		<category><![CDATA[Morning Monarchy]]></category>
+		<category><![CDATA[MP3]]></category>
+		<category><![CDATA[Podcast]]></category>
+		<category><![CDATA[Song Of The Day]]></category>
+		<category><![CDATA[This Day In History]]></category>
+		<guid isPermaLink="false">https://mediamonarchy.com/?p=111275</guid>
+
+					<description><![CDATA[Detransitioner malpractice, identifying agents involved and Epstein everywhere all at once + this day in history w/high-fructose corn syrup contains mercury and our song of the day by Israel Vibration on your #MorningMonarchy for February 5, 2026.]]></description>
+		
+		
+				<enclosure url="https://mediamonarchy.com/wp-content/uploads/2026/02/20260205_MorningMonarchy.mp3" length="47607304" type="audio/mpeg" />
+
+				<itunes:episodeType>full</itunes:episodeType>
+		<itunes:explicit>false</itunes:explicit>
+		<itunes:duration>1:05:53</itunes:duration>
+<post-id xmlns="com-wordpress:feed-additions:1">111275</post-id>	</item>
+		<item>
+		<title>#PumpUpThaVolume: February 4, 2026 ♬</title>
+		<link>https://mediamonarchy.com/20260204pumpupthavolume/</link>
+		
+		<dc:creator><![CDATA[Producer Shawn]]></dc:creator>
+		<pubDate>Wed, 04 Feb 2026 21:36:58 +0000</pubDate>
+				<category><![CDATA[@MediaMonarchy]]></category>
+		<category><![CDATA[#FoodWorldOrder]]></category>
+		<category><![CDATA[#PumpUpThaVolume]]></category>
+		<category><![CDATA[Alternative News]]></category>
+		<category><![CDATA[Carly Pearce]]></category>
+		<category><![CDATA[Daniel Grindstaff]]></category>
+		<category><![CDATA[David Huckfelt]]></category>
+		<category><![CDATA[elvis presley]]></category>
+		<category><![CDATA[Food World Order]]></category>
+		<category><![CDATA[Garrett T. Capps]]></category>
+		<category><![CDATA[Jackson Hollow]]></category>
+		<category><![CDATA[Jim Camacho]]></category>
+		<category><![CDATA[Media Monarchy]]></category>
+		<category><![CDATA[MP3]]></category>
+		<category><![CDATA[Music]]></category>
+		<category><![CDATA[Paul Cauthen]]></category>
+		<category><![CDATA[Podcast]]></category>
+		<category><![CDATA[Stonewall Jackson]]></category>
+		<category><![CDATA[SYML]]></category>
+		<category><![CDATA[Taylor Austin Dye]]></category>
+		<category><![CDATA[Tedeschi Trucks Band]]></category>
+		<category><![CDATA[Tommy Cash]]></category>
+		<category><![CDATA[Waylon Jennings]]></category>
+		<category><![CDATA[Wild Earp]]></category>
+		<guid isPermaLink="false">https://mediamonarchy.com/?p=111203</guid>
+
+					<description><![CDATA[Media Monarchy plays Paul Cauthen, Tedeschi Trucks Band, Carly Pearce and more on #PumpUpThaVolume for February 4, 2026. ♬]]></description>
+		
+		
+				<enclosure url="https://mediamonarchy.com/wp-content/uploads/2026/02/20260204_PumpUpThaVolume.mp3" length="43423735" type="audio/mpeg" />
+
+				<itunes:episodeType>full</itunes:episodeType>
+		<itunes:explicit>false</itunes:explicit>
+		<itunes:duration>1:00:09</itunes:duration>
+<post-id xmlns="com-wordpress:feed-additions:1">111203</post-id>	</item>
+		<item>
+		<title>#MorningMonarchy: February 4, 2026</title>
+		<link>https://mediamonarchy.com/20260204morningmonarchy/</link>
+		
+		<dc:creator><![CDATA[James Evan Pilato]]></dc:creator>
+		<pubDate>Wed, 04 Feb 2026 18:31:29 +0000</pubDate>
+				<category><![CDATA[@MediaMonarchy]]></category>
+		<category><![CDATA[#FoodWorldOrder]]></category>
+		<category><![CDATA[#MorningMonarchy]]></category>
+		<category><![CDATA[Alternative News]]></category>
+		<category><![CDATA[Food World Order]]></category>
+		<category><![CDATA[Liberation Park]]></category>
+		<category><![CDATA[Media Monarchy]]></category>
+		<category><![CDATA[Morning Monarchy]]></category>
+		<category><![CDATA[MP3]]></category>
+		<category><![CDATA[Podcast]]></category>
+		<category><![CDATA[Song Of The Day]]></category>
+		<category><![CDATA[This Day In History]]></category>
+		<guid isPermaLink="false">https://mediamonarchy.com/?p=111274</guid>
+
+					<description><![CDATA[Overpopulation &#038; influence, pepper &#038; egg and bananas &#038; ICE + this day in history w/militarized traditions and our song of the day by Liberation Park on your #MorningMonarchy for February 4, 2026.]]></description>
+		
+		
+				<enclosure url="https://mediamonarchy.com/wp-content/uploads/2026/02/20260204_MorningMonarchy.mp3" length="43207897" type="audio/mpeg" />
+
+				<itunes:episodeType>full</itunes:episodeType>
+		<itunes:explicit>false</itunes:explicit>
+		<itunes:duration>59:53</itunes:duration>
+<post-id xmlns="com-wordpress:feed-additions:1">111274</post-id>	</item>
+		<item>
+		<title>#PumpUpThaVolume: February 3, 2026 ♬</title>
+		<link>https://mediamonarchy.com/20260203pumpupthavolume/</link>
+		
+		<dc:creator><![CDATA[Producer Shawn]]></dc:creator>
+		<pubDate>Tue, 03 Feb 2026 21:42:03 +0000</pubDate>
+				<category><![CDATA[@MediaMonarchy]]></category>
+		<category><![CDATA[#CyberSpaceWar]]></category>
+		<category><![CDATA[#PumpUpThaVolume]]></category>
+		<category><![CDATA[Alternative News]]></category>
+		<category><![CDATA[Barry Can't Swim]]></category>
+		<category><![CDATA[cyber space war]]></category>
+		<category><![CDATA[Four Tet]]></category>
+		<category><![CDATA[Imanol]]></category>
+		<category><![CDATA[Lipphead]]></category>
+		<category><![CDATA[Lords Of Acid]]></category>
+		<category><![CDATA[Massive Attack]]></category>
+		<category><![CDATA[Media Monarchy]]></category>
+		<category><![CDATA[Migliore]]></category>
+		<category><![CDATA[Milio]]></category>
+		<category><![CDATA[MP3]]></category>
+		<category><![CDATA[Music]]></category>
+		<category><![CDATA[Nelly Furtado]]></category>
+		<category><![CDATA[Podcast]]></category>
+		<category><![CDATA[Rev Run]]></category>
+		<category><![CDATA[The Itch]]></category>
+		<category><![CDATA[Tricky]]></category>
+		<category><![CDATA[Vinyl]]></category>
+		<guid isPermaLink="false">https://mediamonarchy.com/?p=111170</guid>
+
+					<description><![CDATA[Media Monarchy plays Four Tet, Barry Can't Swim, Lipphead and more on #PumpUpThaVolume for February 3, 2026. ♬]]></description>
+		
+		
+				<enclosure url="https://mediamonarchy.com/wp-content/uploads/2026/02/20260203_PumpUpThaVolume.mp3" length="44374888" type="audio/mpeg" />
+
+				<itunes:episodeType>full</itunes:episodeType>
+		<itunes:explicit>false</itunes:explicit>
+		<itunes:duration>1:01:29</itunes:duration>
+<post-id xmlns="com-wordpress:feed-additions:1">111170</post-id>	</item>
+		<item>
+		<title>#MorningMonarchy: February 3, 2026</title>
+		<link>https://mediamonarchy.com/20260203morningmonarchy/</link>
+		
+		<dc:creator><![CDATA[James Evan Pilato]]></dc:creator>
+		<pubDate>Tue, 03 Feb 2026 18:34:08 +0000</pubDate>
+				<category><![CDATA[@MediaMonarchy]]></category>
+		<category><![CDATA[#CyberSpaceWar]]></category>
+		<category><![CDATA[#MorningMonarchy]]></category>
+		<category><![CDATA[Alternative News]]></category>
+		<category><![CDATA[Automato]]></category>
+		<category><![CDATA[cyber space war]]></category>
+		<category><![CDATA[lupe fiasco]]></category>
+		<category><![CDATA[Media Monarchy]]></category>
+		<category><![CDATA[Meryl Streek]]></category>
+		<category><![CDATA[Morning Monarchy]]></category>
+		<category><![CDATA[MP3]]></category>
+		<category><![CDATA[Podcast]]></category>
+		<category><![CDATA[Skylar Grey]]></category>
+		<category><![CDATA[Song Of The Day]]></category>
+		<category><![CDATA[This Day In History]]></category>
+		<guid isPermaLink="false">https://mediamonarchy.com/?p=111273</guid>
+
+					<description><![CDATA[Silver suffer, hecno bowl and defeating noise + this day in history w/my first police state and our song of the day by Lupe Fiasco on your #MorningMonarchy for February 3, 2026.]]></description>
+		
+		
+				<enclosure url="https://mediamonarchy.com/wp-content/uploads/2026/02/20260203_MorningMonarchy.mp3" length="48190219" type="audio/mpeg" />
+
+				<itunes:episodeType>full</itunes:episodeType>
+		<itunes:explicit>false</itunes:explicit>
+		<itunes:duration>1:06:45</itunes:duration>
+<post-id xmlns="com-wordpress:feed-additions:1">111273</post-id>	</item>
+		<item>
+		<title>#PumpUpThaVolume: February 2, 2026 ♬</title>
+		<link>https://mediamonarchy.com/20260202pumpupthavolume/</link>
+		
+		<dc:creator><![CDATA[Producer Shawn]]></dc:creator>
+		<pubDate>Mon, 02 Feb 2026 21:43:25 +0000</pubDate>
+				<category><![CDATA[@MediaMonarchy]]></category>
+		<category><![CDATA[#Geopolitiks]]></category>
+		<category><![CDATA[#PumpUpThaVolume]]></category>
+		<category><![CDATA[Alternative News]]></category>
+		<category><![CDATA[Arctic Monkeys]]></category>
+		<category><![CDATA[Black Label Society]]></category>
+		<category><![CDATA[Bloodworm]]></category>
+		<category><![CDATA[Europe (Band)]]></category>
+		<category><![CDATA[Fort Not]]></category>
+		<category><![CDATA[Geopolitiks]]></category>
+		<category><![CDATA[Kid Kapichi]]></category>
+		<category><![CDATA[lamb of god]]></category>
+		<category><![CDATA[Media Monarchy]]></category>
+		<category><![CDATA[MP3]]></category>
+		<category><![CDATA[Music]]></category>
+		<category><![CDATA[Nothing]]></category>
+		<category><![CDATA[Outfit]]></category>
+		<category><![CDATA[Overpass]]></category>
+		<category><![CDATA[Podcast]]></category>
+		<category><![CDATA[Poppy]]></category>
+		<category><![CDATA[Skindred]]></category>
+		<category><![CDATA[The Black Crowes]]></category>
+		<category><![CDATA[The Sophs]]></category>
+		<guid isPermaLink="false">https://mediamonarchy.com/?p=111136</guid>
+
+					<description><![CDATA[Media Monarchy plays Lamb Of God, Black Label Society, Skindred and more on #PumpUpThaVolume for February 2, 2026. ♬]]></description>
+		
+		
+				<enclosure url="https://mediamonarchy.com/wp-content/uploads/2026/02/20260202_PumpUpThaVolume.mp3" length="46291020" type="audio/mpeg" />
+
+				<itunes:episodeType>full</itunes:episodeType>
+		<itunes:explicit>false</itunes:explicit>
+		<itunes:duration>1:04:09</itunes:duration>
+<post-id xmlns="com-wordpress:feed-additions:1">111136</post-id>	</item>
+		<item>
+		<title>#MorningMonarchy: February 2, 2026</title>
+		<link>https://mediamonarchy.com/20260202morningmonarchy/</link>
+		
+		<dc:creator><![CDATA[James Evan Pilato]]></dc:creator>
+		<pubDate>Mon, 02 Feb 2026 18:30:35 +0000</pubDate>
+				<category><![CDATA[@MediaMonarchy]]></category>
+		<category><![CDATA[#Geopolitiks]]></category>
+		<category><![CDATA[#MorningMonarchy]]></category>
+		<category><![CDATA[Alternative News]]></category>
+		<category><![CDATA[Geopolitiks]]></category>
+		<category><![CDATA[Matt Finlay]]></category>
+		<category><![CDATA[Media Monarchy]]></category>
+		<category><![CDATA[Morning Monarchy]]></category>
+		<category><![CDATA[MP3]]></category>
+		<category><![CDATA[Podcast]]></category>
+		<category><![CDATA[Song Of The Day]]></category>
+		<category><![CDATA[This Day In History]]></category>
+		<guid isPermaLink="false">https://mediamonarchy.com/?p=111272</guid>
+
+					<description><![CDATA[The princess bribe, war child and partial government shutdowns + this day in history w/Bush prayer breakfast and our song of the day by Matt Finlay on your #MorningMonarchy for February 2, 2026.]]></description>
+		
+		
+				<enclosure url="https://mediamonarchy.com/wp-content/uploads/2026/02/20260202_MorningMonarchy.mp3" length="46462554" type="audio/mpeg" />
+
+				<itunes:episodeType>full</itunes:episodeType>
+		<itunes:explicit>false</itunes:explicit>
+		<itunes:duration>1:04:24</itunes:duration>
+<post-id xmlns="com-wordpress:feed-additions:1">111272</post-id>	</item>
+		<item>
+		<title>#PumpUpThaVolume: January 30, 2026 ♬</title>
+		<link>https://mediamonarchy.com/20260130pumpupthavolume/</link>
+		
+		<dc:creator><![CDATA[Producer Shawn]]></dc:creator>
+		<pubDate>Fri, 30 Jan 2026 21:52:32 +0000</pubDate>
+				<category><![CDATA[@MediaMonarchy]]></category>
+		<category><![CDATA[#MediaMemes]]></category>
+		<category><![CDATA[#PumpUpThaVolume]]></category>
+		<category><![CDATA[Alternative News]]></category>
+		<category><![CDATA[media memes]]></category>
+		<category><![CDATA[Media Monarchy]]></category>
+		<category><![CDATA[MP3]]></category>
+		<category><![CDATA[Music]]></category>
+		<category><![CDATA[Podcast]]></category>
+		<guid isPermaLink="false">https://mediamonarchy.com/?p=111114</guid>
+
+					<description><![CDATA[Media Monarchy plays Rosé x Bruno Mars, Doechii, Bad Bunny and more on #PumpUpThaVolume for January 30, 2026. ♬]]></description>
+		
+		
+				<enclosure url="https://mediamonarchy.com/wp-content/uploads/2026/01/20260130_PumpUpThaVolume.mp3" length="49974935" type="audio/mpeg" />
+
+				<itunes:episodeType>full</itunes:episodeType>
+		<itunes:explicit>false</itunes:explicit>
+		<itunes:duration>1:09:14</itunes:duration>
+<post-id xmlns="com-wordpress:feed-additions:1">111114</post-id>	</item>
+		<item>
+		<title>#MorningMonarchy: January 30, 2026</title>
+		<link>https://mediamonarchy.com/20260130morningmonarchy/</link>
+		
+		<dc:creator><![CDATA[James Evan Pilato]]></dc:creator>
+		<pubDate>Fri, 30 Jan 2026 18:35:45 +0000</pubDate>
+				<category><![CDATA[@MediaMonarchy]]></category>
+		<category><![CDATA[#MediaMemes]]></category>
+		<category><![CDATA[#MorningMonarchy]]></category>
+		<category><![CDATA[Alternative News]]></category>
+		<category><![CDATA[media memes]]></category>
+		<category><![CDATA[Media Monarchy]]></category>
+		<category><![CDATA[Morning Monarchy]]></category>
+		<category><![CDATA[MP3]]></category>
+		<category><![CDATA[Podcast]]></category>
+		<category><![CDATA[Song Of The Day]]></category>
+		<category><![CDATA[Susan O'Neill]]></category>
+		<category><![CDATA[This Day In History]]></category>
+		<category><![CDATA[Valerie June]]></category>
+		<guid isPermaLink="false">https://mediamonarchy.com/?p=111119</guid>
+
+					<description><![CDATA[Ultralight beam, rock star poser and award show nominees album commercials + this day in history w/the Obama deception and our song of the day by Susan O'Neill x Valerie June on your #MorningMonarchy for January 30, 2026.]]></description>
+		
+		
+				<enclosure url="https://mediamonarchy.com/wp-content/uploads/2026/01/20260130_MorningMonarchy.mp3" length="47915311" type="audio/mpeg" />
+
+				<itunes:episodeType>full</itunes:episodeType>
+		<itunes:explicit>false</itunes:explicit>
+		<itunes:duration>1:06:27</itunes:duration>
+<post-id xmlns="com-wordpress:feed-additions:1">111119</post-id>	</item>
+		<item>
+		<title>#NewWorldNextWeek: Gold Rushes As Dollar Crashes (Video)</title>
+		<link>https://mediamonarchy.com/nwnw617-video/</link>
+		
+		<dc:creator><![CDATA[James Evan Pilato]]></dc:creator>
+		<pubDate>Fri, 30 Jan 2026 01:18:00 +0000</pubDate>
+				<category><![CDATA[@MediaMonarchy]]></category>
+		<category><![CDATA[#NewWorldNextWeek]]></category>
+		<category><![CDATA[Alternative News]]></category>
+		<category><![CDATA[Corbett Report]]></category>
+		<category><![CDATA[Media Monarchy]]></category>
+		<category><![CDATA[New World Next Week]]></category>
+		<category><![CDATA[Podcast]]></category>
+		<category><![CDATA[Video]]></category>
+		<guid isPermaLink="false">https://mediamonarchy.com/?p=111205</guid>
+
+					<description><![CDATA[Precious metals are parabolic as the dollar world order collapses; US TikTok is now under Zionist occupation; and the ICE war on America's streets exposes the two-party delusion.]]></description>
+		
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">111205</post-id>	</item>
+		<item>
+		<title>#NewWorldNextWeek: Precious Metals, American TikTok, Minnesota Follies (Audio)</title>
+		<link>https://mediamonarchy.com/nwnw617-audio/</link>
+		
+		<dc:creator><![CDATA[James Evan Pilato]]></dc:creator>
+		<pubDate>Fri, 30 Jan 2026 01:17:00 +0000</pubDate>
+				<category><![CDATA[@MediaMonarchy]]></category>
+		<category><![CDATA[#NewWorldNextWeek]]></category>
+		<category><![CDATA[Alternative News]]></category>
+		<category><![CDATA[Corbett Report]]></category>
+		<category><![CDATA[Media Monarchy]]></category>
+		<category><![CDATA[MP3]]></category>
+		<category><![CDATA[New World Next Week]]></category>
+		<category><![CDATA[Podcast]]></category>
+		<guid isPermaLink="false">https://mediamonarchy.com/?p=111263</guid>
+
+					<description><![CDATA[Precious metals are parabolic as the dollar world order collapses; US TikTok is now under Zionist occupation; and the ICE war on America's streets exposes the two-party delusion.]]></description>
+		
+		
+				<enclosure url="https://mediamonarchy.com/wp-content/uploads/2026/01/20260129_NewWorldNextWeek617.mp3" length="24274831" type="audio/mpeg" />
+
+				<itunes:episodeType>full</itunes:episodeType>
+		<itunes:explicit>false</itunes:explicit>
+		<itunes:duration>24:03</itunes:duration>
+<post-id xmlns="com-wordpress:feed-additions:1">111263</post-id>	</item>
+		<item>
+		<title>#PumpUpThaVolume: January 29, 2026 ♬</title>
+		<link>https://mediamonarchy.com/20260129pumpupthavolume/</link>
+		
+		<dc:creator><![CDATA[Producer Shawn]]></dc:creator>
+		<pubDate>Thu, 29 Jan 2026 21:31:23 +0000</pubDate>
+				<category><![CDATA[@MediaMonarchy]]></category>
+		<category><![CDATA[#HolyHexes]]></category>
+		<category><![CDATA[#PumpUpThaVolume]]></category>
+		<category><![CDATA[Alternative News]]></category>
+		<category><![CDATA[Holy Hexes]]></category>
+		<category><![CDATA[Media Monarchy]]></category>
+		<category><![CDATA[MP3]]></category>
+		<category><![CDATA[Music]]></category>
+		<category><![CDATA[Podcast]]></category>
+		<guid isPermaLink="false">https://mediamonarchy.com/?p=111105</guid>
+
+					<description><![CDATA[Media Monarchy plays Perry Como, James Hunter Six, Chuck Berry and more on #PumpUpThaVolume for January 29, 2026. ♬]]></description>
+		
+		
+				<enclosure url="https://mediamonarchy.com/wp-content/uploads/2026/01/20260129_PumpUpThaVolume.mp3" length="44593066" type="audio/mpeg" />
+
+				<itunes:episodeType>full</itunes:episodeType>
+		<itunes:explicit>false</itunes:explicit>
+		<itunes:duration>1:01:46</itunes:duration>
+<post-id xmlns="com-wordpress:feed-additions:1">111105</post-id>	</item>
+		<item>
+		<title>#MorningMonarchy: January 29, 2026</title>
+		<link>https://mediamonarchy.com/20260129morningmonarchy/</link>
+		
+		<dc:creator><![CDATA[James Evan Pilato]]></dc:creator>
+		<pubDate>Thu, 29 Jan 2026 18:32:03 +0000</pubDate>
+				<category><![CDATA[@MediaMonarchy]]></category>
+		<category><![CDATA[#HolyHexes]]></category>
+		<category><![CDATA[#MorningMonarchy]]></category>
+		<category><![CDATA[Alternative News]]></category>
+		<category><![CDATA[Holy Hexes]]></category>
+		<category><![CDATA[Media Monarchy]]></category>
+		<category><![CDATA[Morning Monarchy]]></category>
+		<category><![CDATA[MP3]]></category>
+		<category><![CDATA[Podcast]]></category>
+		<category><![CDATA[Song Of The Day]]></category>
+		<category><![CDATA[This Day In History]]></category>
+		<category><![CDATA[Willie Dowling]]></category>
+		<guid isPermaLink="false">https://mediamonarchy.com/?p=111118</guid>
+
+					<description><![CDATA[You be Ilhan accosted, Pretti parapolitics and agent confirmed + this day in history w/'Catcher In The Rye' dies and our song of the day by Willie Dowling on your #MorningMonarchy for January 29, 2026.]]></description>
+		
+		
+				<enclosure url="https://mediamonarchy.com/wp-content/uploads/2026/01/20260129_MorningMonarchy.mp3" length="46612451" type="audio/mpeg" />
+
+				<itunes:episodeType>full</itunes:episodeType>
+		<itunes:explicit>false</itunes:explicit>
+		<itunes:duration>1:04:38</itunes:duration>
+<post-id xmlns="com-wordpress:feed-additions:1">111118</post-id>	</item>
+		<item>
+		<title>#PumpUpThaVolume: January 28, 2026 ♬</title>
+		<link>https://mediamonarchy.com/20260128pumpupthavolume/</link>
+		
+		<dc:creator><![CDATA[Producer Shawn]]></dc:creator>
+		<pubDate>Wed, 28 Jan 2026 21:26:11 +0000</pubDate>
+				<category><![CDATA[@MediaMonarchy]]></category>
+		<category><![CDATA[#FoodWorldOrder]]></category>
+		<category><![CDATA[#PumpUpThaVolume]]></category>
+		<category><![CDATA[Alternative News]]></category>
+		<category><![CDATA[Food World Order]]></category>
+		<category><![CDATA[Media Monarchy]]></category>
+		<category><![CDATA[MP3]]></category>
+		<category><![CDATA[Music]]></category>
+		<category><![CDATA[Podcast]]></category>
+		<guid isPermaLink="false">https://mediamonarchy.com/?p=111030</guid>
+
+					<description><![CDATA[Media Monarchy plays Langhorne Slim, Midland, Megan Moroney and more on #PumpUpThaVolume for January 28, 2026. ♬]]></description>
+		
+		
+				<enclosure url="https://mediamonarchy.com/wp-content/uploads/2026/01/20260128_PumpUpThaVolume.mp3" length="43244308" type="audio/mpeg" />
+
+				<itunes:episodeType>full</itunes:episodeType>
+		<itunes:explicit>false</itunes:explicit>
+		<itunes:duration>59:54</itunes:duration>
+<post-id xmlns="com-wordpress:feed-additions:1">111030</post-id>	</item>
+		<item>
+		<title>#MorningMonarchy: January 28, 2026</title>
+		<link>https://mediamonarchy.com/20260128morningmonarchy/</link>
+		
+		<dc:creator><![CDATA[James Evan Pilato]]></dc:creator>
+		<pubDate>Wed, 28 Jan 2026 18:36:51 +0000</pubDate>
+				<category><![CDATA[@MediaMonarchy]]></category>
+		<category><![CDATA[#FoodWorldOrder]]></category>
+		<category><![CDATA[#MorningMonarchy]]></category>
+		<category><![CDATA[Alternative News]]></category>
+		<category><![CDATA[David Rovics]]></category>
+		<category><![CDATA[Food World Order]]></category>
+		<category><![CDATA[Media Monarchy]]></category>
+		<category><![CDATA[Morning Monarchy]]></category>
+		<category><![CDATA[MP3]]></category>
+		<category><![CDATA[Podcast]]></category>
+		<category><![CDATA[Song Of The Day]]></category>
+		<category><![CDATA[This Day In History]]></category>
+		<guid isPermaLink="false">https://mediamonarchy.com/?p=111117</guid>
+
+					<description><![CDATA[Fooled by ramen, bran circuses and blood shortage warnings + this day in history w/grain crops fed to cars and our song of the day by David Rovics on your #MorningMonarchy for January 28, 2026.]]></description>
+		
+		
+				<enclosure url="https://mediamonarchy.com/wp-content/uploads/2026/01/20260128_MorningMonarchy.mp3" length="42331341" type="audio/mpeg" />
+
+				<itunes:episodeType>full</itunes:episodeType>
+		<itunes:explicit>false</itunes:explicit>
+		<itunes:duration>58:39</itunes:duration>
+<post-id xmlns="com-wordpress:feed-additions:1">111117</post-id>	</item>
+		<item>
+		<title>#PumpUpThaVolume: January 27, 2026 ♬</title>
+		<link>https://mediamonarchy.com/20260127pumpupthavolume/</link>
+		
+		<dc:creator><![CDATA[Producer Shawn]]></dc:creator>
+		<pubDate>Tue, 27 Jan 2026 21:26:59 +0000</pubDate>
+				<category><![CDATA[@MediaMonarchy]]></category>
+		<category><![CDATA[#CyberSpaceWar]]></category>
+		<category><![CDATA[#PumpUpThaVolume]]></category>
+		<category><![CDATA[Alternative News]]></category>
+		<category><![CDATA[cyber space war]]></category>
+		<category><![CDATA[Media Monarchy]]></category>
+		<category><![CDATA[MP3]]></category>
+		<category><![CDATA[Music]]></category>
+		<category><![CDATA[Podcast]]></category>
+		<guid isPermaLink="false">https://mediamonarchy.com/?p=110966</guid>
+
+					<description><![CDATA[Media Monarchy plays Township Rebellion, DJ Seinfeld, Cassetter and more on #PumpUpThaVolume for January 27, 2026. ♬]]></description>
+		
+		
+				<enclosure url="https://mediamonarchy.com/wp-content/uploads/2026/01/20260127_PumpUpThaVolume.mp3" length="43385621" type="audio/mpeg" />
+
+				<itunes:episodeType>full</itunes:episodeType>
+		<itunes:explicit>false</itunes:explicit>
+		<itunes:duration>1:00:06</itunes:duration>
+<post-id xmlns="com-wordpress:feed-additions:1">110966</post-id>	</item>
+	</channel>
+</rss>

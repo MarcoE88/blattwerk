@@ -1,0 +1,2073 @@
+<?xml version="1.0" encoding="UTF-8"?><rss version="2.0"
+	xmlns:content="http://purl.org/rss/1.0/modules/content/"
+	xmlns:wfw="http://wellformedweb.org/CommentAPI/"
+	xmlns:dc="http://purl.org/dc/elements/1.1/"
+	xmlns:atom="http://www.w3.org/2005/Atom"
+	xmlns:sy="http://purl.org/rss/1.0/modules/syndication/"
+	xmlns:slash="http://purl.org/rss/1.0/modules/slash/"
+	xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd"
+xmlns:podcast="https://podcastindex.org/namespace/1.0"
+xmlns:rawvoice="https://blubrry.com/developer/rawvoice-rss/"
+>
+
+<channel>
+	<title>Page 2 &#8211; Media Monarchy</title>
+	<atom:link href="https://mediamonarchy.com/feed/?paged=2" rel="self" type="application/rss+xml" />
+	<link>https://mediamonarchy.com</link>
+	<description>Since 2005</description>
+	<lastBuildDate>Mon, 28 Sep 2026 19:07:14 +0000</lastBuildDate>
+	<language>en-US</language>
+	<sy:updatePeriod>
+	hourly	</sy:updatePeriod>
+	<sy:updateFrequency>
+	1	</sy:updateFrequency>
+	<generator>https://wordpress.org/?v=7.1.5</generator>
+
+<image>
+	<url>https://mediamonarchy.com/wp-content/uploads/2015/09/cropped-mm_star_logo-copy-1-32x32.jpg</url>
+	<title>Page 2 &#8211; Media Monarchy</title>
+	<link>https://mediamonarchy.com</link>
+	<width>32</width>
+	<height>32</height>
+</image> 
+	<atom:link rel="hub" href="https://pubsubhubbub.appspot.com/" />
+	<itunes:author>Media Monarchy</itunes:author>
+	<itunes:explicit>true</itunes:explicit>
+	<itunes:image href="https://mediamonarchy.com/wp-content/uploads/powerpress/20160708_MM_3000x3000-min.jpg" />
+	<itunes:type>episodic</itunes:type>
+	<itunes:owner>
+		<itunes:name>Media Monarchy</itunes:name>
+		<itunes:email>mediamonarchy@gmail.com</itunes:email>
+	</itunes:owner>
+	<copyright>All Wrongs Reversed</copyright>
+	<podcast:license>All Wrongs Reversed</podcast:license>
+	<podcast:medium>podcast</podcast:medium>
+	<image>
+		<title>Page 2 &#8211; Media Monarchy</title>
+		<url>https://mediamonarchy.com/wp-content/uploads/powerpress/20160708_MM_3000x3000-min.jpg</url>
+		<link>https://mediamonarchy.com</link>
+	</image>
+	<itunes:category text="News">
+		<itunes:category text="Entertainment News" />
+	</itunes:category>
+	<rawvoice:location>Santa Fe, NM</rawvoice:location>
+	<podcast:location rel="subject">Santa Fe, NM</podcast:location>
+	<rawvoice:donate href="https://www.mediamonarchy.com/join">Join the Media Monarchy Community!</rawvoice:donate>
+	<podcast:funding url="https://www.mediamonarchy.com/join">Join the Media Monarchy Community!</podcast:funding>
+	<podcast:podping usesPodping="true" />
+<site xmlns="com-wordpress:feed-additions:1">152532594</site>	<item>
+		<title>#MorningMonarchy: September 23, 2026</title>
+		<link>https://mediamonarchy.com/20260923morningmonarchy/</link>
+		
+		<dc:creator><![CDATA[James Evan Pilato]]></dc:creator>
+		<pubDate>Wed, 23 Sep 2026 17:29:03 +0000</pubDate>
+				<category><![CDATA[@MediaMonarchy]]></category>
+		<category><![CDATA[#FoodWorldOrder]]></category>
+		<category><![CDATA[#MorningMonarchy]]></category>
+		<category><![CDATA[Alternative News]]></category>
+		<category><![CDATA[Food World Order]]></category>
+		<category><![CDATA[Late For The Train]]></category>
+		<category><![CDATA[Media Monarchy]]></category>
+		<category><![CDATA[Morning Monarchy]]></category>
+		<category><![CDATA[Mounsey Minute]]></category>
+		<category><![CDATA[MP3]]></category>
+		<category><![CDATA[newspapers]]></category>
+		<category><![CDATA[Podcast]]></category>
+		<category><![CDATA[Poison (band)]]></category>
+		<category><![CDATA[Song Of The Day]]></category>
+		<category><![CDATA[This Day In History]]></category>
+		<category><![CDATA[west virginia]]></category>
+		<guid isPermaLink="false">https://mediamonarchy.com/?p=115988</guid>
+
+					<description><![CDATA[Apples invite the pollinators and our song of the day by Poison on your #MorningMonarchy for September 23, 2026.]]></description>
+		
+		
+				<enclosure url="https://mediamonarchy.com/wp-content/uploads/2026/09/20260923_MorningMonarchy.mp3" length="30836655" type="audio/mpeg" />
+
+				<itunes:episodeType>full</itunes:episodeType>
+		<itunes:explicit>false</itunes:explicit>
+		<itunes:duration>42:45</itunes:duration>
+<post-id xmlns="com-wordpress:feed-additions:1">115988</post-id>	</item>
+		<item>
+		<title>#MorningMonarchy: September 22, 2026</title>
+		<link>https://mediamonarchy.com/20260922morningmonarchy/</link>
+		
+		<dc:creator><![CDATA[James Evan Pilato]]></dc:creator>
+		<pubDate>Tue, 22 Sep 2026 19:00:41 +0000</pubDate>
+				<category><![CDATA[@MediaMonarchy]]></category>
+		<category><![CDATA[#CyberSpaceWar]]></category>
+		<category><![CDATA[#MorningMonarchy]]></category>
+		<category><![CDATA[Alternative News]]></category>
+		<category><![CDATA[cyber space war]]></category>
+		<category><![CDATA[Media Monarchy]]></category>
+		<category><![CDATA[Morning Monarchy]]></category>
+		<category><![CDATA[MP3]]></category>
+		<category><![CDATA[Podcast]]></category>
+		<category><![CDATA[Song Of The Day]]></category>
+		<category><![CDATA[This Day In History]]></category>
+		<guid isPermaLink="false">https://mediamonarchy.com/?p=115982</guid>
+
+					<description><![CDATA[Why social media bans fail the free-speech test and our song of the day by Lisa Stansfield on your #MorningMonarchy for September 22, 2026.]]></description>
+		
+		
+				<enclosure url="https://mediamonarchy.com/wp-content/uploads/2026/09/20260922_MorningMonarchy.mp3" length="23154645" type="audio/mpeg" />
+
+				<itunes:episodeType>full</itunes:episodeType>
+		<itunes:explicit>false</itunes:explicit>
+		<itunes:duration>32:04</itunes:duration>
+<post-id xmlns="com-wordpress:feed-additions:1">115982</post-id>	</item>
+		<item>
+		<title>#MorningMonarchy: September 21, 2026</title>
+		<link>https://mediamonarchy.com/20260921morningmonarchy/</link>
+		
+		<dc:creator><![CDATA[James Evan Pilato]]></dc:creator>
+		<pubDate>Mon, 21 Sep 2026 18:27:49 +0000</pubDate>
+				<category><![CDATA[@MediaMonarchy]]></category>
+		<category><![CDATA[#Geopolitiks]]></category>
+		<category><![CDATA[#MorningMonarchy]]></category>
+		<category><![CDATA[Alternative News]]></category>
+		<category><![CDATA[cassettes]]></category>
+		<category><![CDATA[Geopolitiks]]></category>
+		<category><![CDATA[Media Monarchy]]></category>
+		<category><![CDATA[Morning Monarchy]]></category>
+		<category><![CDATA[MP3]]></category>
+		<category><![CDATA[newspapers]]></category>
+		<category><![CDATA[Podcast]]></category>
+		<category><![CDATA[Song Of The Day]]></category>
+		<category><![CDATA[This Day In History]]></category>
+		<category><![CDATA[west virginia]]></category>
+		<category><![CDATA[ZZ Top]]></category>
+		<guid isPermaLink="false">https://mediamonarchy.com/?p=115974</guid>
+
+					<description><![CDATA[Your politics won't protect you from the surveillance state and our song of the day by ZZ Top on your #MorningMonarchy for September 21, 2026.]]></description>
+		
+		
+				<enclosure url="https://mediamonarchy.com/wp-content/uploads/2026/09/20260921_MorningMonarchy.mp3" length="21174917" type="audio/mpeg" />
+
+				<itunes:episodeType>full</itunes:episodeType>
+		<itunes:explicit>false</itunes:explicit>
+		<itunes:duration>29:20</itunes:duration>
+<post-id xmlns="com-wordpress:feed-additions:1">115974</post-id>	</item>
+		<item>
+		<title>#NewWorldNextWeek: 9/11+25 (Video)</title>
+		<link>https://mediamonarchy.com/nwnw643-video/</link>
+		
+		<dc:creator><![CDATA[James Evan Pilato]]></dc:creator>
+		<pubDate>Fri, 11 Sep 2026 00:18:00 +0000</pubDate>
+				<category><![CDATA[@MediaMonarchy]]></category>
+		<category><![CDATA[#NewWorldNextWeek]]></category>
+		<category><![CDATA[9/11]]></category>
+		<category><![CDATA[al qaeda]]></category>
+		<category><![CDATA[al-CIAda]]></category>
+		<category><![CDATA[Alternative News]]></category>
+		<category><![CDATA[anniversary]]></category>
+		<category><![CDATA[Corbett Report]]></category>
+		<category><![CDATA[Donald Trump]]></category>
+		<category><![CDATA[giuliani]]></category>
+		<category><![CDATA[guantanamo]]></category>
+		<category><![CDATA[Kathy Hochul]]></category>
+		<category><![CDATA[ksm]]></category>
+		<category><![CDATA[Media Monarchy]]></category>
+		<category><![CDATA[New World Next Week]]></category>
+		<category><![CDATA[new york]]></category>
+		<category><![CDATA[new york city]]></category>
+		<category><![CDATA[nyc]]></category>
+		<category><![CDATA[pentagon]]></category>
+		<category><![CDATA[Podcast]]></category>
+		<category><![CDATA[Tripod II]]></category>
+		<category><![CDATA[Video]]></category>
+		<category><![CDATA[Zohran Mamdani]]></category>
+		<guid isPermaLink="false">https://mediamonarchy.com/?p=115940</guid>
+
+					<description><![CDATA[The KSM trial date is set; Trump lifts sanctions on Al Qaeda; and the generated outrage occurs just in time for the 911 anniversary.]]></description>
+		
+		
+				<enclosure url="https://mediamonarchy.com/wp-content/uploads/2026/09/20260910_NewWorldNextWeek643.mp4" length="72296392" type="video/mp4" />
+
+				<itunes:episodeType>full</itunes:episodeType>
+		<itunes:explicit>false</itunes:explicit>
+<post-id xmlns="com-wordpress:feed-additions:1">115940</post-id>	</item>
+		<item>
+		<title>#NewWorldNextWeek: 9/11+25 = Trial Date Set, Lifting Terror Sanctions, Memorial Ceremony Upsets (Audio)</title>
+		<link>https://mediamonarchy.com/nwnw643-audio/</link>
+		
+		<dc:creator><![CDATA[James Evan Pilato]]></dc:creator>
+		<pubDate>Fri, 11 Sep 2026 00:17:00 +0000</pubDate>
+				<category><![CDATA[@MediaMonarchy]]></category>
+		<category><![CDATA[#NewWorldNextWeek]]></category>
+		<category><![CDATA[9/11]]></category>
+		<category><![CDATA[al qaeda]]></category>
+		<category><![CDATA[al-CIAda]]></category>
+		<category><![CDATA[Alternative News]]></category>
+		<category><![CDATA[anniversary]]></category>
+		<category><![CDATA[Corbett Report]]></category>
+		<category><![CDATA[Donald Trump]]></category>
+		<category><![CDATA[giuliani]]></category>
+		<category><![CDATA[guantanamo]]></category>
+		<category><![CDATA[Kathy Hochul]]></category>
+		<category><![CDATA[ksm]]></category>
+		<category><![CDATA[Media Monarchy]]></category>
+		<category><![CDATA[MP3]]></category>
+		<category><![CDATA[New World Next Week]]></category>
+		<category><![CDATA[new york]]></category>
+		<category><![CDATA[new york city]]></category>
+		<category><![CDATA[nyc]]></category>
+		<category><![CDATA[pentagon]]></category>
+		<category><![CDATA[Podcast]]></category>
+		<category><![CDATA[Tripod II]]></category>
+		<category><![CDATA[Zohran Mamdani]]></category>
+		<guid isPermaLink="false">https://mediamonarchy.com/?p=115955</guid>
+
+					<description><![CDATA[The KSM trial date is set; Trump lifts sanctions on Al Qaeda; and the generated outrage occurs just in time for the 911 anniversary.]]></description>
+		
+		
+				<enclosure url="https://mediamonarchy.com/wp-content/uploads/2026/09/20260910_NewWorldNextWeek643.mp3" length="22360793" type="audio/mpeg" />
+
+				<itunes:episodeType>full</itunes:episodeType>
+		<itunes:explicit>false</itunes:explicit>
+		<itunes:duration>25:41</itunes:duration>
+<post-id xmlns="com-wordpress:feed-additions:1">115955</post-id>	</item>
+		<item>
+		<title>Off Visiting Family On Monarchy&#8217;s 21st Anniversary</title>
+		<link>https://mediamonarchy.com/off-visiting-family-on-monarchys-21st-anniversary/</link>
+		
+		<dc:creator><![CDATA[James Evan Pilato]]></dc:creator>
+		<pubDate>Mon, 07 Sep 2026 16:10:02 +0000</pubDate>
+				<category><![CDATA[Announcements]]></category>
+		<category><![CDATA[holidays]]></category>
+		<category><![CDATA[vacation]]></category>
+		<guid isPermaLink="false">https://mediamonarchy.com/?p=115928</guid>
+
+					<description><![CDATA[There won't be morning shows for a little bit, but your Monarchy Radio is now playing 24/7. Thank you so much for supporting our work for 21 years, cheers! JEP ❤]]></description>
+		
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">115928</post-id>	</item>
+		<item>
+		<title>#MorningMonarchy: September 4, 2026</title>
+		<link>https://mediamonarchy.com/20260904morningmonarchy/</link>
+		
+		<dc:creator><![CDATA[James Evan Pilato]]></dc:creator>
+		<pubDate>Fri, 04 Sep 2026 17:56:15 +0000</pubDate>
+				<category><![CDATA[@MediaMonarchy]]></category>
+		<category><![CDATA[#MagazineTime]]></category>
+		<category><![CDATA[#MediaMemes]]></category>
+		<category><![CDATA[#MorningMonarchy]]></category>
+		<category><![CDATA[AEG]]></category>
+		<category><![CDATA[ai]]></category>
+		<category><![CDATA[Alanis Morissette]]></category>
+		<category><![CDATA[Alternative News]]></category>
+		<category><![CDATA[Bad Bunny]]></category>
+		<category><![CDATA[boycott]]></category>
+		<category><![CDATA[Carlton Neal Johnson II]]></category>
+		<category><![CDATA[cia]]></category>
+		<category><![CDATA[court cases]]></category>
+		<category><![CDATA[Diddy]]></category>
+		<category><![CDATA[doj]]></category>
+		<category><![CDATA[Fantasy Sports]]></category>
+		<category><![CDATA[fox]]></category>
+		<category><![CDATA[Fox News]]></category>
+		<category><![CDATA[gloria steinem]]></category>
+		<category><![CDATA[HeeHaw The Donkey]]></category>
+		<category><![CDATA[israel]]></category>
+		<category><![CDATA[Jason Isbell]]></category>
+		<category><![CDATA[Joey Ramone]]></category>
+		<category><![CDATA[John Galliano]]></category>
+		<category><![CDATA[Keren Urinov]]></category>
+		<category><![CDATA[Lindsay Clancy]]></category>
+		<category><![CDATA[live nation]]></category>
+		<category><![CDATA[Lizzo]]></category>
+		<category><![CDATA[magazines]]></category>
+		<category><![CDATA[Maria Bartiromo]]></category>
+		<category><![CDATA[media memes]]></category>
+		<category><![CDATA[Media Monarchy]]></category>
+		<category><![CDATA[Minneapolis]]></category>
+		<category><![CDATA[mistrial]]></category>
+		<category><![CDATA[Morning Monarchy]]></category>
+		<category><![CDATA[MP3]]></category>
+		<category><![CDATA[obituary]]></category>
+		<category><![CDATA[Podcast]]></category>
+		<category><![CDATA[Rebecca Black]]></category>
+		<category><![CDATA[SeatGeek]]></category>
+		<category><![CDATA[shooter]]></category>
+		<category><![CDATA[Song Of The Day]]></category>
+		<category><![CDATA[Suno]]></category>
+		<category><![CDATA[This Day In History]]></category>
+		<category><![CDATA[Thunderclap Newman]]></category>
+		<category><![CDATA[ticketmaster]]></category>
+		<category><![CDATA[Tom Petty]]></category>
+		<category><![CDATA[Young Knives]]></category>
+		<guid isPermaLink="false">https://mediamonarchy.com/?p=115816</guid>
+
+					<description><![CDATA[Steinem? Damn near killed 'em, Bartiromo out and last dance with Mary Jane + this day in history w/quarantine documents and our song of the day by Young Knives on your #MorningMonarchy for September 4, 2026.]]></description>
+		
+		
+				<enclosure url="https://mediamonarchy.com/wp-content/uploads/2026/09/20260904_MorningMonarchy.mp3" length="56997798" type="audio/mpeg" />
+
+				<itunes:episodeType>full</itunes:episodeType>
+		<itunes:explicit>false</itunes:explicit>
+		<itunes:duration>1:19:04</itunes:duration>
+<post-id xmlns="com-wordpress:feed-additions:1">115816</post-id>	</item>
+		<item>
+		<title>#NewWorldNextWeek: The Truth About Venezuelan Oil (Video)</title>
+		<link>https://mediamonarchy.com/nwnw642-video/</link>
+		
+		<dc:creator><![CDATA[James Evan Pilato]]></dc:creator>
+		<pubDate>Fri, 04 Sep 2026 00:18:00 +0000</pubDate>
+				<category><![CDATA[@MediaMonarchy]]></category>
+		<category><![CDATA[#NewWorldNextWeek]]></category>
+		<category><![CDATA[21st Century Cures Act]]></category>
+		<category><![CDATA[Alternative News]]></category>
+		<category><![CDATA[Bonds]]></category>
+		<category><![CDATA[chevron]]></category>
+		<category><![CDATA[Corbett Report]]></category>
+		<category><![CDATA[Delcy Rodríguez]]></category>
+		<category><![CDATA[Donald Trump]]></category>
+		<category><![CDATA[Economy]]></category>
+		<category><![CDATA[fda]]></category>
+		<category><![CDATA[Hans Kim]]></category>
+		<category><![CDATA[iran]]></category>
+		<category><![CDATA[japan]]></category>
+		<category><![CDATA[Maduro]]></category>
+		<category><![CDATA[María Corina Machado]]></category>
+		<category><![CDATA[Media Monarchy]]></category>
+		<category><![CDATA[New World Next Week]]></category>
+		<category><![CDATA[oil]]></category>
+		<category><![CDATA[Podcast]]></category>
+		<category><![CDATA[ppt]]></category>
+		<category><![CDATA[research]]></category>
+		<category><![CDATA[ron patton]]></category>
+		<category><![CDATA[venezuela]]></category>
+		<category><![CDATA[Video]]></category>
+		<category><![CDATA[Yen]]></category>
+		<guid isPermaLink="false">https://mediamonarchy.com/?p=115874</guid>
+
+					<description><![CDATA[Why is the US really after Venezuelan crude; why are the bond markets blowing up; and why do we need the FDA?]]></description>
+		
+		
+				<enclosure url="https://mediamonarchy.com/wp-content/uploads/2026/09/20260903_NewWorldNextWeek642.mp4" length="49537360" type="video/mp4" />
+
+				<itunes:episodeType>full</itunes:episodeType>
+		<itunes:explicit>false</itunes:explicit>
+<post-id xmlns="com-wordpress:feed-additions:1">115874</post-id>	</item>
+		<item>
+		<title>#NewWorldNextWeek: Oil Deals, Money Costs, Drug Studies (Audio)</title>
+		<link>https://mediamonarchy.com/nwnw642-audio/</link>
+		
+		<dc:creator><![CDATA[James Evan Pilato]]></dc:creator>
+		<pubDate>Fri, 04 Sep 2026 00:17:00 +0000</pubDate>
+				<category><![CDATA[@MediaMonarchy]]></category>
+		<category><![CDATA[#NewWorldNextWeek]]></category>
+		<category><![CDATA[21st Century Cures Act]]></category>
+		<category><![CDATA[Alternative News]]></category>
+		<category><![CDATA[Bonds]]></category>
+		<category><![CDATA[chevron]]></category>
+		<category><![CDATA[Corbett Report]]></category>
+		<category><![CDATA[Delcy Rodríguez]]></category>
+		<category><![CDATA[Donald Trump]]></category>
+		<category><![CDATA[Economy]]></category>
+		<category><![CDATA[fda]]></category>
+		<category><![CDATA[Hans Kim]]></category>
+		<category><![CDATA[iran]]></category>
+		<category><![CDATA[japan]]></category>
+		<category><![CDATA[Maduro]]></category>
+		<category><![CDATA[María Corina Machado]]></category>
+		<category><![CDATA[Media Monarchy]]></category>
+		<category><![CDATA[New World Next Week]]></category>
+		<category><![CDATA[oil]]></category>
+		<category><![CDATA[Podcast]]></category>
+		<category><![CDATA[ppt]]></category>
+		<category><![CDATA[research]]></category>
+		<category><![CDATA[ron patton]]></category>
+		<category><![CDATA[venezuela]]></category>
+		<category><![CDATA[Video]]></category>
+		<category><![CDATA[Yen]]></category>
+		<guid isPermaLink="false">https://mediamonarchy.com/?p=115915</guid>
+
+					<description><![CDATA[Why is the US really after Venezuelan crude; why are the bond markets blowing up; and why do we need the FDA?]]></description>
+		
+		
+				<enclosure url="https://mediamonarchy.com/wp-content/uploads/2026/09/20260903_NewWorldNextWeek642.mp3" length="15827002" type="audio/mpeg" />
+
+				<itunes:episodeType>full</itunes:episodeType>
+		<itunes:explicit>false</itunes:explicit>
+		<itunes:duration>17:30</itunes:duration>
+<post-id xmlns="com-wordpress:feed-additions:1">115915</post-id>	</item>
+		<item>
+		<title>#MorningMonarchy: September 3, 2026</title>
+		<link>https://mediamonarchy.com/20260903morningmonarchy/</link>
+		
+		<dc:creator><![CDATA[James Evan Pilato]]></dc:creator>
+		<pubDate>Thu, 03 Sep 2026 17:29:02 +0000</pubDate>
+				<category><![CDATA[@MediaMonarchy]]></category>
+		<category><![CDATA[#HolyHexes]]></category>
+		<category><![CDATA[#MorningMonarchy]]></category>
+		<category><![CDATA[Alternative News]]></category>
+		<category><![CDATA[blackface]]></category>
+		<category><![CDATA[Cassandra Wilson]]></category>
+		<category><![CDATA[Cat Dowling]]></category>
+		<category><![CDATA[David Fair]]></category>
+		<category><![CDATA[Discovery TV]]></category>
+		<category><![CDATA[Flock]]></category>
+		<category><![CDATA[georgia]]></category>
+		<category><![CDATA[haiti]]></category>
+		<category><![CDATA[Half Japanese]]></category>
+		<category><![CDATA[halloween]]></category>
+		<category><![CDATA[HeeHaw The Donkey]]></category>
+		<category><![CDATA[Holy Hexes]]></category>
+		<category><![CDATA[Jeffrey Epstein]]></category>
+		<category><![CDATA[Lindsay Clancy]]></category>
+		<category><![CDATA[Media Monarchy]]></category>
+		<category><![CDATA[Morning Monarchy]]></category>
+		<category><![CDATA[MP3]]></category>
+		<category><![CDATA[norway]]></category>
+		<category><![CDATA[Podcast]]></category>
+		<category><![CDATA[police brutality]]></category>
+		<category><![CDATA[Rick Schroder]]></category>
+		<category><![CDATA[ron patton]]></category>
+		<category><![CDATA[shooter]]></category>
+		<category><![CDATA[Song Of The Day]]></category>
+		<category><![CDATA[stabbings]]></category>
+		<category><![CDATA[T.S.O.L.]]></category>
+		<category><![CDATA[target]]></category>
+		<category><![CDATA[The Neighborhood Kids]]></category>
+		<category><![CDATA[The Pipettes]]></category>
+		<category><![CDATA[The Purge]]></category>
+		<category><![CDATA[This Day In History]]></category>
+		<category><![CDATA[Times Square]]></category>
+		<category><![CDATA[trials]]></category>
+		<category><![CDATA[Zodiacal Zeitgeist]]></category>
+		<guid isPermaLink="false">https://mediamonarchy.com/?p=115815</guid>
+
+					<description><![CDATA[Donkey justice, biotech bondage and royal parasite + this day in history w/Discovery Channel shooter and our song of the day by The Neighborhood Kids on your #MorningMonarchy for September 3, 2026.]]></description>
+		
+		
+				<enclosure url="https://mediamonarchy.com/wp-content/uploads/2026/09/20260903_MorningMonarchy.mp3" length="49036572" type="audio/mpeg" />
+
+				<itunes:episodeType>full</itunes:episodeType>
+		<itunes:explicit>false</itunes:explicit>
+		<itunes:duration>1:07:30</itunes:duration>
+<post-id xmlns="com-wordpress:feed-additions:1">115815</post-id>	</item>
+		<item>
+		<title>#MorningMonarchy: September 2, 2026</title>
+		<link>https://mediamonarchy.com/20260902morningmonarchy/</link>
+		
+		<dc:creator><![CDATA[James Evan Pilato]]></dc:creator>
+		<pubDate>Wed, 02 Sep 2026 17:29:02 +0000</pubDate>
+				<category><![CDATA[@MediaMonarchy]]></category>
+		<category><![CDATA[#FoodWorldOrder]]></category>
+		<category><![CDATA[#MorningMonarchy]]></category>
+		<category><![CDATA[3D printing]]></category>
+		<category><![CDATA[Alternative News]]></category>
+		<category><![CDATA[beer]]></category>
+		<category><![CDATA[bill gates]]></category>
+		<category><![CDATA[cereal]]></category>
+		<category><![CDATA[Ella Langley]]></category>
+		<category><![CDATA[Food World Order]]></category>
+		<category><![CDATA[general mills]]></category>
+		<category><![CDATA[Harlan Howard]]></category>
+		<category><![CDATA[julia jacklin]]></category>
+		<category><![CDATA[Lawrence Reynolds]]></category>
+		<category><![CDATA[Media Monarchy]]></category>
+		<category><![CDATA[Morning Monarchy]]></category>
+		<category><![CDATA[MP3]]></category>
+		<category><![CDATA[nasa]]></category>
+		<category><![CDATA[nyc]]></category>
+		<category><![CDATA[Pabst Blue Ribbon]]></category>
+		<category><![CDATA[plastic]]></category>
+		<category><![CDATA[Podcast]]></category>
+		<category><![CDATA[recalls]]></category>
+		<category><![CDATA[Remy]]></category>
+		<category><![CDATA[Song Of The Day]]></category>
+		<category><![CDATA[The Jayhawks]]></category>
+		<category><![CDATA[theft]]></category>
+		<category><![CDATA[This Day In History]]></category>
+		<category><![CDATA[Zohran Mamdani]]></category>
+		<guid isPermaLink="false">https://mediamonarchy.com/?p=115814</guid>
+
+					<description><![CDATA[Plastic cookies, artificial colors and stolen beers + this day in history w/seed vaults and our song of the day by Remy on your #MorningMonarchy for September 2, 2026.]]></description>
+		
+		
+				<enclosure url="https://mediamonarchy.com/wp-content/uploads/2026/09/20260902_MorningMonarchy.mp3" length="43497169" type="audio/mpeg" />
+
+				<itunes:episodeType>full</itunes:episodeType>
+		<itunes:explicit>false</itunes:explicit>
+		<itunes:duration>1:00:20</itunes:duration>
+<post-id xmlns="com-wordpress:feed-additions:1">115814</post-id>	</item>
+		<item>
+		<title>#MorningMonarchy: September 1, 2026</title>
+		<link>https://mediamonarchy.com/20260901morningmonarchy/</link>
+		
+		<dc:creator><![CDATA[James Evan Pilato]]></dc:creator>
+		<pubDate>Tue, 01 Sep 2026 17:45:16 +0000</pubDate>
+				<category><![CDATA[@MediaMonarchy]]></category>
+		<category><![CDATA[#CyberSpaceWar]]></category>
+		<category><![CDATA[#MorningMonarchy]]></category>
+		<category><![CDATA[Alternative News]]></category>
+		<category><![CDATA[ballet]]></category>
+		<category><![CDATA[crypto]]></category>
+		<category><![CDATA[cyber space war]]></category>
+		<category><![CDATA[Floating Points]]></category>
+		<category><![CDATA[Flock]]></category>
+		<category><![CDATA[florida]]></category>
+		<category><![CDATA[G.L.O.V.E.]]></category>
+		<category><![CDATA[ice]]></category>
+		<category><![CDATA[interpol]]></category>
+		<category><![CDATA[japan]]></category>
+		<category><![CDATA[Kathy Hochul]]></category>
+		<category><![CDATA[Media Monarchy]]></category>
+		<category><![CDATA[Mike D]]></category>
+		<category><![CDATA[Morning Monarchy]]></category>
+		<category><![CDATA[mosques]]></category>
+		<category><![CDATA[MP3]]></category>
+		<category><![CDATA[nebraska]]></category>
+		<category><![CDATA[netanyahu]]></category>
+		<category><![CDATA[Podcast]]></category>
+		<category><![CDATA[Prince]]></category>
+		<category><![CDATA[Ron DeSantis]]></category>
+		<category><![CDATA[schools]]></category>
+		<category><![CDATA[Song Of The Day]]></category>
+		<category><![CDATA[The Burning Hell]]></category>
+		<category><![CDATA[This Day In History]]></category>
+		<category><![CDATA[tupac]]></category>
+		<category><![CDATA[turkey]]></category>
+		<category><![CDATA[usa today]]></category>
+		<guid isPermaLink="false">https://mediamonarchy.com/?p=115813</guid>
+
+					<description><![CDATA[Red notices, generated low output voltage emitters and currency defenses + this day in history w/the science of fear-mongering and our song of the day by The Burning Hell on your #MorningMonarchy for September 1, 2026.]]></description>
+		
+		
+				<enclosure url="https://mediamonarchy.com/wp-content/uploads/2026/09/20260901_MorningMonarchy.mp3" length="46950333" type="audio/mpeg" />
+
+				<itunes:episodeType>full</itunes:episodeType>
+		<itunes:explicit>false</itunes:explicit>
+		<itunes:duration>1:05:04</itunes:duration>
+<post-id xmlns="com-wordpress:feed-additions:1">115813</post-id>	</item>
+		<item>
+		<title>#MorningMonarchy: August 28, 2026</title>
+		<link>https://mediamonarchy.com/20260828morningmonarchy/</link>
+		
+		<dc:creator><![CDATA[James Evan Pilato]]></dc:creator>
+		<pubDate>Fri, 28 Aug 2026 17:41:18 +0000</pubDate>
+				<category><![CDATA[@MediaMonarchy]]></category>
+		<category><![CDATA[#MediaMemes]]></category>
+		<category><![CDATA[#MorningMonarchy]]></category>
+		<category><![CDATA[Album Analysis]]></category>
+		<category><![CDATA[Alternative News]]></category>
+		<category><![CDATA[compact discs]]></category>
+		<category><![CDATA[court cases]]></category>
+		<category><![CDATA[Echo and the Bunnymen]]></category>
+		<category><![CDATA[G.I. Joe]]></category>
+		<category><![CDATA[george carlin]]></category>
+		<category><![CDATA[Knights of Unicron]]></category>
+		<category><![CDATA[Lil Durk]]></category>
+		<category><![CDATA[Lindsay Clancy]]></category>
+		<category><![CDATA[media memes]]></category>
+		<category><![CDATA[Media Monarchy]]></category>
+		<category><![CDATA[Morning Monarchy]]></category>
+		<category><![CDATA[MP3]]></category>
+		<category><![CDATA[obituary]]></category>
+		<category><![CDATA[Peter Cullen]]></category>
+		<category><![CDATA[Podcast]]></category>
+		<category><![CDATA[Quando Rondo]]></category>
+		<category><![CDATA[Reggie Watts]]></category>
+		<category><![CDATA[ron gallo]]></category>
+		<category><![CDATA[Song Of The Day]]></category>
+		<category><![CDATA[Stan Bush]]></category>
+		<category><![CDATA[The Transformers]]></category>
+		<category><![CDATA[This Day In History]]></category>
+		<category><![CDATA[Tom Petty]]></category>
+		<guid isPermaLink="false">https://mediamonarchy.com/?p=115649</guid>
+
+					<description><![CDATA[Denying responsibility, suboptimal prime and into the great wide open + this day in history w/Carlin's conspiracy and our song of the day by Ron Gallo on your #MorningMonarchy for August 28, 2026.]]></description>
+		
+		
+				<enclosure url="https://mediamonarchy.com/wp-content/uploads/2026/08/20260828_MorningMonarchy.mp3" length="52044036" type="audio/mpeg" />
+
+				<itunes:episodeType>full</itunes:episodeType>
+		<itunes:explicit>false</itunes:explicit>
+		<itunes:duration>1:11:56</itunes:duration>
+<post-id xmlns="com-wordpress:feed-additions:1">115649</post-id>	</item>
+		<item>
+		<title>#NewWorldNextWeek: Uncle Sam Wants You! … To Play GTA VI (Video)</title>
+		<link>https://mediamonarchy.com/nwnw641-video/</link>
+		
+		<dc:creator><![CDATA[James Evan Pilato]]></dc:creator>
+		<pubDate>Fri, 28 Aug 2026 00:18:00 +0000</pubDate>
+				<category><![CDATA[@MediaMonarchy]]></category>
+		<category><![CDATA[#NewWorldNextWeek]]></category>
+		<category><![CDATA[Alternative News]]></category>
+		<category><![CDATA[barron trump]]></category>
+		<category><![CDATA[benjamin netanyahu]]></category>
+		<category><![CDATA[Corbett Report]]></category>
+		<category><![CDATA[cornell university]]></category>
+		<category><![CDATA[Donald Trump]]></category>
+		<category><![CDATA[GTA6]]></category>
+		<category><![CDATA[iran]]></category>
+		<category><![CDATA[israel]]></category>
+		<category><![CDATA[King David Hotel]]></category>
+		<category><![CDATA[Legos]]></category>
+		<category><![CDATA[Media Monarchy]]></category>
+		<category><![CDATA[Military]]></category>
+		<category><![CDATA[New World Next Week]]></category>
+		<category><![CDATA[Podcast]]></category>
+		<category><![CDATA[propaganda]]></category>
+		<category><![CDATA[recalls]]></category>
+		<category><![CDATA[recruitment]]></category>
+		<category><![CDATA[secret service]]></category>
+		<category><![CDATA[turkey]]></category>
+		<category><![CDATA[us army]]></category>
+		<category><![CDATA[Video]]></category>
+		<guid isPermaLink="false">https://mediamonarchy.com/?p=115744</guid>
+
+					<description><![CDATA[Assassination false flags are in the air; food recalls are on the table; and GTA VI is in the Army.]]></description>
+		
+		
+				<enclosure url="https://mediamonarchy.com/wp-content/uploads/2026/08/20260827_NewWorldNextWeek641.mp4" length="694259534" type="video/mp4" />
+
+				<itunes:episodeType>full</itunes:episodeType>
+		<itunes:explicit>false</itunes:explicit>
+<post-id xmlns="com-wordpress:feed-additions:1">115744</post-id>	</item>
+		<item>
+		<title>#NewWorldNextWeek: Sacrificial Sons, Total Food Recalls, Gouge Theft Auto (Audio)</title>
+		<link>https://mediamonarchy.com/nwnw641-audio/</link>
+		
+		<dc:creator><![CDATA[James Evan Pilato]]></dc:creator>
+		<pubDate>Fri, 28 Aug 2026 00:17:00 +0000</pubDate>
+				<category><![CDATA[@MediaMonarchy]]></category>
+		<category><![CDATA[#NewWorldNextWeek]]></category>
+		<category><![CDATA[Alternative News]]></category>
+		<category><![CDATA[barron trump]]></category>
+		<category><![CDATA[benjamin netanyahu]]></category>
+		<category><![CDATA[Corbett Report]]></category>
+		<category><![CDATA[cornell university]]></category>
+		<category><![CDATA[Donald Trump]]></category>
+		<category><![CDATA[GTA6]]></category>
+		<category><![CDATA[iran]]></category>
+		<category><![CDATA[israel]]></category>
+		<category><![CDATA[King David Hotel]]></category>
+		<category><![CDATA[Legos]]></category>
+		<category><![CDATA[Media Monarchy]]></category>
+		<category><![CDATA[Military]]></category>
+		<category><![CDATA[New World Next Week]]></category>
+		<category><![CDATA[Podcast]]></category>
+		<category><![CDATA[propaganda]]></category>
+		<category><![CDATA[recalls]]></category>
+		<category><![CDATA[recruitment]]></category>
+		<category><![CDATA[secret service]]></category>
+		<category><![CDATA[turkey]]></category>
+		<category><![CDATA[us army]]></category>
+		<category><![CDATA[Video]]></category>
+		<guid isPermaLink="false">https://mediamonarchy.com/?p=115789</guid>
+
+					<description><![CDATA[Assassination false flags are in the air; food recalls are on the table; and GTA VI is in the Army.]]></description>
+		
+		
+				<enclosure url="https://mediamonarchy.com/wp-content/uploads/2026/08/20260827_NewWorldNextWeek641.mp3" length="19329861" type="audio/mpeg" />
+
+				<itunes:episodeType>full</itunes:episodeType>
+		<itunes:explicit>false</itunes:explicit>
+		<itunes:duration>21:39</itunes:duration>
+<post-id xmlns="com-wordpress:feed-additions:1">115789</post-id>	</item>
+		<item>
+		<title>#MorningMonarchy: August 27, 2026</title>
+		<link>https://mediamonarchy.com/20260827morningmonarchy/</link>
+		
+		<dc:creator><![CDATA[James Evan Pilato]]></dc:creator>
+		<pubDate>Thu, 27 Aug 2026 17:33:19 +0000</pubDate>
+				<category><![CDATA[@MediaMonarchy]]></category>
+		<category><![CDATA[#HolyHexes]]></category>
+		<category><![CDATA[#MorningMonarchy]]></category>
+		<category><![CDATA[Abortion]]></category>
+		<category><![CDATA[alan grayson]]></category>
+		<category><![CDATA[Alternative News]]></category>
+		<category><![CDATA[barron trump]]></category>
+		<category><![CDATA[Dolly Parton]]></category>
+		<category><![CDATA[Ferngully]]></category>
+		<category><![CDATA[Hayden Panettiere]]></category>
+		<category><![CDATA[hhs]]></category>
+		<category><![CDATA[Holy Hexes]]></category>
+		<category><![CDATA[iran]]></category>
+		<category><![CDATA[israel]]></category>
+		<category><![CDATA[Iyah May]]></category>
+		<category><![CDATA[James Talarico]]></category>
+		<category><![CDATA[JD Vance]]></category>
+		<category><![CDATA[Karmelo Anthony]]></category>
+		<category><![CDATA[Lana Del Rabies]]></category>
+		<category><![CDATA[Leslie Parrish]]></category>
+		<category><![CDATA[Media Monarchy]]></category>
+		<category><![CDATA[Melissa Gilbert]]></category>
+		<category><![CDATA[Morning Monarchy]]></category>
+		<category><![CDATA[MP3]]></category>
+		<category><![CDATA[Podcast]]></category>
+		<category><![CDATA[Rainn Wilson]]></category>
+		<category><![CDATA[Scott Bakula]]></category>
+		<category><![CDATA[Screaming Mad George]]></category>
+		<category><![CDATA[Shelley Fabares]]></category>
+		<category><![CDATA[Song Of The Day]]></category>
+		<category><![CDATA[The Womack Sisters]]></category>
+		<category><![CDATA[This Day In History]]></category>
+		<category><![CDATA[Tim Curry]]></category>
+		<category><![CDATA[transgender]]></category>
+		<category><![CDATA[Unknown Hinson]]></category>
+		<category><![CDATA[WNBA]]></category>
+		<guid isPermaLink="false">https://mediamonarchy.com/?p=115648</guid>
+
+					<description><![CDATA[Curry favor, Karmelo creams and Vance advances + this day in history w/mosque distractions and our song of the day by Iyah May on your #MorningMonarchy for August 27, 2026.]]></description>
+		
+		
+				<enclosure url="https://mediamonarchy.com/wp-content/uploads/2026/08/20260827_MorningMonarchy.mp3" length="45304890" type="audio/mpeg" />
+
+				<itunes:episodeType>full</itunes:episodeType>
+		<itunes:explicit>false</itunes:explicit>
+		<itunes:duration>1:02:37</itunes:duration>
+<post-id xmlns="com-wordpress:feed-additions:1">115648</post-id>	</item>
+		<item>
+		<title>#MorningMonarchy: August 26, 2026</title>
+		<link>https://mediamonarchy.com/20260826morningmonarchy/</link>
+		
+		<dc:creator><![CDATA[James Evan Pilato]]></dc:creator>
+		<pubDate>Wed, 26 Aug 2026 17:30:54 +0000</pubDate>
+				<category><![CDATA[@MediaMonarchy]]></category>
+		<category><![CDATA[#FoodWorldOrder]]></category>
+		<category><![CDATA[#MorningMonarchy]]></category>
+		<category><![CDATA[Alexis Wilkins]]></category>
+		<category><![CDATA[Alternative News]]></category>
+		<category><![CDATA[Dolly Parton]]></category>
+		<category><![CDATA[Donald Trump]]></category>
+		<category><![CDATA[Dr. Michael Osterholm]]></category>
+		<category><![CDATA[Eddie 9V]]></category>
+		<category><![CDATA[Fauci]]></category>
+		<category><![CDATA[Food World Order]]></category>
+		<category><![CDATA[george jones]]></category>
+		<category><![CDATA[Giglio list]]></category>
+		<category><![CDATA[indiana]]></category>
+		<category><![CDATA[israel]]></category>
+		<category><![CDATA[Joe Biden]]></category>
+		<category><![CDATA[Loretta Lynn]]></category>
+		<category><![CDATA[Media Monarchy]]></category>
+		<category><![CDATA[Morning Monarchy]]></category>
+		<category><![CDATA[MP3]]></category>
+		<category><![CDATA[nevada]]></category>
+		<category><![CDATA[new mexico]]></category>
+		<category><![CDATA[obituary]]></category>
+		<category><![CDATA[Podcast]]></category>
+		<category><![CDATA[police]]></category>
+		<category><![CDATA[recalls]]></category>
+		<category><![CDATA[Sausage Party]]></category>
+		<category><![CDATA[Song Of The Day]]></category>
+		<category><![CDATA[taylor swift]]></category>
+		<category><![CDATA[This Day In History]]></category>
+		<category><![CDATA[Travis Kelce]]></category>
+		<category><![CDATA[west virginia]]></category>
+		<guid isPermaLink="false">https://mediamonarchy.com/?p=115647</guid>
+
+					<description><![CDATA[West by god declarations, hot beef injections and devil dolly follies + this day in history w/sausage party conspiracy stew and our song of the day by George Jones on your #MorningMonarchy for August 26, 2026.]]></description>
+		
+		
+				<enclosure url="https://mediamonarchy.com/wp-content/uploads/2026/08/20260826_MorningMonarchy.mp3" length="46302677" type="audio/mpeg" />
+
+				<itunes:episodeType>full</itunes:episodeType>
+		<itunes:explicit>false</itunes:explicit>
+		<itunes:duration>1:04:03</itunes:duration>
+<post-id xmlns="com-wordpress:feed-additions:1">115647</post-id>	</item>
+		<item>
+		<title>#MorningMonarchy: August 25, 2026</title>
+		<link>https://mediamonarchy.com/20260825morningmonarchy/</link>
+		
+		<dc:creator><![CDATA[James Evan Pilato]]></dc:creator>
+		<pubDate>Tue, 25 Aug 2026 17:50:42 +0000</pubDate>
+				<category><![CDATA[@MediaMonarchy]]></category>
+		<category><![CDATA[#CyberSpaceWar]]></category>
+		<category><![CDATA[#MorningMonarchy]]></category>
+		<category><![CDATA[Alexis Wilkins]]></category>
+		<category><![CDATA[Alternative News]]></category>
+		<category><![CDATA[Autarchos]]></category>
+		<category><![CDATA[Battery Operated Orchestra]]></category>
+		<category><![CDATA[Black Marble]]></category>
+		<category><![CDATA[cyber space war]]></category>
+		<category><![CDATA[disney]]></category>
+		<category><![CDATA[Donald Trump]]></category>
+		<category><![CDATA[Everything But The Girl]]></category>
+		<category><![CDATA[fcc]]></category>
+		<category><![CDATA[Flock]]></category>
+		<category><![CDATA[GTA6]]></category>
+		<category><![CDATA[honeypot]]></category>
+		<category><![CDATA[israel]]></category>
+		<category><![CDATA[Joanna Magik]]></category>
+		<category><![CDATA[Kash Patel]]></category>
+		<category><![CDATA[leaks]]></category>
+		<category><![CDATA[Media Monarchy]]></category>
+		<category><![CDATA[Morning Monarchy]]></category>
+		<category><![CDATA[morrissey]]></category>
+		<category><![CDATA[MP3]]></category>
+		<category><![CDATA[new jersey]]></category>
+		<category><![CDATA[Nintendo]]></category>
+		<category><![CDATA[Podcast]]></category>
+		<category><![CDATA[Song Of The Day]]></category>
+		<category><![CDATA[theft]]></category>
+		<category><![CDATA[This Day In History]]></category>
+		<category><![CDATA[Tricky]]></category>
+		<category><![CDATA[Victoria Rawlins]]></category>
+		<category><![CDATA[video games]]></category>
+		<category><![CDATA[washington state]]></category>
+		<guid isPermaLink="false">https://mediamonarchy.com/?p=115646</guid>
+
+					<description><![CDATA[Retaliatory campaigns, reenlistment incentives and refusing to leave + this day in history w/vote-rigging claims and our song of the day by Autarchos on your #MorningMonarchy for August 25, 2026.]]></description>
+		
+		
+				<enclosure url="https://mediamonarchy.com/wp-content/uploads/2026/08/20260825_MorningMonarchy.mp3" length="60574430" type="audio/mpeg" />
+
+				<itunes:episodeType>full</itunes:episodeType>
+		<itunes:explicit>false</itunes:explicit>
+		<itunes:duration>1:23:57</itunes:duration>
+<post-id xmlns="com-wordpress:feed-additions:1">115646</post-id>	</item>
+		<item>
+		<title>#MorningMonarchy: August 24, 2026</title>
+		<link>https://mediamonarchy.com/20260824morningmonarchy/</link>
+		
+		<dc:creator><![CDATA[James Evan Pilato]]></dc:creator>
+		<pubDate>Mon, 24 Aug 2026 18:01:53 +0000</pubDate>
+				<category><![CDATA[@MediaMonarchy]]></category>
+		<category><![CDATA[#Geopolitiks]]></category>
+		<category><![CDATA[#MorningMonarchy]]></category>
+		<category><![CDATA[Alternative News]]></category>
+		<category><![CDATA[AMC Theatres]]></category>
+		<category><![CDATA[arrest]]></category>
+		<category><![CDATA[Beck]]></category>
+		<category><![CDATA[benjamin netanyahu]]></category>
+		<category><![CDATA[Bonnaroo]]></category>
+		<category><![CDATA[borders]]></category>
+		<category><![CDATA[Ceuta]]></category>
+		<category><![CDATA[Cinemark]]></category>
+		<category><![CDATA[David Mack]]></category>
+		<category><![CDATA[Derrick Stroup]]></category>
+		<category><![CDATA[Down]]></category>
+		<category><![CDATA[elections]]></category>
+		<category><![CDATA[Found Footage Fest]]></category>
+		<category><![CDATA[Freedom 250 Grand Prix]]></category>
+		<category><![CDATA[Geopolitiks]]></category>
+		<category><![CDATA[ice]]></category>
+		<category><![CDATA[Ignacia Fernández Salas]]></category>
+		<category><![CDATA[IndyCar]]></category>
+		<category><![CDATA[iran]]></category>
+		<category><![CDATA[Kyle Kirkwood]]></category>
+		<category><![CDATA[Lou Barlow]]></category>
+		<category><![CDATA[Marc Lore]]></category>
+		<category><![CDATA[Media Monarchy]]></category>
+		<category><![CDATA[Morning Monarchy]]></category>
+		<category><![CDATA[MP3]]></category>
+		<category><![CDATA[naacp]]></category>
+		<category><![CDATA[nancy reagan]]></category>
+		<category><![CDATA[NBA]]></category>
+		<category><![CDATA[paramount]]></category>
+		<category><![CDATA[pentagon]]></category>
+		<category><![CDATA[peru]]></category>
+		<category><![CDATA[Podcast]]></category>
+		<category><![CDATA[Rapid Fire Distraction]]></category>
+		<category><![CDATA[Regal]]></category>
+		<category><![CDATA[Russell Westbrook]]></category>
+		<category><![CDATA[santa fe]]></category>
+		<category><![CDATA[Sebadoh]]></category>
+		<category><![CDATA[Song Of The Day]]></category>
+		<category><![CDATA[spain]]></category>
+		<category><![CDATA[theaters]]></category>
+		<category><![CDATA[This Day In History]]></category>
+		<category><![CDATA[Timberwolves]]></category>
+		<category><![CDATA[Toadies]]></category>
+		<category><![CDATA[Todd Bridges]]></category>
+		<category><![CDATA[Trail of Dead]]></category>
+		<category><![CDATA[Travis]]></category>
+		<category><![CDATA[trump]]></category>
+		<category><![CDATA[tupac]]></category>
+		<category><![CDATA[turkey]]></category>
+		<category><![CDATA[usps]]></category>
+		<category><![CDATA[warner bros.]]></category>
+		<category><![CDATA[washdc]]></category>
+		<guid isPermaLink="false">https://mediamonarchy.com/?p=115645</guid>
+
+					<description><![CDATA[Grand pricks, border crossings and smoking ballots + this day in history w/anti-terror databases and our song of the day by Rapid Fire Distraction on your #MorningMonarchy for August 24, 2026.]]></description>
+		
+		
+				<enclosure url="https://mediamonarchy.com/wp-content/uploads/2026/08/20260824_MorningMonarchy.mp3" length="61360094" type="audio/mpeg" />
+
+				<itunes:episodeType>full</itunes:episodeType>
+		<itunes:explicit>false</itunes:explicit>
+		<itunes:duration>1:25:02</itunes:duration>
+<post-id xmlns="com-wordpress:feed-additions:1">115645</post-id>	</item>
+		<item>
+		<title>#MorningMonarchy: August 21, 2026</title>
+		<link>https://mediamonarchy.com/20260821morningmonarchy/</link>
+		
+		<dc:creator><![CDATA[James Evan Pilato]]></dc:creator>
+		<pubDate>Fri, 21 Aug 2026 18:08:45 +0000</pubDate>
+				<category><![CDATA[@MediaMonarchy]]></category>
+		<category><![CDATA[#MediaMemes]]></category>
+		<category><![CDATA[#MorningMonarchy]]></category>
+		<category><![CDATA[Alternative News]]></category>
+		<category><![CDATA[Ariana Grande]]></category>
+		<category><![CDATA[BookSmarts]]></category>
+		<category><![CDATA[Demon Hunter]]></category>
+		<category><![CDATA[Earth Wind & Fire]]></category>
+		<category><![CDATA[Frank Beard]]></category>
+		<category><![CDATA[Hayden Panettiere]]></category>
+		<category><![CDATA[italy]]></category>
+		<category><![CDATA[Jesus Jones]]></category>
+		<category><![CDATA[KPop Demon Hunters]]></category>
+		<category><![CDATA[Kylie]]></category>
+		<category><![CDATA[Lindsay Clancy]]></category>
+		<category><![CDATA[media memes]]></category>
+		<category><![CDATA[Media Monarchy]]></category>
+		<category><![CDATA[Meghan Markle]]></category>
+		<category><![CDATA[Miguel]]></category>
+		<category><![CDATA[Morning Monarchy]]></category>
+		<category><![CDATA[MP3]]></category>
+		<category><![CDATA[netflix]]></category>
+		<category><![CDATA[paul mccartney]]></category>
+		<category><![CDATA[pbs]]></category>
+		<category><![CDATA[Podcast]]></category>
+		<category><![CDATA[prince harry]]></category>
+		<category><![CDATA[Rod Stewart]]></category>
+		<category><![CDATA[Snow Patrol]]></category>
+		<category><![CDATA[Song Of The Day]]></category>
+		<category><![CDATA[St. Paul and the Broken Bones]]></category>
+		<category><![CDATA[Sydney Swans]]></category>
+		<category><![CDATA[This Day In History]]></category>
+		<category><![CDATA[Tom Petty]]></category>
+		<category><![CDATA[Vincent Pastore]]></category>
+		<category><![CDATA[William Orbit]]></category>
+		<category><![CDATA[WNBA]]></category>
+		<category><![CDATA[Zymire Hughes]]></category>
+		<guid isPermaLink="false">https://mediamonarchy.com/?p=115517</guid>
+
+					<description><![CDATA[Big pussy, demon hunter and the black cat + this day in history w/corporate marketing creations and our song of the day by Paul McCartney on your #MorningMonarchy for August 21, 2026.]]></description>
+		
+		
+				<enclosure url="https://mediamonarchy.com/wp-content/uploads/2026/08/20260821_MorningMonarchy.mp3" length="62804129" type="audio/mpeg" />
+
+				<itunes:episodeType>full</itunes:episodeType>
+		<itunes:explicit>false</itunes:explicit>
+		<itunes:duration>1:27:06</itunes:duration>
+<post-id xmlns="com-wordpress:feed-additions:1">115517</post-id>	</item>
+		<item>
+		<title>#NewWorldNextWeek: Guess Where They&#8217;re Building Data Centres Now (Video)</title>
+		<link>https://mediamonarchy.com/nwnw640-video-2/</link>
+		
+		<dc:creator><![CDATA[James Evan Pilato]]></dc:creator>
+		<pubDate>Fri, 21 Aug 2026 00:18:00 +0000</pubDate>
+				<category><![CDATA[@MediaMonarchy]]></category>
+		<category><![CDATA[#NewWorldNextWeek]]></category>
+		<category><![CDATA[ALPR]]></category>
+		<category><![CDATA[Alternative News]]></category>
+		<category><![CDATA[apps]]></category>
+		<category><![CDATA[australia]]></category>
+		<category><![CDATA[bill gates]]></category>
+		<category><![CDATA[Bob Iger]]></category>
+		<category><![CDATA[cannabis]]></category>
+		<category><![CDATA[Ceuta]]></category>
+		<category><![CDATA[Corbett Report]]></category>
+		<category><![CDATA[data center]]></category>
+		<category><![CDATA[Delta-8]]></category>
+		<category><![CDATA[fda]]></category>
+		<category><![CDATA[Flock]]></category>
+		<category><![CDATA[flu]]></category>
+		<category><![CDATA[Fort Knox]]></category>
+		<category><![CDATA[japan]]></category>
+		<category><![CDATA[Joshua Kushner]]></category>
+		<category><![CDATA[Lakers]]></category>
+		<category><![CDATA[marijuana]]></category>
+		<category><![CDATA[Media Monarchy]]></category>
+		<category><![CDATA[mFLUSIVA]]></category>
+		<category><![CDATA[Morocco]]></category>
+		<category><![CDATA[mRNA]]></category>
+		<category><![CDATA[new mexico]]></category>
+		<category><![CDATA[New World Next Week]]></category>
+		<category><![CDATA[oregon]]></category>
+		<category><![CDATA[Phia]]></category>
+		<category><![CDATA[Phoebe Gates]]></category>
+		<category><![CDATA[rand paul]]></category>
+		<category><![CDATA[vaccines]]></category>
+		<category><![CDATA[Video]]></category>
+		<guid isPermaLink="false">https://mediamonarchy.com/?p=115531</guid>
+
+					<description><![CDATA[The FDA approves mRNA flu shot slurry; apple falls close to Gates family tree; and grow ops to data centers.]]></description>
+		
+		
+				<enclosure url="https://mediamonarchy.com/wp-content/uploads/2026/08/20260820_NewWorldNextWeek640.mp4" length="66928694" type="video/mp4" />
+
+				<itunes:episodeType>full</itunes:episodeType>
+		<itunes:explicit>false</itunes:explicit>
+<post-id xmlns="com-wordpress:feed-additions:1">115531</post-id>	</item>
+		<item>
+		<title>#NewWorldNextWeek: mRNA Flu, Fraud Gates Jr., Weed Data Centers (Audio)</title>
+		<link>https://mediamonarchy.com/nwnw640-audio/</link>
+		
+		<dc:creator><![CDATA[James Evan Pilato]]></dc:creator>
+		<pubDate>Fri, 21 Aug 2026 00:17:00 +0000</pubDate>
+				<category><![CDATA[@MediaMonarchy]]></category>
+		<category><![CDATA[#NewWorldNextWeek]]></category>
+		<category><![CDATA[ALPR]]></category>
+		<category><![CDATA[Alternative News]]></category>
+		<category><![CDATA[apps]]></category>
+		<category><![CDATA[australia]]></category>
+		<category><![CDATA[bill gates]]></category>
+		<category><![CDATA[Bob Iger]]></category>
+		<category><![CDATA[cannabis]]></category>
+		<category><![CDATA[Ceuta]]></category>
+		<category><![CDATA[Corbett Report]]></category>
+		<category><![CDATA[data center]]></category>
+		<category><![CDATA[Delta-8]]></category>
+		<category><![CDATA[fda]]></category>
+		<category><![CDATA[Flock]]></category>
+		<category><![CDATA[flu]]></category>
+		<category><![CDATA[Fort Knox]]></category>
+		<category><![CDATA[japan]]></category>
+		<category><![CDATA[Joshua Kushner]]></category>
+		<category><![CDATA[Lakers]]></category>
+		<category><![CDATA[marijuana]]></category>
+		<category><![CDATA[Media Monarchy]]></category>
+		<category><![CDATA[mFLUSIVA]]></category>
+		<category><![CDATA[Morocco]]></category>
+		<category><![CDATA[mRNA]]></category>
+		<category><![CDATA[new mexico]]></category>
+		<category><![CDATA[New World Next Week]]></category>
+		<category><![CDATA[oregon]]></category>
+		<category><![CDATA[Phia]]></category>
+		<category><![CDATA[Phoebe Gates]]></category>
+		<category><![CDATA[rand paul]]></category>
+		<category><![CDATA[vaccines]]></category>
+		<category><![CDATA[Video]]></category>
+		<guid isPermaLink="false">https://mediamonarchy.com/?p=115638</guid>
+
+					<description><![CDATA[The FDA approves mRNA flu shot slurry; apple falls close to Gates family tree; and grow ops to data centers.]]></description>
+		
+		
+				<enclosure url="https://mediamonarchy.com/wp-content/uploads/2026/08/20260820_NewWorldNextWeek640.mp3" length="20922482" type="audio/mpeg" />
+
+				<itunes:episodeType>full</itunes:episodeType>
+		<itunes:explicit>false</itunes:explicit>
+		<itunes:duration>23:43</itunes:duration>
+<post-id xmlns="com-wordpress:feed-additions:1">115638</post-id>	</item>
+		<item>
+		<title>#MorningMonarchy: August 20, 2026</title>
+		<link>https://mediamonarchy.com/20260820morningmonarchy/</link>
+		
+		<dc:creator><![CDATA[James Evan Pilato]]></dc:creator>
+		<pubDate>Thu, 20 Aug 2026 17:37:24 +0000</pubDate>
+				<category><![CDATA[@MediaMonarchy]]></category>
+		<category><![CDATA[#HolyHexes]]></category>
+		<category><![CDATA[#MorningMonarchy]]></category>
+		<category><![CDATA[Alternative News]]></category>
+		<category><![CDATA[arson]]></category>
+		<category><![CDATA[Bacteriophage]]></category>
+		<category><![CDATA[Ben "Cooter" Jones]]></category>
+		<category><![CDATA[california]]></category>
+		<category><![CDATA[Covid-19]]></category>
+		<category><![CDATA[David Morens]]></category>
+		<category><![CDATA[Dukes of Hazzard]]></category>
+		<category><![CDATA[Fauci]]></category>
+		<category><![CDATA[Flock]]></category>
+		<category><![CDATA[Holy Hexes]]></category>
+		<category><![CDATA[John The Baptist]]></category>
+		<category><![CDATA[Lee DeWyze]]></category>
+		<category><![CDATA[Luigi Mangione]]></category>
+		<category><![CDATA[Media Monarchy]]></category>
+		<category><![CDATA[Melissa Casias]]></category>
+		<category><![CDATA[Michael Jackson]]></category>
+		<category><![CDATA[Morning Monarchy]]></category>
+		<category><![CDATA[MP3]]></category>
+		<category><![CDATA[nevada]]></category>
+		<category><![CDATA[new mexico]]></category>
+		<category><![CDATA[ohio]]></category>
+		<category><![CDATA[oregon]]></category>
+		<category><![CDATA[Podcast]]></category>
+		<category><![CDATA[soccer]]></category>
+		<category><![CDATA[Song Of The Day]]></category>
+		<category><![CDATA[Sydney Swans]]></category>
+		<category><![CDATA[This Day In History]]></category>
+		<category><![CDATA[transgender]]></category>
+		<category><![CDATA[Tricky]]></category>
+		<category><![CDATA[Why Bother?]]></category>
+		<category><![CDATA[wildfires]]></category>
+		<category><![CDATA[Zodiacal Zeitgeist]]></category>
+		<category><![CDATA[Zombi]]></category>
+		<guid isPermaLink="false">https://mediamonarchy.com/?p=115516</guid>
+
+					<description><![CDATA[Luigi pleads guilty, mages with bacteriophages and Swans song + this day in history w/the remains of John The Baptist and our song of the day by Why Bother? on your #MorningMonarchy for August 20, 2026.]]></description>
+		
+		
+				<enclosure url="https://mediamonarchy.com/wp-content/uploads/2026/08/20260820_MorningMonarchy.mp3" length="49925650" type="audio/mpeg" />
+
+				<itunes:episodeType>full</itunes:episodeType>
+		<itunes:explicit>false</itunes:explicit>
+		<itunes:duration>1:09:09</itunes:duration>
+<post-id xmlns="com-wordpress:feed-additions:1">115516</post-id>	</item>
+		<item>
+		<title>#MorningMonarchy: August 19, 2026</title>
+		<link>https://mediamonarchy.com/20260819morningmonarchy/</link>
+		
+		<dc:creator><![CDATA[James Evan Pilato]]></dc:creator>
+		<pubDate>Wed, 19 Aug 2026 18:01:19 +0000</pubDate>
+				<category><![CDATA[@MediaMonarchy]]></category>
+		<category><![CDATA[#FoodWorldOrder]]></category>
+		<category><![CDATA[#MorningMonarchy]]></category>
+		<category><![CDATA[Alternative News]]></category>
+		<category><![CDATA[blue apron]]></category>
+		<category><![CDATA[Food World Order]]></category>
+		<category><![CDATA[Found Footage Fest]]></category>
+		<category><![CDATA[Hard Archive]]></category>
+		<category><![CDATA[Jimmy Newman]]></category>
+		<category><![CDATA[Liz Anderson]]></category>
+		<category><![CDATA[Loretta Lynn]]></category>
+		<category><![CDATA[Marco Rubio]]></category>
+		<category><![CDATA[Media Monarchy]]></category>
+		<category><![CDATA[Morning Monarchy]]></category>
+		<category><![CDATA[MP3]]></category>
+		<category><![CDATA[nicki minaj]]></category>
+		<category><![CDATA[oregon]]></category>
+		<category><![CDATA[Podcast]]></category>
+		<category><![CDATA[Questlove]]></category>
+		<category><![CDATA[ramadan]]></category>
+		<category><![CDATA[rfk jr]]></category>
+		<category><![CDATA[Sauerkraut]]></category>
+		<category><![CDATA[Song Of The Day]]></category>
+		<category><![CDATA[Stephen A. Smith]]></category>
+		<category><![CDATA[Texas Headhunters]]></category>
+		<category><![CDATA[This Day In History]]></category>
+		<category><![CDATA[weed world order]]></category>
+		<guid isPermaLink="false">https://mediamonarchy.com/?p=115515</guid>
+
+					<description><![CDATA[Revisiting mandates, beefing up your life and growing data centers in dead farms + this day in history w/wheat bread over white and our song of the day by Texas Headhunters on your #MorningMonarchy for August 19, 2026.]]></description>
+		
+		
+				<enclosure url="https://mediamonarchy.com/wp-content/uploads/2026/08/20260819_MorningMonarchy.mp3" length="65072843" type="audio/mpeg" />
+
+				<itunes:episodeType>full</itunes:episodeType>
+		<itunes:explicit>false</itunes:explicit>
+		<itunes:duration>1:30:17</itunes:duration>
+<post-id xmlns="com-wordpress:feed-additions:1">115515</post-id>	</item>
+		<item>
+		<title>#MorningMonarchy: August 18, 2026</title>
+		<link>https://mediamonarchy.com/20260818morningmonarchy/</link>
+		
+		<dc:creator><![CDATA[James Evan Pilato]]></dc:creator>
+		<pubDate>Tue, 18 Aug 2026 17:41:23 +0000</pubDate>
+				<category><![CDATA[@MediaMonarchy]]></category>
+		<category><![CDATA[#CyberSpaceWar]]></category>
+		<category><![CDATA[#MorningMonarchy]]></category>
+		<category><![CDATA[Alternative News]]></category>
+		<category><![CDATA[cyber space war]]></category>
+		<category><![CDATA[lukas lion]]></category>
+		<category><![CDATA[Media Monarchy]]></category>
+		<category><![CDATA[Morning Monarchy]]></category>
+		<category><![CDATA[MP3]]></category>
+		<category><![CDATA[Podcast]]></category>
+		<category><![CDATA[Song Of The Day]]></category>
+		<category><![CDATA[This Day In History]]></category>
+		<guid isPermaLink="false">https://mediamonarchy.com/?p=115514</guid>
+
+					<description><![CDATA[Clown jewels, threatening comments and destroying cameras + this day in history w/lone wolf errorism and our song of the day by Lukas Lion on your #MorningMonarchy for August 18, 2026.]]></description>
+		
+		
+				<enclosure url="https://mediamonarchy.com/wp-content/uploads/2026/08/20260818_MorningMonarchy.mp3" length="58818916" type="audio/mpeg" />
+
+				<itunes:episodeType>full</itunes:episodeType>
+		<itunes:explicit>false</itunes:explicit>
+		<itunes:duration>1:21:28</itunes:duration>
+<post-id xmlns="com-wordpress:feed-additions:1">115514</post-id>	</item>
+		<item>
+		<title>#MorningMonarchy: August 17, 2026</title>
+		<link>https://mediamonarchy.com/20260817morningmonarchy/</link>
+		
+		<dc:creator><![CDATA[James Evan Pilato]]></dc:creator>
+		<pubDate>Mon, 17 Aug 2026 18:10:23 +0000</pubDate>
+				<category><![CDATA[@MediaMonarchy]]></category>
+		<category><![CDATA[#Geopolitiks]]></category>
+		<category><![CDATA[#MorningMonarchy]]></category>
+		<category><![CDATA[Alternative News]]></category>
+		<category><![CDATA[Doleful Lions]]></category>
+		<category><![CDATA[Geopolitiks]]></category>
+		<category><![CDATA[Joe Satriani]]></category>
+		<category><![CDATA[Jon Spencer]]></category>
+		<category><![CDATA[Media Monarchy]]></category>
+		<category><![CDATA[Morning Monarchy]]></category>
+		<category><![CDATA[MP3]]></category>
+		<category><![CDATA[Podcast]]></category>
+		<category><![CDATA[Royal Blood]]></category>
+		<category><![CDATA[SatchVai]]></category>
+		<category><![CDATA[Song Of The Day]]></category>
+		<category><![CDATA[Steve Vai]]></category>
+		<category><![CDATA[The Linda Lindas]]></category>
+		<category><![CDATA[This Day In History]]></category>
+		<category><![CDATA[Tom Petty]]></category>
+		<guid isPermaLink="false">https://mediamonarchy.com/?p=115513</guid>
+
+					<description><![CDATA[Political ads, red coats and birther tourism + this day in history w/homegrown errorism and our song of the day by The Linda Lindas on your #MorningMonarchy for August 17, 2026.]]></description>
+		
+		
+				<enclosure url="https://mediamonarchy.com/wp-content/uploads/2026/08/20260817_MorningMonarchy.mp3" length="70215899" type="audio/mpeg" />
+
+				<itunes:episodeType>full</itunes:episodeType>
+		<itunes:explicit>false</itunes:explicit>
+		<itunes:duration>1:37:19</itunes:duration>
+<post-id xmlns="com-wordpress:feed-additions:1">115513</post-id>	</item>
+		<item>
+		<title>49 Times Around The Sun!</title>
+		<link>https://mediamonarchy.com/49-times-around-the-sun/</link>
+		
+		<dc:creator><![CDATA[James Evan Pilato]]></dc:creator>
+		<pubDate>Mon, 10 Aug 2026 22:49:25 +0000</pubDate>
+				<category><![CDATA[@MediaMonarchy]]></category>
+		<category><![CDATA[#BookSmarts]]></category>
+		<category><![CDATA[#CyberSpaceWar]]></category>
+		<category><![CDATA[#FoodWorldOrder]]></category>
+		<category><![CDATA[#Geopolitiks]]></category>
+		<category><![CDATA[#HolyHexes]]></category>
+		<category><![CDATA[#MediaMemes]]></category>
+		<category><![CDATA[#MorningMonarchy]]></category>
+		<category><![CDATA[#NewWorldNextWeek]]></category>
+		<category><![CDATA[Announcements]]></category>
+		<category><![CDATA[holidays]]></category>
+		<guid isPermaLink="false">https://mediamonarchy.com/?p=115448</guid>
+
+					<description><![CDATA[8/11 #NeverForget! As is fabled tradition in the kingdom, we're taking my birthday week off-the-air. Thank you so much for supporting our work for nearly 21 years, cheers! JEP ❤]]></description>
+		
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">115448</post-id>	</item>
+		<item>
+		<title>#MorningMonarchy: August 7, 2026</title>
+		<link>https://mediamonarchy.com/20260807morningmonarchy/</link>
+		
+		<dc:creator><![CDATA[James Evan Pilato]]></dc:creator>
+		<pubDate>Fri, 07 Aug 2026 17:46:45 +0000</pubDate>
+				<category><![CDATA[@MediaMonarchy]]></category>
+		<category><![CDATA[#MagazineTime]]></category>
+		<category><![CDATA[#MediaMemes]]></category>
+		<category><![CDATA[#MorningMonarchy]]></category>
+		<category><![CDATA[Aaron Rodgers]]></category>
+		<category><![CDATA[Alternative News]]></category>
+		<category><![CDATA[Ariana Grande]]></category>
+		<category><![CDATA[Baseball]]></category>
+		<category><![CDATA[Caitlin Clark]]></category>
+		<category><![CDATA[Cheekface]]></category>
+		<category><![CDATA[Cueta]]></category>
+		<category><![CDATA[def con]]></category>
+		<category><![CDATA[Donald Trump]]></category>
+		<category><![CDATA[Fauci]]></category>
+		<category><![CDATA[fda]]></category>
+		<category><![CDATA[flu]]></category>
+		<category><![CDATA[John Douglas]]></category>
+		<category><![CDATA[lebron james]]></category>
+		<category><![CDATA[magazines]]></category>
+		<category><![CDATA[media memes]]></category>
+		<category><![CDATA[Media Monarchy]]></category>
+		<category><![CDATA[MLB]]></category>
+		<category><![CDATA[Moderna]]></category>
+		<category><![CDATA[Morning Monarchy]]></category>
+		<category><![CDATA[Morocco]]></category>
+		<category><![CDATA[MP3]]></category>
+		<category><![CDATA[Pat McAfee]]></category>
+		<category><![CDATA[Podcast]]></category>
+		<category><![CDATA[soma fm]]></category>
+		<category><![CDATA[Song Of The Day]]></category>
+		<category><![CDATA[spain]]></category>
+		<category><![CDATA[Spider-Man]]></category>
+		<category><![CDATA[Squeaky Fromme]]></category>
+		<category><![CDATA[St. Paul and the Broken Bones]]></category>
+		<category><![CDATA[This Day In History]]></category>
+		<category><![CDATA[Tom Petty]]></category>
+		<category><![CDATA[transgender]]></category>
+		<category><![CDATA[Trashcan Sinatras]]></category>
+		<category><![CDATA[tupac]]></category>
+		<category><![CDATA[WNBA]]></category>
+		<category><![CDATA[Zizian]]></category>
+		<guid isPermaLink="false">https://mediamonarchy.com/?p=115313</guid>
+
+					<description><![CDATA[Absolute cowards, bad husbands and dirty thirties + this day in history w/Squeaky sprung and our song of the day by Cheekface on your #MorningMonarchy for August 7, 2026.]]></description>
+		
+		
+				<enclosure url="https://mediamonarchy.com/wp-content/uploads/2026/08/20260807_MorningMonarchy.mp3" length="53013906" type="audio/mpeg" />
+
+				<itunes:episodeType>full</itunes:episodeType>
+		<itunes:explicit>false</itunes:explicit>
+		<itunes:duration>1:13:30</itunes:duration>
+<post-id xmlns="com-wordpress:feed-additions:1">115313</post-id>	</item>
+		<item>
+		<title>#NewWorldNextWeek: The Ceuta Psyop Was A Bust! (Video)</title>
+		<link>https://mediamonarchy.com/nwnw639-video/</link>
+		
+		<dc:creator><![CDATA[James Evan Pilato]]></dc:creator>
+		<pubDate>Fri, 07 Aug 2026 00:18:00 +0000</pubDate>
+				<category><![CDATA[@MediaMonarchy]]></category>
+		<category><![CDATA[#NewWorldNextWeek]]></category>
+		<category><![CDATA[airports]]></category>
+		<category><![CDATA[Alternative News]]></category>
+		<category><![CDATA[Ceuta]]></category>
+		<category><![CDATA[Corbett Report]]></category>
+		<category><![CDATA[Flock]]></category>
+		<category><![CDATA[GrapheneOS]]></category>
+		<category><![CDATA[icc]]></category>
+		<category><![CDATA[immigration]]></category>
+		<category><![CDATA[israel]]></category>
+		<category><![CDATA[japan]]></category>
+		<category><![CDATA[Javier Bardem]]></category>
+		<category><![CDATA[Karim Khan]]></category>
+		<category><![CDATA[law]]></category>
+		<category><![CDATA[Media Monarchy]]></category>
+		<category><![CDATA[Morocco]]></category>
+		<category><![CDATA[new mexico]]></category>
+		<category><![CDATA[New World Next Week]]></category>
+		<category><![CDATA[Podcast]]></category>
+		<category><![CDATA[smartphones]]></category>
+		<category><![CDATA[spain]]></category>
+		<category><![CDATA[Thomas Massie]]></category>
+		<category><![CDATA[truman]]></category>
+		<category><![CDATA[Video]]></category>
+		<category><![CDATA[Yen]]></category>
+		<guid isPermaLink="false">https://mediamonarchy.com/?p=115395</guid>
+
+					<description><![CDATA[The Ceuta psyop backfires spectacularly; USrael scalps the ICC’s chief prosecutor; and activist arrested for wiping phone at border.]]></description>
+		
+		
+				<enclosure url="https://mediamonarchy.com/wp-content/uploads/2026/08/20260806_NewWorldNextWeek639.mp4" length="73856950" type="video/mp4" />
+
+				<itunes:episodeType>full</itunes:episodeType>
+		<itunes:explicit>false</itunes:explicit>
+<post-id xmlns="com-wordpress:feed-additions:1">115395</post-id>	</item>
+		<item>
+		<title>#NewWorldNextWeek: Border Rush, Criminal Court, Destroying Evidence (Audio)</title>
+		<link>https://mediamonarchy.com/nwnw639-audio/</link>
+		
+		<dc:creator><![CDATA[James Evan Pilato]]></dc:creator>
+		<pubDate>Fri, 07 Aug 2026 00:17:00 +0000</pubDate>
+				<category><![CDATA[@MediaMonarchy]]></category>
+		<category><![CDATA[#NewWorldNextWeek]]></category>
+		<category><![CDATA[airports]]></category>
+		<category><![CDATA[Alternative News]]></category>
+		<category><![CDATA[Ceuta]]></category>
+		<category><![CDATA[Corbett Report]]></category>
+		<category><![CDATA[Flock]]></category>
+		<category><![CDATA[GrapheneOS]]></category>
+		<category><![CDATA[icc]]></category>
+		<category><![CDATA[immigration]]></category>
+		<category><![CDATA[israel]]></category>
+		<category><![CDATA[japan]]></category>
+		<category><![CDATA[Javier Bardem]]></category>
+		<category><![CDATA[Karim Khan]]></category>
+		<category><![CDATA[law]]></category>
+		<category><![CDATA[Media Monarchy]]></category>
+		<category><![CDATA[Morocco]]></category>
+		<category><![CDATA[MP3]]></category>
+		<category><![CDATA[new mexico]]></category>
+		<category><![CDATA[New World Next Week]]></category>
+		<category><![CDATA[Podcast]]></category>
+		<category><![CDATA[smartphones]]></category>
+		<category><![CDATA[spain]]></category>
+		<category><![CDATA[Thomas Massie]]></category>
+		<category><![CDATA[truman]]></category>
+		<category><![CDATA[Yen]]></category>
+		<guid isPermaLink="false">https://mediamonarchy.com/?p=115433</guid>
+
+					<description><![CDATA[The Ceuta psyop backfires spectacularly; USrael scalps the ICC’s chief prosecutor; and activist arrested for wiping phone at border.]]></description>
+		
+		
+				<enclosure url="https://mediamonarchy.com/wp-content/uploads/2026/08/20260806_NewWorldNextWeek639.mp3" length="23247406" type="audio/mpeg" />
+
+				<itunes:episodeType>full</itunes:episodeType>
+		<itunes:explicit>false</itunes:explicit>
+		<itunes:duration>26:13</itunes:duration>
+<post-id xmlns="com-wordpress:feed-additions:1">115433</post-id>	</item>
+		<item>
+		<title>#MorningMonarchy: August 6, 2026</title>
+		<link>https://mediamonarchy.com/20260806morningmonarchy/</link>
+		
+		<dc:creator><![CDATA[James Evan Pilato]]></dc:creator>
+		<pubDate>Thu, 06 Aug 2026 17:31:19 +0000</pubDate>
+				<category><![CDATA[@MediaMonarchy]]></category>
+		<category><![CDATA[#HolyHexes]]></category>
+		<category><![CDATA[#MorningMonarchy]]></category>
+		<category><![CDATA[Allison Russell]]></category>
+		<category><![CDATA[Alternative News]]></category>
+		<category><![CDATA[David Keenan]]></category>
+		<category><![CDATA[Holy Hexes]]></category>
+		<category><![CDATA[Jalen Ngonda]]></category>
+		<category><![CDATA[Media Monarchy]]></category>
+		<category><![CDATA[Morning Monarchy]]></category>
+		<category><![CDATA[MP3]]></category>
+		<category><![CDATA[Podcast]]></category>
+		<category><![CDATA[ray charles]]></category>
+		<category><![CDATA[Song Of The Day]]></category>
+		<category><![CDATA[This Day In History]]></category>
+		<guid isPermaLink="false">https://mediamonarchy.com/?p=115312</guid>
+
+					<description><![CDATA[Skinny petals, real occult demonic vibes and two kids with second cousins + this day in history w/Mayberry Obamacare and our song of the day by David Keenan on your #MorningMonarchy for August 6, 2026.]]></description>
+		
+		
+				<enclosure url="https://mediamonarchy.com/wp-content/uploads/2026/08/20260806_MorningMonarchy.mp3" length="44431945" type="audio/mpeg" />
+
+				<itunes:episodeType>full</itunes:episodeType>
+		<itunes:explicit>false</itunes:explicit>
+		<itunes:duration>1:01:35</itunes:duration>
+<post-id xmlns="com-wordpress:feed-additions:1">115312</post-id>	</item>
+		<item>
+		<title>#MorningMonarchy: August 5, 2026</title>
+		<link>https://mediamonarchy.com/20260805morningmonarchy/</link>
+		
+		<dc:creator><![CDATA[James Evan Pilato]]></dc:creator>
+		<pubDate>Wed, 05 Aug 2026 17:32:06 +0000</pubDate>
+				<category><![CDATA[@MediaMonarchy]]></category>
+		<category><![CDATA[#FoodWorldOrder]]></category>
+		<category><![CDATA[#MorningMonarchy]]></category>
+		<category><![CDATA[aids]]></category>
+		<category><![CDATA[Alternative News]]></category>
+		<category><![CDATA[arson]]></category>
+		<category><![CDATA[Billy Strings]]></category>
+		<category><![CDATA[cyberattack]]></category>
+		<category><![CDATA[Dahboo7]]></category>
+		<category><![CDATA[Dana Bash]]></category>
+		<category><![CDATA[Dr. Robert Willner]]></category>
+		<category><![CDATA[drills]]></category>
+		<category><![CDATA[Fauci]]></category>
+		<category><![CDATA[Food World Order]]></category>
+		<category><![CDATA[GLP-1]]></category>
+		<category><![CDATA[golf]]></category>
+		<category><![CDATA[Lana Del Rey]]></category>
+		<category><![CDATA[Luke Nickle]]></category>
+		<category><![CDATA[Media Monarchy]]></category>
+		<category><![CDATA[morgellons]]></category>
+		<category><![CDATA[Morning Monarchy]]></category>
+		<category><![CDATA[Mounsey Minute]]></category>
+		<category><![CDATA[MP3]]></category>
+		<category><![CDATA[nasa]]></category>
+		<category><![CDATA[new mexico]]></category>
+		<category><![CDATA[oregon]]></category>
+		<category><![CDATA[Podcast]]></category>
+		<category><![CDATA[rfk jr]]></category>
+		<category><![CDATA[Song Of The Day]]></category>
+		<category><![CDATA[This Day In History]]></category>
+		<category><![CDATA[washington state]]></category>
+		<category><![CDATA[waterwars]]></category>
+		<category><![CDATA[wildfires]]></category>
+		<category><![CDATA[Xavier Rudd]]></category>
+		<guid isPermaLink="false">https://mediamonarchy.com/?p=115311</guid>
+
+					<description><![CDATA[Supermassive monster, forest fire lemonade and friable plasma layer + this day in history w/food bank robbery and our song of the day by Luke Nickle on your #MorningMonarchy for August 5, 2026.]]></description>
+		
+		
+				<enclosure url="https://mediamonarchy.com/wp-content/uploads/2026/08/20260805_MorningMonarchy.mp3" length="45494434" type="audio/mpeg" />
+
+				<itunes:episodeType>full</itunes:episodeType>
+		<itunes:explicit>false</itunes:explicit>
+		<itunes:duration>1:03:04</itunes:duration>
+<post-id xmlns="com-wordpress:feed-additions:1">115311</post-id>	</item>
+		<item>
+		<title>#MorningMonarchy: August 4, 2026</title>
+		<link>https://mediamonarchy.com/20260804morningmonarchy/</link>
+		
+		<dc:creator><![CDATA[James Evan Pilato]]></dc:creator>
+		<pubDate>Tue, 04 Aug 2026 17:29:04 +0000</pubDate>
+				<category><![CDATA[@MediaMonarchy]]></category>
+		<category><![CDATA[#CyberSpaceWar]]></category>
+		<category><![CDATA[#MorningMonarchy]]></category>
+		<category><![CDATA[airports]]></category>
+		<category><![CDATA[Alternative News]]></category>
+		<category><![CDATA[Axon]]></category>
+		<category><![CDATA[cuba]]></category>
+		<category><![CDATA[cyber space war]]></category>
+		<category><![CDATA[data center]]></category>
+		<category><![CDATA[draft]]></category>
+		<category><![CDATA[drills]]></category>
+		<category><![CDATA[elon musk]]></category>
+		<category><![CDATA[Española]]></category>
+		<category><![CDATA[FIFA]]></category>
+		<category><![CDATA[Flock]]></category>
+		<category><![CDATA[Four Tet]]></category>
+		<category><![CDATA[japan]]></category>
+		<category><![CDATA[JD Vance]]></category>
+		<category><![CDATA[Jeanine Pirro]]></category>
+		<category><![CDATA[Jodeci]]></category>
+		<category><![CDATA[Juval Aviv]]></category>
+		<category><![CDATA[Kalshi]]></category>
+		<category><![CDATA[Media Monarchy]]></category>
+		<category><![CDATA[Morning Monarchy]]></category>
+		<category><![CDATA[MP3]]></category>
+		<category><![CDATA[new mexico]]></category>
+		<category><![CDATA[nyc]]></category>
+		<category><![CDATA[Podcast]]></category>
+		<category><![CDATA[ppt]]></category>
+		<category><![CDATA[Smooth McGroove]]></category>
+		<category><![CDATA[Song Of The Day]]></category>
+		<category><![CDATA[spacex]]></category>
+		<category><![CDATA[state dept]]></category>
+		<category><![CDATA[the economist]]></category>
+		<category><![CDATA[the grid]]></category>
+		<category><![CDATA[The Nation Of Iran]]></category>
+		<category><![CDATA[This Day In History]]></category>
+		<category><![CDATA[trump]]></category>
+		<category><![CDATA[truther talk]]></category>
+		<category><![CDATA[Yen]]></category>
+		<category><![CDATA[Zanny Minton Beddoes]]></category>
+		<category><![CDATA[zelda]]></category>
+		<guid isPermaLink="false">https://mediamonarchy.com/?p=115310</guid>
+
+					<description><![CDATA[Grid collapses, prediction markets and rocket customers + this day in history w/Truther Talk and our song of the day by The Nation Of Iran on your #MorningMonarchy for August 4, 2026.]]></description>
+		
+		
+				<enclosure url="https://mediamonarchy.com/wp-content/uploads/2026/08/20260804_MorningMonarchy.mp3" length="43589063" type="audio/mpeg" />
+
+				<itunes:episodeType>full</itunes:episodeType>
+		<itunes:explicit>false</itunes:explicit>
+		<itunes:duration>1:00:23</itunes:duration>
+<post-id xmlns="com-wordpress:feed-additions:1">115310</post-id>	</item>
+		<item>
+		<title>#MorningMonarchy: August 3, 2026</title>
+		<link>https://mediamonarchy.com/20260803morningmonarchy/</link>
+		
+		<dc:creator><![CDATA[James Evan Pilato]]></dc:creator>
+		<pubDate>Mon, 03 Aug 2026 17:41:14 +0000</pubDate>
+				<category><![CDATA[@MediaMonarchy]]></category>
+		<category><![CDATA[#Geopolitiks]]></category>
+		<category><![CDATA[#MorningMonarchy]]></category>
+		<category><![CDATA[Alternative News]]></category>
+		<category><![CDATA[Brian Wilson]]></category>
+		<category><![CDATA[Brigette Calls Me Baby]]></category>
+		<category><![CDATA[Cage The Elephant]]></category>
+		<category><![CDATA[Ceuta]]></category>
+		<category><![CDATA[Chambermaids]]></category>
+		<category><![CDATA[Charlie Kirk]]></category>
+		<category><![CDATA[Chuck Schumer]]></category>
+		<category><![CDATA[Donald Trump]]></category>
+		<category><![CDATA[FIFA]]></category>
+		<category><![CDATA[Geopolitiks]]></category>
+		<category><![CDATA[iran]]></category>
+		<category><![CDATA[IsraAid]]></category>
+		<category><![CDATA[israel]]></category>
+		<category><![CDATA[Jim J. Bullock]]></category>
+		<category><![CDATA[Juval Aviv]]></category>
+		<category><![CDATA[Media Monarchy]]></category>
+		<category><![CDATA[MLB]]></category>
+		<category><![CDATA[Morning Monarchy]]></category>
+		<category><![CDATA[Morocco]]></category>
+		<category><![CDATA[MP3]]></category>
+		<category><![CDATA[Newhart]]></category>
+		<category><![CDATA[oil]]></category>
+		<category><![CDATA[palestine]]></category>
+		<category><![CDATA[Pedro Sanchez]]></category>
+		<category><![CDATA[Podcast]]></category>
+		<category><![CDATA[Robert Maxwell]]></category>
+		<category><![CDATA[sam husseini]]></category>
+		<category><![CDATA[Sheri Moon Zombie]]></category>
+		<category><![CDATA[Song Of The Day]]></category>
+		<category><![CDATA[spain]]></category>
+		<category><![CDATA[The League]]></category>
+		<category><![CDATA[This Day In History]]></category>
+		<category><![CDATA[Tom Petty]]></category>
+		<category><![CDATA[truman]]></category>
+		<category><![CDATA[world cup]]></category>
+		<category><![CDATA[zionism]]></category>
+		<guid isPermaLink="false">https://mediamonarchy.com/?p=115309</guid>
+
+					<description><![CDATA[Dinger quotas, canceled strikes and nothing crueller + this day in history w/90 days at most and our song of the day by Sheri Moon Zombie on your #MorningMonarchy for August 3, 2026.]]></description>
+		
+		
+				<enclosure url="https://mediamonarchy.com/wp-content/uploads/2026/08/20260803_MorningMonarchy.mp3" length="53857558" type="audio/mpeg" />
+
+				<itunes:episodeType>full</itunes:episodeType>
+		<itunes:explicit>false</itunes:explicit>
+		<itunes:duration>1:14:45</itunes:duration>
+<post-id xmlns="com-wordpress:feed-additions:1">115309</post-id>	</item>
+		<item>
+		<title>#MorningMonarchy: July 31, 2026</title>
+		<link>https://mediamonarchy.com/20260731morningmonarchy/</link>
+		
+		<dc:creator><![CDATA[James Evan Pilato]]></dc:creator>
+		<pubDate>Fri, 31 Jul 2026 17:58:47 +0000</pubDate>
+				<category><![CDATA[@MediaMonarchy]]></category>
+		<category><![CDATA[#MediaMemes]]></category>
+		<category><![CDATA[#MorningMonarchy]]></category>
+		<category><![CDATA[Alternative News]]></category>
+		<category><![CDATA[Chad Hugo]]></category>
+		<category><![CDATA[Ladytron]]></category>
+		<category><![CDATA[media memes]]></category>
+		<category><![CDATA[Media Monarchy]]></category>
+		<category><![CDATA[Morning Monarchy]]></category>
+		<category><![CDATA[MP3]]></category>
+		<category><![CDATA[patrick fitzgerald]]></category>
+		<category><![CDATA[Podcast]]></category>
+		<category><![CDATA[Song Of The Day]]></category>
+		<category><![CDATA[This Day In History]]></category>
+		<category><![CDATA[Tom Petty]]></category>
+		<guid isPermaLink="false">https://mediamonarchy.com/?p=115212</guid>
+
+					<description><![CDATA[Nightcall, destroy everything you touch and runnin' down a dream + this day in history w/chemtrails over the History Channel and our song of the day by Patrick Fitzgerald on your #MorningMonarchy for July 31, 2026.]]></description>
+		
+		
+				<enclosure url="https://mediamonarchy.com/wp-content/uploads/2026/07/20260731_MorningMonarchy.mp3" length="58835270" type="audio/mpeg" />
+
+				<itunes:episodeType>full</itunes:episodeType>
+		<itunes:explicit>false</itunes:explicit>
+		<itunes:duration>1:21:34</itunes:duration>
+<post-id xmlns="com-wordpress:feed-additions:1">115212</post-id>	</item>
+		<item>
+		<title>#MorningMonarchy: July 30, 2026</title>
+		<link>https://mediamonarchy.com/20260730morningmonarchy/</link>
+		
+		<dc:creator><![CDATA[James Evan Pilato]]></dc:creator>
+		<pubDate>Thu, 30 Jul 2026 17:51:38 +0000</pubDate>
+				<category><![CDATA[@MediaMonarchy]]></category>
+		<category><![CDATA[#HolyHexes]]></category>
+		<category><![CDATA[#MorningMonarchy]]></category>
+		<category><![CDATA[Alternative News]]></category>
+		<category><![CDATA[Baby Rose]]></category>
+		<category><![CDATA[CeCe Winans]]></category>
+		<category><![CDATA[Devon Gilfillian]]></category>
+		<category><![CDATA[Holy Hexes]]></category>
+		<category><![CDATA[Media Monarchy]]></category>
+		<category><![CDATA[Morning Monarchy]]></category>
+		<category><![CDATA[MP3]]></category>
+		<category><![CDATA[Mr. Newberger's AI Funnies]]></category>
+		<category><![CDATA[Podcast]]></category>
+		<category><![CDATA[Song Of The Day]]></category>
+		<category><![CDATA[This Day In History]]></category>
+		<guid isPermaLink="false">https://mediamonarchy.com/?p=115211</guid>
+
+					<description><![CDATA[Complex hours, sick of it all and dark secrets + this day in history w/dozens busted for cheese pizza at Pentagram and our song of the day by Mr. Newberger's AI Funnies on your #MorningMonarchy for July 30, 2026.]]></description>
+		
+		
+				<enclosure url="https://mediamonarchy.com/wp-content/uploads/2026/07/20260730_MorningMonarchy.mp3" length="55862792" type="audio/mpeg" />
+
+				<itunes:episodeType>full</itunes:episodeType>
+		<itunes:explicit>false</itunes:explicit>
+		<itunes:duration>1:17:26</itunes:duration>
+<post-id xmlns="com-wordpress:feed-additions:1">115211</post-id>	</item>
+		<item>
+		<title>#MorningMonarchy: July 29, 2026</title>
+		<link>https://mediamonarchy.com/20260729morningmonarchy/</link>
+		
+		<dc:creator><![CDATA[James Evan Pilato]]></dc:creator>
+		<pubDate>Wed, 29 Jul 2026 17:53:48 +0000</pubDate>
+				<category><![CDATA[@MediaMonarchy]]></category>
+		<category><![CDATA[#FoodWorldOrder]]></category>
+		<category><![CDATA[#MorningMonarchy]]></category>
+		<category><![CDATA[Alternative News]]></category>
+		<category><![CDATA[Bruce Kluger's MAGA Country]]></category>
+		<category><![CDATA[buck owens]]></category>
+		<category><![CDATA[Buddy Miller]]></category>
+		<category><![CDATA[Food World Order]]></category>
+		<category><![CDATA[Media Monarchy]]></category>
+		<category><![CDATA[Morning Monarchy]]></category>
+		<category><![CDATA[MP3]]></category>
+		<category><![CDATA[Oliver Anthony]]></category>
+		<category><![CDATA[Podcast]]></category>
+		<category><![CDATA[Song Of The Day]]></category>
+		<category><![CDATA[This Day In History]]></category>
+		<guid isPermaLink="false">https://mediamonarchy.com/?p=115210</guid>
+
+					<description><![CDATA[Kratom lobby, America's best stadium food and a taste of home + this day in history w/Afghan war diaries and our song of the day by Bruce Kluger's MAGA Country on your #MorningMonarchy for July 29, 2026.]]></description>
+		
+		
+				<enclosure url="https://mediamonarchy.com/wp-content/uploads/2026/07/20260729_MorningMonarchy.mp3" length="48285189" type="audio/mpeg" />
+
+				<itunes:episodeType>full</itunes:episodeType>
+		<itunes:explicit>false</itunes:explicit>
+		<itunes:duration>1:06:55</itunes:duration>
+<post-id xmlns="com-wordpress:feed-additions:1">115210</post-id>	</item>
+		<item>
+		<title>#MorningMonarchy: July 28, 2026</title>
+		<link>https://mediamonarchy.com/20260728morningmonarchy/</link>
+		
+		<dc:creator><![CDATA[James Evan Pilato]]></dc:creator>
+		<pubDate>Tue, 28 Jul 2026 17:50:13 +0000</pubDate>
+				<category><![CDATA[@MediaMonarchy]]></category>
+		<category><![CDATA[#CyberSpaceWar]]></category>
+		<category><![CDATA[#Geopolitiks]]></category>
+		<category><![CDATA[#MorningMonarchy]]></category>
+		<category><![CDATA[Alternative News]]></category>
+		<category><![CDATA[Costanza]]></category>
+		<category><![CDATA[cyber space war]]></category>
+		<category><![CDATA[Geopolitiks]]></category>
+		<category><![CDATA[Joluca]]></category>
+		<category><![CDATA[L'Avenue]]></category>
+		<category><![CDATA[Media Monarchy]]></category>
+		<category><![CDATA[Morning Monarchy]]></category>
+		<category><![CDATA[MP3]]></category>
+		<category><![CDATA[Podcast]]></category>
+		<category><![CDATA[Song Of The Day]]></category>
+		<category><![CDATA[The Nation Of Iran]]></category>
+		<category><![CDATA[This Day In History]]></category>
+		<guid isPermaLink="false">https://mediamonarchy.com/?p=115209</guid>
+
+					<description><![CDATA[City managers, next level pinball and golf courses vs data centers + this day in history w/Tor created for spying and our song of the day by The Nation Of Iran on your #MorningMonarchy for July 28, 2026.]]></description>
+		
+		
+				<enclosure url="https://mediamonarchy.com/wp-content/uploads/2026/07/20260728_MorningMonarchy.mp3" length="44823733" type="audio/mpeg" />
+
+				<itunes:episodeType>full</itunes:episodeType>
+		<itunes:explicit>false</itunes:explicit>
+		<itunes:duration>1:02:03</itunes:duration>
+<post-id xmlns="com-wordpress:feed-additions:1">115209</post-id>	</item>
+		<item>
+		<title>#MorningMonarchy: July 24, 2026</title>
+		<link>https://mediamonarchy.com/20260724morningmonarchy/</link>
+		
+		<dc:creator><![CDATA[James Evan Pilato]]></dc:creator>
+		<pubDate>Fri, 24 Jul 2026 18:04:55 +0000</pubDate>
+				<category><![CDATA[@MediaMonarchy]]></category>
+		<category><![CDATA[#AlbumAnalysis]]></category>
+		<category><![CDATA[#MediaMemes]]></category>
+		<category><![CDATA[#MorningMonarchy]]></category>
+		<category><![CDATA[Album Analysis]]></category>
+		<category><![CDATA[Alternative News]]></category>
+		<category><![CDATA[Gil Scott-Heron]]></category>
+		<category><![CDATA[media memes]]></category>
+		<category><![CDATA[Media Monarchy]]></category>
+		<category><![CDATA[Morning Monarchy]]></category>
+		<category><![CDATA[MP3]]></category>
+		<category><![CDATA[Podcast]]></category>
+		<category><![CDATA[Song Of The Day]]></category>
+		<category><![CDATA[The Traveling Wilburys]]></category>
+		<category><![CDATA[This Day In History]]></category>
+		<category><![CDATA[Tom Petty]]></category>
+		<guid isPermaLink="false">https://mediamonarchy.com/?p=115062</guid>
+
+					<description><![CDATA[120 minutes, future hall of famers and full moon fever + this day in history w/noted news anchor died and our song of the day by Gil Scott-Heron on your #MorningMonarchy for July 24, 2026.]]></description>
+		
+		
+				<enclosure url="https://mediamonarchy.com/wp-content/uploads/2026/07/20260724_MorningMonarchy.mp3" length="57929620" type="audio/mpeg" />
+
+				<itunes:episodeType>full</itunes:episodeType>
+		<itunes:explicit>false</itunes:explicit>
+		<itunes:duration>1:20:20</itunes:duration>
+<post-id xmlns="com-wordpress:feed-additions:1">115062</post-id>	</item>
+		<item>
+		<title>#NewWorldNextWeek: Albiston Shadow Is Coming For Your Beeb (Video)</title>
+		<link>https://mediamonarchy.com/nwnw638/</link>
+		
+		<dc:creator><![CDATA[James Evan Pilato]]></dc:creator>
+		<pubDate>Fri, 24 Jul 2026 00:18:00 +0000</pubDate>
+				<category><![CDATA[@MediaMonarchy]]></category>
+		<category><![CDATA[#NewWorldNextWeek]]></category>
+		<category><![CDATA[Alternative News]]></category>
+		<category><![CDATA[Corbett Report]]></category>
+		<category><![CDATA[Media Monarchy]]></category>
+		<category><![CDATA[New World Next Week]]></category>
+		<category><![CDATA[Podcast]]></category>
+		<category><![CDATA[Video]]></category>
+		<guid isPermaLink="false">https://mediamonarchy.com/?p=115152</guid>
+
+					<description><![CDATA[Flock vigilante summer is in full swing; Britain braces for Albiston Shadow; and the BBC loses licensees in record numbers.]]></description>
+		
+		
+				<enclosure url="https://mediamonarchy.com/wp-content/uploads/2026/07/20260723_NewWorldNextWeek638.mp4" length="78350067" type="video/mp4" />
+
+				<itunes:episodeType>full</itunes:episodeType>
+		<itunes:explicit>false</itunes:explicit>
+<post-id xmlns="com-wordpress:feed-additions:1">115152</post-id>	</item>
+		<item>
+		<title>#NewWorldNextWeek: Data Center Opponents, Biggest War Simulations, Losing Fee Payers (Audio)</title>
+		<link>https://mediamonarchy.com/nwnw638-audio/</link>
+		
+		<dc:creator><![CDATA[James Evan Pilato]]></dc:creator>
+		<pubDate>Fri, 24 Jul 2026 00:17:00 +0000</pubDate>
+				<category><![CDATA[@MediaMonarchy]]></category>
+		<category><![CDATA[#NewWorldNextWeek]]></category>
+		<category><![CDATA[Alternative News]]></category>
+		<category><![CDATA[Corbett Report]]></category>
+		<category><![CDATA[Media Monarchy]]></category>
+		<category><![CDATA[MP3]]></category>
+		<category><![CDATA[New World Next Week]]></category>
+		<category><![CDATA[Podcast]]></category>
+		<guid isPermaLink="false">https://mediamonarchy.com/?p=115201</guid>
+
+					<description><![CDATA[Flock vigilante summer is in full swing; Britain braces for Albiston Shadow; and the BBC loses licensees in record numbers.]]></description>
+		
+		
+				<enclosure url="https://mediamonarchy.com/wp-content/uploads/2026/07/20260723_NewWorldNextWeek638.mp3" length="24381619" type="audio/mpeg" />
+
+				<itunes:episodeType>full</itunes:episodeType>
+		<itunes:explicit>false</itunes:explicit>
+		<itunes:duration>27:46</itunes:duration>
+<post-id xmlns="com-wordpress:feed-additions:1">115201</post-id>	</item>
+		<item>
+		<title>#MorningMonarchy: July 23, 2026</title>
+		<link>https://mediamonarchy.com/20260723morningmonarchy/</link>
+		
+		<dc:creator><![CDATA[James Evan Pilato]]></dc:creator>
+		<pubDate>Thu, 23 Jul 2026 17:47:21 +0000</pubDate>
+				<category><![CDATA[@MediaMonarchy]]></category>
+		<category><![CDATA[#HolyHexes]]></category>
+		<category><![CDATA[#MorningMonarchy]]></category>
+		<category><![CDATA[Alternative News]]></category>
+		<category><![CDATA[Holy Hexes]]></category>
+		<category><![CDATA[Media Monarchy]]></category>
+		<category><![CDATA[Mike Doughty]]></category>
+		<category><![CDATA[Morning Monarchy]]></category>
+		<category><![CDATA[MP3]]></category>
+		<category><![CDATA[Podcast]]></category>
+		<category><![CDATA[Song Of The Day]]></category>
+		<category><![CDATA[Soul Coughing]]></category>
+		<category><![CDATA[This Day In History]]></category>
+		<category><![CDATA[Tom Lehrer]]></category>
+		<category><![CDATA[Willie Mitchell]]></category>
+		<guid isPermaLink="false">https://mediamonarchy.com/?p=115061</guid>
+
+					<description><![CDATA[Jimothy, stranger danger and the return of the trans vegan terror cult serial killers + this day in history w/the gunboat at ground zero and our song of the day by Tom Lehrer on your #MorningMonarchy for July 23, 2026.]]></description>
+		
+		
+				<enclosure url="https://mediamonarchy.com/wp-content/uploads/2026/07/20260723_MorningMonarchy.mp3" length="51258673" type="audio/mpeg" />
+
+				<itunes:episodeType>full</itunes:episodeType>
+		<itunes:explicit>false</itunes:explicit>
+		<itunes:duration>1:11:04</itunes:duration>
+<post-id xmlns="com-wordpress:feed-additions:1">115061</post-id>	</item>
+		<item>
+		<title>#MorningMonarchy: July 22, 2026</title>
+		<link>https://mediamonarchy.com/20260722morningmonarchy/</link>
+		
+		<dc:creator><![CDATA[James Evan Pilato]]></dc:creator>
+		<pubDate>Wed, 22 Jul 2026 17:46:39 +0000</pubDate>
+				<category><![CDATA[@MediaMonarchy]]></category>
+		<category><![CDATA[#FoodWorldOrder]]></category>
+		<category><![CDATA[#MorningMonarchy]]></category>
+		<category><![CDATA[Alternative News]]></category>
+		<category><![CDATA[Beachwood Sparks]]></category>
+		<category><![CDATA[cdc]]></category>
+		<category><![CDATA[Charley Crockett]]></category>
+		<category><![CDATA[Food World Order]]></category>
+		<category><![CDATA[george jones]]></category>
+		<category><![CDATA[Media Monarchy]]></category>
+		<category><![CDATA[Morning Monarchy]]></category>
+		<category><![CDATA[MP3]]></category>
+		<category><![CDATA[mRNA]]></category>
+		<category><![CDATA[Podcast]]></category>
+		<category><![CDATA[Song Of The Day]]></category>
+		<category><![CDATA[The Derby-Hatville]]></category>
+		<category><![CDATA[This Day In History]]></category>
+		<guid isPermaLink="false">https://mediamonarchy.com/?p=115060</guid>
+
+					<description><![CDATA[Ballot buffet, SNAP decisions and safety grilling + this day in history w/food bubbles and our song of the day by The Derby-Hatville on your #MorningMonarchy for July 22, 2026.]]></description>
+		
+		
+				<enclosure url="https://mediamonarchy.com/wp-content/uploads/2026/07/20260722_MorningMonarchy.mp3" length="45282533" type="audio/mpeg" />
+
+				<itunes:episodeType>full</itunes:episodeType>
+		<itunes:explicit>false</itunes:explicit>
+		<itunes:duration>1:02:42</itunes:duration>
+<post-id xmlns="com-wordpress:feed-additions:1">115060</post-id>	</item>
+		<item>
+		<title>#MorningMonarchy: July 21, 2026</title>
+		<link>https://mediamonarchy.com/20260721morningmonarchy/</link>
+		
+		<dc:creator><![CDATA[James Evan Pilato]]></dc:creator>
+		<pubDate>Tue, 21 Jul 2026 17:48:28 +0000</pubDate>
+				<category><![CDATA[@MediaMonarchy]]></category>
+		<category><![CDATA[#CyberSpaceWar]]></category>
+		<category><![CDATA[#MorningMonarchy]]></category>
+		<category><![CDATA[Alternative News]]></category>
+		<category><![CDATA[Burchill]]></category>
+		<category><![CDATA[cyber space war]]></category>
+		<category><![CDATA[Jungle]]></category>
+		<category><![CDATA[Marlon Craft]]></category>
+		<category><![CDATA[Media Monarchy]]></category>
+		<category><![CDATA[Morning Monarchy]]></category>
+		<category><![CDATA[MP3]]></category>
+		<category><![CDATA[Podcast]]></category>
+		<category><![CDATA[Song Of The Day]]></category>
+		<category><![CDATA[This Day In History]]></category>
+		<category><![CDATA[Tricky]]></category>
+		<guid isPermaLink="false">https://mediamonarchy.com/?p=115059</guid>
+
+					<description><![CDATA[Non-disclosure agreement amendments, Morgantown man and 2% hack + this day in history w/connecting Hillary to Lucifer and our song of the day by Marlon Craft on your #MorningMonarchy for July 21, 2026.]]></description>
+		
+		
+				<enclosure url="https://mediamonarchy.com/wp-content/uploads/2026/07/20260721_MorningMonarchy.mp3" length="43952946" type="audio/mpeg" />
+
+				<itunes:episodeType>full</itunes:episodeType>
+		<itunes:explicit>false</itunes:explicit>
+		<itunes:duration>1:00:56</itunes:duration>
+<post-id xmlns="com-wordpress:feed-additions:1">115059</post-id>	</item>
+		<item>
+		<title>#MorningMonarchy: July 20, 2026</title>
+		<link>https://mediamonarchy.com/20260720morningmonarchy/</link>
+		
+		<dc:creator><![CDATA[James Evan Pilato]]></dc:creator>
+		<pubDate>Mon, 20 Jul 2026 17:59:38 +0000</pubDate>
+				<category><![CDATA[@MediaMonarchy]]></category>
+		<category><![CDATA[#Geopolitiks]]></category>
+		<category><![CDATA[#MorningMonarchy]]></category>
+		<category><![CDATA[Alternative News]]></category>
+		<category><![CDATA[Downtown Boys]]></category>
+		<category><![CDATA[Geopolitiks]]></category>
+		<category><![CDATA[Media Monarchy]]></category>
+		<category><![CDATA[Morning Monarchy]]></category>
+		<category><![CDATA[MP3]]></category>
+		<category><![CDATA[Podcast]]></category>
+		<category><![CDATA[Song Of The Day]]></category>
+		<category><![CDATA[Suicidal Tendencies]]></category>
+		<category><![CDATA[This Day In History]]></category>
+		<category><![CDATA[Three For Silver]]></category>
+		<guid isPermaLink="false">https://mediamonarchy.com/?p=115058</guid>
+
+					<description><![CDATA[Chuck doomer, intelligence failures and not merging militaries + this day in history w/troop surges and our song of the day by Downtown Boys on your #MorningMonarchy for July 20, 2026.]]></description>
+		
+		
+				<enclosure url="https://mediamonarchy.com/wp-content/uploads/2026/07/20260720_MorningMonarchy.mp3" length="44467537" type="audio/mpeg" />
+
+				<itunes:episodeType>full</itunes:episodeType>
+		<itunes:explicit>false</itunes:explicit>
+		<itunes:duration>1:01:37</itunes:duration>
+<post-id xmlns="com-wordpress:feed-additions:1">115058</post-id>	</item>
+		<item>
+		<title>#MorningMonarchy: July 17, 2026</title>
+		<link>https://mediamonarchy.com/20260717morningmonarchy/</link>
+		
+		<dc:creator><![CDATA[James Evan Pilato]]></dc:creator>
+		<pubDate>Fri, 17 Jul 2026 17:51:10 +0000</pubDate>
+				<category><![CDATA[@MediaMonarchy]]></category>
+		<category><![CDATA[#BookSmarts]]></category>
+		<category><![CDATA[#MediaMemes]]></category>
+		<category><![CDATA[#MorningMonarchy]]></category>
+		<category><![CDATA[Alternative News]]></category>
+		<category><![CDATA[BookSmarts]]></category>
+		<category><![CDATA[Massive Attack]]></category>
+		<category><![CDATA[media memes]]></category>
+		<category><![CDATA[Media Monarchy]]></category>
+		<category><![CDATA[Morning Monarchy]]></category>
+		<category><![CDATA[mos def]]></category>
+		<category><![CDATA[MP3]]></category>
+		<category><![CDATA[Podcast]]></category>
+		<category><![CDATA[Song Of The Day]]></category>
+		<category><![CDATA[The Traveling Wilburys]]></category>
+		<category><![CDATA[This Day In History]]></category>
+		<category><![CDATA[Tom Petty]]></category>
+		<category><![CDATA[Yasiin Bey]]></category>
+		<guid isPermaLink="false">https://mediamonarchy.com/?p=114920</guid>
+
+					<description><![CDATA[Your cover's blown, sandy bottoms and no law at all + this day in history w/viral pandemic survival shows and our song of the day by Massive Attack x Mos Def on your #MorningMonarchy for July 17, 2026.]]></description>
+		
+		
+				<enclosure url="https://mediamonarchy.com/wp-content/uploads/2026/07/20260717_MorningMonarchy.mp3" length="49168198" type="audio/mpeg" />
+
+				<itunes:episodeType>full</itunes:episodeType>
+		<itunes:explicit>false</itunes:explicit>
+		<itunes:duration>1:08:06</itunes:duration>
+<post-id xmlns="com-wordpress:feed-additions:1">114920</post-id>	</item>
+		<item>
+		<title>#NewWorldNextWeek: Was Lindsay Graham Assassinated? (Video)</title>
+		<link>https://mediamonarchy.com/nwnw637-video/</link>
+		
+		<dc:creator><![CDATA[James Evan Pilato]]></dc:creator>
+		<pubDate>Fri, 17 Jul 2026 00:18:00 +0000</pubDate>
+				<category><![CDATA[@MediaMonarchy]]></category>
+		<category><![CDATA[#NewWorldNextWeek]]></category>
+		<category><![CDATA[Alternative News]]></category>
+		<category><![CDATA[Corbett Report]]></category>
+		<category><![CDATA[Media Monarchy]]></category>
+		<category><![CDATA[New World Next Week]]></category>
+		<category><![CDATA[Podcast]]></category>
+		<category><![CDATA[Video]]></category>
+		<guid isPermaLink="false">https://mediamonarchy.com/?p=115002</guid>
+
+					<description><![CDATA[Was Lindsay Graham assassinated?; Are Politicians Leading the data centre parade?; And Is Ahmadinejad working for Mossad?]]></description>
+		
+		
+				<enclosure url="https://mediamonarchy.com/wp-content/uploads/2026/07/20260716_NewWorldNextWeek637.mp4" length="71431511" type="video/mp4" />
+
+				<itunes:episodeType>full</itunes:episodeType>
+		<itunes:explicit>false</itunes:explicit>
+<post-id xmlns="com-wordpress:feed-additions:1">115002</post-id>	</item>
+		<item>
+		<title>#NewWorldNextWeek: Died Suddenlys, Rate Hikes, Mossad Assets (Audio)</title>
+		<link>https://mediamonarchy.com/nwnw637-audio/</link>
+		
+		<dc:creator><![CDATA[James Evan Pilato]]></dc:creator>
+		<pubDate>Fri, 17 Jul 2026 00:17:00 +0000</pubDate>
+				<category><![CDATA[@MediaMonarchy]]></category>
+		<category><![CDATA[#NewWorldNextWeek]]></category>
+		<category><![CDATA[Alternative News]]></category>
+		<category><![CDATA[Corbett Report]]></category>
+		<category><![CDATA[Media Monarchy]]></category>
+		<category><![CDATA[MP3]]></category>
+		<category><![CDATA[New World Next Week]]></category>
+		<category><![CDATA[Podcast]]></category>
+		<guid isPermaLink="false">https://mediamonarchy.com/?p=115039</guid>
+
+					<description><![CDATA[Was Lindsay Graham assassinated?; Are Politicians Leading the data centre parade?; And Is Ahmadinejad working for Mossad?]]></description>
+		
+		
+				<enclosure url="https://mediamonarchy.com/wp-content/uploads/2026/07/20260716_NewWorldNextWeek637.mp3" length="22737124" type="audio/mpeg" />
+
+				<itunes:episodeType>full</itunes:episodeType>
+		<itunes:explicit>false</itunes:explicit>
+		<itunes:duration>25:25</itunes:duration>
+<post-id xmlns="com-wordpress:feed-additions:1">115039</post-id>	</item>
+		<item>
+		<title>#MorningMonarchy: July 16, 2026</title>
+		<link>https://mediamonarchy.com/20260716morningmonarchy/</link>
+		
+		<dc:creator><![CDATA[James Evan Pilato]]></dc:creator>
+		<pubDate>Thu, 16 Jul 2026 17:38:18 +0000</pubDate>
+				<category><![CDATA[@MediaMonarchy]]></category>
+		<category><![CDATA[#HolyHexes]]></category>
+		<category><![CDATA[#MorningMonarchy]]></category>
+		<category><![CDATA[Alternative News]]></category>
+		<category><![CDATA[Electrasy]]></category>
+		<category><![CDATA[Holy Hexes]]></category>
+		<category><![CDATA[Jimmy Hughes]]></category>
+		<category><![CDATA[Media Monarchy]]></category>
+		<category><![CDATA[Morning Monarchy]]></category>
+		<category><![CDATA[MP3]]></category>
+		<category><![CDATA[Podcast]]></category>
+		<category><![CDATA[Song Of The Day]]></category>
+		<category><![CDATA[The Womack Sisters]]></category>
+		<category><![CDATA[This Day In History]]></category>
+		<category><![CDATA[Willie Williams]]></category>
+		<category><![CDATA[Zodiacal Zeitgeist]]></category>
+		<guid isPermaLink="false">https://mediamonarchy.com/?p=114919</guid>
+
+					<description><![CDATA[Salvation lies in vaccinations, cosmic collection agency and a sense of betrayal + this day in history w/Polanski set free and our song of the day by Willie Williams on your #MorningMonarchy for July 16, 2026.]]></description>
+		
+		
+				<enclosure url="https://mediamonarchy.com/wp-content/uploads/2026/07/20260716_MorningMonarchy.mp3" length="47689092" type="audio/mpeg" />
+
+				<itunes:episodeType>full</itunes:episodeType>
+		<itunes:explicit>false</itunes:explicit>
+		<itunes:duration>1:06:02</itunes:duration>
+<post-id xmlns="com-wordpress:feed-additions:1">114919</post-id>	</item>
+		<item>
+		<title>#MorningMonarchy: July 15, 2026</title>
+		<link>https://mediamonarchy.com/20260715morningmonarchy/</link>
+		
+		<dc:creator><![CDATA[James Evan Pilato]]></dc:creator>
+		<pubDate>Wed, 15 Jul 2026 17:33:02 +0000</pubDate>
+				<category><![CDATA[@MediaMonarchy]]></category>
+		<category><![CDATA[#FoodWorldOrder]]></category>
+		<category><![CDATA[#MorningMonarchy]]></category>
+		<category><![CDATA[#WeedWorldOrder]]></category>
+		<category><![CDATA[Alternative News]]></category>
+		<category><![CDATA[Beachwood Sparks]]></category>
+		<category><![CDATA[Food World Order]]></category>
+		<category><![CDATA[Jackie DeShannon]]></category>
+		<category><![CDATA[Jordan Smart]]></category>
+		<category><![CDATA[Media Monarchy]]></category>
+		<category><![CDATA[Morning Monarchy]]></category>
+		<category><![CDATA[MP3]]></category>
+		<category><![CDATA[Podcast]]></category>
+		<category><![CDATA[Song Of The Day]]></category>
+		<category><![CDATA[This Day In History]]></category>
+		<category><![CDATA[weed world order]]></category>
+		<category><![CDATA[Willow Avalon]]></category>
+		<guid isPermaLink="false">https://mediamonarchy.com/?p=114918</guid>
+
+					<description><![CDATA[Energy rates, coffee tariffs and skunk guns + this day in history w/dairy farms and our song of the day by Jordan Smart on your #MorningMonarchy for July 15, 2026.]]></description>
+		
+		
+				<enclosure url="https://mediamonarchy.com/wp-content/uploads/2026/07/20260715_MorningMonarchy.mp3" length="47070714" type="audio/mpeg" />
+
+				<itunes:episodeType>full</itunes:episodeType>
+		<itunes:explicit>false</itunes:explicit>
+		<itunes:duration>1:05:16</itunes:duration>
+<post-id xmlns="com-wordpress:feed-additions:1">114918</post-id>	</item>
+	</channel>
+</rss>

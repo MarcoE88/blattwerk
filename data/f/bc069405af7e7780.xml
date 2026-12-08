@@ -1,0 +1,266 @@
+<?xml version="1.0" encoding="UTF-8"?><rss version="2.0"
+	xmlns:content="http://purl.org/rss/1.0/modules/content/"
+	xmlns:wfw="http://wellformedweb.org/CommentAPI/"
+	xmlns:dc="http://purl.org/dc/elements/1.1/"
+	xmlns:atom="http://www.w3.org/2005/Atom"
+	xmlns:sy="http://purl.org/rss/1.0/modules/syndication/"
+	xmlns:slash="http://purl.org/rss/1.0/modules/slash/"
+	xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd"
+xmlns:podcast="https://podcastindex.org/namespace/1.0"
+xmlns:rawvoice="https://blubrry.com/developer/rawvoice-rss/"
+>
+
+<channel>
+	<title>Page 18 &#8211; The Corbett Report</title>
+	<atom:link href="https://corbettreport.com/feed/?paged=18" rel="self" type="application/rss+xml" />
+	<link>https://corbettreport.com</link>
+	<description>Open Source Intelligence News</description>
+	<lastBuildDate>Fri, 30 Jan 2026 09:41:46 +0000</lastBuildDate>
+	<language>en-US</language>
+	<sy:updatePeriod>
+	hourly	</sy:updatePeriod>
+	<sy:updateFrequency>
+	1	</sy:updateFrequency>
+	
+
+<image>
+	<url>https://corbettreport.com/wp-content/uploads/2016/10/cropped-podcastlogonewnew-32x32.jpg</url>
+	<title>Page 18 &#8211; The Corbett Report</title>
+	<link>https://corbettreport.com</link>
+	<width>32</width>
+	<height>32</height>
+</image> 
+	<atom:link rel="hub" href="https://pubsubhubbub.appspot.com/" />
+	<itunes:author>James Corbett</itunes:author>
+	<itunes:explicit>false</itunes:explicit>
+	<itunes:image href="https://corbettreport.com/wp-content/uploads/2024/02/podcastlogo2024.jpg" />
+	<itunes:owner>
+		<itunes:name>James Corbett</itunes:name>
+		<itunes:email>corbett@corbettreport.com</itunes:email>
+	</itunes:owner>
+	<copyright>The Corbett Report</copyright>
+	<podcast:license>The Corbett Report</podcast:license>
+	<podcast:medium>podcast</podcast:medium>
+	<image>
+		<title>Page 18 &#8211; The Corbett Report</title>
+		<url>https://corbettreport.com/wp-content/uploads/2024/02/podcastlogo2024.jpg</url>
+		<link>https://corbettreport.com</link>
+	</image>
+	<podcast:podping usesPodping="true" />
+	<item>
+		<title>Coming Soon . . . The 9th Annual Fake News Awards!</title>
+		<link>https://corbettreport.com/9th/</link>
+					<comments>https://corbettreport.com/9th/#comments</comments>
+		
+		<dc:creator><![CDATA[Corbett]]></dc:creator>
+		<pubDate>Wed, 07 Jan 2026 11:30:42 +0000</pubDate>
+				<category><![CDATA[Videos]]></category>
+		<category><![CDATA[comedy]]></category>
+		<category><![CDATA[fake news]]></category>
+		<guid isPermaLink="false">https://corbettreport.com/?p=275315</guid>
+
+					<description><![CDATA[It's that time of year again. That's right, the Annual Fake News Awards are nearly upon us!]]></description>
+		
+					<wfw:commentRss>https://corbettreport.com/9th/feed/</wfw:commentRss>
+			<slash:comments>31</slash:comments>
+		
+				<enclosure url="https://www.corbettreport.com/mp4/fakenews9-announcement.mp4" length="6891315" type="video/mp4" />
+
+				<itunes:episodeType>full</itunes:episodeType>
+	</item>
+		<item>
+		<title>New Year Open Thread and Subscriber Exclusive Video (2026)</title>
+		<link>https://corbettreport.com/new-year-open-thread-and-subscriber-exclusive-video-2026/</link>
+					<comments>https://corbettreport.com/new-year-open-thread-and-subscriber-exclusive-video-2026/#comments</comments>
+		
+		<dc:creator><![CDATA[Corbett]]></dc:creator>
+		<pubDate>Mon, 05 Jan 2026 05:42:03 +0000</pubDate>
+				<category><![CDATA[Articles]]></category>
+		<category><![CDATA[open thread]]></category>
+		<guid isPermaLink="false">https://corbettreport.com/?p=275275</guid>
+
+					<description><![CDATA[As always, Corbett Report members are invited to log in to the site and leave their thoughts, comments, questions and answers in the comments below.]]></description>
+		
+					<wfw:commentRss>https://corbettreport.com/new-year-open-thread-and-subscriber-exclusive-video-2026/feed/</wfw:commentRss>
+			<slash:comments>94</slash:comments>
+		
+		
+			</item>
+		<item>
+		<title>2025 Year in Review – #SolutionsWatch</title>
+		<link>https://corbettreport.com/2025solutions/</link>
+					<comments>https://corbettreport.com/2025solutions/#comments</comments>
+		
+		<dc:creator><![CDATA[Corbett]]></dc:creator>
+		<pubDate>Wed, 24 Dec 2025 03:24:00 +0000</pubDate>
+				<category><![CDATA[Solutions Watch]]></category>
+		<category><![CDATA[Videos]]></category>
+		<category><![CDATA[solutions]]></category>
+		<guid isPermaLink="false">https://corbettreport.com/?p=267635</guid>
+
+					<description><![CDATA[Kick back and enjoy this tour through another year of solutions, creativity and activism.]]></description>
+		
+					<wfw:commentRss>https://corbettreport.com/2025solutions/feed/</wfw:commentRss>
+			<slash:comments>49</slash:comments>
+		
+				<enclosure url="https://www.corbettreport.com/mp3/solutionswatch-2025.mp3" length="111294336" type="audio/mpeg" />
+
+				<itunes:episodeType>full</itunes:episodeType>
+		<itunes:duration>1:51:10</itunes:duration>
+	</item>
+		<item>
+		<title>Interview 1995 &#8211; Marc Morano on the COP Flop</title>
+		<link>https://corbettreport.com/marc-morano-on-the-cop-flop/</link>
+					<comments>https://corbettreport.com/marc-morano-on-the-cop-flop/#comments</comments>
+		
+		<dc:creator><![CDATA[Corbett]]></dc:creator>
+		<pubDate>Mon, 22 Dec 2025 07:43:56 +0000</pubDate>
+				<category><![CDATA[Interviews]]></category>
+		<category><![CDATA[Videos]]></category>
+		<category><![CDATA[climate change]]></category>
+		<guid isPermaLink="false">https://corbettreport.com/?p=275058</guid>
+
+					<description><![CDATA[Joining us today to discuss the historic disaster that unfolded at COP30 and outline what's coming next is Marc Morano of ClimateDepot.com.]]></description>
+		
+					<wfw:commentRss>https://corbettreport.com/marc-morano-on-the-cop-flop/feed/</wfw:commentRss>
+			<slash:comments>10</slash:comments>
+		
+				<enclosure url="https://www.corbettreport.com/mp3/2025-12-22_Marc_Morano.mp3" length="43133309" type="audio/mpeg" />
+
+				<itunes:episodeType>full</itunes:episodeType>
+		<itunes:duration>46:17</itunes:duration>
+	</item>
+		<item>
+		<title>2025: The Year The Narrative Changed</title>
+		<link>https://corbettreport.com/2025-the-year-the-narrative-changed/</link>
+					<comments>https://corbettreport.com/2025-the-year-the-narrative-changed/#comments</comments>
+		
+		<dc:creator><![CDATA[Corbett]]></dc:creator>
+		<pubDate>Sun, 21 Dec 2025 06:16:03 +0000</pubDate>
+				<category><![CDATA[Newsletter]]></category>
+		<category><![CDATA[9/11]]></category>
+		<category><![CDATA[climate]]></category>
+		<category><![CDATA[food]]></category>
+		<category><![CDATA[vaccines]]></category>
+		<guid isPermaLink="false">https://corbettreport.com/?p=275151</guid>
+
+					<description><![CDATA[Let's end the year with a little holiday cheer by examining how 2025 became the year that Joe Sixpack and Jane Soccermom started tuning into conspiracy reality.]]></description>
+		
+					<wfw:commentRss>https://corbettreport.com/2025-the-year-the-narrative-changed/feed/</wfw:commentRss>
+			<slash:comments>20</slash:comments>
+		
+		
+			</item>
+		<item>
+		<title>Interview 1994 &#8211; New World Next Year 2026</title>
+		<link>https://corbettreport.com/nwny2026/</link>
+					<comments>https://corbettreport.com/nwny2026/#comments</comments>
+		
+		<dc:creator><![CDATA[Corbett]]></dc:creator>
+		<pubDate>Fri, 19 Dec 2025 01:42:14 +0000</pubDate>
+				<category><![CDATA[Interviews]]></category>
+		<category><![CDATA[NWNW]]></category>
+		<category><![CDATA[Videos]]></category>
+		<category><![CDATA[ai]]></category>
+		<category><![CDATA[war]]></category>
+		<guid isPermaLink="false">https://corbettreport.com/?p=275116</guid>
+
+					<description><![CDATA[It's that time of year again: New World Next Year! So, what's the story of the year? And what's the trend for next year? Laugh, cry, be amazed! But most of all, enjoy!]]></description>
+		
+					<wfw:commentRss>https://corbettreport.com/nwny2026/feed/</wfw:commentRss>
+			<slash:comments>34</slash:comments>
+		
+				<enclosure url="https://www.corbettreport.com/mp3/2025-12-18_James_Evan_Pilato.mp3" length="30014234" type="audio/mpeg" />
+
+				<itunes:episodeType>full</itunes:episodeType>
+		<itunes:duration>30:20</itunes:duration>
+	</item>
+		<item>
+		<title>Interview 1993 &#8211; Iain Davis Exposes the Technocratic Dark State</title>
+		<link>https://corbettreport.com/interview-1993-iain-davis-exposes-the-technocratic-dark-state/</link>
+					<comments>https://corbettreport.com/interview-1993-iain-davis-exposes-the-technocratic-dark-state/#comments</comments>
+		
+		<dc:creator><![CDATA[Corbett]]></dc:creator>
+		<pubDate>Wed, 17 Dec 2025 02:23:54 +0000</pubDate>
+				<category><![CDATA[Interviews]]></category>
+		<category><![CDATA[Videos]]></category>
+		<category><![CDATA[technocracy]]></category>
+		<guid isPermaLink="false">https://corbettreport.com/?p=275166</guid>
+
+					<description><![CDATA[From the neoreactionary accelerationists of the Dark Enightenment to the AI-spun social credit web of the NEONERDS, today author and researcher Iain Davis takes us on a whirlwind tour of his new book, The Technocratic Dark State.]]></description>
+		
+					<wfw:commentRss>https://corbettreport.com/interview-1993-iain-davis-exposes-the-technocratic-dark-state/feed/</wfw:commentRss>
+			<slash:comments>31</slash:comments>
+		
+				<enclosure url="https://www.corbettreport.com/mp3/2025-12-17_Iain_Davis.mp3" length="40990869" type="audio/mpeg" />
+
+				<itunes:episodeType>full</itunes:episodeType>
+		<itunes:duration>41:49</itunes:duration>
+	</item>
+		<item>
+		<title>Episode 489 &#8211; The Secret of the Doomsday Seed Vault</title>
+		<link>https://corbettreport.com/the-secret-of-the-doomsday-seed-vault/</link>
+					<comments>https://corbettreport.com/the-secret-of-the-doomsday-seed-vault/#comments</comments>
+		
+		<dc:creator><![CDATA[Corbett]]></dc:creator>
+		<pubDate>Mon, 15 Dec 2025 07:23:16 +0000</pubDate>
+				<category><![CDATA[Podcasts]]></category>
+		<category><![CDATA[Videos]]></category>
+		<category><![CDATA[gmos]]></category>
+		<category><![CDATA[solutions]]></category>
+		<guid isPermaLink="false">https://corbettreport.com/?p=275066</guid>
+
+					<description><![CDATA[What on earth are the eugenicists preparing for with the doomsday seed vault?]]></description>
+		
+					<wfw:commentRss>https://corbettreport.com/the-secret-of-the-doomsday-seed-vault/feed/</wfw:commentRss>
+			<slash:comments>20</slash:comments>
+		
+				<enclosure url="https://www.corbettreport.com/mp3/episode489_seed_vault.mp3" length="20826721" type="audio/mpeg" />
+
+				<itunes:episodeType>full</itunes:episodeType>
+		<itunes:duration>19:21</itunes:duration>
+	</item>
+		<item>
+		<title>Dead Internet Confirmed: It&#8217;s agents, trolls and clankers all the way down</title>
+		<link>https://corbettreport.com/dead-internet-confirmed/</link>
+					<comments>https://corbettreport.com/dead-internet-confirmed/#comments</comments>
+		
+		<dc:creator><![CDATA[Corbett]]></dc:creator>
+		<pubDate>Sun, 14 Dec 2025 06:35:25 +0000</pubDate>
+				<category><![CDATA[Newsletter]]></category>
+		<category><![CDATA[internet]]></category>
+		<guid isPermaLink="false">https://corbettreport.com/?p=274814</guid>
+
+					<description><![CDATA[Yes, it's been confirmed: there are no humans online and everyone you talk to in cyberspace is a bot, spy, troll or psyops warrior!]]></description>
+		
+					<wfw:commentRss>https://corbettreport.com/dead-internet-confirmed/feed/</wfw:commentRss>
+			<slash:comments>22</slash:comments>
+		
+		
+			</item>
+		<item>
+		<title>Interview 1992 &#8211; Parents Teaching Children How to Break Stupid Laws! (NWNW #612)</title>
+		<link>https://corbettreport.com/nwnw612/</link>
+					<comments>https://corbettreport.com/nwnw612/#comments</comments>
+		
+		<dc:creator><![CDATA[Corbett]]></dc:creator>
+		<pubDate>Fri, 12 Dec 2025 01:32:55 +0000</pubDate>
+				<category><![CDATA[Interviews]]></category>
+		<category><![CDATA[NWNW]]></category>
+		<category><![CDATA[Videos]]></category>
+		<category><![CDATA[geopolitics]]></category>
+		<category><![CDATA[media]]></category>
+		<guid isPermaLink="false">https://corbettreport.com/?p=275096</guid>
+
+					<description><![CDATA[This week on the New World Next Week: parents are teaching children how to bypass the new Australian social media ban; Netflix and Paramount duke it out for control of Warner Bros.; and the new US National Security Strategy changes up the grand chessboard.]]></description>
+		
+					<wfw:commentRss>https://corbettreport.com/nwnw612/feed/</wfw:commentRss>
+			<slash:comments>8</slash:comments>
+		
+				<enclosure url="https://www.corbettreport.com/mp3/2025-12-11_James_Evan_Pilato.mp3" length="28338615" type="audio/mpeg" />
+
+				<itunes:episodeType>full</itunes:episodeType>
+		<itunes:duration>28:31</itunes:duration>
+	</item>
+	</channel>
+</rss>

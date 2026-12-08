@@ -1,0 +1,266 @@
+<?xml version="1.0" encoding="UTF-8"?><rss version="2.0"
+	xmlns:content="http://purl.org/rss/1.0/modules/content/"
+	xmlns:wfw="http://wellformedweb.org/CommentAPI/"
+	xmlns:dc="http://purl.org/dc/elements/1.1/"
+	xmlns:atom="http://www.w3.org/2005/Atom"
+	xmlns:sy="http://purl.org/rss/1.0/modules/syndication/"
+	xmlns:slash="http://purl.org/rss/1.0/modules/slash/"
+	xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd"
+xmlns:podcast="https://podcastindex.org/namespace/1.0"
+xmlns:rawvoice="https://blubrry.com/developer/rawvoice-rss/"
+>
+
+<channel>
+	<title>Page 3 &#8211; The Corbett Report</title>
+	<atom:link href="https://corbettreport.com/feed/?paged=3" rel="self" type="application/rss+xml" />
+	<link>https://corbettreport.com</link>
+	<description>Open Source Intelligence News</description>
+	<lastBuildDate>Mon, 26 Oct 2026 05:10:49 +0000</lastBuildDate>
+	<language>en-US</language>
+	<sy:updatePeriod>
+	hourly	</sy:updatePeriod>
+	<sy:updateFrequency>
+	1	</sy:updateFrequency>
+	
+
+<image>
+	<url>https://corbettreport.com/wp-content/uploads/2016/10/cropped-podcastlogonewnew-32x32.jpg</url>
+	<title>Page 3 &#8211; The Corbett Report</title>
+	<link>https://corbettreport.com</link>
+	<width>32</width>
+	<height>32</height>
+</image> 
+	<atom:link rel="hub" href="https://pubsubhubbub.appspot.com/" />
+	<itunes:author>James Corbett</itunes:author>
+	<itunes:explicit>false</itunes:explicit>
+	<itunes:image href="https://corbettreport.com/wp-content/uploads/2024/02/podcastlogo2024.jpg" />
+	<itunes:owner>
+		<itunes:name>James Corbett</itunes:name>
+		<itunes:email>corbett@corbettreport.com</itunes:email>
+	</itunes:owner>
+	<copyright>The Corbett Report</copyright>
+	<podcast:license>The Corbett Report</podcast:license>
+	<podcast:medium>podcast</podcast:medium>
+	<image>
+		<title>Page 3 &#8211; The Corbett Report</title>
+		<url>https://corbettreport.com/wp-content/uploads/2024/02/podcastlogo2024.jpg</url>
+		<link>https://corbettreport.com</link>
+	</image>
+	<podcast:podping usesPodping="true" />
+	<item>
+		<title>MAHA: A Post-Mortem</title>
+		<link>https://corbettreport.com/maha-a-post-mortem/</link>
+					<comments>https://corbettreport.com/maha-a-post-mortem/#comments</comments>
+		
+		<dc:creator><![CDATA[Corbett]]></dc:creator>
+		<pubDate>Sun, 25 Oct 2026 07:45:37 +0000</pubDate>
+				<category><![CDATA[Newsletter]]></category>
+		<category><![CDATA[health]]></category>
+		<category><![CDATA[maha]]></category>
+		<guid isPermaLink="false">https://corbettreport.com/?p=278101</guid>
+
+					<description><![CDATA[Make America Healthy Again (aka "MAHA") is dead. Long live MAHA!]]></description>
+		
+					<wfw:commentRss>https://corbettreport.com/maha-a-post-mortem/feed/</wfw:commentRss>
+			<slash:comments>44</slash:comments>
+		
+		
+			</item>
+		<item>
+		<title>Interview 2041 &#8211; Sunday(?) Update Covers RFK Jr.&#8217;s Latest MAHA Betrayal</title>
+		<link>https://corbettreport.com/sundayupdate2/</link>
+					<comments>https://corbettreport.com/sundayupdate2/#comments</comments>
+		
+		<dc:creator><![CDATA[Corbett]]></dc:creator>
+		<pubDate>Fri, 23 Oct 2026 09:24:01 +0000</pubDate>
+				<category><![CDATA[Interviews]]></category>
+		<category><![CDATA[Videos]]></category>
+		<category><![CDATA[israel]]></category>
+		<category><![CDATA[maha]]></category>
+		<category><![CDATA[news]]></category>
+		<category><![CDATA[vaccines]]></category>
+		<guid isPermaLink="false">https://corbettreport.com/?p=278106</guid>
+
+					<description><![CDATA[This week on Sunday(?) Update: RFK Jr. spars with his arch-nemesis RFK Jr. on vaccines; Bibi unveils his latest map; and Seinfeld is a racist!]]></description>
+		
+					<wfw:commentRss>https://corbettreport.com/sundayupdate2/feed/</wfw:commentRss>
+			<slash:comments>39</slash:comments>
+		
+				<enclosure url="https://www.corbettreport.com/mp3/2026-10-23_Sunday_Update.mp3" length="9605488" type="audio/mpeg" />
+
+				<itunes:episodeType>full</itunes:episodeType>
+		<itunes:duration>11:18</itunes:duration>
+	</item>
+		<item>
+		<title>Episode 509 &#8211; Think Tanks, Stink Tanks!</title>
+		<link>https://corbettreport.com/think-tanks-stink-tanks/</link>
+					<comments>https://corbettreport.com/think-tanks-stink-tanks/#comments</comments>
+		
+		<dc:creator><![CDATA[Corbett]]></dc:creator>
+		<pubDate>Wed, 21 Oct 2026 05:25:43 +0000</pubDate>
+				<category><![CDATA[Podcasts]]></category>
+		<category><![CDATA[Videos]]></category>
+		<category><![CDATA[rand corporation]]></category>
+		<guid isPermaLink="false">https://corbettreport.com/?p=278058</guid>
+
+					<description><![CDATA[Think tanks: we've all heard of them, but what are they, exactly? What do they do? And what do they reveal about how power really operates in our society?]]></description>
+		
+					<wfw:commentRss>https://corbettreport.com/think-tanks-stink-tanks/feed/</wfw:commentRss>
+			<slash:comments>48</slash:comments>
+		
+				<enclosure url="https://www.corbettreport.com/mp3/episode509_think_tanks.mp3" length="47391219" type="audio/mpeg" />
+
+				<itunes:episodeType>full</itunes:episodeType>
+		<itunes:duration>54:57</itunes:duration>
+	</item>
+		<item>
+		<title>How Many Ministries of Truth Are There?</title>
+		<link>https://corbettreport.com/how-many-ministries-of-truth-are-there/</link>
+					<comments>https://corbettreport.com/how-many-ministries-of-truth-are-there/#comments</comments>
+		
+		<dc:creator><![CDATA[Corbett]]></dc:creator>
+		<pubDate>Sun, 18 Oct 2026 06:46:31 +0000</pubDate>
+				<category><![CDATA[Newsletter]]></category>
+		<category><![CDATA[censorship]]></category>
+		<category><![CDATA[uk]]></category>
+		<guid isPermaLink="false">https://corbettreport.com/?p=277934</guid>
+
+					<description><![CDATA[A vast bureaucratic infrastructure has been erected over the past 20 years to crack down on free speech in Britain...]]></description>
+		
+					<wfw:commentRss>https://corbettreport.com/how-many-ministries-of-truth-are-there/feed/</wfw:commentRss>
+			<slash:comments>32</slash:comments>
+		
+		
+			</item>
+		<item>
+		<title>Interview 2040 &#8211; Sunday(?) Update Covers Operation Epstein Fury</title>
+		<link>https://corbettreport.com/sundayupdate/</link>
+					<comments>https://corbettreport.com/sundayupdate/#comments</comments>
+		
+		<dc:creator><![CDATA[Corbett]]></dc:creator>
+		<pubDate>Thu, 15 Oct 2026 08:37:26 +0000</pubDate>
+				<category><![CDATA[Interviews]]></category>
+		<category><![CDATA[Videos]]></category>
+		<category><![CDATA[iran]]></category>
+		<category><![CDATA[israel]]></category>
+		<category><![CDATA[news]]></category>
+		<category><![CDATA[us]]></category>
+		<category><![CDATA[war]]></category>
+		<guid isPermaLink="false">https://corbettreport.com/?p=278016</guid>
+
+					<description><![CDATA[This week on Sunday(?) Update: it's Mission Un-Accomplished in the Middle East as Operation Epstein Fury continues to spin out of control.]]></description>
+		
+					<wfw:commentRss>https://corbettreport.com/sundayupdate/feed/</wfw:commentRss>
+			<slash:comments>33</slash:comments>
+		
+				<enclosure url="https://www.corbettreport.com/mp3/2026-10-15_Sunday_Update.mp3" length="8930926" type="audio/mpeg" />
+
+				<itunes:episodeType>full</itunes:episodeType>
+		<itunes:duration>9:40</itunes:duration>
+	</item>
+		<item>
+		<title>A Digital Bill of Rights? &#8211; Questions For Corbett</title>
+		<link>https://corbettreport.com/a-digital-bill-of-rights-questions-for-corbett/</link>
+					<comments>https://corbettreport.com/a-digital-bill-of-rights-questions-for-corbett/#comments</comments>
+		
+		<dc:creator><![CDATA[Corbett]]></dc:creator>
+		<pubDate>Tue, 13 Oct 2026 08:20:34 +0000</pubDate>
+				<category><![CDATA[Questions For Corbett]]></category>
+		<category><![CDATA[Videos]]></category>
+		<category><![CDATA[id cards]]></category>
+		<guid isPermaLink="false">https://corbettreport.com/?p=277996</guid>
+
+					<description><![CDATA[Today on Questions For Corbett, James answers your questions on Japanese residence cards, online research tips, a digital bill of rights, trash reading and what happened to NWNW.]]></description>
+		
+					<wfw:commentRss>https://corbettreport.com/a-digital-bill-of-rights-questions-for-corbett/feed/</wfw:commentRss>
+			<slash:comments>81</slash:comments>
+		
+				<enclosure url="https://www.corbettreport.com/mp3/qfc-digitalbor.mp3" length="37393133" type="audio/mpeg" />
+
+				<itunes:episodeType>full</itunes:episodeType>
+		<itunes:duration>41:11</itunes:duration>
+	</item>
+		<item>
+		<title>Israeli False Flags From Irgun to Flydubai</title>
+		<link>https://corbettreport.com/israeli-false-flags-from-irgun-to-flydubai/</link>
+					<comments>https://corbettreport.com/israeli-false-flags-from-irgun-to-flydubai/#comments</comments>
+		
+		<dc:creator><![CDATA[Corbett]]></dc:creator>
+		<pubDate>Sun, 11 Oct 2026 22:04:13 +0000</pubDate>
+				<category><![CDATA[Newsletter]]></category>
+		<category><![CDATA[false flag]]></category>
+		<category><![CDATA[israel]]></category>
+		<guid isPermaLink="false">https://corbettreport.com/?p=277205</guid>
+
+					<description><![CDATA[For the benefit of those just waking up to the reality of Israeli terror, today let's examine some of the foundational false flag terror events of Israeli history.]]></description>
+		
+					<wfw:commentRss>https://corbettreport.com/israeli-false-flags-from-irgun-to-flydubai/feed/</wfw:commentRss>
+			<slash:comments>14</slash:comments>
+		
+		
+			</item>
+		<item>
+		<title>Unvandalism &#8211; #SolutionsWatch</title>
+		<link>https://corbettreport.com/unvandalism/</link>
+					<comments>https://corbettreport.com/unvandalism/#comments</comments>
+		
+		<dc:creator><![CDATA[Corbett]]></dc:creator>
+		<pubDate>Thu, 08 Oct 2026 21:33:32 +0000</pubDate>
+				<category><![CDATA[Solutions Watch]]></category>
+		<category><![CDATA[Videos]]></category>
+		<category><![CDATA[solutions]]></category>
+		<guid isPermaLink="false">https://corbettreport.com/?p=277904</guid>
+
+					<description><![CDATA[Join James for this week's edition of #SolutionsWatch as he explains unvandalism and how this seemingly trivial activity can have very large consequences.]]></description>
+		
+					<wfw:commentRss>https://corbettreport.com/unvandalism/feed/</wfw:commentRss>
+			<slash:comments>70</slash:comments>
+		
+				<enclosure url="https://www.corbettreport.com/mp3/solutionswatch-unvandalism.mp3" length="21557072" type="audio/mpeg" />
+
+				<itunes:episodeType>full</itunes:episodeType>
+		<itunes:duration>24:38</itunes:duration>
+	</item>
+		<item>
+		<title>Interview 2039 &#8211; The &#8220;Rogue AI&#8221; Psyop on the IMA Roundtable</title>
+		<link>https://corbettreport.com/the-rogue-ai-psyop-on-the-ima-roundtable/</link>
+					<comments>https://corbettreport.com/the-rogue-ai-psyop-on-the-ima-roundtable/#comments</comments>
+		
+		<dc:creator><![CDATA[Corbett]]></dc:creator>
+		<pubDate>Tue, 06 Oct 2026 13:40:43 +0000</pubDate>
+				<category><![CDATA[Interviews]]></category>
+		<category><![CDATA[Videos]]></category>
+		<category><![CDATA[ai]]></category>
+		<category><![CDATA[ima]]></category>
+		<guid isPermaLink="false">https://corbettreport.com/?p=277938</guid>
+
+					<description><![CDATA[What is the rogue AI narrative? Are we being placed into a false binary? And are we summoning the daemon with this new technology?]]></description>
+		
+					<wfw:commentRss>https://corbettreport.com/the-rogue-ai-psyop-on-the-ima-roundtable/feed/</wfw:commentRss>
+			<slash:comments>30</slash:comments>
+		
+				<enclosure url="https://www.corbettreport.com/mp3/2026-10-06_IMA_Rogue_AI.mp3" length="57877197" type="audio/mpeg" />
+
+				<itunes:episodeType>full</itunes:episodeType>
+		<itunes:duration>1:04:25</itunes:duration>
+	</item>
+		<item>
+		<title>October Open Thread and Subscriber Video (2026)</title>
+		<link>https://corbettreport.com/october-open-thread-and-subscriber-video-2026/</link>
+					<comments>https://corbettreport.com/october-open-thread-and-subscriber-video-2026/#comments</comments>
+		
+		<dc:creator><![CDATA[Corbett]]></dc:creator>
+		<pubDate>Sun, 04 Oct 2026 06:47:58 +0000</pubDate>
+				<category><![CDATA[Articles]]></category>
+		<category><![CDATA[open thread]]></category>
+		<guid isPermaLink="false">https://corbettreport.com/?p=277913</guid>
+
+					<description><![CDATA[It's the first weekend of October, so it's time to open up the October Open Thread. What's on your mind this month?]]></description>
+		
+					<wfw:commentRss>https://corbettreport.com/october-open-thread-and-subscriber-video-2026/feed/</wfw:commentRss>
+			<slash:comments>138</slash:comments>
+		
+		
+			</item>
+	</channel>
+</rss>

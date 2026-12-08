@@ -1,0 +1,1531 @@
+<?xml version="1.0" encoding="UTF-8"?><rss version="2.0"
+	xmlns:content="http://purl.org/rss/1.0/modules/content/"
+	xmlns:wfw="http://wellformedweb.org/CommentAPI/"
+	xmlns:dc="http://purl.org/dc/elements/1.1/"
+	xmlns:atom="http://www.w3.org/2005/Atom"
+	xmlns:sy="http://purl.org/rss/1.0/modules/syndication/"
+	xmlns:slash="http://purl.org/rss/1.0/modules/slash/"
+	xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd"
+xmlns:podcast="https://podcastindex.org/namespace/1.0"
+xmlns:rawvoice="https://blubrry.com/developer/rawvoice-rss/"
+>
+
+<channel>
+	<title>Page 3 &#8211; Media Monarchy</title>
+	<atom:link href="https://mediamonarchy.com/feed/?paged=3" rel="self" type="application/rss+xml" />
+	<link>https://mediamonarchy.com</link>
+	<description>Since 2005</description>
+	<lastBuildDate>Mon, 17 Aug 2026 03:28:44 +0000</lastBuildDate>
+	<language>en-US</language>
+	<sy:updatePeriod>
+	hourly	</sy:updatePeriod>
+	<sy:updateFrequency>
+	1	</sy:updateFrequency>
+	<generator>https://wordpress.org/?v=7.1.5</generator>
+
+<image>
+	<url>https://mediamonarchy.com/wp-content/uploads/2015/09/cropped-mm_star_logo-copy-1-32x32.jpg</url>
+	<title>Page 3 &#8211; Media Monarchy</title>
+	<link>https://mediamonarchy.com</link>
+	<width>32</width>
+	<height>32</height>
+</image> 
+	<atom:link rel="hub" href="https://pubsubhubbub.appspot.com/" />
+	<itunes:author>Media Monarchy</itunes:author>
+	<itunes:explicit>true</itunes:explicit>
+	<itunes:image href="https://mediamonarchy.com/wp-content/uploads/powerpress/20160708_MM_3000x3000-min.jpg" />
+	<itunes:type>episodic</itunes:type>
+	<itunes:owner>
+		<itunes:name>Media Monarchy</itunes:name>
+		<itunes:email>mediamonarchy@gmail.com</itunes:email>
+	</itunes:owner>
+	<copyright>All Wrongs Reversed</copyright>
+	<podcast:license>All Wrongs Reversed</podcast:license>
+	<podcast:medium>podcast</podcast:medium>
+	<image>
+		<title>Page 3 &#8211; Media Monarchy</title>
+		<url>https://mediamonarchy.com/wp-content/uploads/powerpress/20160708_MM_3000x3000-min.jpg</url>
+		<link>https://mediamonarchy.com</link>
+	</image>
+	<itunes:category text="News">
+		<itunes:category text="Entertainment News" />
+	</itunes:category>
+	<rawvoice:location>Santa Fe, NM</rawvoice:location>
+	<podcast:location rel="subject">Santa Fe, NM</podcast:location>
+	<rawvoice:donate href="https://www.mediamonarchy.com/join">Join the Media Monarchy Community!</rawvoice:donate>
+	<podcast:funding url="https://www.mediamonarchy.com/join">Join the Media Monarchy Community!</podcast:funding>
+	<podcast:podping usesPodping="true" />
+<site xmlns="com-wordpress:feed-additions:1">152532594</site>	<item>
+		<title>#MorningMonarchy: July 14, 2026</title>
+		<link>https://mediamonarchy.com/20260714morningmonarchy/</link>
+		
+		<dc:creator><![CDATA[James Evan Pilato]]></dc:creator>
+		<pubDate>Tue, 14 Jul 2026 17:36:23 +0000</pubDate>
+				<category><![CDATA[@MediaMonarchy]]></category>
+		<category><![CDATA[#CyberSpaceWar]]></category>
+		<category><![CDATA[#MorningMonarchy]]></category>
+		<category><![CDATA[Alternative News]]></category>
+		<category><![CDATA[Blooded The Brave]]></category>
+		<category><![CDATA[cyber space war]]></category>
+		<category><![CDATA[Daphni]]></category>
+		<category><![CDATA[madonna]]></category>
+		<category><![CDATA[Media Monarchy]]></category>
+		<category><![CDATA[Morning Monarchy]]></category>
+		<category><![CDATA[MP3]]></category>
+		<category><![CDATA[Podcast]]></category>
+		<category><![CDATA[Song Of The Day]]></category>
+		<category><![CDATA[This Day In History]]></category>
+		<category><![CDATA[Tycho]]></category>
+		<guid isPermaLink="false">https://mediamonarchy.com/?p=114917</guid>
+
+					<description><![CDATA[Letting surveillance contracts expire, having zero gaming experience and how bad is AI + this day in history w/getting rid of self-checkout lanes and our song of the day by Blooded The Brave on your #MorningMonarchy for July 14, 2026.]]></description>
+		
+		
+				<enclosure url="https://mediamonarchy.com/wp-content/uploads/2026/07/20260714_MorningMonarchy.mp3" length="20955136" type="audio/mpeg" />
+
+				<itunes:episodeType>full</itunes:episodeType>
+		<itunes:explicit>false</itunes:explicit>
+		<itunes:duration>28:59</itunes:duration>
+<post-id xmlns="com-wordpress:feed-additions:1">114917</post-id>	</item>
+		<item>
+		<title>#MorningMonarchy: July 13, 2026</title>
+		<link>https://mediamonarchy.com/20260713morningmonarchy/</link>
+		
+		<dc:creator><![CDATA[James Evan Pilato]]></dc:creator>
+		<pubDate>Mon, 13 Jul 2026 17:51:03 +0000</pubDate>
+				<category><![CDATA[@MediaMonarchy]]></category>
+		<category><![CDATA[#Geopolitiks]]></category>
+		<category><![CDATA[#MorningMonarchy]]></category>
+		<category><![CDATA[Alternative News]]></category>
+		<category><![CDATA[American Thought Criminals]]></category>
+		<category><![CDATA[Arctic Monkeys]]></category>
+		<category><![CDATA[Dinosaur Jr.]]></category>
+		<category><![CDATA[Geopolitiks]]></category>
+		<category><![CDATA[Media Monarchy]]></category>
+		<category><![CDATA[Morning Monarchy]]></category>
+		<category><![CDATA[MP3]]></category>
+		<category><![CDATA[Podcast]]></category>
+		<category><![CDATA[Song Of The Day]]></category>
+		<category><![CDATA[The Rolling Stones]]></category>
+		<category><![CDATA[This Day In History]]></category>
+		<guid isPermaLink="false">https://mediamonarchy.com/?p=114916</guid>
+
+					<description><![CDATA[Opening kick, hit me in the head and launched additional strikes + this day in history w/Chertoff's gut feeling and our song of the day by American Thought Criminals on your #MorningMonarchy for July 13, 2026.]]></description>
+		
+		
+				<enclosure url="https://mediamonarchy.com/wp-content/uploads/2026/07/20260713_MorningMonarchy.mp3" length="46598488" type="audio/mpeg" />
+
+				<itunes:episodeType>full</itunes:episodeType>
+		<itunes:explicit>false</itunes:explicit>
+		<itunes:duration>1:04:33</itunes:duration>
+<post-id xmlns="com-wordpress:feed-additions:1">114916</post-id>	</item>
+		<item>
+		<title>#MorningMonarchy: July 10, 2026</title>
+		<link>https://mediamonarchy.com/20260710morningmonarchy/</link>
+		
+		<dc:creator><![CDATA[James Evan Pilato]]></dc:creator>
+		<pubDate>Fri, 10 Jul 2026 17:35:27 +0000</pubDate>
+				<category><![CDATA[@MediaMonarchy]]></category>
+		<category><![CDATA[#DeepFocus]]></category>
+		<category><![CDATA[#MediaMemes]]></category>
+		<category><![CDATA[#MorningMonarchy]]></category>
+		<category><![CDATA[Alternative News]]></category>
+		<category><![CDATA[beabadoobee]]></category>
+		<category><![CDATA[Deadwood]]></category>
+		<category><![CDATA[Deep Focus]]></category>
+		<category><![CDATA[Dr. Phoxotic]]></category>
+		<category><![CDATA[media memes]]></category>
+		<category><![CDATA[Media Monarchy]]></category>
+		<category><![CDATA[Morning Monarchy]]></category>
+		<category><![CDATA[morrissey]]></category>
+		<category><![CDATA[MP3]]></category>
+		<category><![CDATA[Podcast]]></category>
+		<category><![CDATA[Song Of The Day]]></category>
+		<category><![CDATA[This Day In History]]></category>
+		<guid isPermaLink="false">https://mediamonarchy.com/?p=114757</guid>
+
+					<description><![CDATA[Hello hell, absurd copyright and order without law + this day in history w/VP Biden won't stop Israel attack on Iran and our song of the day by Dr. Phoxotic on your #MorningMonarchy for July 10, 2026.]]></description>
+		
+		
+				<enclosure url="https://mediamonarchy.com/wp-content/uploads/2026/07/20260710_MorningMonarchy.mp3" length="46147207" type="audio/mpeg" />
+
+				<itunes:episodeType>full</itunes:episodeType>
+		<itunes:explicit>false</itunes:explicit>
+		<itunes:duration>1:03:53</itunes:duration>
+<post-id xmlns="com-wordpress:feed-additions:1">114757</post-id>	</item>
+		<item>
+		<title>#NewWorldNextWeek: Who Wants to Live Forever? (Video)</title>
+		<link>https://mediamonarchy.com/nwnw636-video/</link>
+		
+		<dc:creator><![CDATA[James Evan Pilato]]></dc:creator>
+		<pubDate>Fri, 10 Jul 2026 00:18:00 +0000</pubDate>
+				<category><![CDATA[@MediaMonarchy]]></category>
+		<category><![CDATA[#NewWorldNextWeek]]></category>
+		<category><![CDATA[Alternative News]]></category>
+		<category><![CDATA[Corbett Report]]></category>
+		<category><![CDATA[Media Monarchy]]></category>
+		<category><![CDATA[New World Next Week]]></category>
+		<category><![CDATA[Podcast]]></category>
+		<category><![CDATA[Video]]></category>
+		<guid isPermaLink="false">https://mediamonarchy.com/?p=114858</guid>
+
+					<description><![CDATA[NATO racketeers descend on Ankara; the Tyler Robinson spectacle captivates America; and anti-aging biohacker gets incurable disease.]]></description>
+		
+		
+				<enclosure url="https://mediamonarchy.com/wp-content/uploads/2026/07/20260709_NewWorldNextWeek636.mp4" length="62637273" type="video/mp4" />
+
+				<itunes:episodeType>full</itunes:episodeType>
+		<itunes:explicit>false</itunes:explicit>
+<post-id xmlns="com-wordpress:feed-additions:1">114858</post-id>	</item>
+		<item>
+		<title>#NewWorldNextWeek: NATO Summits, Assassination Trials, Deathless Billionaires (Audio)</title>
+		<link>https://mediamonarchy.com/nwnw636-audio/</link>
+		
+		<dc:creator><![CDATA[James Evan Pilato]]></dc:creator>
+		<pubDate>Fri, 10 Jul 2026 00:17:00 +0000</pubDate>
+				<category><![CDATA[@MediaMonarchy]]></category>
+		<category><![CDATA[#NewWorldNextWeek]]></category>
+		<category><![CDATA[Alternative News]]></category>
+		<category><![CDATA[Corbett Report]]></category>
+		<category><![CDATA[Media Monarchy]]></category>
+		<category><![CDATA[MP3]]></category>
+		<category><![CDATA[New World Next Week]]></category>
+		<category><![CDATA[Podcast]]></category>
+		<guid isPermaLink="false">https://mediamonarchy.com/?p=114896</guid>
+
+					<description><![CDATA[NATO racketeers descend on Ankara; the Tyler Robinson spectacle captivates America; and anti-aging biohacker gets incurable disease.]]></description>
+		
+		
+				<enclosure url="https://mediamonarchy.com/wp-content/uploads/2026/07/20260709_NewWorldNextWeek636.mp3" length="19092783" type="audio/mpeg" />
+
+				<itunes:episodeType>full</itunes:episodeType>
+		<itunes:explicit>false</itunes:explicit>
+		<itunes:duration>22:09</itunes:duration>
+<post-id xmlns="com-wordpress:feed-additions:1">114896</post-id>	</item>
+		<item>
+		<title>#MorningMonarchy: July 9, 2026</title>
+		<link>https://mediamonarchy.com/20260709morningmonarchy/</link>
+		
+		<dc:creator><![CDATA[James Evan Pilato]]></dc:creator>
+		<pubDate>Thu, 09 Jul 2026 17:47:03 +0000</pubDate>
+				<category><![CDATA[@MediaMonarchy]]></category>
+		<category><![CDATA[#HolyHexes]]></category>
+		<category><![CDATA[#MorningMonarchy]]></category>
+		<category><![CDATA[Alternative News]]></category>
+		<category><![CDATA[Francis' Scream]]></category>
+		<category><![CDATA[Holy Hexes]]></category>
+		<category><![CDATA[Media Monarchy]]></category>
+		<category><![CDATA[Morning Monarchy]]></category>
+		<category><![CDATA[MP3]]></category>
+		<category><![CDATA[Podcast]]></category>
+		<category><![CDATA[Song Of The Day]]></category>
+		<category><![CDATA[This Day In History]]></category>
+		<guid isPermaLink="false">https://mediamonarchy.com/?p=114756</guid>
+
+					<description><![CDATA[Zombie squirrels, skydiver's body found in field and pardon my boner + this day in history w/Elizardbeast at the UN and our song of the day by Francis' Scream on your #MorningMonarchy for July 9, 2026.]]></description>
+		
+		
+				<enclosure url="https://mediamonarchy.com/wp-content/uploads/2026/07/20260709_MorningMonarchy.mp3" length="47288885" type="audio/mpeg" />
+
+				<itunes:episodeType>full</itunes:episodeType>
+		<itunes:explicit>false</itunes:explicit>
+		<itunes:duration>1:05:34</itunes:duration>
+<post-id xmlns="com-wordpress:feed-additions:1">114756</post-id>	</item>
+		<item>
+		<title>#MorningMonarchy: July 8, 2026</title>
+		<link>https://mediamonarchy.com/20260708morningmonarchy/</link>
+		
+		<dc:creator><![CDATA[James Evan Pilato]]></dc:creator>
+		<pubDate>Wed, 08 Jul 2026 17:31:40 +0000</pubDate>
+				<category><![CDATA[@MediaMonarchy]]></category>
+		<category><![CDATA[#FoodWorldOrder]]></category>
+		<category><![CDATA[#MorningMonarchy]]></category>
+		<category><![CDATA[Alternative News]]></category>
+		<category><![CDATA[Bobby B. Baker]]></category>
+		<category><![CDATA[Food World Order]]></category>
+		<category><![CDATA[Media Monarchy]]></category>
+		<category><![CDATA[Morning Monarchy]]></category>
+		<category><![CDATA[Mounsey Minute]]></category>
+		<category><![CDATA[MP3]]></category>
+		<category><![CDATA[Podcast]]></category>
+		<category><![CDATA[Song Of The Day]]></category>
+		<category><![CDATA[This Day In History]]></category>
+		<guid isPermaLink="false">https://mediamonarchy.com/?p=114755</guid>
+
+					<description><![CDATA[Sad dog Jonah, Gavin's a fungi and David's banning hunting + this day in history w/Deepwater coverup goes Orwellian and our song of the day by Bobby B. Baker on your #MorningMonarchy for July 8, 2026.]]></description>
+		
+		
+				<enclosure url="https://mediamonarchy.com/wp-content/uploads/2026/07/20260708_MorningMonarchy.mp3" length="44100853" type="audio/mpeg" />
+
+				<itunes:episodeType>full</itunes:episodeType>
+		<itunes:explicit>false</itunes:explicit>
+		<itunes:duration>1:01:04</itunes:duration>
+<post-id xmlns="com-wordpress:feed-additions:1">114755</post-id>	</item>
+		<item>
+		<title>#MorningMonarchy: July 7, 2026</title>
+		<link>https://mediamonarchy.com/20260707morningmonarchy/</link>
+		
+		<dc:creator><![CDATA[James Evan Pilato]]></dc:creator>
+		<pubDate>Tue, 07 Jul 2026 17:33:18 +0000</pubDate>
+				<category><![CDATA[@MediaMonarchy]]></category>
+		<category><![CDATA[#CyberSpaceWar]]></category>
+		<category><![CDATA[#MorningMonarchy]]></category>
+		<category><![CDATA[Alternative News]]></category>
+		<category><![CDATA[cyber space war]]></category>
+		<category><![CDATA[Dub Troubles]]></category>
+		<category><![CDATA[Jody Bigfoot]]></category>
+		<category><![CDATA[Media Monarchy]]></category>
+		<category><![CDATA[Morning Monarchy]]></category>
+		<category><![CDATA[MP3]]></category>
+		<category><![CDATA[Podcast]]></category>
+		<category><![CDATA[Song Of The Day]]></category>
+		<category><![CDATA[This Day In History]]></category>
+		<guid isPermaLink="false">https://mediamonarchy.com/?p=114754</guid>
+
+					<description><![CDATA[Grand theft crypto, no CD in physical box and pay of bigs + this day in history w/UK phone hacking and our song of the day by Jody Bigfoot on your #MorningMonarchy for July 7, 2026.]]></description>
+		
+		
+				<enclosure url="https://mediamonarchy.com/wp-content/uploads/2026/07/20260707_MorningMonarchy.mp3" length="44176505" type="audio/mpeg" />
+
+				<itunes:episodeType>full</itunes:episodeType>
+		<itunes:explicit>false</itunes:explicit>
+		<itunes:duration>1:01:13</itunes:duration>
+<post-id xmlns="com-wordpress:feed-additions:1">114754</post-id>	</item>
+		<item>
+		<title>#MorningMonarchy: July 6, 2026</title>
+		<link>https://mediamonarchy.com/20260706morningmonarchy/</link>
+		
+		<dc:creator><![CDATA[James Evan Pilato]]></dc:creator>
+		<pubDate>Mon, 06 Jul 2026 17:30:41 +0000</pubDate>
+				<category><![CDATA[@MediaMonarchy]]></category>
+		<category><![CDATA[#Geopolitiks]]></category>
+		<category><![CDATA[#MorningMonarchy]]></category>
+		<category><![CDATA[Alternative News]]></category>
+		<category><![CDATA[Geopolitiks]]></category>
+		<category><![CDATA[Media Monarchy]]></category>
+		<category><![CDATA[Morning Monarchy]]></category>
+		<category><![CDATA[MP3]]></category>
+		<category><![CDATA[MxPx]]></category>
+		<category><![CDATA[PLAIINS]]></category>
+		<category><![CDATA[Podcast]]></category>
+		<category><![CDATA[Song Of The Day]]></category>
+		<category><![CDATA[The Beach Boys]]></category>
+		<category><![CDATA[The Proclaimers]]></category>
+		<category><![CDATA[This Day In History]]></category>
+		<guid isPermaLink="false">https://mediamonarchy.com/?p=114753</guid>
+
+					<description><![CDATA[America's 250est birthday, the college drop-in and Beijing's skyscraper plane crash mystery + this day in history w/behavior detection officers graduate and our song of the day by The Proclaimers on your #MorningMonarchy for July 6, 2026.]]></description>
+		
+		
+				<enclosure url="https://mediamonarchy.com/wp-content/uploads/2026/07/20260706_MorningMonarchy.mp3" length="42920856" type="audio/mpeg" />
+
+				<itunes:episodeType>full</itunes:episodeType>
+		<itunes:explicit>false</itunes:explicit>
+		<itunes:duration>59:25</itunes:duration>
+<post-id xmlns="com-wordpress:feed-additions:1">114753</post-id>	</item>
+		<item>
+		<title>Semiquincentennial!</title>
+		<link>https://mediamonarchy.com/semiquincentennial/</link>
+		
+		<dc:creator><![CDATA[James Evan Pilato]]></dc:creator>
+		<pubDate>Mon, 29 Jun 2026 15:00:00 +0000</pubDate>
+				<category><![CDATA[@MediaMonarchy]]></category>
+		<category><![CDATA[#CyberSpaceWar]]></category>
+		<category><![CDATA[#FoodWorldOrder]]></category>
+		<category><![CDATA[#Geopolitiks]]></category>
+		<category><![CDATA[#HolyHexes]]></category>
+		<category><![CDATA[#MagazineTime]]></category>
+		<category><![CDATA[#MediaMemes]]></category>
+		<category><![CDATA[#MorningMonarchy]]></category>
+		<category><![CDATA[#NewWorldNextWeek]]></category>
+		<category><![CDATA[#PumpUpThaVolume]]></category>
+		<category><![CDATA[Announcements]]></category>
+		<category><![CDATA[Alternative News]]></category>
+		<category><![CDATA[Media Monarchy]]></category>
+		<category><![CDATA[Morning Monarchy]]></category>
+		<category><![CDATA[MP3]]></category>
+		<category><![CDATA[Music]]></category>
+		<category><![CDATA[Podcast]]></category>
+		<category><![CDATA[Song Of The Day]]></category>
+		<category><![CDATA[This Day In History]]></category>
+		<category><![CDATA[Video]]></category>
+		<guid isPermaLink="false">https://mediamonarchy.com/?p=114664</guid>
+
+					<description><![CDATA[Meanwhile, Monarchy Radio has been going almost non-stop for almost two months. And now we've got the artist/title data displaying on the stream, too!]]></description>
+		
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">114664</post-id>	</item>
+		<item>
+		<title>#MorningMonarchy: June 26, 2026</title>
+		<link>https://mediamonarchy.com/20260626morningmonarchy/</link>
+		
+		<dc:creator><![CDATA[James Evan Pilato]]></dc:creator>
+		<pubDate>Fri, 26 Jun 2026 18:04:22 +0000</pubDate>
+				<category><![CDATA[@MediaMonarchy]]></category>
+		<category><![CDATA[#AlbumAnalysis]]></category>
+		<category><![CDATA[#MediaMemes]]></category>
+		<category><![CDATA[#MorningMonarchy]]></category>
+		<category><![CDATA[Album Analysis]]></category>
+		<category><![CDATA[Alternative News]]></category>
+		<category><![CDATA[Johnny Marr]]></category>
+		<category><![CDATA[media memes]]></category>
+		<category><![CDATA[Media Monarchy]]></category>
+		<category><![CDATA[Morning Monarchy]]></category>
+		<category><![CDATA[MP3]]></category>
+		<category><![CDATA[Podcast]]></category>
+		<category><![CDATA[Song Of The Day]]></category>
+		<category><![CDATA[This Day In History]]></category>
+		<guid isPermaLink="false">https://mediamonarchy.com/?p=114541</guid>
+
+					<description><![CDATA[Awful turns, the hit men and let me up I've had enough + this day in history w/billions for swine flu and our song of the day by Johnny Marr on your #MorningMonarchy for June 26, 2026.]]></description>
+		
+		
+				<enclosure url="https://mediamonarchy.com/wp-content/uploads/2026/06/20260626_MorningMonarchy.mp3" length="59811064" type="audio/mpeg" />
+
+				<itunes:episodeType>full</itunes:episodeType>
+		<itunes:explicit>false</itunes:explicit>
+		<itunes:duration>1:22:51</itunes:duration>
+<post-id xmlns="com-wordpress:feed-additions:1">114541</post-id>	</item>
+		<item>
+		<title>#NewWorldNextWeek: Don&#8217;t Click This Post! News Avoidance On The Rise (Video)</title>
+		<link>https://mediamonarchy.com/nwnw635-video/</link>
+		
+		<dc:creator><![CDATA[James Evan Pilato]]></dc:creator>
+		<pubDate>Fri, 26 Jun 2026 00:18:00 +0000</pubDate>
+				<category><![CDATA[@MediaMonarchy]]></category>
+		<category><![CDATA[#NewWorldNextWeek]]></category>
+		<category><![CDATA[Alternative News]]></category>
+		<category><![CDATA[Corbett Report]]></category>
+		<category><![CDATA[Media Monarchy]]></category>
+		<category><![CDATA[New World Next Week]]></category>
+		<category><![CDATA[Podcast]]></category>
+		<category><![CDATA[Video]]></category>
+		<guid isPermaLink="false">https://mediamonarchy.com/?p=114624</guid>
+
+					<description><![CDATA[News avoidance is on the rise; Hollywood has-beens produce propaganda slop as masses yawn; and it’s time for an update hoedown.]]></description>
+		
+		
+				<enclosure url="https://mediamonarchy.com/wp-content/uploads/2026/06/20260625_NewWorldNextWeek635.mp4" length="68316049" type="video/mp4" />
+
+				<itunes:episodeType>full</itunes:episodeType>
+		<itunes:explicit>false</itunes:explicit>
+<post-id xmlns="com-wordpress:feed-additions:1">114624</post-id>	</item>
+		<item>
+		<title>#NewWorldNextWeek: News Avoision, Agent Spicoli, War Power (Audio)</title>
+		<link>https://mediamonarchy.com/nwnw635-audio/</link>
+		
+		<dc:creator><![CDATA[James Evan Pilato]]></dc:creator>
+		<pubDate>Fri, 26 Jun 2026 00:17:00 +0000</pubDate>
+				<category><![CDATA[@MediaMonarchy]]></category>
+		<category><![CDATA[#NewWorldNextWeek]]></category>
+		<category><![CDATA[Alternative News]]></category>
+		<category><![CDATA[Corbett Report]]></category>
+		<category><![CDATA[Media Monarchy]]></category>
+		<category><![CDATA[MP3]]></category>
+		<category><![CDATA[New World Next Week]]></category>
+		<category><![CDATA[Podcast]]></category>
+		<guid isPermaLink="false">https://mediamonarchy.com/?p=114655</guid>
+
+					<description><![CDATA[News avoidance is on the rise; Hollywood has-beens produce propaganda slop as masses yawn; and it’s time for an update hoedown.]]></description>
+		
+		
+				<enclosure url="https://mediamonarchy.com/wp-content/uploads/2026/06/20260625_NewWorldNextWeek635.mp3" length="20988710" type="audio/mpeg" />
+
+				<itunes:episodeType>full</itunes:episodeType>
+		<itunes:explicit>false</itunes:explicit>
+		<itunes:duration>24:09</itunes:duration>
+<post-id xmlns="com-wordpress:feed-additions:1">114655</post-id>	</item>
+		<item>
+		<title>#MorningMonarchy: June 25, 2026</title>
+		<link>https://mediamonarchy.com/20260625morningmonarchy/</link>
+		
+		<dc:creator><![CDATA[James Evan Pilato]]></dc:creator>
+		<pubDate>Thu, 25 Jun 2026 17:30:35 +0000</pubDate>
+				<category><![CDATA[@MediaMonarchy]]></category>
+		<category><![CDATA[#HolyHexes]]></category>
+		<category><![CDATA[#MorningMonarchy]]></category>
+		<category><![CDATA[Alternative News]]></category>
+		<category><![CDATA[Funkadelic]]></category>
+		<category><![CDATA[Holy Hexes]]></category>
+		<category><![CDATA[marilyn manson]]></category>
+		<category><![CDATA[Media Monarchy]]></category>
+		<category><![CDATA[Morning Monarchy]]></category>
+		<category><![CDATA[MP3]]></category>
+		<category><![CDATA[Podcast]]></category>
+		<category><![CDATA[Song Of The Day]]></category>
+		<category><![CDATA[The Doomstompers]]></category>
+		<category><![CDATA[The Hondells]]></category>
+		<category><![CDATA[This Day In History]]></category>
+		<guid isPermaLink="false">https://mediamonarchy.com/?p=114540</guid>
+
+					<description><![CDATA[Don't worry she's dead, PAiD in full and gay dad + this day in history w/I hope I don't die and our song of the day by Funkadelic on your #MorningMonarchy for June 25, 2026.]]></description>
+		
+		
+				<enclosure url="https://mediamonarchy.com/wp-content/uploads/2026/06/20260625_MorningMonarchy.mp3" length="44758085" type="audio/mpeg" />
+
+				<itunes:episodeType>full</itunes:episodeType>
+		<itunes:explicit>false</itunes:explicit>
+		<itunes:duration>1:02:03</itunes:duration>
+<post-id xmlns="com-wordpress:feed-additions:1">114540</post-id>	</item>
+		<item>
+		<title>#MorningMonarchy: June 24, 2026</title>
+		<link>https://mediamonarchy.com/20260624morningmonarchy/</link>
+		
+		<dc:creator><![CDATA[James Evan Pilato]]></dc:creator>
+		<pubDate>Wed, 24 Jun 2026 17:30:48 +0000</pubDate>
+				<category><![CDATA[@MediaMonarchy]]></category>
+		<category><![CDATA[#FoodWorldOrder]]></category>
+		<category><![CDATA[#MorningMonarchy]]></category>
+		<category><![CDATA[Alex Williams]]></category>
+		<category><![CDATA[Alternative News]]></category>
+		<category><![CDATA[Food World Order]]></category>
+		<category><![CDATA[InfoChammel]]></category>
+		<category><![CDATA[John R. Miller]]></category>
+		<category><![CDATA[Luke Nickle]]></category>
+		<category><![CDATA[Media Monarchy]]></category>
+		<category><![CDATA[Morning Monarchy]]></category>
+		<category><![CDATA[MP3]]></category>
+		<category><![CDATA[Palmyra]]></category>
+		<category><![CDATA[Podcast]]></category>
+		<category><![CDATA[Song Of The Day]]></category>
+		<category><![CDATA[This Day In History]]></category>
+		<guid isPermaLink="false">https://mediamonarchy.com/?p=114539</guid>
+
+					<description><![CDATA[SNAP decisions, country roads and frugal habits + this day in history w/SCOTUS ❤'s GMOs and our song of the day by Luke Nickle on your #MorningMonarchy for June 24, 2026.]]></description>
+		
+		
+				<enclosure url="https://mediamonarchy.com/wp-content/uploads/2026/06/20260624_MorningMonarchy.mp3" length="43391627" type="audio/mpeg" />
+
+				<itunes:episodeType>full</itunes:episodeType>
+		<itunes:explicit>false</itunes:explicit>
+		<itunes:duration>1:00:06</itunes:duration>
+<post-id xmlns="com-wordpress:feed-additions:1">114539</post-id>	</item>
+		<item>
+		<title>#MorningMonarchy: June 23, 2026</title>
+		<link>https://mediamonarchy.com/20260623morningmonarchy/</link>
+		
+		<dc:creator><![CDATA[James Evan Pilato]]></dc:creator>
+		<pubDate>Tue, 23 Jun 2026 17:31:55 +0000</pubDate>
+				<category><![CDATA[@MediaMonarchy]]></category>
+		<category><![CDATA[#CyberSpaceWar]]></category>
+		<category><![CDATA[#MorningMonarchy]]></category>
+		<category><![CDATA[Alternative News]]></category>
+		<category><![CDATA[cyber space war]]></category>
+		<category><![CDATA[L'Avenue]]></category>
+		<category><![CDATA[Media Monarchy]]></category>
+		<category><![CDATA[Morning Monarchy]]></category>
+		<category><![CDATA[MP3]]></category>
+		<category><![CDATA[Natalie Imbruglia]]></category>
+		<category><![CDATA[Norman Sann]]></category>
+		<category><![CDATA[Podcast]]></category>
+		<category><![CDATA[Smooth McGroove]]></category>
+		<category><![CDATA[Song Of The Day]]></category>
+		<category><![CDATA[This Day In History]]></category>
+		<guid isPermaLink="false">https://mediamonarchy.com/?p=114538</guid>
+
+					<description><![CDATA[Streaming frauds, it's in the game and no UFO records + this day in history w/financial canaries and our song of the day by Norman Sann on your #MorningMonarchy for June 23, 2026.]]></description>
+		
+		
+				<enclosure url="https://mediamonarchy.com/wp-content/uploads/2026/06/20260623_MorningMonarchy.mp3" length="43848159" type="audio/mpeg" />
+
+				<itunes:episodeType>full</itunes:episodeType>
+		<itunes:explicit>false</itunes:explicit>
+		<itunes:duration>1:00:46</itunes:duration>
+<post-id xmlns="com-wordpress:feed-additions:1">114538</post-id>	</item>
+		<item>
+		<title>#MorningMonarchy: June 22, 2026</title>
+		<link>https://mediamonarchy.com/20260622morningmonarchy/</link>
+		
+		<dc:creator><![CDATA[James Evan Pilato]]></dc:creator>
+		<pubDate>Mon, 22 Jun 2026 17:42:21 +0000</pubDate>
+				<category><![CDATA[@MediaMonarchy]]></category>
+		<category><![CDATA[#Geopolitiks]]></category>
+		<category><![CDATA[#MorningMonarchy]]></category>
+		<category><![CDATA[Alternative News]]></category>
+		<category><![CDATA[Caroline Rose]]></category>
+		<category><![CDATA[Cream]]></category>
+		<category><![CDATA[Geopolitiks]]></category>
+		<category><![CDATA[Ho99o9]]></category>
+		<category><![CDATA[Media Monarchy]]></category>
+		<category><![CDATA[Morning Monarchy]]></category>
+		<category><![CDATA[MP3]]></category>
+		<category><![CDATA[Podcast]]></category>
+		<category><![CDATA[Song Of The Day]]></category>
+		<category><![CDATA[The Beach Boys]]></category>
+		<category><![CDATA[This Day In History]]></category>
+		<guid isPermaLink="false">https://mediamonarchy.com/?p=114537</guid>
+
+					<description><![CDATA[Boo it again, fret sounds and all bummer long + this day in history w/funds, funds, funds and our song of the day by The Beach Boys on your #MorningMonarchy for June 22, 2026.]]></description>
+		
+		
+				<enclosure url="https://mediamonarchy.com/wp-content/uploads/2026/06/20260622_MorningMonarchy.mp3" length="45225419" type="audio/mpeg" />
+
+				<itunes:episodeType>full</itunes:episodeType>
+		<itunes:explicit>false</itunes:explicit>
+		<itunes:duration>1:02:42</itunes:duration>
+<post-id xmlns="com-wordpress:feed-additions:1">114537</post-id>	</item>
+		<item>
+		<title>A Midsummer Night&#8217;s Stream II</title>
+		<link>https://mediamonarchy.com/a-midsummer-nights-stream-ii/</link>
+		
+		<dc:creator><![CDATA[James Evan Pilato]]></dc:creator>
+		<pubDate>Sat, 20 Jun 2026 13:00:00 +0000</pubDate>
+				<category><![CDATA[@MediaMonarchy]]></category>
+		<category><![CDATA[#PumpUpThaVolume]]></category>
+		<category><![CDATA[Announcements]]></category>
+		<category><![CDATA[Alternative News]]></category>
+		<category><![CDATA[holiday]]></category>
+		<category><![CDATA[Media Monarchy]]></category>
+		<category><![CDATA[MP3]]></category>
+		<category><![CDATA[Music]]></category>
+		<category><![CDATA[Summer solstice]]></category>
+		<category><![CDATA[Video]]></category>
+		<guid isPermaLink="false">https://mediamonarchy.com/?p=114531</guid>
+
+					<description><![CDATA[A marathon DJ set / fundraiser / membership drive!]]></description>
+		
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">114531</post-id>	</item>
+		<item>
+		<title>#MorningMonarchy: June 19, 2026</title>
+		<link>https://mediamonarchy.com/20260619morningmonarchy/</link>
+		
+		<dc:creator><![CDATA[James Evan Pilato]]></dc:creator>
+		<pubDate>Fri, 19 Jun 2026 17:45:26 +0000</pubDate>
+				<category><![CDATA[@MediaMonarchy]]></category>
+		<category><![CDATA[#BookSmarts]]></category>
+		<category><![CDATA[#MediaMemes]]></category>
+		<category><![CDATA[#MorningMonarchy]]></category>
+		<category><![CDATA[Alternative News]]></category>
+		<category><![CDATA[BookSmarts]]></category>
+		<category><![CDATA[media memes]]></category>
+		<category><![CDATA[Media Monarchy]]></category>
+		<category><![CDATA[Michael Jackson]]></category>
+		<category><![CDATA[Morning Monarchy]]></category>
+		<category><![CDATA[MP3]]></category>
+		<category><![CDATA[Podcast]]></category>
+		<category><![CDATA[Song Of The Day]]></category>
+		<category><![CDATA[This Day In History]]></category>
+		<guid isPermaLink="false">https://mediamonarchy.com/?p=114403</guid>
+
+					<description><![CDATA[Shame night, bitter celebrities mocked online and stupid songs + this day in history w/hate crime trends and our song of the day by Michael Jackson on your #MorningMonarchy for June 19, 2026.]]></description>
+		
+		
+				<enclosure url="https://mediamonarchy.com/wp-content/uploads/2026/06/20260619_MorningMonarchy.mp3" length="49467060" type="audio/mpeg" />
+
+				<itunes:episodeType>full</itunes:episodeType>
+		<itunes:explicit>false</itunes:explicit>
+		<itunes:duration>1:08:32</itunes:duration>
+<post-id xmlns="com-wordpress:feed-additions:1">114403</post-id>	</item>
+		<item>
+		<title>#NewWorldNextWeek: War Is Over! If Bibi Wants It (Video)</title>
+		<link>https://mediamonarchy.com/nwnw634-video/</link>
+		
+		<dc:creator><![CDATA[James Evan Pilato]]></dc:creator>
+		<pubDate>Fri, 19 Jun 2026 00:18:00 +0000</pubDate>
+				<category><![CDATA[@MediaMonarchy]]></category>
+		<category><![CDATA[#NewWorldNextWeek]]></category>
+		<category><![CDATA[Alternative News]]></category>
+		<category><![CDATA[Corbett Report]]></category>
+		<category><![CDATA[Media Monarchy]]></category>
+		<category><![CDATA[New World Next Week]]></category>
+		<category><![CDATA[Podcast]]></category>
+		<category><![CDATA[Video]]></category>
+		<guid isPermaLink="false">https://mediamonarchy.com/?p=114488</guid>
+
+					<description><![CDATA[America tries to end the war USrael started; BlackCore exposes Israeli election meddling; and UK moves to ban under-16 social media.]]></description>
+		
+		
+				<enclosure url="https://mediamonarchy.com/wp-content/uploads/2026/06/20260618_NewWorldNextWeek634.mp4" length="63836449" type="video/mp4" />
+
+				<itunes:episodeType>full</itunes:episodeType>
+		<itunes:explicit>false</itunes:explicit>
+<post-id xmlns="com-wordpress:feed-additions:1">114488</post-id>	</item>
+		<item>
+		<title>#NewWorldNextWeek: Lifting Blockades, Secret Avatar Armies, UK Socials Ban (Audio)</title>
+		<link>https://mediamonarchy.com/nwnw634-audio/</link>
+		
+		<dc:creator><![CDATA[James Evan Pilato]]></dc:creator>
+		<pubDate>Fri, 19 Jun 2026 00:17:00 +0000</pubDate>
+				<category><![CDATA[@MediaMonarchy]]></category>
+		<category><![CDATA[#NewWorldNextWeek]]></category>
+		<category><![CDATA[Alternative News]]></category>
+		<category><![CDATA[Corbett Report]]></category>
+		<category><![CDATA[Media Monarchy]]></category>
+		<category><![CDATA[MP3]]></category>
+		<category><![CDATA[New World Next Week]]></category>
+		<category><![CDATA[Podcast]]></category>
+		<guid isPermaLink="false">https://mediamonarchy.com/?p=114524</guid>
+
+					<description><![CDATA[America tries to end the war USrael started; BlackCore exposes Israeli election meddling; and UK moves to ban under-16 social media.]]></description>
+		
+		
+				<enclosure url="https://mediamonarchy.com/wp-content/uploads/2026/06/20260618_NewWorldNextWeek634.mp3" length="19982773" type="audio/mpeg" />
+
+				<itunes:episodeType>full</itunes:episodeType>
+		<itunes:explicit>false</itunes:explicit>
+		<itunes:duration>22:37</itunes:duration>
+<post-id xmlns="com-wordpress:feed-additions:1">114524</post-id>	</item>
+		<item>
+		<title>#MorningMonarchy: June 18, 2026</title>
+		<link>https://mediamonarchy.com/20260618morningmonarchy/</link>
+		
+		<dc:creator><![CDATA[James Evan Pilato]]></dc:creator>
+		<pubDate>Thu, 18 Jun 2026 17:36:19 +0000</pubDate>
+				<category><![CDATA[@MediaMonarchy]]></category>
+		<category><![CDATA[#HolyHexes]]></category>
+		<category><![CDATA[#MorningMonarchy]]></category>
+		<category><![CDATA[Alternative News]]></category>
+		<category><![CDATA[Holy Hexes]]></category>
+		<category><![CDATA[Media Monarchy]]></category>
+		<category><![CDATA[Mobius Loop]]></category>
+		<category><![CDATA[Morning Monarchy]]></category>
+		<category><![CDATA[MP3]]></category>
+		<category><![CDATA[Podcast]]></category>
+		<category><![CDATA[Song Of The Day]]></category>
+		<category><![CDATA[This Day In History]]></category>
+		<category><![CDATA[Zodiacal Zeitgeist]]></category>
+		<guid isPermaLink="false">https://mediamonarchy.com/?p=114402</guid>
+
+					<description><![CDATA[Burning hatred, mythological medicine man and horrific abuse + this day in history w/secret Kennedy files and our song of the day by Mobius Loop on your #MorningMonarchy for June 18, 2026.]]></description>
+		
+		
+				<enclosure url="https://mediamonarchy.com/wp-content/uploads/2026/06/20260618_MorningMonarchy.mp3" length="44129865" type="audio/mpeg" />
+
+				<itunes:episodeType>full</itunes:episodeType>
+		<itunes:explicit>false</itunes:explicit>
+		<itunes:duration>1:01:06</itunes:duration>
+<post-id xmlns="com-wordpress:feed-additions:1">114402</post-id>	</item>
+		<item>
+		<title>#MorningMonarchy: June 17, 2026</title>
+		<link>https://mediamonarchy.com/20260617morningmonarchy/</link>
+		
+		<dc:creator><![CDATA[James Evan Pilato]]></dc:creator>
+		<pubDate>Wed, 17 Jun 2026 17:30:56 +0000</pubDate>
+				<category><![CDATA[@MediaMonarchy]]></category>
+		<category><![CDATA[#FoodWorldOrder]]></category>
+		<category><![CDATA[#MorningMonarchy]]></category>
+		<category><![CDATA[#WeedWorldOrder]]></category>
+		<category><![CDATA[Alternative News]]></category>
+		<category><![CDATA[Food World Order]]></category>
+		<category><![CDATA[Jay Farrar]]></category>
+		<category><![CDATA[Larry Hale and The Hub City Ramblers]]></category>
+		<category><![CDATA[Media Monarchy]]></category>
+		<category><![CDATA[Morning Monarchy]]></category>
+		<category><![CDATA[MP3]]></category>
+		<category><![CDATA[Podcast]]></category>
+		<category><![CDATA[Son Volt]]></category>
+		<category><![CDATA[Song Of The Day]]></category>
+		<category><![CDATA[This Day In History]]></category>
+		<category><![CDATA[weed world order]]></category>
+		<guid isPermaLink="false">https://mediamonarchy.com/?p=114401</guid>
+
+					<description><![CDATA[Quarantine zones, vamos chicharróns and elevated THC levels + this day in history w/vast riches of minerals and our song of the day by Son Volt on your #MorningMonarchy for June 17, 2026.]]></description>
+		
+		
+				<enclosure url="https://mediamonarchy.com/wp-content/uploads/2026/06/20260617_MorningMonarchy.mp3" length="43954325" type="audio/mpeg" />
+
+				<itunes:episodeType>full</itunes:episodeType>
+		<itunes:explicit>false</itunes:explicit>
+		<itunes:duration>1:00:54</itunes:duration>
+<post-id xmlns="com-wordpress:feed-additions:1">114401</post-id>	</item>
+		<item>
+		<title>#MorningMonarchy: June 16, 2026</title>
+		<link>https://mediamonarchy.com/20260616morningmonarchy/</link>
+		
+		<dc:creator><![CDATA[James Evan Pilato]]></dc:creator>
+		<pubDate>Tue, 16 Jun 2026 17:32:13 +0000</pubDate>
+				<category><![CDATA[@MediaMonarchy]]></category>
+		<category><![CDATA[#CyberSpaceWar]]></category>
+		<category><![CDATA[#MorningMonarchy]]></category>
+		<category><![CDATA[Alternative News]]></category>
+		<category><![CDATA[cyber space war]]></category>
+		<category><![CDATA[Drake]]></category>
+		<category><![CDATA[Media Monarchy]]></category>
+		<category><![CDATA[Morning Monarchy]]></category>
+		<category><![CDATA[MP3]]></category>
+		<category><![CDATA[Podcast]]></category>
+		<category><![CDATA[Song Of The Day]]></category>
+		<category><![CDATA[This Day In History]]></category>
+		<category><![CDATA[Vince Staples]]></category>
+		<guid isPermaLink="false">https://mediamonarchy.com/?p=114400</guid>
+
+					<description><![CDATA[Sweeping social media bans, 99 bubbles and revealing evidence + this day in history w/missing sunspot activity and our song of the day by Vince Staples on your #MorningMonarchy for June 16, 2026.]]></description>
+		
+		
+				<enclosure url="https://mediamonarchy.com/wp-content/uploads/2026/06/20260616_MorningMonarchy.mp3" length="44874399" type="audio/mpeg" />
+
+				<itunes:episodeType>full</itunes:episodeType>
+		<itunes:explicit>false</itunes:explicit>
+		<itunes:duration>1:02:10</itunes:duration>
+<post-id xmlns="com-wordpress:feed-additions:1">114400</post-id>	</item>
+		<item>
+		<title>#MorningMonarchy: June 15, 2026</title>
+		<link>https://mediamonarchy.com/20260615morningmonarchy/</link>
+		
+		<dc:creator><![CDATA[James Evan Pilato]]></dc:creator>
+		<pubDate>Mon, 15 Jun 2026 17:31:21 +0000</pubDate>
+				<category><![CDATA[@MediaMonarchy]]></category>
+		<category><![CDATA[#Geopolitiks]]></category>
+		<category><![CDATA[#MorningMonarchy]]></category>
+		<category><![CDATA[Alternative News]]></category>
+		<category><![CDATA[Cheekface]]></category>
+		<category><![CDATA[Ferris Bueller's Day Off]]></category>
+		<category><![CDATA[Geopolitiks]]></category>
+		<category><![CDATA[James Harden]]></category>
+		<category><![CDATA[Jon Spencer]]></category>
+		<category><![CDATA[Media Monarchy]]></category>
+		<category><![CDATA[Michael Stipe]]></category>
+		<category><![CDATA[Morning Monarchy]]></category>
+		<category><![CDATA[MP3]]></category>
+		<category><![CDATA[NBA]]></category>
+		<category><![CDATA[New York Knicks]]></category>
+		<category><![CDATA[Podcast]]></category>
+		<category><![CDATA[prince harry]]></category>
+		<category><![CDATA[Song Of The Day]]></category>
+		<category><![CDATA[The Rolling Stones]]></category>
+		<category><![CDATA[This Day In History]]></category>
+		<category><![CDATA[Zac Brown Band]]></category>
+		<guid isPermaLink="false">https://mediamonarchy.com/?p=114399</guid>
+
+					<description><![CDATA[Title droughts, world cupped and a great peace deal + this day in history w/comprehensive immigration reform and our song of the day by Cheekface on your #MorningMonarchy for June 15, 2026.]]></description>
+		
+		
+				<enclosure url="https://mediamonarchy.com/wp-content/uploads/2026/06/20260615_MorningMonarchy.mp3" length="43244673" type="audio/mpeg" />
+
+				<itunes:episodeType>full</itunes:episodeType>
+		<itunes:explicit>false</itunes:explicit>
+		<itunes:duration>59:55</itunes:duration>
+<post-id xmlns="com-wordpress:feed-additions:1">114399</post-id>	</item>
+		<item>
+		<title>#MorningMonarchy: June 12, 2026</title>
+		<link>https://mediamonarchy.com/202606012morningmonarchy/</link>
+		
+		<dc:creator><![CDATA[James Evan Pilato]]></dc:creator>
+		<pubDate>Fri, 12 Jun 2026 17:58:13 +0000</pubDate>
+				<category><![CDATA[@MediaMonarchy]]></category>
+		<category><![CDATA[#DeepFocus]]></category>
+		<category><![CDATA[#MediaMemes]]></category>
+		<category><![CDATA[#MorningMonarchy]]></category>
+		<category><![CDATA[Alternative News]]></category>
+		<category><![CDATA[Deep Focus]]></category>
+		<category><![CDATA[media memes]]></category>
+		<category><![CDATA[Media Monarchy]]></category>
+		<category><![CDATA[Morning Monarchy]]></category>
+		<category><![CDATA[MP3]]></category>
+		<category><![CDATA[paul mccartney]]></category>
+		<category><![CDATA[Podcast]]></category>
+		<category><![CDATA[Song Of The Day]]></category>
+		<category><![CDATA[This Day In History]]></category>
+		<guid isPermaLink="false">https://mediamonarchy.com/?p=114263</guid>
+
+					<description><![CDATA[Deception of a generation, tone deaf goop and the searcher + this day in history w/Dando sues General Motors and our song of the day by Paul McCartney on your #MorningMonarchy for June 12, 2026.]]></description>
+		
+		
+				<enclosure url="https://mediamonarchy.com/wp-content/uploads/2026/06/20260612_MorningMonarchy.mp3" length="54223369" type="audio/mpeg" />
+
+				<itunes:episodeType>full</itunes:episodeType>
+		<itunes:explicit>false</itunes:explicit>
+		<itunes:duration>1:15:10</itunes:duration>
+<post-id xmlns="com-wordpress:feed-additions:1">114263</post-id>	</item>
+		<item>
+		<title>#NextWorldNextWeek: Is Your iPhone Birth Control? (Video)</title>
+		<link>https://mediamonarchy.com/nwnw633-video/</link>
+		
+		<dc:creator><![CDATA[James Evan Pilato]]></dc:creator>
+		<pubDate>Fri, 12 Jun 2026 00:18:00 +0000</pubDate>
+				<category><![CDATA[@MediaMonarchy]]></category>
+		<category><![CDATA[#NewWorldNextWeek]]></category>
+		<category><![CDATA[Alternative News]]></category>
+		<category><![CDATA[Corbett Report]]></category>
+		<category><![CDATA[Media Monarchy]]></category>
+		<category><![CDATA[New World Next Week]]></category>
+		<category><![CDATA[Podcast]]></category>
+		<category><![CDATA[Video]]></category>
+		<guid isPermaLink="false">https://mediamonarchy.com/?p=114345</guid>
+
+					<description><![CDATA[The new world screwworm helps the fake meat agenda; Gates is in the hot seat again over Epstein links; and a new study suggests iPhones cause plunging birth rates.]]></description>
+		
+		
+				<enclosure url="https://mediamonarchy.com/wp-content/uploads/2026/06/20260611_NewWorldNextWeek633.mp4" length="57262369" type="video/mp4" />
+
+				<itunes:episodeType>full</itunes:episodeType>
+		<itunes:explicit>false</itunes:explicit>
+<post-id xmlns="com-wordpress:feed-additions:1">114345</post-id>	</item>
+		<item>
+		<title>#NextWorldNextWeek: Screw World Next Week, Hidden Viral Influencer, Steve Jobs Ruined Your Sex Life (Audio)</title>
+		<link>https://mediamonarchy.com/nwnw633-audio/</link>
+		
+		<dc:creator><![CDATA[James Evan Pilato]]></dc:creator>
+		<pubDate>Fri, 12 Jun 2026 00:17:00 +0000</pubDate>
+				<category><![CDATA[@MediaMonarchy]]></category>
+		<category><![CDATA[#NewWorldNextWeek]]></category>
+		<category><![CDATA[Alternative News]]></category>
+		<category><![CDATA[Corbett Report]]></category>
+		<category><![CDATA[Media Monarchy]]></category>
+		<category><![CDATA[MP3]]></category>
+		<category><![CDATA[New World Next Week]]></category>
+		<category><![CDATA[Podcast]]></category>
+		<guid isPermaLink="false">https://mediamonarchy.com/?p=114386</guid>
+
+					<description><![CDATA[The new world screwworm helps the fake meat agenda; Gates is in the hot seat again over Epstein links; and a new study suggests iPhones cause plunging birth rates.]]></description>
+		
+		
+				<enclosure url="https://mediamonarchy.com/wp-content/uploads/2026/06/20260611_NewWorldNextWeek633.mp3" length="17932441" type="audio/mpeg" />
+
+				<itunes:episodeType>full</itunes:episodeType>
+		<itunes:explicit>false</itunes:explicit>
+		<itunes:duration>20:15</itunes:duration>
+<post-id xmlns="com-wordpress:feed-additions:1">114386</post-id>	</item>
+		<item>
+		<title>#MorningMonarchy: June 11, 2026</title>
+		<link>https://mediamonarchy.com/20260611morningmonarchy/</link>
+		
+		<dc:creator><![CDATA[James Evan Pilato]]></dc:creator>
+		<pubDate>Thu, 11 Jun 2026 17:29:05 +0000</pubDate>
+				<category><![CDATA[@MediaMonarchy]]></category>
+		<category><![CDATA[#HolyHexes]]></category>
+		<category><![CDATA[#MorningMonarchy]]></category>
+		<category><![CDATA[Alternative News]]></category>
+		<category><![CDATA[Holy Hexes]]></category>
+		<category><![CDATA[Media Monarchy]]></category>
+		<category><![CDATA[Morning Monarchy]]></category>
+		<category><![CDATA[MP3]]></category>
+		<category><![CDATA[Podcast]]></category>
+		<category><![CDATA[Rostam]]></category>
+		<category><![CDATA[Song Of The Day]]></category>
+		<category><![CDATA[This Day In History]]></category>
+		<guid isPermaLink="false">https://mediamonarchy.com/?p=114262</guid>
+
+					<description><![CDATA[Wrongful death suit, why so stabby and illegally banned + this day in history w/Foxconn suicides and our song of the day by Rostam on your #MorningMonarchy for June 11, 2026.]]></description>
+		
+		
+				<enclosure url="https://mediamonarchy.com/wp-content/uploads/2026/06/20260611_MorningMonarchy.mp3" length="44348251" type="audio/mpeg" />
+
+				<itunes:episodeType>full</itunes:episodeType>
+		<itunes:explicit>false</itunes:explicit>
+		<itunes:duration>1:01:28</itunes:duration>
+<post-id xmlns="com-wordpress:feed-additions:1">114262</post-id>	</item>
+		<item>
+		<title>#MorningMonarchy: June 10, 2026</title>
+		<link>https://mediamonarchy.com/20260610morningmonarchy/</link>
+		
+		<dc:creator><![CDATA[James Evan Pilato]]></dc:creator>
+		<pubDate>Wed, 10 Jun 2026 17:30:23 +0000</pubDate>
+				<category><![CDATA[@MediaMonarchy]]></category>
+		<category><![CDATA[#FoodWorldOrder]]></category>
+		<category><![CDATA[#MorningMonarchy]]></category>
+		<category><![CDATA[Alternative News]]></category>
+		<category><![CDATA[Clifton Hicks]]></category>
+		<category><![CDATA[Food World Order]]></category>
+		<category><![CDATA[Hard Archive]]></category>
+		<category><![CDATA[Johnny Paycheck]]></category>
+		<category><![CDATA[Larry Hale and The Hub City Ramblers]]></category>
+		<category><![CDATA[Media Monarchy]]></category>
+		<category><![CDATA[Morning Monarchy]]></category>
+		<category><![CDATA[Mounsey Minute]]></category>
+		<category><![CDATA[MP3]]></category>
+		<category><![CDATA[Podcast]]></category>
+		<category><![CDATA[Song Of The Day]]></category>
+		<category><![CDATA[This Day In History]]></category>
+		<guid isPermaLink="false">https://mediamonarchy.com/?p=114261</guid>
+
+					<description><![CDATA[Data center moral panic, spring-chi on the edge of summer and specialty restaurant chains + this day in history w/Iran faces nuclear sanctions and our song of the day by Johnny Paycheck on your #MorningMonarchy for June 10, 2026.]]></description>
+		
+		
+				<enclosure url="https://mediamonarchy.com/wp-content/uploads/2026/06/20260610_MorningMonarchy.mp3" length="45034709" type="audio/mpeg" />
+
+				<itunes:episodeType>full</itunes:episodeType>
+		<itunes:explicit>false</itunes:explicit>
+		<itunes:duration>1:02:23</itunes:duration>
+<post-id xmlns="com-wordpress:feed-additions:1">114261</post-id>	</item>
+		<item>
+		<title>#MorningMonarchy: June 9, 2026</title>
+		<link>https://mediamonarchy.com/20260609morningmonarchy/</link>
+		
+		<dc:creator><![CDATA[James Evan Pilato]]></dc:creator>
+		<pubDate>Tue, 09 Jun 2026 17:29:28 +0000</pubDate>
+				<category><![CDATA[@MediaMonarchy]]></category>
+		<category><![CDATA[#CyberSpaceWar]]></category>
+		<category><![CDATA[#MorningMonarchy]]></category>
+		<category><![CDATA[Alternative News]]></category>
+		<category><![CDATA[Boards Of Canada]]></category>
+		<category><![CDATA[cyber space war]]></category>
+		<category><![CDATA[Drake]]></category>
+		<category><![CDATA[Jo-DBL]]></category>
+		<category><![CDATA[Media Monarchy]]></category>
+		<category><![CDATA[Morning Monarchy]]></category>
+		<category><![CDATA[MP3]]></category>
+		<category><![CDATA[Podcast]]></category>
+		<category><![CDATA[Song Of The Day]]></category>
+		<category><![CDATA[This Day In History]]></category>
+		<category><![CDATA[Trevor Something]]></category>
+		<guid isPermaLink="false">https://mediamonarchy.com/?p=114260</guid>
+
+					<description><![CDATA[Boosting unsubstantiated claims, the lost levels and disclosure ghey + this day in history w/Saturn worship in pop culture and our song of the day by Jo-DBL on your #MorningMonarchy for June 9, 2026.]]></description>
+		
+		
+				<enclosure url="https://mediamonarchy.com/wp-content/uploads/2026/06/20260609_MorningMonarchy.mp3" length="43698117" type="audio/mpeg" />
+
+				<itunes:episodeType>full</itunes:episodeType>
+		<itunes:explicit>false</itunes:explicit>
+		<itunes:duration>1:00:32</itunes:duration>
+<post-id xmlns="com-wordpress:feed-additions:1">114260</post-id>	</item>
+		<item>
+		<title>#MorningMonarchy: June 8, 2026</title>
+		<link>https://mediamonarchy.com/20260608morningmonarchy/</link>
+		
+		<dc:creator><![CDATA[James Evan Pilato]]></dc:creator>
+		<pubDate>Mon, 08 Jun 2026 17:48:26 +0000</pubDate>
+				<category><![CDATA[@MediaMonarchy]]></category>
+		<category><![CDATA[#Geopolitiks]]></category>
+		<category><![CDATA[#MorningMonarchy]]></category>
+		<category><![CDATA[Alternative News]]></category>
+		<category><![CDATA[Arctic Monkeys]]></category>
+		<category><![CDATA[Geopolitiks]]></category>
+		<category><![CDATA[media bear]]></category>
+		<category><![CDATA[Media Monarchy]]></category>
+		<category><![CDATA[Morning Monarchy]]></category>
+		<category><![CDATA[MP3]]></category>
+		<category><![CDATA[MUNA]]></category>
+		<category><![CDATA[Podcast]]></category>
+		<category><![CDATA[Song Of The Day]]></category>
+		<category><![CDATA[The Last Dinner Party]]></category>
+		<category><![CDATA[This Day In History]]></category>
+		<guid isPermaLink="false">https://mediamonarchy.com/?p=114259</guid>
+
+					<description><![CDATA[Races loaded, never bring a knife to a track meet and Dr. Jill medicine woman + this day in history w/habeus corpsed up and our song of the day by MUNA on your #MorningMonarchy for June 8, 2026.]]></description>
+		
+		
+				<enclosure url="https://mediamonarchy.com/wp-content/uploads/2026/06/20260608_MorningMonarchy.mp3" length="45204722" type="audio/mpeg" />
+
+				<itunes:episodeType>full</itunes:episodeType>
+		<itunes:explicit>false</itunes:explicit>
+		<itunes:duration>1:02:39</itunes:duration>
+<post-id xmlns="com-wordpress:feed-additions:1">114259</post-id>	</item>
+		<item>
+		<title>#MorningMonarchy: June 5, 2026</title>
+		<link>https://mediamonarchy.com/20260605morningmonarchy/</link>
+		
+		<dc:creator><![CDATA[James Evan Pilato]]></dc:creator>
+		<pubDate>Fri, 05 Jun 2026 18:00:54 +0000</pubDate>
+				<category><![CDATA[@MediaMonarchy]]></category>
+		<category><![CDATA[#MagazineTime]]></category>
+		<category><![CDATA[#MediaMemes]]></category>
+		<category><![CDATA[#MorningMonarchy]]></category>
+		<category><![CDATA[Alternative News]]></category>
+		<category><![CDATA[media memes]]></category>
+		<category><![CDATA[Media Monarchy]]></category>
+		<category><![CDATA[Modest Mouse]]></category>
+		<category><![CDATA[Morning Monarchy]]></category>
+		<category><![CDATA[MP3]]></category>
+		<category><![CDATA[Podcast]]></category>
+		<category><![CDATA[Song Of The Day]]></category>
+		<category><![CDATA[This Day In History]]></category>
+		<category><![CDATA[Tom MacDonald]]></category>
+		<category><![CDATA[Tom Petty]]></category>
+		<guid isPermaLink="false">https://mediamonarchy.com/?p=114212</guid>
+
+					<description><![CDATA[It took two, twice as hard and southern accents + this day in history w/Kill Bill killed and our song of the day by Tom MacDonald on your #MorningMonarchy for June 5, 2026.]]></description>
+		
+		
+				<enclosure url="https://mediamonarchy.com/wp-content/uploads/2026/06/20260605_MorningMonarchy.mp3" length="55852769" type="audio/mpeg" />
+
+				<itunes:episodeType>full</itunes:episodeType>
+		<itunes:explicit>false</itunes:explicit>
+		<itunes:duration>1:17:28</itunes:duration>
+<post-id xmlns="com-wordpress:feed-additions:1">114212</post-id>	</item>
+		<item>
+		<title>#NewWorldNextWorld: AI Is Diagnosing People With A Made Up Disease (Video)</title>
+		<link>https://mediamonarchy.com/nwnw632-video/</link>
+		
+		<dc:creator><![CDATA[James Evan Pilato]]></dc:creator>
+		<pubDate>Fri, 05 Jun 2026 00:18:00 +0000</pubDate>
+				<category><![CDATA[@MediaMonarchy]]></category>
+		<category><![CDATA[#NewWorldNextWeek]]></category>
+		<category><![CDATA[Alternative News]]></category>
+		<category><![CDATA[Corbett Report]]></category>
+		<category><![CDATA[Media Monarchy]]></category>
+		<category><![CDATA[New World Next Week]]></category>
+		<category><![CDATA[Podcast]]></category>
+		<category><![CDATA[Video]]></category>
+		<guid isPermaLink="false">https://mediamonarchy.com/?p=114192</guid>
+
+					<description><![CDATA[Freedom Williams destroys in epic toilet rant; euthanasia is bad...unless it's by the government; and AI is diagnosing people with made up diseases.]]></description>
+		
+		
+				<enclosure url="https://mediamoanrchy.com/wp-content/uploads/2026/06/20260604_NewWorldNextWeek632.mp4" length="5242880" type="video/mp4" />
+
+				<itunes:episodeType>full</itunes:episodeType>
+		<itunes:explicit>false</itunes:explicit>
+<post-id xmlns="com-wordpress:feed-additions:1">114192</post-id>	</item>
+		<item>
+		<title>#NewWorldNextWeek: Toilet Rants, Dr. Manias, Euthanasia Activists (Audio)</title>
+		<link>https://mediamonarchy.com/nwnw632-audio/</link>
+		
+		<dc:creator><![CDATA[James Evan Pilato]]></dc:creator>
+		<pubDate>Fri, 05 Jun 2026 00:17:00 +0000</pubDate>
+				<category><![CDATA[@MediaMonarchy]]></category>
+		<category><![CDATA[#NewWorldNextWeek]]></category>
+		<category><![CDATA[Alternative News]]></category>
+		<category><![CDATA[Corbett Report]]></category>
+		<category><![CDATA[Media Monarchy]]></category>
+		<category><![CDATA[MP3]]></category>
+		<category><![CDATA[New World Next Week]]></category>
+		<category><![CDATA[Podcast]]></category>
+		<guid isPermaLink="false">https://mediamonarchy.com/?p=114235</guid>
+
+					<description><![CDATA[Freedom Williams destroys in epic toilet rant; euthanasia is bad...unless it's by the government; and AI is diagnosing people with made up diseases.]]></description>
+		
+		
+				<enclosure url="https://mediamonarchy.com/wp-content/uploads/2026/06/20260604_NewWorldNextWeek632.mp3" length="19054898" type="audio/mpeg" />
+
+				<itunes:episodeType>full</itunes:episodeType>
+		<itunes:explicit>false</itunes:explicit>
+		<itunes:duration>21:57</itunes:duration>
+<post-id xmlns="com-wordpress:feed-additions:1">114235</post-id>	</item>
+		<item>
+		<title>#MorningMonarchy: June 4, 2026</title>
+		<link>https://mediamonarchy.com/20260604morningmonarchy/</link>
+		
+		<dc:creator><![CDATA[James Evan Pilato]]></dc:creator>
+		<pubDate>Thu, 04 Jun 2026 17:31:18 +0000</pubDate>
+				<category><![CDATA[@MediaMonarchy]]></category>
+		<category><![CDATA[#HolyHexes]]></category>
+		<category><![CDATA[#MorningMonarchy]]></category>
+		<category><![CDATA[Alternative News]]></category>
+		<category><![CDATA[Holy Hexes]]></category>
+		<category><![CDATA[Marlon Craft]]></category>
+		<category><![CDATA[Media Monarchy]]></category>
+		<category><![CDATA[Morning Monarchy]]></category>
+		<category><![CDATA[MP3]]></category>
+		<category><![CDATA[Podcast]]></category>
+		<category><![CDATA[Song Of The Day]]></category>
+		<category><![CDATA[This Day In History]]></category>
+		<guid isPermaLink="false">https://mediamonarchy.com/?p=114194</guid>
+
+					<description><![CDATA[Godlike powers, Killdozer day and Barney Frank's brothel + this day in history w/Belgian truth bombs and our song of the day by Marlon Craft on your #MorningMonarchy for June 4, 2026.]]></description>
+		
+		
+				<enclosure url="https://mediamonarchy.com/wp-content/uploads/2026/06/20260604_MorningMonarchy.mp3" length="46758838" type="audio/mpeg" />
+
+				<itunes:episodeType>full</itunes:episodeType>
+		<itunes:explicit>false</itunes:explicit>
+		<itunes:duration>1:04:44</itunes:duration>
+<post-id xmlns="com-wordpress:feed-additions:1">114194</post-id>	</item>
+		<item>
+		<title>#MorningMonarchy: June 3, 2026</title>
+		<link>https://mediamonarchy.com/20260603morningmonarchy/</link>
+		
+		<dc:creator><![CDATA[James Evan Pilato]]></dc:creator>
+		<pubDate>Wed, 03 Jun 2026 17:50:02 +0000</pubDate>
+				<category><![CDATA[@MediaMonarchy]]></category>
+		<category><![CDATA[#FoodWorldOrder]]></category>
+		<category><![CDATA[#MorningMonarchy]]></category>
+		<category><![CDATA[Alternative News]]></category>
+		<category><![CDATA[Fast Heart Mart]]></category>
+		<category><![CDATA[Food World Order]]></category>
+		<category><![CDATA[Media Monarchy]]></category>
+		<category><![CDATA[Morning Monarchy]]></category>
+		<category><![CDATA[MP3]]></category>
+		<category><![CDATA[Podcast]]></category>
+		<category><![CDATA[Song Of The Day]]></category>
+		<category><![CDATA[This Day In History]]></category>
+		<guid isPermaLink="false">https://mediamonarchy.com/?p=114171</guid>
+
+					<description><![CDATA[Bixonimania, JiMMYBARs and good mosquitoes + this day in history w/The Max is back and our song of the day by Fast Heart Mart on your #MorningMonarchy for June 3, 2026.]]></description>
+		
+		
+				<enclosure url="https://mediamonarchy.com/wp-content/uploads/2026/06/20260603_MorningMonarchy.mp3" length="44960260" type="audio/mpeg" />
+
+				<itunes:episodeType>full</itunes:episodeType>
+		<itunes:explicit>false</itunes:explicit>
+		<itunes:duration>1:02:18</itunes:duration>
+<post-id xmlns="com-wordpress:feed-additions:1">114171</post-id>	</item>
+		<item>
+		<title>#MorningMonarchy: June 2, 2026</title>
+		<link>https://mediamonarchy.com/20260602morningmonarchy/</link>
+		
+		<dc:creator><![CDATA[James Evan Pilato]]></dc:creator>
+		<pubDate>Tue, 02 Jun 2026 17:36:26 +0000</pubDate>
+				<category><![CDATA[@MediaMonarchy]]></category>
+		<category><![CDATA[#CyberSpaceWar]]></category>
+		<category><![CDATA[#MorningMonarchy]]></category>
+		<category><![CDATA[Alternative News]]></category>
+		<category><![CDATA[Boards Of Canada]]></category>
+		<category><![CDATA[cyber space war]]></category>
+		<category><![CDATA[Four Tet]]></category>
+		<category><![CDATA[Media Monarchy]]></category>
+		<category><![CDATA[Morning Monarchy]]></category>
+		<category><![CDATA[MP3]]></category>
+		<category><![CDATA[Podcast]]></category>
+		<category><![CDATA[Song Of The Day]]></category>
+		<category><![CDATA[TEED]]></category>
+		<category><![CDATA[The Neighborhood Kids]]></category>
+		<category><![CDATA[This Day In History]]></category>
+		<category><![CDATA[Totally Enormous Extinct Dinosaurs]]></category>
+		<guid isPermaLink="false">https://mediamonarchy.com/?p=114142</guid>
+
+					<description><![CDATA[Midterm challenges, climbing horror games and space race wars + this day in history w/plot line predictions and our song of the day by The Neighborhood Kids on your #MorningMonarchy for June 2, 2026.]]></description>
+		
+		
+				<enclosure url="https://mediamonarchy.com/wp-content/uploads/2026/06/20260602_MorningMonarchy.mp3" length="44172347" type="audio/mpeg" />
+
+				<itunes:episodeType>full</itunes:episodeType>
+		<itunes:explicit>false</itunes:explicit>
+		<itunes:duration>1:01:11</itunes:duration>
+<post-id xmlns="com-wordpress:feed-additions:1">114142</post-id>	</item>
+		<item>
+		<title>#MorningMonarchy: June 1, 2026</title>
+		<link>https://mediamonarchy.com/20260601morningmonarchy/</link>
+		
+		<dc:creator><![CDATA[James Evan Pilato]]></dc:creator>
+		<pubDate>Mon, 01 Jun 2026 17:11:00 +0000</pubDate>
+				<category><![CDATA[@MediaMonarchy]]></category>
+		<category><![CDATA[#Geopolitiks]]></category>
+		<category><![CDATA[#MorningMonarchy]]></category>
+		<category><![CDATA[Alternative News]]></category>
+		<category><![CDATA[DMA's]]></category>
+		<category><![CDATA[Geopolitiks]]></category>
+		<category><![CDATA[Media Monarchy]]></category>
+		<category><![CDATA[Morning Monarchy]]></category>
+		<category><![CDATA[MP3]]></category>
+		<category><![CDATA[Muse]]></category>
+		<category><![CDATA[Podcast]]></category>
+		<category><![CDATA[Song Of The Day]]></category>
+		<category><![CDATA[The Black Crowes]]></category>
+		<category><![CDATA[The King Blues]]></category>
+		<category><![CDATA[This Day In History]]></category>
+		<category><![CDATA[Whiskey Myers]]></category>
+		<guid isPermaLink="false">https://mediamonarchy.com/?p=114099</guid>
+
+					<description><![CDATA[Monopoly verdicts, detention centers and storming the castles + this day in history w/The Ledge on Willis Tower and our song of the day by The King Blues on your #MorningMonarchy for June 1, 2026.]]></description>
+		
+		
+				<enclosure url="https://mediamonarchy.com/wp-content/uploads/2026/06/20260601_MorningMonarchy.mp3" length="5242880" type="audio/mpeg" />
+
+				<itunes:episodeType>full</itunes:episodeType>
+		<itunes:explicit>false</itunes:explicit>
+<post-id xmlns="com-wordpress:feed-additions:1">114099</post-id>	</item>
+		<item>
+		<title>No Morning Shows This Memorial Week</title>
+		<link>https://mediamonarchy.com/no-morning-shows-this-memorial-week/</link>
+		
+		<dc:creator><![CDATA[James Evan Pilato]]></dc:creator>
+		<pubDate>Tue, 26 May 2026 02:31:16 +0000</pubDate>
+				<category><![CDATA[@MediaMonarchy]]></category>
+		<category><![CDATA[#CyberSpaceWar]]></category>
+		<category><![CDATA[#FoodWorldOrder]]></category>
+		<category><![CDATA[#Geopolitiks]]></category>
+		<category><![CDATA[#HolyHexes]]></category>
+		<category><![CDATA[#MediaMemes]]></category>
+		<category><![CDATA[#MorningMonarchy]]></category>
+		<category><![CDATA[#NewWorldNextWeek]]></category>
+		<category><![CDATA[#PumpUpThaVolume]]></category>
+		<category><![CDATA[Announcements]]></category>
+		<category><![CDATA[Alternative News]]></category>
+		<category><![CDATA[Media Monarchy]]></category>
+		<category><![CDATA[Morning Monarchy]]></category>
+		<category><![CDATA[MP3]]></category>
+		<category><![CDATA[Music]]></category>
+		<category><![CDATA[Podcast]]></category>
+		<category><![CDATA[Song Of The Day]]></category>
+		<category><![CDATA[This Day In History]]></category>
+		<category><![CDATA[Video]]></category>
+		<guid isPermaLink="false">https://mediamonarchy.com/?p=114070</guid>
+
+					<description><![CDATA[Meanwhile, the Monarchy radio stream has been going non-stop for over two weeks. And now we've got the artist/title data displaying on the stream, too!]]></description>
+		
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">114070</post-id>	</item>
+		<item>
+		<title>#MorningMonarchy: May 22, 2026</title>
+		<link>https://mediamonarchy.com/20260522morningmonarchy/</link>
+		
+		<dc:creator><![CDATA[James Evan Pilato]]></dc:creator>
+		<pubDate>Fri, 22 May 2026 17:43:52 +0000</pubDate>
+				<category><![CDATA[@MediaMonarchy]]></category>
+		<category><![CDATA[#MediaMemes]]></category>
+		<category><![CDATA[#MorningMonarchy]]></category>
+		<category><![CDATA[Album Analysis]]></category>
+		<category><![CDATA[Alternative News]]></category>
+		<category><![CDATA[beastie boys]]></category>
+		<category><![CDATA[media memes]]></category>
+		<category><![CDATA[Media Monarchy]]></category>
+		<category><![CDATA[Morning Monarchy]]></category>
+		<category><![CDATA[morrissey]]></category>
+		<category><![CDATA[MP3]]></category>
+		<category><![CDATA[Podcast]]></category>
+		<category><![CDATA[Song Of The Day]]></category>
+		<category><![CDATA[The Rolling Stones]]></category>
+		<category><![CDATA[This Day In History]]></category>
+		<guid isPermaLink="false">https://mediamonarchy.com/?p=113928</guid>
+
+					<description><![CDATA[NASCAR crash, fugly sluts and the monsters of pig alley + this day in history w/Mueller gets grilled and our song of the day by Beastie Boys on your #MorningMonarchy for May 22, 2026.]]></description>
+		
+		
+				<enclosure url="https://mediamonarchy.com/wp-content/uploads/2026/05/20260522_MorningMonarchy.mp3" length="51955124" type="audio/mpeg" />
+
+				<itunes:episodeType>full</itunes:episodeType>
+		<itunes:explicit>false</itunes:explicit>
+		<itunes:duration>1:12:02</itunes:duration>
+<post-id xmlns="com-wordpress:feed-additions:1">113928</post-id>	</item>
+		<item>
+		<title>#NewWorldNextWeek: Stop Hiring Humans! (Video)</title>
+		<link>https://mediamonarchy.com/nwnw631-video/</link>
+		
+		<dc:creator><![CDATA[James Evan Pilato]]></dc:creator>
+		<pubDate>Fri, 22 May 2026 00:18:00 +0000</pubDate>
+				<category><![CDATA[@MediaMonarchy]]></category>
+		<category><![CDATA[#NewWorldNextWeek]]></category>
+		<category><![CDATA[Alternative News]]></category>
+		<category><![CDATA[Corbett Report]]></category>
+		<category><![CDATA[Media Monarchy]]></category>
+		<category><![CDATA[New World Next Week]]></category>
+		<category><![CDATA[Podcast]]></category>
+		<category><![CDATA[Video]]></category>
+		<guid isPermaLink="false">https://mediamonarchy.com/?p=114011</guid>
+
+					<description><![CDATA[Massie loses to Israel; AI firm tells people to stop hiring humans; and Fender commits brand suicide.]]></description>
+		
+		
+				<enclosure url="https://mediamonarchy.com/wp-content/uploads/2026/05/20260521_NewWorldNextWeek631.mp4" length="66978504" type="video/mp4" />
+
+				<itunes:episodeType>full</itunes:episodeType>
+		<itunes:explicit>false</itunes:explicit>
+<post-id xmlns="com-wordpress:feed-additions:1">114011</post-id>	</item>
+		<item>
+		<title>#NewWorldNextWeek: Classy Massie, Stop Hiring Humans, Join The Guitarmy (Audio)</title>
+		<link>https://mediamonarchy.com/nwnw631-audio/</link>
+		
+		<dc:creator><![CDATA[James Evan Pilato]]></dc:creator>
+		<pubDate>Fri, 22 May 2026 00:17:00 +0000</pubDate>
+				<category><![CDATA[@MediaMonarchy]]></category>
+		<category><![CDATA[#NewWorldNextWeek]]></category>
+		<category><![CDATA[Alternative News]]></category>
+		<category><![CDATA[Corbett Report]]></category>
+		<category><![CDATA[Media Monarchy]]></category>
+		<category><![CDATA[MP3]]></category>
+		<category><![CDATA[New World Next Week]]></category>
+		<category><![CDATA[Podcast]]></category>
+		<guid isPermaLink="false">https://mediamonarchy.com/?p=114063</guid>
+
+					<description><![CDATA[Massie loses to Israel; AI firm tells people to stop hiring humans; and Fender commits brand suicide.]]></description>
+		
+		
+				<enclosure url="https://mediamonarchy.com/wp-content/uploads/2026/05/20260521_NewWorldNextWeek631.mp3" length="20550868" type="audio/mpeg" />
+
+				<itunes:episodeType>full</itunes:episodeType>
+		<itunes:explicit>false</itunes:explicit>
+		<itunes:duration>23:55</itunes:duration>
+<post-id xmlns="com-wordpress:feed-additions:1">114063</post-id>	</item>
+		<item>
+		<title>#MorningMonarchy: May 21, 2026</title>
+		<link>https://mediamonarchy.com/20260521morningmonarchy/</link>
+		
+		<dc:creator><![CDATA[James Evan Pilato]]></dc:creator>
+		<pubDate>Thu, 21 May 2026 17:44:15 +0000</pubDate>
+				<category><![CDATA[@MediaMonarchy]]></category>
+		<category><![CDATA[#HolyHexes]]></category>
+		<category><![CDATA[#MorningMonarchy]]></category>
+		<category><![CDATA[Alternative News]]></category>
+		<category><![CDATA[Holy Hexes]]></category>
+		<category><![CDATA[Media Monarchy]]></category>
+		<category><![CDATA[Morning Monarchy]]></category>
+		<category><![CDATA[MP3]]></category>
+		<category><![CDATA[Podcast]]></category>
+		<category><![CDATA[Song Of The Day]]></category>
+		<category><![CDATA[The Doomstompers]]></category>
+		<category><![CDATA[This Day In History]]></category>
+		<category><![CDATA[Zodiacal Zeitgeist]]></category>
+		<guid isPermaLink="false">https://mediamonarchy.com/?p=113927</guid>
+
+					<description><![CDATA[Sole survivor, planetary party poopers and Uncle Tim + this day in history w/Finkelstein flame wars and our song of the day by The Doomstompers on your #MorningMonarchy for May 21, 2026.]]></description>
+		
+		
+				<enclosure url="https://mediamonarchy.com/wp-content/uploads/2026/05/20260521_MorningMonarchy.mp3" length="50918352" type="audio/mpeg" />
+
+				<itunes:episodeType>full</itunes:episodeType>
+		<itunes:explicit>false</itunes:explicit>
+		<itunes:duration>1:10:32</itunes:duration>
+<post-id xmlns="com-wordpress:feed-additions:1">113927</post-id>	</item>
+		<item>
+		<title>#MorningMonarchy: May 20, 2026</title>
+		<link>https://mediamonarchy.com/20260520morningmonarchy/</link>
+		
+		<dc:creator><![CDATA[James Evan Pilato]]></dc:creator>
+		<pubDate>Wed, 20 May 2026 17:47:57 +0000</pubDate>
+				<category><![CDATA[@MediaMonarchy]]></category>
+		<category><![CDATA[#FoodWorldOrder]]></category>
+		<category><![CDATA[#MorningMonarchy]]></category>
+		<category><![CDATA[#WeedWorldOrder]]></category>
+		<category><![CDATA[Abigail Spanberger]]></category>
+		<category><![CDATA[Afroman]]></category>
+		<category><![CDATA[Alternative News]]></category>
+		<category><![CDATA[ben & jerry's]]></category>
+		<category><![CDATA[Chandra Levy]]></category>
+		<category><![CDATA[china]]></category>
+		<category><![CDATA[cocaine]]></category>
+		<category><![CDATA[Curtis Lovejoy]]></category>
+		<category><![CDATA[Donald Trump]]></category>
+		<category><![CDATA[farms]]></category>
+		<category><![CDATA[Food World Order]]></category>
+		<category><![CDATA[Gary Condit]]></category>
+		<category><![CDATA[japan]]></category>
+		<category><![CDATA[kim kardashian]]></category>
+		<category><![CDATA[Luke Combs]]></category>
+		<category><![CDATA[Magnum]]></category>
+		<category><![CDATA[Media Monarchy]]></category>
+		<category><![CDATA[medical marijuana]]></category>
+		<category><![CDATA[Megan Moroney]]></category>
+		<category><![CDATA[Morning Monarchy]]></category>
+		<category><![CDATA[MP3]]></category>
+		<category><![CDATA[oregon]]></category>
+		<category><![CDATA[Patrick Morrisey]]></category>
+		<category><![CDATA[Podcast]]></category>
+		<category><![CDATA[Song Of The Day]]></category>
+		<category><![CDATA[Steven Keene]]></category>
+		<category><![CDATA[Sushi]]></category>
+		<category><![CDATA[This Day In History]]></category>
+		<category><![CDATA[ufology]]></category>
+		<category><![CDATA[weed world order]]></category>
+		<category><![CDATA[Yukmouth]]></category>
+		<guid isPermaLink="false">https://mediamonarchy.com/?p=113926</guid>
+
+					<description><![CDATA[Floating solar projects, China ag deals and ganjasaurus rex + this day in history w/McStocks and our song of the day by Steven Keene on your #MorningMonarchy for May 20, 2026.]]></description>
+		
+		
+				<enclosure url="https://mediamonarchy.com/wp-content/uploads/2026/05/20260520_MorningMonarchy.mp3" length="47468437" type="audio/mpeg" />
+
+				<itunes:episodeType>full</itunes:episodeType>
+		<itunes:explicit>false</itunes:explicit>
+		<itunes:duration>1:05:49</itunes:duration>
+<post-id xmlns="com-wordpress:feed-additions:1">113926</post-id>	</item>
+		<item>
+		<title>#MorningMonarchy: May 19, 2026</title>
+		<link>https://mediamonarchy.com/20260519morningmonarchy/</link>
+		
+		<dc:creator><![CDATA[James Evan Pilato]]></dc:creator>
+		<pubDate>Tue, 19 May 2026 17:40:02 +0000</pubDate>
+				<category><![CDATA[@MediaMonarchy]]></category>
+		<category><![CDATA[#CyberSpaceWar]]></category>
+		<category><![CDATA[#MorningMonarchy]]></category>
+		<category><![CDATA[Alternative News]]></category>
+		<category><![CDATA[Blooded The Brave]]></category>
+		<category><![CDATA[cyber space war]]></category>
+		<category><![CDATA[Media Monarchy]]></category>
+		<category><![CDATA[Morning Monarchy]]></category>
+		<category><![CDATA[MP3]]></category>
+		<category><![CDATA[Podcast]]></category>
+		<category><![CDATA[Song Of The Day]]></category>
+		<category><![CDATA[This Day In History]]></category>
+		<guid isPermaLink="false">https://mediamonarchy.com/?p=113925</guid>
+
+					<description><![CDATA[Trim jobs, chip factories and a fairly bright light source + this day in history w/Veitch v. Canada and our song of the day by Blooded The Brave on your #MorningMonarchy for May 19, 2026.]]></description>
+		
+		
+				<enclosure url="https://mediamonarchy.com/wp-content/uploads/2026/05/20260519_MorningMonarchy.mp3" length="43539968" type="audio/mpeg" />
+
+				<itunes:episodeType>full</itunes:episodeType>
+		<itunes:explicit>false</itunes:explicit>
+		<itunes:duration>1:00:23</itunes:duration>
+<post-id xmlns="com-wordpress:feed-additions:1">113925</post-id>	</item>
+		<item>
+		<title>#MorningMonarchy: May 18, 2026</title>
+		<link>https://mediamonarchy.com/20260518morningmonarchy/</link>
+		
+		<dc:creator><![CDATA[James Evan Pilato]]></dc:creator>
+		<pubDate>Mon, 18 May 2026 17:44:42 +0000</pubDate>
+				<category><![CDATA[@MediaMonarchy]]></category>
+		<category><![CDATA[#Geopolitiks]]></category>
+		<category><![CDATA[#MorningMonarchy]]></category>
+		<category><![CDATA[Alternative News]]></category>
+		<category><![CDATA[Cheekface]]></category>
+		<category><![CDATA[Geopolitiks]]></category>
+		<category><![CDATA[Media Monarchy]]></category>
+		<category><![CDATA[Morning Monarchy]]></category>
+		<category><![CDATA[MP3]]></category>
+		<category><![CDATA[Podcast]]></category>
+		<category><![CDATA[Song Of The Day]]></category>
+		<category><![CDATA[This Day In History]]></category>
+		<guid isPermaLink="false">https://mediamonarchy.com/?p=113924</guid>
+
+					<description><![CDATA[Eurotrash visions, heartland rallies and sped limits + this day in history w/Wolfowitz resigns and our song of the day by Cheekface on your #MorningMonarchy for May 18, 2026.]]></description>
+		
+		
+				<enclosure url="https://mediamonarchy.com/wp-content/uploads/2026/05/20260518_MorningMonarchy.mp3" length="43273353" type="audio/mpeg" />
+
+				<itunes:episodeType>full</itunes:episodeType>
+		<itunes:explicit>false</itunes:explicit>
+		<itunes:duration>1:00:00</itunes:duration>
+<post-id xmlns="com-wordpress:feed-additions:1">113924</post-id>	</item>
+		<item>
+		<title>#NewWorldNextWeek: It&#8217;s Time To Change The Birdcage Liner! (Video)</title>
+		<link>https://mediamonarchy.com/nwnw630-video/</link>
+		
+		<dc:creator><![CDATA[James Evan Pilato]]></dc:creator>
+		<pubDate>Fri, 15 May 2026 00:18:00 +0000</pubDate>
+				<category><![CDATA[@MediaMonarchy]]></category>
+		<category><![CDATA[#NewWorldNextWeek]]></category>
+		<category><![CDATA[Alternative News]]></category>
+		<category><![CDATA[Corbett Report]]></category>
+		<category><![CDATA[Media Monarchy]]></category>
+		<category><![CDATA[New World Next Week]]></category>
+		<category><![CDATA[Podcast]]></category>
+		<category><![CDATA[Video]]></category>
+		<guid isPermaLink="false">https://mediamonarchy.com/?p=113914</guid>
+
+					<description><![CDATA[The hantavirus psyop rolls on; the UK changes the Starmer birdcage liner; and AI enshittification is here!]]></description>
+		
+		
+				<enclosure url="https://mediamonarchy.com/wp-content/uploads/2026/05/20260514_NewWorldNextWeek630.mp4" length="69019588" type="video/mp4" />
+
+				<itunes:episodeType>full</itunes:episodeType>
+		<itunes:explicit>false</itunes:explicit>
+<post-id xmlns="com-wordpress:feed-additions:1">113914</post-id>	</item>
+		<item>
+		<title>#NewWorldNextWeek: Hantavirus Scares, Federal Deck Chairs, AI Safety Institutes (Audio)</title>
+		<link>https://mediamonarchy.com/nwnw630-audio/</link>
+		
+		<dc:creator><![CDATA[James Evan Pilato]]></dc:creator>
+		<pubDate>Fri, 15 May 2026 00:17:00 +0000</pubDate>
+				<category><![CDATA[@MediaMonarchy]]></category>
+		<category><![CDATA[#NewWorldNextWeek]]></category>
+		<category><![CDATA[Alternative News]]></category>
+		<category><![CDATA[Corbett Report]]></category>
+		<category><![CDATA[Media Monarchy]]></category>
+		<category><![CDATA[MP3]]></category>
+		<category><![CDATA[New World Next Week]]></category>
+		<category><![CDATA[Podcast]]></category>
+		<guid isPermaLink="false">https://mediamonarchy.com/?p=113916</guid>
+
+					<description><![CDATA[The hantavirus psyop rolls on; the UK changes the Starmer birdcage liner; and AI enshittification is here!]]></description>
+		
+		
+				<enclosure url="https://mediamonarchy.com/wp-content/uploads/2026/05/20260514_NewWorldNextWeek630.mp3" length="21645369" type="audio/mpeg" />
+
+				<itunes:episodeType>full</itunes:episodeType>
+		<itunes:explicit>false</itunes:explicit>
+		<itunes:duration>24:36</itunes:duration>
+<post-id xmlns="com-wordpress:feed-additions:1">113916</post-id>	</item>
+		<item>
+		<title>Disc Jockeying Live Like a Regular Radio Station</title>
+		<link>https://mediamonarchy.com/disc-jockeying-experiment/</link>
+		
+		<dc:creator><![CDATA[James Evan Pilato]]></dc:creator>
+		<pubDate>Tue, 12 May 2026 03:17:17 +0000</pubDate>
+				<category><![CDATA[@MediaMonarchy]]></category>
+		<category><![CDATA[Announcements]]></category>
+		<category><![CDATA[Media Monarchy]]></category>
+		<guid isPermaLink="false">https://mediamonarchy.com/?p=113907</guid>
+
+					<description><![CDATA[Top Jimmy needs a change! I'm disc jockeying live all week like a regular ol' radio station - no podcasts, but we're streaming non-stop.]]></description>
+		
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">113907</post-id>	</item>
+	</channel>
+</rss>

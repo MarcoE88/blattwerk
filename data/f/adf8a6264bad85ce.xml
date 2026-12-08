@@ -1,0 +1,280 @@
+<?xml version="1.0" encoding="UTF-8"?><rss version="2.0"
+	xmlns:content="http://purl.org/rss/1.0/modules/content/"
+	xmlns:wfw="http://wellformedweb.org/CommentAPI/"
+	xmlns:dc="http://purl.org/dc/elements/1.1/"
+	xmlns:atom="http://www.w3.org/2005/Atom"
+	xmlns:sy="http://purl.org/rss/1.0/modules/syndication/"
+	xmlns:slash="http://purl.org/rss/1.0/modules/slash/"
+	xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd"
+xmlns:podcast="https://podcastindex.org/namespace/1.0"
+xmlns:rawvoice="https://blubrry.com/developer/rawvoice-rss/"
+>
+
+<channel>
+	<title>Page 13 &#8211; The Corbett Report</title>
+	<atom:link href="https://corbettreport.com/feed/?paged=13" rel="self" type="application/rss+xml" />
+	<link>https://corbettreport.com</link>
+	<description>Open Source Intelligence News</description>
+	<lastBuildDate>Thu, 09 Apr 2026 22:12:33 +0000</lastBuildDate>
+	<language>en-US</language>
+	<sy:updatePeriod>
+	hourly	</sy:updatePeriod>
+	<sy:updateFrequency>
+	1	</sy:updateFrequency>
+	
+
+<image>
+	<url>https://corbettreport.com/wp-content/uploads/2016/10/cropped-podcastlogonewnew-32x32.jpg</url>
+	<title>Page 13 &#8211; The Corbett Report</title>
+	<link>https://corbettreport.com</link>
+	<width>32</width>
+	<height>32</height>
+</image> 
+	<atom:link rel="hub" href="https://pubsubhubbub.appspot.com/" />
+	<itunes:author>James Corbett</itunes:author>
+	<itunes:explicit>false</itunes:explicit>
+	<itunes:image href="https://corbettreport.com/wp-content/uploads/2024/02/podcastlogo2024.jpg" />
+	<itunes:owner>
+		<itunes:name>James Corbett</itunes:name>
+		<itunes:email>corbett@corbettreport.com</itunes:email>
+	</itunes:owner>
+	<copyright>The Corbett Report</copyright>
+	<podcast:license>The Corbett Report</podcast:license>
+	<podcast:medium>podcast</podcast:medium>
+	<image>
+		<title>Page 13 &#8211; The Corbett Report</title>
+		<url>https://corbettreport.com/wp-content/uploads/2024/02/podcastlogo2024.jpg</url>
+		<link>https://corbettreport.com</link>
+	</image>
+	<podcast:podping usesPodping="true" />
+	<item>
+		<title>Episode 497 &#8211; The &#8220;Multipolar World Order&#8221; IS the New World Order!</title>
+		<link>https://corbettreport.com/the-multipolar-world-order-is-the-new-world-order/</link>
+					<comments>https://corbettreport.com/the-multipolar-world-order-is-the-new-world-order/#comments</comments>
+		
+		<dc:creator><![CDATA[Corbett]]></dc:creator>
+		<pubDate>Sun, 05 Apr 2026 23:58:38 +0000</pubDate>
+				<category><![CDATA[Podcasts]]></category>
+		<category><![CDATA[Videos]]></category>
+		<category><![CDATA[brics]]></category>
+		<category><![CDATA[globalism]]></category>
+		<category><![CDATA[world government]]></category>
+		<guid isPermaLink="false">https://corbettreport.com/?p=276325</guid>
+
+					<description><![CDATA[Are you suffering from multipolaritis? Today on The Corbett Report, Professor Dr. James Corbett serves up a hefty dose of the reality-based medicine that will cure you of this terrible affliction.]]></description>
+		
+					<wfw:commentRss>https://corbettreport.com/the-multipolar-world-order-is-the-new-world-order/feed/</wfw:commentRss>
+			<slash:comments>44</slash:comments>
+		
+				<enclosure url="https://www.corbettreport.com/mp3/episode497_multipolar_world_order.mp3" length="38498562" type="audio/mpeg" />
+
+				<itunes:episodeType>full</itunes:episodeType>
+		<itunes:duration>52:11</itunes:duration>
+	</item>
+		<item>
+		<title>April Open Thread (2026)</title>
+		<link>https://corbettreport.com/april-open-thread-2026/</link>
+					<comments>https://corbettreport.com/april-open-thread-2026/#comments</comments>
+		
+		<dc:creator><![CDATA[Corbett]]></dc:creator>
+		<pubDate>Sun, 05 Apr 2026 09:14:07 +0000</pubDate>
+				<category><![CDATA[Articles]]></category>
+		<category><![CDATA[open thread]]></category>
+		<guid isPermaLink="false">https://corbettreport.com/?p=276319</guid>
+
+					<description><![CDATA[It's time for the April open thread! Let's solve the world's problems!]]></description>
+		
+					<wfw:commentRss>https://corbettreport.com/april-open-thread-2026/feed/</wfw:commentRss>
+			<slash:comments>98</slash:comments>
+		
+		
+			</item>
+		<item>
+		<title>Interview 2010 &#8211; Won&#8217;t Government Save Us From The Smartphone Zombies?! (NWNW #625)</title>
+		<link>https://corbettreport.com/nwnw625/</link>
+					<comments>https://corbettreport.com/nwnw625/#comments</comments>
+		
+		<dc:creator><![CDATA[Corbett]]></dc:creator>
+		<pubDate>Thu, 02 Apr 2026 23:35:49 +0000</pubDate>
+				<category><![CDATA[Interviews]]></category>
+		<category><![CDATA[NWNW]]></category>
+		<category><![CDATA[Videos]]></category>
+		<category><![CDATA[digital id]]></category>
+		<category><![CDATA[genetic engineering]]></category>
+		<category><![CDATA[who]]></category>
+		<guid isPermaLink="false">https://corbettreport.com/?p=276310</guid>
+
+					<description><![CDATA[This week on New World Next Week: the WHO wants to cattle tag the tax cattle with digital wallet; AI maps the trillion-gene universe; and Big Tech addiction rulings pave the way for age verification laws.]]></description>
+		
+					<wfw:commentRss>https://corbettreport.com/nwnw625/feed/</wfw:commentRss>
+			<slash:comments>21</slash:comments>
+		
+				<enclosure url="https://www.corbettreport.com/mp3/2026-04-02_James_Evan_Pilato.mp3" length="15624417" type="audio/mpeg" />
+
+				<itunes:episodeType>full</itunes:episodeType>
+		<itunes:duration>21:21</itunes:duration>
+	</item>
+		<item>
+		<title>Libertas.Earth &#8211; #SolutionsWatch</title>
+		<link>https://corbettreport.com/solutionswatch-libertas/</link>
+					<comments>https://corbettreport.com/solutionswatch-libertas/#comments</comments>
+		
+		<dc:creator><![CDATA[Corbett]]></dc:creator>
+		<pubDate>Wed, 01 Apr 2026 22:06:10 +0000</pubDate>
+				<category><![CDATA[Solutions Watch]]></category>
+		<category><![CDATA[Videos]]></category>
+		<category><![CDATA[activism]]></category>
+		<category><![CDATA[political philosophy]]></category>
+		<guid isPermaLink="false">https://corbettreport.com/?p=276250</guid>
+
+					<description><![CDATA[Today James introduces Libertas.Earth, a new home page for The Philosophy of Liberty video that people can use to spread the word about human freedom.]]></description>
+		
+					<wfw:commentRss>https://corbettreport.com/solutionswatch-libertas/feed/</wfw:commentRss>
+			<slash:comments>27</slash:comments>
+		
+				<enclosure url="https://www.corbettreport.com/mp3/solutionswatch-libertas.mp3" length="26929957" type="audio/mpeg" />
+
+				<itunes:episodeType>full</itunes:episodeType>
+		<itunes:duration>49:02</itunes:duration>
+	</item>
+		<item>
+		<title>How to Create a COMPLETELY FICTIONAL Terror Hysteria! &#8211; #PropagandaWatch</title>
+		<link>https://corbettreport.com/how-to-create-a-completely-fictional-terror-hysteria-propagandawatch/</link>
+					<comments>https://corbettreport.com/how-to-create-a-completely-fictional-terror-hysteria-propagandawatch/#comments</comments>
+		
+		<dc:creator><![CDATA[Corbett]]></dc:creator>
+		<pubDate>Tue, 31 Mar 2026 22:58:32 +0000</pubDate>
+				<category><![CDATA[Propaganda Watch]]></category>
+		<category><![CDATA[Videos]]></category>
+		<category><![CDATA[false flag]]></category>
+		<category><![CDATA[iran]]></category>
+		<category><![CDATA[terrorism]]></category>
+		<guid isPermaLink="false">https://corbettreport.com/?p=276242</guid>
+
+					<description><![CDATA[On today's special edition of Propaganda Watch (remember that series?), James deconstructs the latest wave of terror hysteria in real time.]]></description>
+		
+					<wfw:commentRss>https://corbettreport.com/how-to-create-a-completely-fictional-terror-hysteria-propagandawatch/feed/</wfw:commentRss>
+			<slash:comments>19</slash:comments>
+		
+				<enclosure url="https://www.corbettreport.com/mp3/propagandawatch-falseflag.mp3" length="19351829" type="audio/mpeg" />
+
+				<itunes:episodeType>full</itunes:episodeType>
+		<itunes:duration>26:17</itunes:duration>
+	</item>
+		<item>
+		<title>Episode 496 &#8211; The Most Important Bet You&#8217;ve Never Heard Of</title>
+		<link>https://corbettreport.com/the-most-important-bet-youve-never-heard-of/</link>
+					<comments>https://corbettreport.com/the-most-important-bet-youve-never-heard-of/#comments</comments>
+		
+		<dc:creator><![CDATA[Corbett]]></dc:creator>
+		<pubDate>Mon, 30 Mar 2026 22:53:44 +0000</pubDate>
+				<category><![CDATA[Podcasts]]></category>
+		<category><![CDATA[Videos]]></category>
+		<category><![CDATA[depopulation]]></category>
+		<category><![CDATA[overpopulation]]></category>
+		<guid isPermaLink="false">https://corbettreport.com/?p=276145</guid>
+
+					<description><![CDATA[Today James fills in the missing pieces about the most important bet you've never heard of and what it tells us about the value of human life.]]></description>
+		
+					<wfw:commentRss>https://corbettreport.com/the-most-important-bet-youve-never-heard-of/feed/</wfw:commentRss>
+			<slash:comments>30</slash:comments>
+		
+				<enclosure url="https://www.corbettreport.com/mp3/episode496_the_bet.mp3" length="34984921" type="audio/mpeg" />
+
+				<itunes:episodeType>full</itunes:episodeType>
+		<itunes:duration>48:07</itunes:duration>
+	</item>
+		<item>
+		<title>Happy 80th, ENIAC!</title>
+		<link>https://corbettreport.com/happy-80th-eniac/</link>
+					<comments>https://corbettreport.com/happy-80th-eniac/#comments</comments>
+		
+		<dc:creator><![CDATA[Corbett]]></dc:creator>
+		<pubDate>Sun, 29 Mar 2026 11:02:20 +0000</pubDate>
+				<category><![CDATA[Newsletter]]></category>
+		<category><![CDATA[history]]></category>
+		<guid isPermaLink="false">https://corbettreport.com/?p=276143</guid>
+
+					<description><![CDATA[Today, let's take a look at the rise of the computer, what it means, and where the human/computer symbiosis is going from here.]]></description>
+		
+					<wfw:commentRss>https://corbettreport.com/happy-80th-eniac/feed/</wfw:commentRss>
+			<slash:comments>31</slash:comments>
+		
+		
+			</item>
+		<item>
+		<title>Interview 2009 &#8211; Rothschild Raided Over Epstein Ties (NWNW #624)</title>
+		<link>https://corbettreport.com/nwnw624/</link>
+					<comments>https://corbettreport.com/nwnw624/#comments</comments>
+		
+		<dc:creator><![CDATA[Corbett]]></dc:creator>
+		<pubDate>Fri, 27 Mar 2026 00:29:12 +0000</pubDate>
+				<category><![CDATA[Interviews]]></category>
+		<category><![CDATA[NWNW]]></category>
+		<category><![CDATA[Videos]]></category>
+		<category><![CDATA[epstein]]></category>
+		<category><![CDATA[military-industrial complex]]></category>
+		<category><![CDATA[rothschild]]></category>
+		<category><![CDATA[tsa]]></category>
+		<guid isPermaLink="false">https://corbettreport.com/?p=276229</guid>
+
+					<description><![CDATA[This week on New World Next Week: the US fixes the DHS' TSA problem with ICE; the blood money flows as the war machine fires up the new grift; and Rothschild bank raided over Epstein.]]></description>
+		
+					<wfw:commentRss>https://corbettreport.com/nwnw624/feed/</wfw:commentRss>
+			<slash:comments>17</slash:comments>
+		
+				<enclosure url="https://www.corbettreport.com/mp3/2026-03-26_James_Evan_Pilato.mp3" length="17012961" type="audio/mpeg" />
+
+				<itunes:episodeType>full</itunes:episodeType>
+		<itunes:duration>23:39</itunes:duration>
+	</item>
+		<item>
+		<title>10 Tips for De-enshittifying the Internet &#8211; #SolutionsWatch</title>
+		<link>https://corbettreport.com/10-tips-for-de-enshittifying-the-internet-solutionswatch/</link>
+					<comments>https://corbettreport.com/10-tips-for-de-enshittifying-the-internet-solutionswatch/#comments</comments>
+		
+		<dc:creator><![CDATA[Corbett]]></dc:creator>
+		<pubDate>Thu, 26 Mar 2026 00:18:54 +0000</pubDate>
+				<category><![CDATA[Solutions Watch]]></category>
+		<category><![CDATA[Videos]]></category>
+		<category><![CDATA[internet]]></category>
+		<guid isPermaLink="false">https://corbettreport.com/?p=275979</guid>
+
+					<description><![CDATA[Today on Solutions Watch, James presents 10 simple tips for de-enshittifying your internet experience.]]></description>
+		
+					<wfw:commentRss>https://corbettreport.com/10-tips-for-de-enshittifying-the-internet-solutionswatch/feed/</wfw:commentRss>
+			<slash:comments>32</slash:comments>
+		
+				<enclosure url="https://www.corbettreport.com/mp3/solutionswatch-internet.mp3" length="24751486" type="audio/mpeg" />
+
+				<itunes:episodeType>full</itunes:episodeType>
+		<itunes:duration>33:30</itunes:duration>
+	</item>
+		<item>
+		<title>Episode 495 &#8211; This is the REAL Endgame in Iran</title>
+		<link>https://corbettreport.com/this-is-the-real-endgame-in-iran/</link>
+					<comments>https://corbettreport.com/this-is-the-real-endgame-in-iran/#comments</comments>
+		
+		<dc:creator><![CDATA[Corbett]]></dc:creator>
+		<pubDate>Tue, 24 Mar 2026 07:12:14 +0000</pubDate>
+				<category><![CDATA[Podcasts]]></category>
+		<category><![CDATA[Videos]]></category>
+		<category><![CDATA[great reset]]></category>
+		<category><![CDATA[iran]]></category>
+		<category><![CDATA[israel]]></category>
+		<category><![CDATA[petrodollar]]></category>
+		<category><![CDATA[war]]></category>
+		<guid isPermaLink="false">https://corbettreport.com/?p=276180</guid>
+
+					<description><![CDATA[In this important edition of The Corbett Report podcast, James peers through the wartime propaganda and reads the geopolitical tea leaves to discern what this war is really about and where it's really going.]]></description>
+		
+					<wfw:commentRss>https://corbettreport.com/this-is-the-real-endgame-in-iran/feed/</wfw:commentRss>
+			<slash:comments>68</slash:comments>
+		
+				<enclosure url="https://www.corbettreport.com/mp3/episode495_iran_end_game.mp3" length="38296014" type="audio/mpeg" />
+
+				<itunes:episodeType>full</itunes:episodeType>
+		<itunes:duration>52:56</itunes:duration>
+	</item>
+	</channel>
+</rss>
