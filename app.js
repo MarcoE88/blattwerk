@@ -45,6 +45,8 @@ const SUGGESTIONS = [
   { title: "#PropagandaWatch", url: 'https://www.corbettreport.com/propagandawatchrss.xml', note: 'Corbett Report · englisch' },
   { title: "Film, Literature and the New World Order", url: 'https://www.corbettreport.com/flnworss.xml', note: 'Corbett Report · englisch' },
   { title: "Corbett Report Radio", url: 'https://www.corbettreport.com/radiorss.xml', note: 'Radio · englisch' },
+  { title: 'The Last American Vagabond – Podcast', url: 'https://www.thelastamericanvagabond.com/feed/podcast/', note: 'Ryan Cristián · englisch' },
+  { title: 'The Last American Vagabond', url: 'https://www.thelastamericanvagabond.com/feed/', note: 'Artikel · englisch' },
   { title: 'Antiwar.com News', url: 'https://news.antiwar.com/feed/', note: 'Nachrichten · englisch' },
   { title: 'Consortium News', url: 'https://consortiumnews.com/feed/', note: 'englisch' },
   { title: 'The Grayzone', url: 'https://thegrayzone.com/feed/', note: 'englisch' },
@@ -66,6 +68,19 @@ if (!feeds) {
   localStorage.setItem('bw.migr', '3');
 }
 const saveFeeds = () => localStorage.setItem('bw.feeds', JSON.stringify(feeds));
+// Vom Nutzer gewünschte Quellen einmalig abonnieren (später selbst Entferntes bleibt entfernt)
+const AUTO_SUBSCRIBE = ['https://www.thelastamericanvagabond.com/feed/podcast/'];
+{
+  const done = JSON.parse(localStorage.getItem('bw.auto') || '[]');
+  for (const url of AUTO_SUBSCRIBE) {
+    if (done.includes(url)) continue;
+    const sg = SUGGESTIONS.find((x) => x.url === url);
+    if (!feeds.some((f) => f.url === url)) feeds.push({ id: hash(url), url, title: sg ? sg.title : '' });
+    done.push(url);
+  }
+  localStorage.setItem('bw.auto', JSON.stringify(done));
+  localStorage.setItem('bw.feeds', JSON.stringify(feeds));
+}
 // Nachtrag: weitere Wunschquellen einmalig abonnieren
 if (localStorage.getItem('bw.migr') === '2') {
   DEFAULT_FEEDS.forEach((i) => { const s = SUGGESTIONS[i]; if (!feeds.some((f) => f.url === s.url)) feeds.push({ id: hash(s.url), url: s.url, title: s.title }); });
