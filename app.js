@@ -415,6 +415,29 @@ function thumbFromContent(item) {
   return false;
 }
 
+/* Ältere Artikel nachladen (WordPress-Feeds kennen ?paged=2,3 …) */
+const BACKFILL_SINCE = Date.parse('2026-11-01T00:00:00+01:00');
+const canPage = (url) => /\/feed\/?(atom\/?|rss2?\/?)?$|[?&]feed=/.test(url);
+function pagedUrl(url, n) { const u = new URL(url); u.searchParams.set('paged', n); return u.href; }
+
+async function backfillFeed(feed) {
+  if (feed.backfilled === 'v1' || feedErrors[feed.id] || !canPage(feed.url)) return;
+  const own = () => Array.from(items.values()).filter((x) => x.feedId === feed.id);
+  if (own().some((x) => x.date < BACKFILL_SINCE)) { feed.backfilled = 'v1'; return; }
+  for (let n = 2; n <= 15; n++) {
+    let parsed;
+    try { parsed = parseFeed(await fetchText(pagedUrl(feed.url, n)), feed.url); } catch { break; }
+    if (!parsed || !parsed.items.length) break;
+    const all = parsed.items.map((r) => makeItem(feed, r));
+    const fresh = all.filter((x) => !items.has(x.id) && x.date >= BACKFILL_SINCE);
+    fresh.forEach((x) => { thumbFromContent(x); items.set(x.id, x); });
+    if (fresh.length) { await DB.putMany(fresh); renderList(true); }
+    if (!fresh.length || all.some((x) => x.date < BACKFILL_SINCE)) break;
+  }
+  feed.backfilled = 'v1';
+  saveFeeds();
+}
+
 async function refreshAll(onlyFeed) {
   if (refreshing) return;
   refreshing = true;
@@ -432,6 +455,9 @@ async function refreshAll(onlyFeed) {
   renderSources();
   const errs = list.filter((f) => feedErrors[f.id]).length;
   if (errs) toast(errs === 1 ? '1 Quelle konnte nicht geladen werden' : `${errs} Quellen konnten nicht geladen werden`);
+  // danach in Ruhe ältere Artikel holen (nacheinander, wegen der Proxy-Limits)
+  for (const f of list) await backfillFeed(f);
+  renderList(true); renderSources();
 }
 
 function prune() {
@@ -513,6 +539,7 @@ function renderList(keepScroll) {
   if (!arr.length) {
     empty.innerHTML = refreshing ? '<strong>Wird geladen …</strong>Die Quellen werden abgerufen.'
       : !feeds.length ? '<strong>Noch keine Quellen</strong>Öffne links oben die Quellen und füge einen Feed hinzu.'
+      : feeds.length && feeds.every((f) => feedErrors[f.id]) ? '<strong>Quellen nicht erreichbar</strong>Die Feeds konnten gerade nicht abgerufen werden. Tippe oben rechts auf Aktualisieren, um es erneut zu versuchen.'
       : filter === 'unread' ? '<strong>Alles gelesen</strong>Zeit für eine Tasse Tee.'
       : view.feedId === 'starred' ? '<strong>Noch nichts gemerkt</strong>Tippe im Artikel auf das Lesezeichen.'
       : '<strong>Keine Artikel</strong>Ziehe neue Artikel mit dem Pfeil oben rechts.';
