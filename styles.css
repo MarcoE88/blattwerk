@@ -414,3 +414,4 @@ code { font-family: ui-monospace, Menlo, monospace; font-size: .92em; }
 @media (prefers-reduced-motion: reduce) {
   .view, .sheet, .bar { transition: none; animation: none; }
 }
+#reader-content .end .full-err { margin: 0 0 1em; line-height: 1.4; }

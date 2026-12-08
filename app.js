@@ -83,20 +83,11 @@ const persist = (item) => DB.put(item).catch((e) => console.warn('IDB', e));
 
 /* ---------------- Netzwerk (mit CORS-Proxy) ---------------- */
 const PUBLIC_PROXIES = [
-  (u) => 'https://api.allorigins.win/raw?url=' + encodeURIComponent(u),
-  (u) => 'https://corsproxy.io/?url=' + encodeURIComponent(u),
-  (u) => 'https://api.codetabs.com/v1/proxy/?quest=' + encodeURIComponent(u),
+  { name: 'codetabs', url: (u) => 'https://api.codetabs.com/v1/proxy/?quest=' + encodeURIComponent(u) },
+  { name: 'allorigins', url: (u) => 'https://api.allorigins.win/raw?url=' + encodeURIComponent(u) },
+  { name: 'allorigins-json', url: (u) => 'https://api.allorigins.win/get?url=' + encodeURIComponent(u), json: 'contents' },
+  { name: 'corsproxy', url: (u) => 'https://corsproxy.io/?url=' + encodeURIComponent(u) },
 ];
-
-async function fetchWithTimeout(url, ms = 12000) {
-  const ctrl = new AbortController();
-  const t = setTimeout(() => ctrl.abort(), ms);
-  try {
-    const r = await fetch(url, { signal: ctrl.signal, redirect: 'follow' });
-    if (!r.ok) throw new Error('HTTP ' + r.status);
-    return r;
-  } finally { clearTimeout(t); }
-}
 
 function decode(buf, contentType = '') {
   const head = new TextDecoder('latin1').decode(buf.slice(0, 2048));
@@ -107,27 +98,42 @@ function decode(buf, contentType = '') {
   try { return new TextDecoder(enc.toLowerCase()).decode(buf); } catch { return new TextDecoder('utf-8').decode(buf); }
 }
 
-async function fetchText(url) {
-  const routes = [];
-  if (settings.proxy && settings.proxy.includes('{url}')) routes.push((u) => settings.proxy.replace('{url}', encodeURIComponent(u)));
-  routes.push((u) => u); // direkt (klappt bei Feeds mit CORS-Freigabe)
-  const pref = +(localStorage.getItem('bw.proxy') || 0);
-  const order = PUBLIC_PROXIES.map((_, i) => i);
-  order.sort((a, b) => (a === pref ? -1 : b === pref ? 1 : 0));
-  order.forEach((i) => routes.push(Object.assign((u) => PUBLIC_PROXIES[i](u), { idx: i })));
-
-  let lastErr;
-  for (const route of routes) {
-    try {
-      const r = await fetchWithTimeout(route(url), route.idx === undefined ? 9000 : 15000);
-      const buf = await r.arrayBuffer();
-      const text = decode(buf, r.headers.get('content-type') || '');
-      if (!text.trim()) throw new Error('leer');
-      if (route.idx !== undefined) localStorage.setItem('bw.proxy', route.idx);
-      return text;
-    } catch (e) { lastErr = e; }
+async function tryRoute(route, url, signal) {
+  const r = await fetch(route.url(url), { signal, redirect: 'follow' });
+  if (!r.ok) throw new Error(route.name + ': HTTP ' + r.status);
+  let text;
+  if (route.json) {
+    const data = await r.json();
+    text = data[route.json] || '';
+    if (/^data:/.test(text)) { // allorigins liefert Binärdaten manchmal als data:-URL
+      const b = await (await fetch(text)).arrayBuffer();
+      text = decode(b);
+    }
+  } else {
+    text = decode(await r.arrayBuffer(), r.headers.get('content-type') || '');
   }
-  throw lastErr || new Error('Netzwerkfehler');
+  if (!text || !text.includes('<')) throw new Error(route.name + ': keine gültige Antwort');
+  return text;
+}
+
+// Alle Wege gleichzeitig versuchen, der schnellste gewinnt.
+async function fetchText(url, timeout = 20000) {
+  const routes = [];
+  if (settings.proxy && settings.proxy.includes('{url}')) {
+    routes.push({ name: 'eigener Proxy', url: (u) => settings.proxy.replace('{url}', encodeURIComponent(u)) });
+  }
+  routes.push({ name: 'direkt', url: (u) => u });
+  routes.push(...PUBLIC_PROXIES);
+  const ctrls = routes.map(() => new AbortController());
+  const timer = setTimeout(() => ctrls.forEach((c) => c.abort()), timeout);
+  try {
+    return await Promise.any(routes.map((route, i) => tryRoute(route, url, ctrls[i].signal).then((text) => {
+      ctrls.forEach((c, j) => j !== i && c.abort());
+      return text;
+    })));
+  } catch (e) {
+    throw new Error('Kein Abruf möglich (Proxys nicht erreichbar)');
+  } finally { clearTimeout(timer); }
 }
 
 /* ---------------- Feed-Parser ---------------- */
@@ -583,6 +589,7 @@ function renderArticle(progress = 0) {
     <div class="body">${body || '<p><em>Dieser Feed liefert keinen Text mit.</em></p>'}</div>
     <div class="end">
       <span class="fleuron">❦</span>
+      ${!it.fullHtml && it.fullFailed && !reader.loadingFull ? `<p class="full-err">Der ganze Artikel konnte nicht geladen werden${it.fullError ? ' (' + esc(it.fullError) + ')' : ''}.</p>` : ''}
       <div class="actions">
         ${it.fullHtml ? `<button data-act="toggle">${reader.mode === 'full' ? 'Feed-Fassung anzeigen' : 'Ganzen Artikel anzeigen'}</button>`
           : (isShort || !settings.autoFullText) && it.link && !reader.loadingFull ? '<button data-act="full">Ganzen Artikel laden</button>' : ''}
@@ -609,11 +616,11 @@ async function maybeFetchFull(force) {
   renderArticle(currentProgress());
   try {
     const res = await fetchFullText(it);
-    it.fullHtml = res.html; it.fullByline = res.byline; it.fullFailed = false;
+    it.fullHtml = res.html; it.fullByline = res.byline; it.fullFailed = false; it.fullError = '';
     persist(it);
     if (reader.item === it) { reader.mode = 'full'; reader.loadingFull = false; renderArticle(0); }
   } catch (e) {
-    it.fullFailed = true; persist(it);
+    it.fullFailed = true; it.fullError = e.message; persist(it);
     if (reader.item === it) { reader.loadingFull = false; renderArticle(currentProgress()); if (force) toast('Volltext konnte nicht geladen werden'); }
   } finally { if (reader.item === it) reader.loadingFull = false; }
 }
