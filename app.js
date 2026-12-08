@@ -30,25 +30,40 @@ const saveSettings = () => localStorage.setItem('bw.settings', JSON.stringify(se
 
 /* ---------------- Feeds ---------------- */
 const SUGGESTIONS = [
-  { title: 'tagesschau.de', url: 'https://www.tagesschau.de/infoservices/alle-meldungen-100~rss2.xml', note: 'Nachrichten' },
-  { title: 'heise online', url: 'https://www.heise.de/rss/heise-atom.xml', note: 'IT & Technik' },
-  { title: 'DER SPIEGEL', url: 'https://www.spiegel.de/schlagzeilen/index.rss', note: 'Schlagzeilen' },
-  { title: 'ZEIT ONLINE', url: 'https://newsfeed.zeit.de/index', note: 'Nachrichten' },
-  { title: 'Süddeutsche Zeitung', url: 'https://rss.sueddeutsche.de/rss/Topthemen', note: 'Topthemen' },
-  { title: 'FAZ.NET', url: 'https://www.faz.net/rss/aktuell/', note: 'Aktuell' },
-  { title: 'Deutschlandfunk', url: 'https://www.deutschlandfunk.de/nachrichten-100.rss', note: 'Nachrichten' },
-  { title: 'Golem.de', url: 'https://rss.golem.de/rss.php?feed=ATOM1.0', note: 'IT-News' },
-  { title: 'netzpolitik.org', url: 'https://netzpolitik.org/feed/', note: 'Digitale Freiheit' },
-  { title: 'Perlentaucher', url: 'https://www.perlentaucher.de/feed/', note: 'Kultur & Bücher' },
+  { title: 'The Corbett Report', url: 'https://www.corbettreport.com/feed/', note: 'James Corbett · englisch' },
+  { title: 'Unlimited Hangout', url: 'https://unlimitedhangout.com/feed/', note: 'Whitney Webb · englisch' },
+  { title: 'OffGuardian', url: 'https://off-guardian.org/feed/', note: 'englisch' },
+  { title: 'Antiwar.com', url: 'https://original.antiwar.com/feed/', note: 'Kommentare & Analysen · englisch' },
+  { title: 'Antiwar.com News', url: 'https://news.antiwar.com/feed/', note: 'Nachrichten · englisch' },
+  { title: 'Consortium News', url: 'https://consortiumnews.com/feed/', note: 'englisch' },
+  { title: 'The Grayzone', url: 'https://thegrayzone.com/feed/', note: 'englisch' },
+  { title: 'Caitlin Johnstone', url: 'https://caitlinjohnstone.com.au/feed/', note: 'englisch' },
+  { title: 'MintPress News', url: 'https://www.mintpressnews.com/feed/', note: 'englisch' },
+  { title: 'Global Research', url: 'https://www.globalresearch.ca/feed', note: 'englisch' },
+  { title: 'The Libertarian Institute', url: 'https://libertarianinstitute.org/feed/', note: 'englisch' },
+  { title: 'NachDenkSeiten', url: 'https://www.nachdenkseiten.de/?feed=rss2', note: 'deutsch' },
+  { title: 'Multipolar', url: 'https://multipolar-magazin.de/', note: 'deutsch' },
+  { title: 'Overton Magazin', url: 'https://overton-magazin.de/feed/', note: 'deutsch' },
+  { title: 'Telepolis', url: 'https://www.telepolis.de/news-atom.xml', note: 'deutsch' },
 ];
-const DEFAULT_FEEDS = [0, 1, 7];
+const DEFAULT_FEEDS = [0, 1, 2, 3];
 
 let feeds = JSON.parse(localStorage.getItem('bw.feeds') || 'null');
 if (!feeds) {
   feeds = DEFAULT_FEEDS.map((i) => ({ id: hash(SUGGESTIONS[i].url), url: SUGGESTIONS[i].url, title: SUGGESTIONS[i].title }));
   localStorage.setItem('bw.feeds', JSON.stringify(feeds));
+  localStorage.setItem('bw.migr', '2');
 }
 const saveFeeds = () => localStorage.setItem('bw.feeds', JSON.stringify(feeds));
+// Einmalige Umstellung: alte Standardquellen gegen die neuen tauschen
+if (localStorage.getItem('bw.migr') !== '2') {
+  const OLD = ['https://www.tagesschau.de/infoservices/alle-meldungen-100~rss2.xml', 'https://www.heise.de/rss/heise-atom.xml', 'https://rss.golem.de/rss.php?feed=ATOM1.0'];
+  feeds = feeds.filter((f) => !OLD.includes(f.url));
+  DEFAULT_FEEDS.forEach((i) => { const s = SUGGESTIONS[i]; if (!feeds.some((f) => f.url === s.url)) feeds.push({ id: hash(s.url), url: s.url, title: s.title }); });
+  localStorage.setItem('bw.feeds', JSON.stringify(feeds));
+  localStorage.setItem('bw.migr', '2');
+  localStorage.removeItem('bw.lastRefresh');
+}
 const feedById = (id) => feeds.find((f) => f.id === id);
 
 /* ---------------- IndexedDB ---------------- */
@@ -955,6 +970,7 @@ document.addEventListener('visibilitychange', () => {
   if (location.hash) history.replaceState(null, '', location.pathname + location.search);
   applySettings();
   try { (await DB.all()).forEach((it) => items.set(it.id, it)); } catch (e) { console.warn(e); }
+  prune();
   renderList(); renderSources();
   const last = +(localStorage.getItem('bw.lastRefresh') || 0);
   if (!items.size || (settings.autoRefresh && Date.now() - last > 10 * 60e3)) refreshAll();
