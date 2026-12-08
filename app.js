@@ -141,8 +141,25 @@ async function tryRoute(route, url, signal) {
   return text;
 }
 
-// Alle Wege gleichzeitig versuchen, der schnellste gewinnt.
+/* Feed-Cache auf der eigenen Seite (wird per GitHub Actions alle 30 Min. befüllt) */
+let cacheIndex = null;
+const loadCacheIndex = () => cacheIndex || (cacheIndex = fetch('data/index.json', { cache: 'no-cache' })
+  .then((r) => (r.ok ? r.json() : {})).catch(() => ({})));
+async function fromCache(kind, key) {
+  const idx = await loadCacheIndex();
+  const file = idx[kind] && idx[kind][key];
+  if (!file) return null;
+  try {
+    const r = await fetch('data/' + file, { cache: 'no-cache' });
+    if (!r.ok) return null;
+    return kind === 'full' ? await r.json() : decode(await r.arrayBuffer(), r.headers.get('content-type') || '');
+  } catch { return null; }
+}
+
+// Erst der eigene Cache, sonst alle Wege gleichzeitig – der schnellste gewinnt.
 async function fetchText(url, timeout = 20000) {
+  const cached = await fromCache('files', url);
+  if (cached) return cached;
   const routes = [];
   if (settings.proxy && settings.proxy.includes('{url}')) {
     routes.push({ name: 'eigener Proxy', url: (u) => settings.proxy.replace('{url}', encodeURIComponent(u)) });
@@ -327,6 +344,8 @@ const loadReadability = () => readabilityLoaded || (readabilityLoaded = new Prom
 
 async function fetchFullText(item) {
   if (!item.link) throw new Error('Kein Link');
+  const cached = await fromCache('full', item.link);
+  if (cached && cached.html) return { html: sanitize(cached.html, item.link), byline: cached.byline || '' };
   const [html] = await Promise.all([fetchText(item.link), loadReadability()]);
   const doc = new DOMParser().parseFromString(html, 'text/html');
   const base = doc.createElement('base');
@@ -441,6 +460,7 @@ async function backfillFeed(feed) {
 async function refreshAll(onlyFeed) {
   if (refreshing) return;
   refreshing = true;
+  cacheIndex = null; // neuesten Stand des Feed-Caches holen
   $('#btn-refresh').classList.add('spin');
   const list = onlyFeed ? [onlyFeed] : feeds.slice();
   let i = 0;
@@ -665,7 +685,7 @@ async function maybeFetchFull(force) {
   const it = reader.item;
   if (!it || it.fullHtml || !it.link || reader.loadingFull) return;
   const short = stripTags(articleBodyHtml(it)).length < 900;
-  if (!force && (!settings.autoFullText || !short || it.fullFailed)) return;
+  if (!force && (!settings.autoFullText || !short || (it.fullFailed && Date.now() - (it.fullFailedAt || 0) < 30 * 60e3))) return;
   reader.loadingFull = true;
   renderArticle(currentProgress());
   try {
@@ -674,7 +694,7 @@ async function maybeFetchFull(force) {
     persist(it);
     if (reader.item === it) { reader.mode = 'full'; reader.loadingFull = false; renderArticle(0); }
   } catch (e) {
-    it.fullFailed = true; it.fullError = e.message; persist(it);
+    it.fullFailed = true; it.fullFailedAt = Date.now(); it.fullError = e.message; persist(it);
     if (reader.item === it) { reader.loadingFull = false; renderArticle(currentProgress()); if (force) toast('Volltext konnte nicht geladen werden'); }
   } finally { if (reader.item === it) reader.loadingFull = false; }
 }

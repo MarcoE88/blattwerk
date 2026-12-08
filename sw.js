@@ -1,5 +1,5 @@
 /* Blattwerk Service Worker: App-Dateien offline verfügbar machen */
-const CACHE = 'blattwerk-v7';
+const CACHE = 'blattwerk-v8';
 const SHELL = [
   './', 'index.html', 'styles.css', 'app.js', 'manifest.webmanifest', 'vendor/Readability.js',
   'icons/icon.svg', 'icons/apple-touch-icon.png', 'icons/icon-192.png', 'icons/icon-512.png', 'icons/favicon-32.png',
@@ -16,7 +16,7 @@ self.addEventListener('activate', (e) => {
 
 self.addEventListener('fetch', (e) => {
   const url = new URL(e.request.url);
-  if (e.request.method !== 'GET' || url.origin !== location.origin) return; // Feeds & Bilder gehen direkt ins Netz
+  if (e.request.method !== 'GET' || url.origin !== location.origin || url.pathname.includes('/data/')) return; // Feeds & Bilder gehen direkt ins Netz
   // Netz zuerst (damit Updates ankommen), sonst Cache
   e.respondWith(
     fetch(e.request).then((res) => {
