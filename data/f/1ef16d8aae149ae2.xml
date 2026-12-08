@@ -1,0 +1,270 @@
+<?xml version="1.0" encoding="UTF-8"?><rss version="2.0"
+	xmlns:content="http://purl.org/rss/1.0/modules/content/"
+	xmlns:wfw="http://wellformedweb.org/CommentAPI/"
+	xmlns:dc="http://purl.org/dc/elements/1.1/"
+	xmlns:atom="http://www.w3.org/2005/Atom"
+	xmlns:sy="http://purl.org/rss/1.0/modules/syndication/"
+	xmlns:slash="http://purl.org/rss/1.0/modules/slash/"
+	xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd"
+xmlns:podcast="https://podcastindex.org/namespace/1.0"
+xmlns:rawvoice="https://blubrry.com/developer/rawvoice-rss/"
+>
+
+<channel>
+	<title>The Corbett Report</title>
+	<atom:link href="https://corbettreport.com/feed/" rel="self" type="application/rss+xml" />
+	<link>https://corbettreport.com</link>
+	<description>Open Source Intelligence News</description>
+	<lastBuildDate>Tue, 08 Dec 2026 11:26:42 +0000</lastBuildDate>
+	<language>en-US</language>
+	<sy:updatePeriod>
+	hourly	</sy:updatePeriod>
+	<sy:updateFrequency>
+	1	</sy:updateFrequency>
+	
+
+<image>
+	<url>https://corbettreport.com/wp-content/uploads/2016/10/cropped-podcastlogonewnew-32x32.jpg</url>
+	<title>The Corbett Report</title>
+	<link>https://corbettreport.com</link>
+	<width>32</width>
+	<height>32</height>
+</image> 
+	<atom:link rel="hub" href="https://pubsubhubbub.appspot.com/" />
+	<itunes:author>James Corbett</itunes:author>
+	<itunes:explicit>false</itunes:explicit>
+	<itunes:image href="https://corbettreport.com/wp-content/uploads/2024/02/podcastlogo2024.jpg" />
+	<itunes:owner>
+		<itunes:name>James Corbett</itunes:name>
+		<itunes:email>corbett@corbettreport.com</itunes:email>
+	</itunes:owner>
+	<copyright>The Corbett Report</copyright>
+	<podcast:license>The Corbett Report</podcast:license>
+	<podcast:medium>podcast</podcast:medium>
+	<image>
+		<title>The Corbett Report</title>
+		<url>https://corbettreport.com/wp-content/uploads/2024/02/podcastlogo2024.jpg</url>
+		<link>https://corbettreport.com</link>
+	</image>
+	<podcast:podping usesPodping="true" />
+	<item>
+		<title>The Prisoner (1967) &#8211; Film, Literature and the New World Order</title>
+		<link>https://corbettreport.com/the-prisoner-1967-film-literature-and-the-new-world-order/</link>
+					<comments>https://corbettreport.com/the-prisoner-1967-film-literature-and-the-new-world-order/#comments</comments>
+		
+		<dc:creator><![CDATA[Corbett]]></dc:creator>
+		<pubDate>Tue, 08 Dec 2026 07:58:25 +0000</pubDate>
+				<category><![CDATA[Film, Literature & The New World Order]]></category>
+		<category><![CDATA[Videos]]></category>
+		<category><![CDATA[technocracy]]></category>
+		<guid isPermaLink="false">https://corbettreport.com/?p=278593</guid>
+
+					<description><![CDATA[What do you want? Whose side are you on? And who is Number 1? That would be telling...]]></description>
+		
+					<wfw:commentRss>https://corbettreport.com/the-prisoner-1967-film-literature-and-the-new-world-order/feed/</wfw:commentRss>
+			<slash:comments>6</slash:comments>
+		
+				<enclosure url="https://www.corbettreport.com/mp3/flnwo-theprisoner.mp3" length="94313225" type="audio/mpeg" />
+
+				<itunes:episodeType>full</itunes:episodeType>
+		<itunes:duration>1:49:38</itunes:duration>
+	</item>
+		<item>
+		<title>A Kick-Ass Eggnog Recipe (and December Open Thread)</title>
+		<link>https://corbettreport.com/a-kick-ass-eggnog-recipe-and-december-open-thread/</link>
+					<comments>https://corbettreport.com/a-kick-ass-eggnog-recipe-and-december-open-thread/#comments</comments>
+		
+		<dc:creator><![CDATA[Corbett]]></dc:creator>
+		<pubDate>Sun, 06 Dec 2026 08:44:43 +0000</pubDate>
+				<category><![CDATA[Articles]]></category>
+		<category><![CDATA[open thread]]></category>
+		<guid isPermaLink="false">https://corbettreport.com/?p=278538</guid>
+
+					<description><![CDATA[Guys, I'm in a pickle. I need a kick-ass eggnog recipe!]]></description>
+		
+					<wfw:commentRss>https://corbettreport.com/a-kick-ass-eggnog-recipe-and-december-open-thread/feed/</wfw:commentRss>
+			<slash:comments>52</slash:comments>
+		
+		
+			</item>
+		<item>
+		<title>Interview 2047 &#8211; Ozempic Blindness for Everyone! (NWNW #645)</title>
+		<link>https://corbettreport.com/nwnw645/</link>
+					<comments>https://corbettreport.com/nwnw645/#comments</comments>
+		
+		<dc:creator><![CDATA[Corbett]]></dc:creator>
+		<pubDate>Thu, 03 Dec 2026 21:44:56 +0000</pubDate>
+				<category><![CDATA[Interviews]]></category>
+		<category><![CDATA[NWNW]]></category>
+		<category><![CDATA[Videos]]></category>
+		<category><![CDATA[big pharma]]></category>
+		<category><![CDATA[drones]]></category>
+		<guid isPermaLink="false">https://corbettreport.com/?p=278583</guid>
+
+					<description><![CDATA[This week on New World Next week: 12% of UK adults would refuse vaccinations; drones are transforming warfare; and weird pharma drugs are turning everyone blind!]]></description>
+		
+					<wfw:commentRss>https://corbettreport.com/nwnw645/feed/</wfw:commentRss>
+			<slash:comments>22</slash:comments>
+		
+				<enclosure url="https://www.corbettreport.com/mp3/2026-12-03_James_Evan_Pilato.mp3" length="21723264" type="audio/mpeg" />
+
+				<itunes:episodeType>full</itunes:episodeType>
+		<itunes:duration>24:40</itunes:duration>
+	</item>
+		<item>
+		<title>Can We Use AI For Freedom? A Debate &#8211; #SolutionsWatch</title>
+		<link>https://corbettreport.com/can-we-use-ai-for-freedom/</link>
+					<comments>https://corbettreport.com/can-we-use-ai-for-freedom/#comments</comments>
+		
+		<dc:creator><![CDATA[Corbett]]></dc:creator>
+		<pubDate>Tue, 01 Dec 2026 07:22:07 +0000</pubDate>
+				<category><![CDATA[Solutions Watch]]></category>
+		<category><![CDATA[Videos]]></category>
+		<category><![CDATA[ai]]></category>
+		<category><![CDATA[debate]]></category>
+		<guid isPermaLink="false">https://corbettreport.com/?p=278550</guid>
+
+					<description><![CDATA[Tune in for an action-packed debate on AI's uses and abuses in this power-packed #SolutionsWatch panel discussion.]]></description>
+		
+					<wfw:commentRss>https://corbettreport.com/can-we-use-ai-for-freedom/feed/</wfw:commentRss>
+			<slash:comments>138</slash:comments>
+		
+				<enclosure url="https://www.corbettreport.com/mp3/solutionswatch-aidebate.mp3" length="87469726" type="audio/mpeg" />
+
+				<itunes:episodeType>full</itunes:episodeType>
+		<itunes:duration>1:40:36</itunes:duration>
+	</item>
+		<item>
+		<title>The Economist Tried Its Usual Trick&#8230;Then THIS Happened!</title>
+		<link>https://corbettreport.com/the-economist-tried-its-usual-trick-then-this-happened/</link>
+					<comments>https://corbettreport.com/the-economist-tried-its-usual-trick-then-this-happened/#comments</comments>
+		
+		<dc:creator><![CDATA[Corbett]]></dc:creator>
+		<pubDate>Sun, 29 Nov 2026 10:17:17 +0000</pubDate>
+				<category><![CDATA[Newsletter]]></category>
+		<category><![CDATA[art]]></category>
+		<guid isPermaLink="false">https://corbettreport.com/?p=278479</guid>
+
+					<description><![CDATA[It's November, and The Economist has just published its annual conspira-bait "World Ahead" cover illustration...but this year something very different happened!]]></description>
+		
+					<wfw:commentRss>https://corbettreport.com/the-economist-tried-its-usual-trick-then-this-happened/feed/</wfw:commentRss>
+			<slash:comments>22</slash:comments>
+		
+		
+			</item>
+		<item>
+		<title>Interview 2046 &#8211; Sunday(?) Update Covers Nvidia&#8217;s Huang</title>
+		<link>https://corbettreport.com/sundayupdate6/</link>
+					<comments>https://corbettreport.com/sundayupdate6/#comments</comments>
+		
+		<dc:creator><![CDATA[Corbett]]></dc:creator>
+		<pubDate>Fri, 27 Nov 2026 11:10:29 +0000</pubDate>
+				<category><![CDATA[Interviews]]></category>
+		<category><![CDATA[Videos]]></category>
+		<category><![CDATA[ai]]></category>
+		<category><![CDATA[climate change]]></category>
+		<guid isPermaLink="false">https://corbettreport.com/?p=278474</guid>
+
+					<description><![CDATA[This week on Sunday(?) Update: the Huang is back...but the bubble is deflating. And the COP has indeed flopped as Gore vents and Leo parties.]]></description>
+		
+					<wfw:commentRss>https://corbettreport.com/sundayupdate6/feed/</wfw:commentRss>
+			<slash:comments>33</slash:comments>
+		
+				<enclosure url="https://www.corbettreport.com/mp3/2026-11-27_Sunday_Update.mp3" length="8743722" type="audio/mpeg" />
+
+				<itunes:episodeType>full</itunes:episodeType>
+		<itunes:duration>9:52</itunes:duration>
+	</item>
+		<item>
+		<title>Episode 512 &#8211; What is the West?</title>
+		<link>https://corbettreport.com/what-is-the-west/</link>
+					<comments>https://corbettreport.com/what-is-the-west/#comments</comments>
+		
+		<dc:creator><![CDATA[Corbett]]></dc:creator>
+		<pubDate>Tue, 24 Nov 2026 09:09:38 +0000</pubDate>
+				<category><![CDATA[Podcasts]]></category>
+		<category><![CDATA[Videos]]></category>
+		<category><![CDATA[political philosophy]]></category>
+		<guid isPermaLink="false">https://corbettreport.com/?p=278332</guid>
+
+					<description><![CDATA[What is the West? That's the question for today's deep dive exploration on The Corbett Report podcast.]]></description>
+		
+					<wfw:commentRss>https://corbettreport.com/what-is-the-west/feed/</wfw:commentRss>
+			<slash:comments>113</slash:comments>
+		
+				<enclosure url="https://www.corbettreport.com/mp3/episode512_the_west.mp3" length="48988453" type="audio/mpeg" />
+
+				<itunes:episodeType>full</itunes:episodeType>
+		<itunes:duration>56:19</itunes:duration>
+	</item>
+		<item>
+		<title>Yes, the Ukraine War is a Hoax, Too</title>
+		<link>https://corbettreport.com/yes-the-ukraine-war-is-a-hoax-too/</link>
+					<comments>https://corbettreport.com/yes-the-ukraine-war-is-a-hoax-too/#comments</comments>
+		
+		<dc:creator><![CDATA[Corbett]]></dc:creator>
+		<pubDate>Sun, 22 Nov 2026 07:19:34 +0000</pubDate>
+				<category><![CDATA[Newsletter]]></category>
+		<category><![CDATA[russia]]></category>
+		<category><![CDATA[ukraine]]></category>
+		<category><![CDATA[war]]></category>
+		<guid isPermaLink="false">https://corbettreport.com/?p=278063</guid>
+
+					<description><![CDATA[Yes, the Ukraine war is a hoax. But just because we can identify a hoax doesn't mean we understand it. What kind of hoax is the Ukraine war, exactly?]]></description>
+		
+					<wfw:commentRss>https://corbettreport.com/yes-the-ukraine-war-is-a-hoax-too/feed/</wfw:commentRss>
+			<slash:comments>36</slash:comments>
+		
+		
+			</item>
+		<item>
+		<title>Interview 2045 &#8211; EVERYTHING is Being Hacked! (NWNW #644)</title>
+		<link>https://corbettreport.com/nwnw644/</link>
+					<comments>https://corbettreport.com/nwnw644/#comments</comments>
+		
+		<dc:creator><![CDATA[Corbett]]></dc:creator>
+		<pubDate>Thu, 19 Nov 2026 21:37:14 +0000</pubDate>
+				<category><![CDATA[Interviews]]></category>
+		<category><![CDATA[NWNW]]></category>
+		<category><![CDATA[Videos]]></category>
+		<category><![CDATA[ai]]></category>
+		<category><![CDATA[bill gates]]></category>
+		<category><![CDATA[cyberwar]]></category>
+		<category><![CDATA[virtual flag]]></category>
+		<guid isPermaLink="false">https://corbettreport.com/?p=278386</guid>
+
+					<description><![CDATA[This week on New World Next Week: everything is being hacked as Dr. Bill warns of AI deaths; APEC is underway as Yalta 2.0 takes shape; and some good news for a change.]]></description>
+		
+					<wfw:commentRss>https://corbettreport.com/nwnw644/feed/</wfw:commentRss>
+			<slash:comments>29</slash:comments>
+		
+				<enclosure url="https://www.corbettreport.com/mp3/2026-11-19_James_Evan_Pilato.mp3" length="19639742" type="audio/mpeg" />
+
+				<itunes:episodeType>full</itunes:episodeType>
+		<itunes:duration>22:07</itunes:duration>
+	</item>
+		<item>
+		<title>Episode 511 &#8211; From Jensen Huang to WWIII (in 3 Easy Steps!)</title>
+		<link>https://corbettreport.com/from-jensen-huang-to-wwiii/</link>
+					<comments>https://corbettreport.com/from-jensen-huang-to-wwiii/#comments</comments>
+		
+		<dc:creator><![CDATA[Corbett]]></dc:creator>
+		<pubDate>Tue, 17 Nov 2026 06:59:30 +0000</pubDate>
+				<category><![CDATA[Podcasts]]></category>
+		<category><![CDATA[Videos]]></category>
+		<category><![CDATA[china]]></category>
+		<category><![CDATA[wwiii]]></category>
+		<guid isPermaLink="false">https://corbettreport.com/?p=278341</guid>
+
+					<description><![CDATA[How is the Jensen Huang affair leading us toward a stage-managed conflict between the US and China?]]></description>
+		
+					<wfw:commentRss>https://corbettreport.com/from-jensen-huang-to-wwiii/feed/</wfw:commentRss>
+			<slash:comments>47</slash:comments>
+		
+				<enclosure url="https://www.corbettreport.com/mp3/episode511_jensen.mp3" length="42938044" type="audio/mpeg" />
+
+				<itunes:episodeType>full</itunes:episodeType>
+		<itunes:duration>47:40</itunes:duration>
+	</item>
+	</channel>
+</rss>

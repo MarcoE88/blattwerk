@@ -1,0 +1,267 @@
+<?xml version="1.0" encoding="UTF-8"?><rss version="2.0"
+	xmlns:content="http://purl.org/rss/1.0/modules/content/"
+	xmlns:wfw="http://wellformedweb.org/CommentAPI/"
+	xmlns:dc="http://purl.org/dc/elements/1.1/"
+	xmlns:atom="http://www.w3.org/2005/Atom"
+	xmlns:sy="http://purl.org/rss/1.0/modules/syndication/"
+	xmlns:slash="http://purl.org/rss/1.0/modules/slash/"
+	xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd"
+xmlns:podcast="https://podcastindex.org/namespace/1.0"
+xmlns:rawvoice="https://blubrry.com/developer/rawvoice-rss/"
+>
+
+<channel>
+	<title>Page 2 &#8211; The Corbett Report</title>
+	<atom:link href="https://corbettreport.com/feed/?paged=2" rel="self" type="application/rss+xml" />
+	<link>https://corbettreport.com</link>
+	<description>Open Source Intelligence News</description>
+	<lastBuildDate>Tue, 17 Nov 2026 06:44:36 +0000</lastBuildDate>
+	<language>en-US</language>
+	<sy:updatePeriod>
+	hourly	</sy:updatePeriod>
+	<sy:updateFrequency>
+	1	</sy:updateFrequency>
+	
+
+<image>
+	<url>https://corbettreport.com/wp-content/uploads/2016/10/cropped-podcastlogonewnew-32x32.jpg</url>
+	<title>Page 2 &#8211; The Corbett Report</title>
+	<link>https://corbettreport.com</link>
+	<width>32</width>
+	<height>32</height>
+</image> 
+	<atom:link rel="hub" href="https://pubsubhubbub.appspot.com/" />
+	<itunes:author>James Corbett</itunes:author>
+	<itunes:explicit>false</itunes:explicit>
+	<itunes:image href="https://corbettreport.com/wp-content/uploads/2024/02/podcastlogo2024.jpg" />
+	<itunes:owner>
+		<itunes:name>James Corbett</itunes:name>
+		<itunes:email>corbett@corbettreport.com</itunes:email>
+	</itunes:owner>
+	<copyright>The Corbett Report</copyright>
+	<podcast:license>The Corbett Report</podcast:license>
+	<podcast:medium>podcast</podcast:medium>
+	<image>
+		<title>Page 2 &#8211; The Corbett Report</title>
+		<url>https://corbettreport.com/wp-content/uploads/2024/02/podcastlogo2024.jpg</url>
+		<link>https://corbettreport.com</link>
+	</image>
+	<podcast:podping usesPodping="true" />
+	<item>
+		<title>BAD NEWS: The World Ended Last Friday (RIP Humanity)</title>
+		<link>https://corbettreport.com/bad-news-the-world-ended-last-friday-rip-humanity/</link>
+					<comments>https://corbettreport.com/bad-news-the-world-ended-last-friday-rip-humanity/#comments</comments>
+		
+		<dc:creator><![CDATA[Corbett]]></dc:creator>
+		<pubDate>Sat, 14 Nov 2026 22:38:37 +0000</pubDate>
+				<category><![CDATA[Newsletter]]></category>
+		<category><![CDATA[depopulation]]></category>
+		<category><![CDATA[overpopulation]]></category>
+		<category><![CDATA[science]]></category>
+		<guid isPermaLink="false">https://corbettreport.com/?p=278274</guid>
+
+					<description><![CDATA[Are you sitting down? Good, because I have some bad news for you: the world ended last Friday.]]></description>
+		
+					<wfw:commentRss>https://corbettreport.com/bad-news-the-world-ended-last-friday-rip-humanity/feed/</wfw:commentRss>
+			<slash:comments>32</slash:comments>
+		
+		
+			</item>
+		<item>
+		<title>Interview 2044 &#8211; Sunday(?) Update Covers The Flop of COP</title>
+		<link>https://corbettreport.com/sundayupdate5/</link>
+					<comments>https://corbettreport.com/sundayupdate5/#comments</comments>
+		
+		<dc:creator><![CDATA[Corbett]]></dc:creator>
+		<pubDate>Wed, 11 Nov 2026 10:22:41 +0000</pubDate>
+				<category><![CDATA[Interviews]]></category>
+		<category><![CDATA[Videos]]></category>
+		<category><![CDATA[climate change]]></category>
+		<guid isPermaLink="false">https://corbettreport.com/?p=278305</guid>
+
+					<description><![CDATA[This week on Sunday(?) Update: the global grandstanders and climate charlatans descend on Turkey for this year's COP as climate health becomes the new scaremonger story.]]></description>
+		
+					<wfw:commentRss>https://corbettreport.com/sundayupdate5/feed/</wfw:commentRss>
+			<slash:comments>35</slash:comments>
+		
+				<enclosure url="https://www.corbettreport.com/mp3/2026-11-11_Sunday_Update.mp3" length="8007358" type="audio/mpeg" />
+
+				<itunes:episodeType>full</itunes:episodeType>
+		<itunes:duration>8:46</itunes:duration>
+	</item>
+		<item>
+		<title>How to Create A GOOD Think Tank &#8211; #SolutionsWatch</title>
+		<link>https://corbettreport.com/how-to-create-a-good-think-tank/</link>
+					<comments>https://corbettreport.com/how-to-create-a-good-think-tank/#comments</comments>
+		
+		<dc:creator><![CDATA[Corbett]]></dc:creator>
+		<pubDate>Mon, 09 Nov 2026 21:56:49 +0000</pubDate>
+				<category><![CDATA[Solutions Watch]]></category>
+		<category><![CDATA[Videos]]></category>
+		<guid isPermaLink="false">https://corbettreport.com/?p=278283</guid>
+
+					<description><![CDATA[Steve Poikonen and James discuss the question of think tanks, what they are, and whether or not a "good" think tank can be formed.]]></description>
+		
+					<wfw:commentRss>https://corbettreport.com/how-to-create-a-good-think-tank/feed/</wfw:commentRss>
+			<slash:comments>50</slash:comments>
+		
+				<enclosure url="https://www.corbettreport.com/mp3/solutionswatch-thinktank.mp3" length="52832787" type="audio/mpeg" />
+
+				<itunes:episodeType>full</itunes:episodeType>
+		<itunes:duration>59:18</itunes:duration>
+	</item>
+		<item>
+		<title>It&#8217;s Happening! Coordinated Labour Strikes Target Arms Shipments</title>
+		<link>https://corbettreport.com/its-happening-coordinated-labour-strikes-target-arms-shipments/</link>
+					<comments>https://corbettreport.com/its-happening-coordinated-labour-strikes-target-arms-shipments/#comments</comments>
+		
+		<dc:creator><![CDATA[Corbett]]></dc:creator>
+		<pubDate>Sun, 08 Nov 2026 10:40:38 +0000</pubDate>
+				<category><![CDATA[Newsletter]]></category>
+		<category><![CDATA[military-industrial complex]]></category>
+		<category><![CDATA[solutions]]></category>
+		<category><![CDATA[war]]></category>
+		<guid isPermaLink="false">https://corbettreport.com/?p=278223</guid>
+
+					<description><![CDATA[Recently, I pondered the possibility of  coordinated strikes disrupting the functioning of the military-industrial complex war machine. Well, guess what? It's haaaaaapppening! ...]]></description>
+		
+					<wfw:commentRss>https://corbettreport.com/its-happening-coordinated-labour-strikes-target-arms-shipments/feed/</wfw:commentRss>
+			<slash:comments>41</slash:comments>
+		
+		
+			</item>
+		<item>
+		<title>Dostoevsky&#8217;s The Brothers Karamazov &#8211; Film, Literature and the New World Order</title>
+		<link>https://corbettreport.com/dostoevskys-the-brothers-karamazov/</link>
+					<comments>https://corbettreport.com/dostoevskys-the-brothers-karamazov/#comments</comments>
+		
+		<dc:creator><![CDATA[Corbett]]></dc:creator>
+		<pubDate>Fri, 06 Nov 2026 12:14:33 +0000</pubDate>
+				<category><![CDATA[Film, Literature & The New World Order]]></category>
+		<category><![CDATA[Videos]]></category>
+		<category><![CDATA[books]]></category>
+		<guid isPermaLink="false">https://corbettreport.com/?p=278188</guid>
+
+					<description><![CDATA[Here to discuss The Brothers Karamazov is Ninel Ganea of ContraMundum.ro, the publisher of the Romanian edition of REPORTAGE (Reportaj).]]></description>
+		
+					<wfw:commentRss>https://corbettreport.com/dostoevskys-the-brothers-karamazov/feed/</wfw:commentRss>
+			<slash:comments>31</slash:comments>
+		
+				<enclosure url="https://www.corbettreport.com/mp3/flnwo-karamazov.mp3" length="76770096" type="audio/mpeg" />
+
+				<itunes:episodeType>full</itunes:episodeType>
+		<itunes:duration>1:30:52</itunes:duration>
+	</item>
+		<item>
+		<title>Interview 2043 &#8211; Sunday(?) Update Covers EMERGENCY Warnings Around the World</title>
+		<link>https://corbettreport.com/sundayupdate4/</link>
+					<comments>https://corbettreport.com/sundayupdate4/#comments</comments>
+		
+		<dc:creator><![CDATA[Corbett]]></dc:creator>
+		<pubDate>Wed, 04 Nov 2026 09:30:20 +0000</pubDate>
+				<category><![CDATA[Interviews]]></category>
+		<category><![CDATA[Videos]]></category>
+		<guid isPermaLink="false">https://corbettreport.com/?p=278217</guid>
+
+					<description><![CDATA[This week on Sunday(?) Update: government terrorists terrorize the public; more global warming fake data uncovered; and the strange, meaningless voting ritual.]]></description>
+		
+					<wfw:commentRss>https://corbettreport.com/sundayupdate4/feed/</wfw:commentRss>
+			<slash:comments>29</slash:comments>
+		
+				<enclosure url="https://www.corbettreport.com/mp3/2026-11-04_Sunday_Update.mp3" length="9327321" type="audio/mpeg" />
+
+				<itunes:episodeType>full</itunes:episodeType>
+		<itunes:duration>10:17</itunes:duration>
+	</item>
+		<item>
+		<title>Stopping the War Machine &#8211; #SolutionsWatch</title>
+		<link>https://corbettreport.com/stopping-the-war-machine-solutionswatch/</link>
+					<comments>https://corbettreport.com/stopping-the-war-machine-solutionswatch/#comments</comments>
+		
+		<dc:creator><![CDATA[Corbett]]></dc:creator>
+		<pubDate>Mon, 02 Nov 2026 09:09:17 +0000</pubDate>
+				<category><![CDATA[Solutions Watch]]></category>
+		<category><![CDATA[Videos]]></category>
+		<category><![CDATA[military-industrial complex]]></category>
+		<category><![CDATA[solutions]]></category>
+		<category><![CDATA[war]]></category>
+		<guid isPermaLink="false">https://corbettreport.com/?p=278160</guid>
+
+					<description><![CDATA[Today on #SolutionsWatch, James talks to Ken Schoolland and Michel Chossudovsky about what can be done to stop the war machine in its tracks.]]></description>
+		
+					<wfw:commentRss>https://corbettreport.com/stopping-the-war-machine-solutionswatch/feed/</wfw:commentRss>
+			<slash:comments>96</slash:comments>
+		
+				<enclosure url="https://www.corbettreport.com/mp3/solutionswatch-warmachine.mp3" length="23667613" type="audio/mpeg" />
+
+				<itunes:episodeType>full</itunes:episodeType>
+		<itunes:duration>27:34</itunes:duration>
+	</item>
+		<item>
+		<title>The Great Corbett Book-Off! (and November Open Thread)</title>
+		<link>https://corbettreport.com/the-great-corbett-book-off-and-november-open-thread/</link>
+					<comments>https://corbettreport.com/the-great-corbett-book-off-and-november-open-thread/#comments</comments>
+		
+		<dc:creator><![CDATA[Corbett]]></dc:creator>
+		<pubDate>Sun, 01 Nov 2026 07:25:46 +0000</pubDate>
+				<category><![CDATA[Articles]]></category>
+		<category><![CDATA[books]]></category>
+		<category><![CDATA[open thread]]></category>
+		<guid isPermaLink="false">https://corbettreport.com/?p=278198</guid>
+
+					<description><![CDATA[It's the first weekend of November, so it's time to open up the November Open Thread. Also, there's a Subscriber Exclusive video with a literary duel between Tim Lacy and James Corbett!]]></description>
+		
+					<wfw:commentRss>https://corbettreport.com/the-great-corbett-book-off-and-november-open-thread/feed/</wfw:commentRss>
+			<slash:comments>68</slash:comments>
+		
+		
+			</item>
+		<item>
+		<title>Interview 2042 &#8211; Sunday(?) Update Covers the Trial of Bill Gates</title>
+		<link>https://corbettreport.com/sundayupdate3/</link>
+					<comments>https://corbettreport.com/sundayupdate3/#comments</comments>
+		
+		<dc:creator><![CDATA[Corbett]]></dc:creator>
+		<pubDate>Fri, 30 Oct 2026 10:09:23 +0000</pubDate>
+				<category><![CDATA[Interviews]]></category>
+		<category><![CDATA[Videos]]></category>
+		<category><![CDATA[bill gates]]></category>
+		<category><![CDATA[canada]]></category>
+		<category><![CDATA[vaccines]]></category>
+		<guid isPermaLink="false">https://corbettreport.com/?p=278162</guid>
+
+					<description><![CDATA[This week on Sunday(?) Update: a Dutch civil case puts the COVID criminals on trial...kind of]]></description>
+		
+					<wfw:commentRss>https://corbettreport.com/sundayupdate3/feed/</wfw:commentRss>
+			<slash:comments>39</slash:comments>
+		
+				<enclosure url="https://www.corbettreport.com/mp3/2026-10-30_Sunday_Update.mp3" length="8600046" type="audio/mpeg" />
+
+				<itunes:episodeType>full</itunes:episodeType>
+		<itunes:duration>9:50</itunes:duration>
+	</item>
+		<item>
+		<title>Episode 510 &#8211; No, War is NOT Good For the Economy</title>
+		<link>https://corbettreport.com/no-war-is-not-good-for-the-economy/</link>
+					<comments>https://corbettreport.com/no-war-is-not-good-for-the-economy/#comments</comments>
+		
+		<dc:creator><![CDATA[Corbett]]></dc:creator>
+		<pubDate>Tue, 27 Oct 2026 09:15:25 +0000</pubDate>
+				<category><![CDATA[Podcasts]]></category>
+		<category><![CDATA[Videos]]></category>
+		<category><![CDATA[economics]]></category>
+		<category><![CDATA[war]]></category>
+		<guid isPermaLink="false">https://corbettreport.com/?p=278056</guid>
+
+					<description><![CDATA[Today on The Corbett Report podcast, let's put the old, debunked "war is good for the economy" economic argument to bed for good!]]></description>
+		
+					<wfw:commentRss>https://corbettreport.com/no-war-is-not-good-for-the-economy/feed/</wfw:commentRss>
+			<slash:comments>47</slash:comments>
+		
+				<enclosure url="https://www.corbettreport.com/mp3/episode510_war_economy.mp3" length="41723577" type="audio/mpeg" />
+
+				<itunes:episodeType>full</itunes:episodeType>
+		<itunes:duration>49:38</itunes:duration>
+	</item>
+	</channel>
+</rss>

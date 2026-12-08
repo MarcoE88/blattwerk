@@ -1,0 +1,3054 @@
+<?xml version="1.0" encoding="UTF-8"?><rss version="2.0"
+	xmlns:content="http://purl.org/rss/1.0/modules/content/"
+	xmlns:wfw="http://wellformedweb.org/CommentAPI/"
+	xmlns:dc="http://purl.org/dc/elements/1.1/"
+	xmlns:atom="http://www.w3.org/2005/Atom"
+	xmlns:sy="http://purl.org/rss/1.0/modules/syndication/"
+	xmlns:slash="http://purl.org/rss/1.0/modules/slash/"
+	xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd"
+xmlns:podcast="https://podcastindex.org/namespace/1.0"
+xmlns:rawvoice="https://blubrry.com/developer/rawvoice-rss/"
+>
+
+<channel>
+	<title>Media Monarchy</title>
+	<atom:link href="https://mediamonarchy.com/feed/" rel="self" type="application/rss+xml" />
+	<link>https://mediamonarchy.com</link>
+	<description>Since 2005</description>
+	<lastBuildDate>Tue, 08 Dec 2026 18:48:42 +0000</lastBuildDate>
+	<language>en-US</language>
+	<sy:updatePeriod>
+	hourly	</sy:updatePeriod>
+	<sy:updateFrequency>
+	1	</sy:updateFrequency>
+	<generator>https://wordpress.org/?v=7.1.5</generator>
+
+<image>
+	<url>https://mediamonarchy.com/wp-content/uploads/2015/09/cropped-mm_star_logo-copy-1-32x32.jpg</url>
+	<title>Media Monarchy</title>
+	<link>https://mediamonarchy.com</link>
+	<width>32</width>
+	<height>32</height>
+</image> 
+	<atom:link rel="hub" href="https://pubsubhubbub.appspot.com/" />
+	<itunes:author>Media Monarchy</itunes:author>
+	<itunes:explicit>true</itunes:explicit>
+	<itunes:image href="https://mediamonarchy.com/wp-content/uploads/powerpress/20160708_MM_3000x3000-min.jpg" />
+	<itunes:type>episodic</itunes:type>
+	<itunes:owner>
+		<itunes:name>Media Monarchy</itunes:name>
+		<itunes:email>mediamonarchy@gmail.com</itunes:email>
+	</itunes:owner>
+	<copyright>All Wrongs Reversed</copyright>
+	<podcast:license>All Wrongs Reversed</podcast:license>
+	<podcast:medium>podcast</podcast:medium>
+	<image>
+		<title>Media Monarchy</title>
+		<url>https://mediamonarchy.com/wp-content/uploads/powerpress/20160708_MM_3000x3000-min.jpg</url>
+		<link>https://mediamonarchy.com</link>
+	</image>
+	<itunes:category text="News">
+		<itunes:category text="Entertainment News" />
+	</itunes:category>
+	<rawvoice:location>Santa Fe, NM</rawvoice:location>
+	<podcast:location rel="subject">Santa Fe, NM</podcast:location>
+	<rawvoice:donate href="https://www.mediamonarchy.com/join">Join the Media Monarchy Community!</rawvoice:donate>
+	<podcast:funding url="https://www.mediamonarchy.com/join">Join the Media Monarchy Community!</podcast:funding>
+	<podcast:podping usesPodping="true" />
+<site xmlns="com-wordpress:feed-additions:1">152532594</site>	<item>
+		<title>#MorningMonarchy: December 8, 2026</title>
+		<link>https://mediamonarchy.com/20261208morningmonarchy/</link>
+		
+		<dc:creator><![CDATA[James Evan Pilato]]></dc:creator>
+		<pubDate>Tue, 08 Dec 2026 18:48:40 +0000</pubDate>
+				<category><![CDATA[@MediaMonarchy]]></category>
+		<category><![CDATA[#CyberSpaceWar]]></category>
+		<category><![CDATA[#MorningMonarchy]]></category>
+		<category><![CDATA[ai]]></category>
+		<category><![CDATA[Alice Huang]]></category>
+		<category><![CDATA[Alternative News]]></category>
+		<category><![CDATA[amazon]]></category>
+		<category><![CDATA[apple]]></category>
+		<category><![CDATA[Austin Millz]]></category>
+		<category><![CDATA[Billboard]]></category>
+		<category><![CDATA[Bruno Mars]]></category>
+		<category><![CDATA[china]]></category>
+		<category><![CDATA[College Board]]></category>
+		<category><![CDATA[congress]]></category>
+		<category><![CDATA[cyber space war]]></category>
+		<category><![CDATA[cyberattacks]]></category>
+		<category><![CDATA[democrats]]></category>
+		<category><![CDATA[Donald Trump]]></category>
+		<category><![CDATA[Drake]]></category>
+		<category><![CDATA[Economy]]></category>
+		<category><![CDATA[fortnite]]></category>
+		<category><![CDATA[gas]]></category>
+		<category><![CDATA[grammys]]></category>
+		<category><![CDATA[GTA6]]></category>
+		<category><![CDATA[Jensen Huang]]></category>
+		<category><![CDATA[Joe Biden]]></category>
+		<category><![CDATA[Media Monarchy]]></category>
+		<category><![CDATA[Meta]]></category>
+		<category><![CDATA[Military]]></category>
+		<category><![CDATA[Morning Monarchy]]></category>
+		<category><![CDATA[MP3]]></category>
+		<category><![CDATA[Muse Charm]]></category>
+		<category><![CDATA[nato]]></category>
+		<category><![CDATA[Nintendo]]></category>
+		<category><![CDATA[Nvidia]]></category>
+		<category><![CDATA[oil prices]]></category>
+		<category><![CDATA[Podcast]]></category>
+		<category><![CDATA[republicans]]></category>
+		<category><![CDATA[shutdown]]></category>
+		<category><![CDATA[Slayyyter]]></category>
+		<category><![CDATA[Song Of The Day]]></category>
+		<category><![CDATA[spies]]></category>
+		<category><![CDATA[stocks]]></category>
+		<category><![CDATA[surveillance]]></category>
+		<category><![CDATA[Tame Impala]]></category>
+		<category><![CDATA[The Nation Of Iran]]></category>
+		<category><![CDATA[This Day In History]]></category>
+		<category><![CDATA[ukraine]]></category>
+		<category><![CDATA[Wawa]]></category>
+		<guid isPermaLink="false">https://mediamonarchy.com/?p=117584</guid>
+
+					<description><![CDATA[AI-driven gas price fixing, the largest live event in video game history and disabled access to financial aid services + this day in history w/selling your demon-possessed house and our song of the day by The Nation Of Iran on your #MorningMonarchy for December 8, 2026.]]></description>
+		
+		
+				<enclosure url="https://mediamonarchy.com/wp-content/uploads/2026/12/20261208_MorningMonarchy.mp3" length="46789532" type="audio/mpeg" />
+
+				<itunes:episodeType>full</itunes:episodeType>
+		<itunes:explicit>false</itunes:explicit>
+		<itunes:duration>1:04:40</itunes:duration>
+<post-id xmlns="com-wordpress:feed-additions:1">117584</post-id>	</item>
+		<item>
+		<title>#MorningMonarchy: December 7, 2026</title>
+		<link>https://mediamonarchy.com/20261207morningmonarchy/</link>
+		
+		<dc:creator><![CDATA[James Evan Pilato]]></dc:creator>
+		<pubDate>Mon, 07 Dec 2026 18:48:19 +0000</pubDate>
+				<category><![CDATA[@MediaMonarchy]]></category>
+		<category><![CDATA[#Geopolitiks]]></category>
+		<category><![CDATA[#MorningMonarchy]]></category>
+		<category><![CDATA[Alternative News]]></category>
+		<category><![CDATA[Angine de Poitrine]]></category>
+		<category><![CDATA[Anthrax (band)]]></category>
+		<category><![CDATA[benjamin netanyahu]]></category>
+		<category><![CDATA[CDL]]></category>
+		<category><![CDATA[Chess]]></category>
+		<category><![CDATA[christopher columbus]]></category>
+		<category><![CDATA[cia]]></category>
+		<category><![CDATA[congress]]></category>
+		<category><![CDATA[cuba]]></category>
+		<category><![CDATA[Donald Trump]]></category>
+		<category><![CDATA[driver's license]]></category>
+		<category><![CDATA[econocrash]]></category>
+		<category><![CDATA[elections]]></category>
+		<category><![CDATA[execution]]></category>
+		<category><![CDATA[fort hood]]></category>
+		<category><![CDATA[Frosty the Snowman]]></category>
+		<category><![CDATA[Geopolitiks]]></category>
+		<category><![CDATA[grammys]]></category>
+		<category><![CDATA[Homeschool]]></category>
+		<category><![CDATA[icc]]></category>
+		<category><![CDATA[jfk]]></category>
+		<category><![CDATA[John Bolton]]></category>
+		<category><![CDATA[lee harvey oswald]]></category>
+		<category><![CDATA[Lou Bega]]></category>
+		<category><![CDATA[major nidal hasan]]></category>
+		<category><![CDATA[mcdonald's]]></category>
+		<category><![CDATA[McRib]]></category>
+		<category><![CDATA[Media Monarchy]]></category>
+		<category><![CDATA[Megadeth]]></category>
+		<category><![CDATA[Morning Monarchy]]></category>
+		<category><![CDATA[MP3]]></category>
+		<category><![CDATA[nbc]]></category>
+		<category><![CDATA[oregon]]></category>
+		<category><![CDATA[Phil Stewart]]></category>
+		<category><![CDATA[Podcast]]></category>
+		<category><![CDATA[prison industry]]></category>
+		<category><![CDATA[propaganda]]></category>
+		<category><![CDATA[reuters]]></category>
+		<category><![CDATA[ron gallo]]></category>
+		<category><![CDATA[sentenced]]></category>
+		<category><![CDATA[Song Of The Day]]></category>
+		<category><![CDATA[taxes]]></category>
+		<category><![CDATA[This Day In History]]></category>
+		<category><![CDATA[World Chess Championship]]></category>
+		<guid isPermaLink="false">https://mediamonarchy.com/?p=117583</guid>
+
+					<description><![CDATA[Major boosts, firing squads and counterrevolutionary provocations + this day in history w/McRib millennials and our song of the day by Ron Gallo on your #MorningMonarchy for December 7, 2026.]]></description>
+		
+		
+				<enclosure url="https://mediamonarchy.com/wp-content/uploads/2026/12/20261207_MorningMonarchy.mp3" length="46022931" type="audio/mpeg" />
+
+				<itunes:episodeType>full</itunes:episodeType>
+		<itunes:explicit>false</itunes:explicit>
+		<itunes:duration>1:03:41</itunes:duration>
+<post-id xmlns="com-wordpress:feed-additions:1">117583</post-id>	</item>
+		<item>
+		<title>#MorningMonarchy: December 4, 2026</title>
+		<link>https://mediamonarchy.com/20261204morningmonarchy/</link>
+		
+		<dc:creator><![CDATA[James Evan Pilato]]></dc:creator>
+		<pubDate>Fri, 04 Dec 2026 19:10:31 +0000</pubDate>
+				<category><![CDATA[@MediaMonarchy]]></category>
+		<category><![CDATA[#MagazineTime]]></category>
+		<category><![CDATA[#MediaMemes]]></category>
+		<category><![CDATA[#MorningMonarchy]]></category>
+		<category><![CDATA[Aaron Rodgers]]></category>
+		<category><![CDATA[Alternative News]]></category>
+		<category><![CDATA[Bad Bunny]]></category>
+		<category><![CDATA[Bandcamp Friday]]></category>
+		<category><![CDATA[Bankrupt (band)]]></category>
+		<category><![CDATA[bbc]]></category>
+		<category><![CDATA[Cage The Elephant]]></category>
+		<category><![CDATA[Camelot Music]]></category>
+		<category><![CDATA[chuck klosterman]]></category>
+		<category><![CDATA[Colorado Rockies]]></category>
+		<category><![CDATA[crime]]></category>
+		<category><![CDATA[Diane Rehm]]></category>
+		<category><![CDATA[GTA6]]></category>
+		<category><![CDATA[Hijab]]></category>
+		<category><![CDATA[iran]]></category>
+		<category><![CDATA[MAiD]]></category>
+		<category><![CDATA[marvel]]></category>
+		<category><![CDATA[media memes]]></category>
+		<category><![CDATA[Media Monarchy]]></category>
+		<category><![CDATA[MediaMemes]]></category>
+		<category><![CDATA[MLB]]></category>
+		<category><![CDATA[Mojo Magazine]]></category>
+		<category><![CDATA[Morning Monarchy]]></category>
+		<category><![CDATA[Morphine (band)]]></category>
+		<category><![CDATA[MP3]]></category>
+		<category><![CDATA[new mexico]]></category>
+		<category><![CDATA[NFL]]></category>
+		<category><![CDATA[north carolina]]></category>
+		<category><![CDATA[npr]]></category>
+		<category><![CDATA[Parastoo Ahmadi]]></category>
+		<category><![CDATA[Podcast]]></category>
+		<category><![CDATA[santa fe]]></category>
+		<category><![CDATA[Song Of The Day]]></category>
+		<category><![CDATA[spotify]]></category>
+		<category><![CDATA[The Beatles]]></category>
+		<category><![CDATA[This Day In History]]></category>
+		<category><![CDATA[Thor]]></category>
+		<category><![CDATA[Tom Petty]]></category>
+		<category><![CDATA[u2]]></category>
+		<category><![CDATA[Velvet Underground]]></category>
+		<guid isPermaLink="false">https://mediamonarchy.com/?p=117425</guid>
+
+					<description><![CDATA[Hammer replicas, noticeable cuts and a mainstream alternative history of alternative mainstream music + this day in history w/all the technology we create and our song of the day by Bankrupt on your #MorningMonarchy for December 4, 2026.]]></description>
+		
+		
+				<enclosure url="https://mediamonarchy.com/wp-content/uploads/2026/12/20261204_MorningMonarchy.mp3" length="52740998" type="audio/mpeg" />
+
+				<itunes:episodeType>full</itunes:episodeType>
+		<itunes:explicit>false</itunes:explicit>
+		<itunes:duration>1:13:05</itunes:duration>
+<post-id xmlns="com-wordpress:feed-additions:1">117425</post-id>	</item>
+		<item>
+		<title>#NewWorldNextWeek: Ozempic Blindness For Everyone! (Video)</title>
+		<link>https://mediamonarchy.com/nwnw645-video/</link>
+		
+		<dc:creator><![CDATA[James Evan Pilato]]></dc:creator>
+		<pubDate>Fri, 04 Dec 2026 01:18:00 +0000</pubDate>
+				<category><![CDATA[@MediaMonarchy]]></category>
+		<category><![CDATA[#NewWorldNextWeek]]></category>
+		<category><![CDATA[ai]]></category>
+		<category><![CDATA[Alternative News]]></category>
+		<category><![CDATA[blinded]]></category>
+		<category><![CDATA[china]]></category>
+		<category><![CDATA[congo]]></category>
+		<category><![CDATA[Corbett Report]]></category>
+		<category><![CDATA[Covid-19]]></category>
+		<category><![CDATA[crispr]]></category>
+		<category><![CDATA[deepmind]]></category>
+		<category><![CDATA[drones]]></category>
+		<category><![CDATA[ebola]]></category>
+		<category><![CDATA[elon musk]]></category>
+		<category><![CDATA[fda]]></category>
+		<category><![CDATA[GLP-1]]></category>
+		<category><![CDATA[google]]></category>
+		<category><![CDATA[iran]]></category>
+		<category><![CDATA[japan]]></category>
+		<category><![CDATA[Media Monarchy]]></category>
+		<category><![CDATA[mRNA]]></category>
+		<category><![CDATA[New World Next Week]]></category>
+		<category><![CDATA[new york city]]></category>
+		<category><![CDATA[NHS]]></category>
+		<category><![CDATA[Ozempic]]></category>
+		<category><![CDATA[Podcast]]></category>
+		<category><![CDATA[poll]]></category>
+		<category><![CDATA[RAF Lakenheath]]></category>
+		<category><![CDATA[RAF Mildenhall]]></category>
+		<category><![CDATA[resignation]]></category>
+		<category><![CDATA[starlink]]></category>
+		<category><![CDATA[survey]]></category>
+		<category><![CDATA[uganda]]></category>
+		<category><![CDATA[uk]]></category>
+		<category><![CDATA[vaccines]]></category>
+		<category><![CDATA[Video]]></category>
+		<guid isPermaLink="false">https://mediamonarchy.com/?p=117522</guid>
+
+					<description><![CDATA[12% of UK adults would refuse vaccinations; drones are transforming the world of warfare; and weird pharma weight loss wonder drugs are turning everyone blind!]]></description>
+		
+		
+				<enclosure url="https://mediamonarchy.com/wp-content/uploads/2026/12/20261203_NewWorldNextWeek645.mp4" length="69153791" type="video/mp4" />
+
+				<itunes:episodeType>full</itunes:episodeType>
+		<itunes:explicit>false</itunes:explicit>
+<post-id xmlns="com-wordpress:feed-additions:1">117522</post-id>	</item>
+		<item>
+		<title>#NewWorldNextWeek: Vaccinations Refused, Drones Swarmed, Visions Lost (Audio)</title>
+		<link>https://mediamonarchy.com/nwnw645-audio/</link>
+		
+		<dc:creator><![CDATA[James Evan Pilato]]></dc:creator>
+		<pubDate>Fri, 04 Dec 2026 01:17:00 +0000</pubDate>
+				<category><![CDATA[@MediaMonarchy]]></category>
+		<category><![CDATA[#NewWorldNextWeek]]></category>
+		<category><![CDATA[ai]]></category>
+		<category><![CDATA[Alternative News]]></category>
+		<category><![CDATA[blinded]]></category>
+		<category><![CDATA[china]]></category>
+		<category><![CDATA[congo]]></category>
+		<category><![CDATA[Corbett Report]]></category>
+		<category><![CDATA[Covid-19]]></category>
+		<category><![CDATA[crispr]]></category>
+		<category><![CDATA[deepmind]]></category>
+		<category><![CDATA[drones]]></category>
+		<category><![CDATA[ebola]]></category>
+		<category><![CDATA[elon musk]]></category>
+		<category><![CDATA[fda]]></category>
+		<category><![CDATA[GLP-1]]></category>
+		<category><![CDATA[google]]></category>
+		<category><![CDATA[iran]]></category>
+		<category><![CDATA[japan]]></category>
+		<category><![CDATA[Media Monarchy]]></category>
+		<category><![CDATA[MP3]]></category>
+		<category><![CDATA[mRNA]]></category>
+		<category><![CDATA[New World Next Week]]></category>
+		<category><![CDATA[new york city]]></category>
+		<category><![CDATA[NHS]]></category>
+		<category><![CDATA[Ozempic]]></category>
+		<category><![CDATA[Podcast]]></category>
+		<category><![CDATA[poll]]></category>
+		<category><![CDATA[RAF Lakenheath]]></category>
+		<category><![CDATA[RAF Mildenhall]]></category>
+		<category><![CDATA[resignation]]></category>
+		<category><![CDATA[starlink]]></category>
+		<category><![CDATA[survey]]></category>
+		<category><![CDATA[uganda]]></category>
+		<category><![CDATA[uk]]></category>
+		<category><![CDATA[vaccines]]></category>
+		<guid isPermaLink="false">https://mediamonarchy.com/?p=117569</guid>
+
+					<description><![CDATA[12% of UK adults would refuse vaccinations; drones are transforming the world of warfare; and weird pharma weight loss wonder drugs are turning everyone blind!]]></description>
+		
+		
+				<enclosure url="https://mediamonarchy.com/wp-content/uploads/2026/12/20261203_NewWorldNextWeek645.mp4" length="69153791" type="video/mp4" />
+
+				<itunes:episodeType>full</itunes:episodeType>
+		<itunes:explicit>false</itunes:explicit>
+<post-id xmlns="com-wordpress:feed-additions:1">117569</post-id>	</item>
+		<item>
+		<title>#MorningMonarchy: December 3, 2026</title>
+		<link>https://mediamonarchy.com/20261203morningmonarchy/</link>
+		
+		<dc:creator><![CDATA[James Evan Pilato]]></dc:creator>
+		<pubDate>Thu, 03 Dec 2026 18:46:45 +0000</pubDate>
+				<category><![CDATA[@MediaMonarchy]]></category>
+		<category><![CDATA[#HolyHexes]]></category>
+		<category><![CDATA[#MorningMonarchy]]></category>
+		<category><![CDATA[2nd amendment]]></category>
+		<category><![CDATA[Alternative News]]></category>
+		<category><![CDATA[Andy Taylor]]></category>
+		<category><![CDATA[bill clinton]]></category>
+		<category><![CDATA[blood clots]]></category>
+		<category><![CDATA[Bruce Kluger's MAGA Country]]></category>
+		<category><![CDATA[california]]></category>
+		<category><![CDATA[Chad-Alan Carr]]></category>
+		<category><![CDATA[chuck klosterman]]></category>
+		<category><![CDATA[clarence thomas]]></category>
+		<category><![CDATA[Dave Keuning]]></category>
+		<category><![CDATA[Donald Trump]]></category>
+		<category><![CDATA[Duran Duran]]></category>
+		<category><![CDATA[fetal skeleton]]></category>
+		<category><![CDATA[fort meade]]></category>
+		<category><![CDATA[george hw bush]]></category>
+		<category><![CDATA[Gettysburg]]></category>
+		<category><![CDATA[Holy Hexes]]></category>
+		<category><![CDATA[Jeffrey Epstein]]></category>
+		<category><![CDATA[Jungle]]></category>
+		<category><![CDATA[Kyle Kennedy]]></category>
+		<category><![CDATA[Leon Bridges]]></category>
+		<category><![CDATA[Maceo Parker]]></category>
+		<category><![CDATA[Media Monarchy]]></category>
+		<category><![CDATA[Michael Caine]]></category>
+		<category><![CDATA[Mike Love]]></category>
+		<category><![CDATA[Morning Monarchy]]></category>
+		<category><![CDATA[MP3]]></category>
+		<category><![CDATA[murder/mayhem]]></category>
+		<category><![CDATA[nypd]]></category>
+		<category><![CDATA[obituary]]></category>
+		<category><![CDATA[pedogate]]></category>
+		<category><![CDATA[pennsylvania]]></category>
+		<category><![CDATA[Podcast]]></category>
+		<category><![CDATA[Pokey LaFarge]]></category>
+		<category><![CDATA[robots]]></category>
+		<category><![CDATA[scotus]]></category>
+		<category><![CDATA[Song Of The Day]]></category>
+		<category><![CDATA[St. Paul and the Broken Bones]]></category>
+		<category><![CDATA[suicides]]></category>
+		<category><![CDATA[The Beach Boys]]></category>
+		<category><![CDATA[The Killers]]></category>
+		<category><![CDATA[This Day In History]]></category>
+		<category><![CDATA[warren buffett]]></category>
+		<guid isPermaLink="false">https://mediamonarchy.com/?p=117424</guid>
+
+					<description><![CDATA[Fetal skeletons, a recent cluster of suicides and multiple sex crimes + this day in history w/the elephant is dead and our song of the day by Bruce Kluger's MAGA Country on your #MorningMonarchy for December 3, 2026.]]></description>
+		
+		
+				<enclosure url="https://mediamonarchy.com/wp-content/uploads/2026/12/20261203_MorningMonarchy.mp3" length="47658539" type="audio/mpeg" />
+
+				<itunes:episodeType>full</itunes:episodeType>
+		<itunes:explicit>false</itunes:explicit>
+		<itunes:duration>1:06:04</itunes:duration>
+<post-id xmlns="com-wordpress:feed-additions:1">117424</post-id>	</item>
+		<item>
+		<title>#MorningMonarchy: December 2, 2026</title>
+		<link>https://mediamonarchy.com/20261202morningmonarchy/</link>
+		
+		<dc:creator><![CDATA[James Evan Pilato]]></dc:creator>
+		<pubDate>Wed, 02 Dec 2026 18:43:29 +0000</pubDate>
+				<category><![CDATA[@MediaMonarchy]]></category>
+		<category><![CDATA[#FoodWorldOrder]]></category>
+		<category><![CDATA[#MorningMonarchy]]></category>
+		<category><![CDATA[alcohol]]></category>
+		<category><![CDATA[Alternative News]]></category>
+		<category><![CDATA[Billboard]]></category>
+		<category><![CDATA[Bryan Andrews]]></category>
+		<category><![CDATA[california]]></category>
+		<category><![CDATA[Chris Van Hollen]]></category>
+		<category><![CDATA[Chuck Schumer]]></category>
+		<category><![CDATA[Country Night]]></category>
+		<category><![CDATA[democrats]]></category>
+		<category><![CDATA[earthquakes]]></category>
+		<category><![CDATA[Ella Langley]]></category>
+		<category><![CDATA[explosion]]></category>
+		<category><![CDATA[florida]]></category>
+		<category><![CDATA[Food World Order]]></category>
+		<category><![CDATA[HOA]]></category>
+		<category><![CDATA[iowa]]></category>
+		<category><![CDATA[lead azide]]></category>
+		<category><![CDATA[los angeles]]></category>
+		<category><![CDATA[Media Monarchy]]></category>
+		<category><![CDATA[Morning Monarchy]]></category>
+		<category><![CDATA[MP3]]></category>
+		<category><![CDATA[Podcast]]></category>
+		<category><![CDATA[Riley Greene]]></category>
+		<category><![CDATA[Song Of The Day]]></category>
+		<category><![CDATA[Stella Lefty]]></category>
+		<category><![CDATA[texas]]></category>
+		<category><![CDATA[thanksgiving]]></category>
+		<category><![CDATA[This Day In History]]></category>
+		<category><![CDATA[Tony Chachere's]]></category>
+		<category><![CDATA[us army]]></category>
+		<category><![CDATA[Yellow Journalism]]></category>
+		<guid isPermaLink="false">https://mediamonarchy.com/?p=117423</guid>
+
+					<description><![CDATA[Injectable butter, post-detonation maps of potential lead dust exposure and holiday drinking + this day in history w/yellow journalism and our song of the day by Bryan Andrews on your #MorningMonarchy for December 2, 2026.]]></description>
+		
+		
+				<enclosure url="https://mediamonarchy.com/wp-content/uploads/2026/12/20261202_MorningMonarchy.mp3" length="43260268" type="audio/mpeg" />
+
+				<itunes:episodeType>full</itunes:episodeType>
+		<itunes:explicit>false</itunes:explicit>
+		<itunes:duration>59:58</itunes:duration>
+<post-id xmlns="com-wordpress:feed-additions:1">117423</post-id>	</item>
+		<item>
+		<title>#MorningMonarchy: December 1, 2026</title>
+		<link>https://mediamonarchy.com/20261201morningmonarchy/</link>
+		
+		<dc:creator><![CDATA[James Evan Pilato]]></dc:creator>
+		<pubDate>Tue, 01 Dec 2026 18:42:34 +0000</pubDate>
+				<category><![CDATA[@MediaMonarchy]]></category>
+		<category><![CDATA[#CyberSpaceWar]]></category>
+		<category><![CDATA[#Geopolitiks]]></category>
+		<category><![CDATA[#MorningMonarchy]]></category>
+		<category><![CDATA[3GT]]></category>
+		<category><![CDATA[Aaron Rodgers]]></category>
+		<category><![CDATA[ads]]></category>
+		<category><![CDATA[air force]]></category>
+		<category><![CDATA[Alternative News]]></category>
+		<category><![CDATA[benjamin netanyahu]]></category>
+		<category><![CDATA[Billboard]]></category>
+		<category><![CDATA[Blooded The Brave]]></category>
+		<category><![CDATA[cyber space war]]></category>
+		<category><![CDATA[cyberattacks]]></category>
+		<category><![CDATA[Daft Punk]]></category>
+		<category><![CDATA[DAT]]></category>
+		<category><![CDATA[Donald Trump]]></category>
+		<category><![CDATA[elections]]></category>
+		<category><![CDATA[elon musk]]></category>
+		<category><![CDATA[fcc]]></category>
+		<category><![CDATA[fort hood]]></category>
+		<category><![CDATA[fort hood shooting]]></category>
+		<category><![CDATA[Gadi Eisenkot]]></category>
+		<category><![CDATA[Geopolitiks]]></category>
+		<category><![CDATA[GTA6]]></category>
+		<category><![CDATA[iran]]></category>
+		<category><![CDATA[israel]]></category>
+		<category><![CDATA[Justice]]></category>
+		<category><![CDATA[Media Monarchy]]></category>
+		<category><![CDATA[Michael McDonald]]></category>
+		<category><![CDATA[Morning Monarchy]]></category>
+		<category><![CDATA[MP3]]></category>
+		<category><![CDATA[nbc]]></category>
+		<category><![CDATA[NFL]]></category>
+		<category><![CDATA[nidal malik hasan]]></category>
+		<category><![CDATA[oregon]]></category>
+		<category><![CDATA[Pedro Sánchez]]></category>
+		<category><![CDATA[Podcast]]></category>
+		<category><![CDATA[Song Of The Day]]></category>
+		<category><![CDATA[soundtracks]]></category>
+		<category><![CDATA[spacex]]></category>
+		<category><![CDATA[spain]]></category>
+		<category><![CDATA[starlink]]></category>
+		<category><![CDATA[Storage Wars]]></category>
+		<category><![CDATA[This Day In History]]></category>
+		<category><![CDATA[white reaper]]></category>
+		<guid isPermaLink="false">https://mediamonarchy.com/?p=117422</guid>
+
+					<description><![CDATA[Commercial backlash, video game soundtrack albums and hacked platforms + this day in history w/fuck you John Podesta and our song of the day by Blooded The Brave on your #MorningMonarchy for December 1, 2026.]]></description>
+		
+		
+				<enclosure url="https://mediamonarchy.com/wp-content/uploads/2026/12/20261201_MorningMonarchy.mp3" length="42856309" type="audio/mpeg" />
+
+				<itunes:episodeType>full</itunes:episodeType>
+		<itunes:explicit>false</itunes:explicit>
+		<itunes:duration>59:19</itunes:duration>
+<post-id xmlns="com-wordpress:feed-additions:1">117422</post-id>	</item>
+		<item>
+		<title>#MorningMonarchy: November 20, 2026</title>
+		<link>https://mediamonarchy.com/20261120morningmonarchy/</link>
+		
+		<dc:creator><![CDATA[James Evan Pilato]]></dc:creator>
+		<pubDate>Fri, 20 Nov 2026 19:05:57 +0000</pubDate>
+				<category><![CDATA[@MediaMonarchy]]></category>
+		<category><![CDATA[#BookSmarts]]></category>
+		<category><![CDATA[#MediaMemes]]></category>
+		<category><![CDATA[#MorningMonarchy]]></category>
+		<category><![CDATA[50 Cent]]></category>
+		<category><![CDATA[Alternative News]]></category>
+		<category><![CDATA[awards]]></category>
+		<category><![CDATA[BookSmarts]]></category>
+		<category><![CDATA[Death Wish]]></category>
+		<category><![CDATA[Devo]]></category>
+		<category><![CDATA[grammys]]></category>
+		<category><![CDATA[Hunter Schafer]]></category>
+		<category><![CDATA[James Bond]]></category>
+		<category><![CDATA[Julio Iglesias]]></category>
+		<category><![CDATA[media memes]]></category>
+		<category><![CDATA[Media Monarchy]]></category>
+		<category><![CDATA[MediaMemes]]></category>
+		<category><![CDATA[Morning Monarchy]]></category>
+		<category><![CDATA[MP3]]></category>
+		<category><![CDATA[Paul A. Cantor]]></category>
+		<category><![CDATA[Podcast]]></category>
+		<category><![CDATA[Robert Pattinson]]></category>
+		<category><![CDATA[sex crimes]]></category>
+		<category><![CDATA[Shootyz Groove]]></category>
+		<category><![CDATA[Song Of The Day]]></category>
+		<category><![CDATA[The Powerpuff Girls]]></category>
+		<category><![CDATA[This Day In History]]></category>
+		<category><![CDATA[Tom MacDonald]]></category>
+		<category><![CDATA[Tom Petty]]></category>
+		<category><![CDATA[transgender]]></category>
+		<guid isPermaLink="false">https://mediamonarchy.com/?p=117076</guid>
+
+					<description><![CDATA[Legend abuse, award snubs and revenge tragedies + this day in history w/cops trying to kill each other and our song of the day by Tom MacDonald on your #MorningMonarchy for November 20, 2026.]]></description>
+		
+		
+				<enclosure url="https://mediamonarchy.com/wp-content/uploads/2026/11/20261120_MorningMonarchy.mp3" length="55302849" type="audio/mpeg" />
+
+				<itunes:episodeType>full</itunes:episodeType>
+		<itunes:explicit>false</itunes:explicit>
+		<itunes:duration>1:16:42</itunes:duration>
+<post-id xmlns="com-wordpress:feed-additions:1">117076</post-id>	</item>
+		<item>
+		<title>#NewWorldNextWeek: Everything Is Being Hacked! (Video)</title>
+		<link>https://mediamonarchy.com/nwnw644-video/</link>
+		
+		<dc:creator><![CDATA[James Evan Pilato]]></dc:creator>
+		<pubDate>Fri, 20 Nov 2026 01:18:00 +0000</pubDate>
+				<category><![CDATA[@MediaMonarchy]]></category>
+		<category><![CDATA[#NewWorldNextWeek]]></category>
+		<category><![CDATA[9/11]]></category>
+		<category><![CDATA[ai]]></category>
+		<category><![CDATA[Alternative News]]></category>
+		<category><![CDATA[APEC]]></category>
+		<category><![CDATA[bill gates]]></category>
+		<category><![CDATA[china]]></category>
+		<category><![CDATA[Corbett Report]]></category>
+		<category><![CDATA[cyberattacks]]></category>
+		<category><![CDATA[Donald Trump]]></category>
+		<category><![CDATA[Economy]]></category>
+		<category><![CDATA[England]]></category>
+		<category><![CDATA[faa]]></category>
+		<category><![CDATA[federal reserve]]></category>
+		<category><![CDATA[good news]]></category>
+		<category><![CDATA[ground stop]]></category>
+		<category><![CDATA[HUD]]></category>
+		<category><![CDATA[iran]]></category>
+		<category><![CDATA[JD Vance]]></category>
+		<category><![CDATA[Media Monarchy]]></category>
+		<category><![CDATA[microsoft]]></category>
+		<category><![CDATA[New World Next Week]]></category>
+		<category><![CDATA[overdose]]></category>
+		<category><![CDATA[PFAS]]></category>
+		<category><![CDATA[Podcast]]></category>
+		<category><![CDATA[prepper]]></category>
+		<category><![CDATA[russia]]></category>
+		<category><![CDATA[stuxnet]]></category>
+		<category><![CDATA[Video]]></category>
+		<category><![CDATA[vladimir putin]]></category>
+		<category><![CDATA[Xi Jinping]]></category>
+		<guid isPermaLink="false">https://mediamonarchy.com/?p=117266</guid>
+
+					<description><![CDATA[Everything is being hacked as Dr. Bill warns of AI deaths; APEC is underway as Yalta 2.0 takes shape; and some good news for a change.]]></description>
+		
+		
+				<enclosure url="https://mediamonarchy.com/wp-content/uploads/2026/11/20261119_NewWorldNextWeek644.mp4" length="62192465" type="video/mp4" />
+
+				<itunes:episodeType>full</itunes:episodeType>
+		<itunes:explicit>false</itunes:explicit>
+<post-id xmlns="com-wordpress:feed-additions:1">117266</post-id>	</item>
+		<item>
+		<title>#NewWorldNextWeek: Hack The Plane, Reshape The World, Drop The Chemicals (Audio)</title>
+		<link>https://mediamonarchy.com/nwnw644-audio/</link>
+		
+		<dc:creator><![CDATA[James Evan Pilato]]></dc:creator>
+		<pubDate>Fri, 20 Nov 2026 01:17:00 +0000</pubDate>
+				<category><![CDATA[@MediaMonarchy]]></category>
+		<category><![CDATA[#NewWorldNextWeek]]></category>
+		<category><![CDATA[9/11]]></category>
+		<category><![CDATA[ai]]></category>
+		<category><![CDATA[Alternative News]]></category>
+		<category><![CDATA[APEC]]></category>
+		<category><![CDATA[bill gates]]></category>
+		<category><![CDATA[china]]></category>
+		<category><![CDATA[Corbett Report]]></category>
+		<category><![CDATA[cyberattacks]]></category>
+		<category><![CDATA[Donald Trump]]></category>
+		<category><![CDATA[Economy]]></category>
+		<category><![CDATA[England]]></category>
+		<category><![CDATA[faa]]></category>
+		<category><![CDATA[federal reserve]]></category>
+		<category><![CDATA[good news]]></category>
+		<category><![CDATA[ground stop]]></category>
+		<category><![CDATA[HUD]]></category>
+		<category><![CDATA[iran]]></category>
+		<category><![CDATA[JD Vance]]></category>
+		<category><![CDATA[Media Monarchy]]></category>
+		<category><![CDATA[microsoft]]></category>
+		<category><![CDATA[MP3]]></category>
+		<category><![CDATA[New World Next Week]]></category>
+		<category><![CDATA[overdose]]></category>
+		<category><![CDATA[PFAS]]></category>
+		<category><![CDATA[Podcast]]></category>
+		<category><![CDATA[prepper]]></category>
+		<category><![CDATA[russia]]></category>
+		<category><![CDATA[stuxnet]]></category>
+		<category><![CDATA[vladimir putin]]></category>
+		<category><![CDATA[Xi Jinping]]></category>
+		<guid isPermaLink="false">https://mediamonarchy.com/?p=117267</guid>
+
+					<description><![CDATA[Everything is being hacked as Dr. Bill warns of AI deaths; APEC is underway as Yalta 2.0 takes shape; and some good news for a change.]]></description>
+		
+		
+				<enclosure url="https://mediamonarchy.com/wp-content/uploads/2026/11/20261119_NewWorldNextWeek644.mp3" length="19639742" type="audio/mpeg" />
+
+				<itunes:episodeType>full</itunes:episodeType>
+		<itunes:explicit>false</itunes:explicit>
+		<itunes:duration>22:07</itunes:duration>
+<post-id xmlns="com-wordpress:feed-additions:1">117267</post-id>	</item>
+		<item>
+		<title>#MorningMonarchy: November 19, 2026</title>
+		<link>https://mediamonarchy.com/20261119morningmonarchy/</link>
+		
+		<dc:creator><![CDATA[James Evan Pilato]]></dc:creator>
+		<pubDate>Thu, 19 Nov 2026 18:57:41 +0000</pubDate>
+				<category><![CDATA[@MediaMonarchy]]></category>
+		<category><![CDATA[#HolyHexes]]></category>
+		<category><![CDATA[#MorningMonarchy]]></category>
+		<category><![CDATA[Albuquerque]]></category>
+		<category><![CDATA[allergies]]></category>
+		<category><![CDATA[Alternative News]]></category>
+		<category><![CDATA[cats]]></category>
+		<category><![CDATA[chewing gum]]></category>
+		<category><![CDATA[Dan Hicks]]></category>
+		<category><![CDATA[danzig]]></category>
+		<category><![CDATA[Española]]></category>
+		<category><![CDATA[florida]]></category>
+		<category><![CDATA[Greta Thunberg]]></category>
+		<category><![CDATA[GTA6]]></category>
+		<category><![CDATA[hhs]]></category>
+		<category><![CDATA[Holy Hexes]]></category>
+		<category><![CDATA[hpv]]></category>
+		<category><![CDATA[Iyah May]]></category>
+		<category><![CDATA[Jeffrey Epstein]]></category>
+		<category><![CDATA[John Christ]]></category>
+		<category><![CDATA[Jonathan Fire*Eater]]></category>
+		<category><![CDATA[Media Monarchy]]></category>
+		<category><![CDATA[Mike Doughty]]></category>
+		<category><![CDATA[Morning Monarchy]]></category>
+		<category><![CDATA[MP3]]></category>
+		<category><![CDATA[murder/mayhem]]></category>
+		<category><![CDATA[national parks]]></category>
+		<category><![CDATA[new mexico]]></category>
+		<category><![CDATA[obituary]]></category>
+		<category><![CDATA[peanut butter]]></category>
+		<category><![CDATA[pfizer]]></category>
+		<category><![CDATA[Pizzagate]]></category>
+		<category><![CDATA[PlayStation]]></category>
+		<category><![CDATA[Podcast]]></category>
+		<category><![CDATA[Pojoaque]]></category>
+		<category><![CDATA[research]]></category>
+		<category><![CDATA[Sagittarius]]></category>
+		<category><![CDATA[Song Of The Day]]></category>
+		<category><![CDATA[sony]]></category>
+		<category><![CDATA[Stories by Thomas Jacob]]></category>
+		<category><![CDATA[The Decemberists]]></category>
+		<category><![CDATA[This Day In History]]></category>
+		<category><![CDATA[vaccines]]></category>
+		<category><![CDATA[Zodiacal Zeitgeist]]></category>
+		<guid isPermaLink="false">https://mediamonarchy.com/?p=117075</guid>
+
+					<description><![CDATA[Global medical scandals, celestial stop signs and Pizzagate plus ten + this day in history w/a penis in the sky and our song of the day by Iyah May on your #MorningMonarchy for November 19, 2026.]]></description>
+		
+		
+				<enclosure url="https://mediamonarchy.com/wp-content/uploads/2026/11/20261119_MorningMonarchy.mp3" length="48059192" type="audio/mpeg" />
+
+				<itunes:episodeType>full</itunes:episodeType>
+		<itunes:explicit>false</itunes:explicit>
+		<itunes:duration>1:06:35</itunes:duration>
+<post-id xmlns="com-wordpress:feed-additions:1">117075</post-id>	</item>
+		<item>
+		<title>#MorningMonarchy: November 18, 2026</title>
+		<link>https://mediamonarchy.com/20261118morningmonarchy/</link>
+		
+		<dc:creator><![CDATA[James Evan Pilato]]></dc:creator>
+		<pubDate>Wed, 18 Nov 2026 18:51:52 +0000</pubDate>
+				<category><![CDATA[@MediaMonarchy]]></category>
+		<category><![CDATA[#FoodWorldOrder]]></category>
+		<category><![CDATA[#MorningMonarchy]]></category>
+		<category><![CDATA[#WeedWorldOrder]]></category>
+		<category><![CDATA[Albuquerque]]></category>
+		<category><![CDATA[Alternative News]]></category>
+		<category><![CDATA[arizona]]></category>
+		<category><![CDATA[Billboard]]></category>
+		<category><![CDATA[Billy Bragg]]></category>
+		<category><![CDATA[bomb scare]]></category>
+		<category><![CDATA[cannabis]]></category>
+		<category><![CDATA[capsize]]></category>
+		<category><![CDATA[cbc]]></category>
+		<category><![CDATA[Charlie Kirk]]></category>
+		<category><![CDATA[data center]]></category>
+		<category><![CDATA[earthquakes]]></category>
+		<category><![CDATA[eas]]></category>
+		<category><![CDATA[Ella Langley]]></category>
+		<category><![CDATA[erika kirk]]></category>
+		<category><![CDATA[explosion]]></category>
+		<category><![CDATA[Food World Order]]></category>
+		<category><![CDATA[Garth Brooks]]></category>
+		<category><![CDATA[gas]]></category>
+		<category><![CDATA[israel]]></category>
+		<category><![CDATA[Keb' Mo']]></category>
+		<category><![CDATA[landfills]]></category>
+		<category><![CDATA[Media Monarchy]]></category>
+		<category><![CDATA[Mississippi River]]></category>
+		<category><![CDATA[Morning Monarchy]]></category>
+		<category><![CDATA[MP3]]></category>
+		<category><![CDATA[new orleans]]></category>
+		<category><![CDATA[Peoria]]></category>
+		<category><![CDATA[Podcast]]></category>
+		<category><![CDATA[Portland]]></category>
+		<category><![CDATA[radio]]></category>
+		<category><![CDATA[Song Of The Day]]></category>
+		<category><![CDATA[Strawberry Cheesecake strain]]></category>
+		<category><![CDATA[This Day In History]]></category>
+		<category><![CDATA[Tim Horton's]]></category>
+		<category><![CDATA[Tracy Chapman]]></category>
+		<category><![CDATA[Trine Day]]></category>
+		<category><![CDATA[tv]]></category>
+		<category><![CDATA[weed world order]]></category>
+		<category><![CDATA[Wilco]]></category>
+		<guid isPermaLink="false">https://mediamonarchy.com/?p=117074</guid>
+
+					<description><![CDATA[Hot sauce tears, landfill geysers and strawberry cheesecake strains + this day in history w/Kanye confesses and our song of the day by Billy Bragg x Wilco on your #MorningMonarchy for November 18, 2026.]]></description>
+		
+		
+				<enclosure url="https://mediamonarchy.com/wp-content/uploads/2026/11/20261118_MorningMonarchy.mp3" length="44872792" type="audio/mpeg" />
+
+				<itunes:episodeType>full</itunes:episodeType>
+		<itunes:explicit>false</itunes:explicit>
+		<itunes:duration>1:02:12</itunes:duration>
+<post-id xmlns="com-wordpress:feed-additions:1">117074</post-id>	</item>
+		<item>
+		<title>#MorningMonarchy: November 17, 2026</title>
+		<link>https://mediamonarchy.com/20261117morningmonarchy/</link>
+		
+		<dc:creator><![CDATA[James Evan Pilato]]></dc:creator>
+		<pubDate>Tue, 17 Nov 2026 18:45:02 +0000</pubDate>
+				<category><![CDATA[@MediaMonarchy]]></category>
+		<category><![CDATA[#CyberSpaceWar]]></category>
+		<category><![CDATA[#MorningMonarchy]]></category>
+		<category><![CDATA[airports]]></category>
+		<category><![CDATA[Alternative News]]></category>
+		<category><![CDATA[banksters]]></category>
+		<category><![CDATA[bill gates]]></category>
+		<category><![CDATA[Blackalicious]]></category>
+		<category><![CDATA[canary islands]]></category>
+		<category><![CDATA[crash]]></category>
+		<category><![CDATA[cyber space war]]></category>
+		<category><![CDATA[Dahboo7]]></category>
+		<category><![CDATA[DJ Shadow]]></category>
+		<category><![CDATA[Down Detector]]></category>
+		<category><![CDATA[eas]]></category>
+		<category><![CDATA[faa]]></category>
+		<category><![CDATA[Fetterman]]></category>
+		<category><![CDATA[ground stop]]></category>
+		<category><![CDATA[Jensen Huang]]></category>
+		<category><![CDATA[Katie Miller]]></category>
+		<category><![CDATA[Media Monarchy]]></category>
+		<category><![CDATA[microsoft]]></category>
+		<category><![CDATA[migrants]]></category>
+		<category><![CDATA[Morning Monarchy]]></category>
+		<category><![CDATA[MP3]]></category>
+		<category><![CDATA[nasdaq]]></category>
+		<category><![CDATA[new orleans]]></category>
+		<category><![CDATA[NFL]]></category>
+		<category><![CDATA[nsa]]></category>
+		<category><![CDATA[Nvidia]]></category>
+		<category><![CDATA[pentagon]]></category>
+		<category><![CDATA[Podcast]]></category>
+		<category><![CDATA[Sam Redmore]]></category>
+		<category><![CDATA[Song Of The Day]]></category>
+		<category><![CDATA[spacex]]></category>
+		<category><![CDATA[spain]]></category>
+		<category><![CDATA[Statik Sound System]]></category>
+		<category><![CDATA[Stephen Miller]]></category>
+		<category><![CDATA[Taos]]></category>
+		<category><![CDATA[the economist]]></category>
+		<category><![CDATA[The Great Taking]]></category>
+		<category><![CDATA[The Nation Of Iran]]></category>
+		<category><![CDATA[This Day In History]]></category>
+		<category><![CDATA[Transglobal Underground]]></category>
+		<category><![CDATA[ufology]]></category>
+		<category><![CDATA[United Airlines]]></category>
+		<category><![CDATA[Whitney Webb]]></category>
+		<guid isPermaLink="false">https://mediamonarchy.com/?p=117073</guid>
+
+					<description><![CDATA[Overloaded with data, top secret killware and them aliens again + this day in history w/no-selfie zones and our song of the day by The Nation Of Iran on your #MorningMonarchy for November 17, 2026.]]></description>
+		
+		
+				<enclosure url="https://mediamonarchy.com/wp-content/uploads/2026/11/20261117_MorningMonarchy.mp3" length="46106810" type="audio/mpeg" />
+
+				<itunes:episodeType>full</itunes:episodeType>
+		<itunes:explicit>false</itunes:explicit>
+		<itunes:duration>1:03:50</itunes:duration>
+<post-id xmlns="com-wordpress:feed-additions:1">117073</post-id>	</item>
+		<item>
+		<title>#MorningMonarchy: November 16, 2026</title>
+		<link>https://mediamonarchy.com/20261116morningmonarchy/</link>
+		
+		<dc:creator><![CDATA[James Evan Pilato]]></dc:creator>
+		<pubDate>Mon, 16 Nov 2026 18:50:36 +0000</pubDate>
+				<category><![CDATA[@MediaMonarchy]]></category>
+		<category><![CDATA[#Geopolitiks]]></category>
+		<category><![CDATA[#MorningMonarchy]]></category>
+		<category><![CDATA[ai]]></category>
+		<category><![CDATA[alaska]]></category>
+		<category><![CDATA[Alexandria Ocasio-Cortez]]></category>
+		<category><![CDATA[Alternative News]]></category>
+		<category><![CDATA[Amon-Ra St. Brown]]></category>
+		<category><![CDATA[elections]]></category>
+		<category><![CDATA[Elton John]]></category>
+		<category><![CDATA[eurovision]]></category>
+		<category><![CDATA[Eurovision Asia]]></category>
+		<category><![CDATA[faa]]></category>
+		<category><![CDATA[florida]]></category>
+		<category><![CDATA[football]]></category>
+		<category><![CDATA[Gene]]></category>
+		<category><![CDATA[Geopolitiks]]></category>
+		<category><![CDATA[germany]]></category>
+		<category><![CDATA[James Bond]]></category>
+		<category><![CDATA[King Charles]]></category>
+		<category><![CDATA[Marco Rubio]]></category>
+		<category><![CDATA[Mary Peltola]]></category>
+		<category><![CDATA[Media Monarchy]]></category>
+		<category><![CDATA[Menthol]]></category>
+		<category><![CDATA[microsoft]]></category>
+		<category><![CDATA[Morning Monarchy]]></category>
+		<category><![CDATA[MP3]]></category>
+		<category><![CDATA[NFL]]></category>
+		<category><![CDATA[philippines]]></category>
+		<category><![CDATA[Podcast]]></category>
+		<category><![CDATA[prince charles]]></category>
+		<category><![CDATA[Robert Pattinson]]></category>
+		<category><![CDATA[satire]]></category>
+		<category><![CDATA[Sean Duffy]]></category>
+		<category><![CDATA[Song Of The Day]]></category>
+		<category><![CDATA[The Not Amused]]></category>
+		<category><![CDATA[The Onion]]></category>
+		<category><![CDATA[This Day In History]]></category>
+		<category><![CDATA[transportation]]></category>
+		<category><![CDATA[Vader]]></category>
+		<guid isPermaLink="false">https://mediamonarchy.com/?p=117072</guid>
+
+					<description><![CDATA[Dual-language abilities, tuition-free electoral college and could everything be broken + this day in history w/Dojo Pizza human trafficking ring and our song of the day by The Not Amused on your #MorningMonarchy for November 16, 2026.]]></description>
+		
+		
+				<enclosure url="https://mediamonarchy.com/wp-content/uploads/2026/11/20261116_MorningMonarchy.mp3" length="44551760" type="audio/mpeg" />
+
+				<itunes:episodeType>full</itunes:episodeType>
+		<itunes:explicit>false</itunes:explicit>
+		<itunes:duration>1:01:44</itunes:duration>
+<post-id xmlns="com-wordpress:feed-additions:1">117072</post-id>	</item>
+		<item>
+		<title>#MorningMonarchy: November 13, 2026</title>
+		<link>https://mediamonarchy.com/20261113morningmonarchy/</link>
+		
+		<dc:creator><![CDATA[James Evan Pilato]]></dc:creator>
+		<pubDate>Fri, 13 Nov 2026 19:13:42 +0000</pubDate>
+				<category><![CDATA[@MediaMonarchy]]></category>
+		<category><![CDATA[#DeepFocus]]></category>
+		<category><![CDATA[#MediaMemes]]></category>
+		<category><![CDATA[#MorningMonarchy]]></category>
+		<category><![CDATA[Alternative News]]></category>
+		<category><![CDATA[awards]]></category>
+		<category><![CDATA[Beck]]></category>
+		<category><![CDATA[Billy Idol]]></category>
+		<category><![CDATA[Bobby Pulido]]></category>
+		<category><![CDATA[brooklyn]]></category>
+		<category><![CDATA[collapse]]></category>
+		<category><![CDATA[Death Wish]]></category>
+		<category><![CDATA[Deep Focus]]></category>
+		<category><![CDATA[Dr. Matt Lambert]]></category>
+		<category><![CDATA[Duran Duran]]></category>
+		<category><![CDATA[grammys]]></category>
+		<category><![CDATA[Hasbro]]></category>
+		<category><![CDATA[Iron Maiden]]></category>
+		<category><![CDATA[James Blunt]]></category>
+		<category><![CDATA[Johnny Depp]]></category>
+		<category><![CDATA[lawsuits]]></category>
+		<category><![CDATA[Mattel]]></category>
+		<category><![CDATA[media memes]]></category>
+		<category><![CDATA[Media Monarchy]]></category>
+		<category><![CDATA[MediaMemes]]></category>
+		<category><![CDATA[MLB]]></category>
+		<category><![CDATA[MLB Awards]]></category>
+		<category><![CDATA[Mookie Betts]]></category>
+		<category><![CDATA[Morning Monarchy]]></category>
+		<category><![CDATA[MP3]]></category>
+		<category><![CDATA[new mexico]]></category>
+		<category><![CDATA[Nicko McBrain]]></category>
+		<category><![CDATA[Pete Hegseth]]></category>
+		<category><![CDATA[Phil Collins]]></category>
+		<category><![CDATA[Podcast]]></category>
+		<category><![CDATA[Rock & Roll Hall of Fame]]></category>
+		<category><![CDATA[Roger Taylor (Duran Duran)]]></category>
+		<category><![CDATA[Roy Wood Jr.]]></category>
+		<category><![CDATA[russell brand]]></category>
+		<category><![CDATA[Sade]]></category>
+		<category><![CDATA[shooter]]></category>
+		<category><![CDATA[Siskel & Ebert]]></category>
+		<category><![CDATA[Song Of The Day]]></category>
+		<category><![CDATA[The Voice]]></category>
+		<category><![CDATA[This Day In History]]></category>
+		<category><![CDATA[Timbaland]]></category>
+		<category><![CDATA[Tom Petty]]></category>
+		<category><![CDATA[Tomb of the Unknown Soldier]]></category>
+		<category><![CDATA[veterans]]></category>
+		<category><![CDATA[washdc]]></category>
+		<guid isPermaLink="false">https://mediamonarchy.com/?p=116849</guid>
+
+					<description><![CDATA[Reprimand awards, rock hall no shows and a deep focus death wish megathon + this day in history w/Hasbro tries to buy Mattel and our song of the day by James Blunt on your #MorningMonarchy for November 13, 2026.]]></description>
+		
+		
+				<enclosure url="https://mediamonarchy.com/wp-content/uploads/2026/11/20261113_MorningMonarchy.mp3" length="59887126" type="audio/mpeg" />
+
+				<itunes:episodeType>full</itunes:episodeType>
+		<itunes:explicit>false</itunes:explicit>
+		<itunes:duration>1:23:01</itunes:duration>
+<post-id xmlns="com-wordpress:feed-additions:1">116849</post-id>	</item>
+		<item>
+		<title>#MorningMonarchy: November 12, 2026</title>
+		<link>https://mediamonarchy.com/20261112morningmonarchy/</link>
+		
+		<dc:creator><![CDATA[James Evan Pilato]]></dc:creator>
+		<pubDate>Thu, 12 Nov 2026 19:03:19 +0000</pubDate>
+				<category><![CDATA[@MediaMonarchy]]></category>
+		<category><![CDATA[#HolyHexes]]></category>
+		<category><![CDATA[#MorningMonarchy]]></category>
+		<category><![CDATA[Albuquerque]]></category>
+		<category><![CDATA[allergies]]></category>
+		<category><![CDATA[Alternative News]]></category>
+		<category><![CDATA[arrested]]></category>
+		<category><![CDATA[banned]]></category>
+		<category><![CDATA[big pharma]]></category>
+		<category><![CDATA[california]]></category>
+		<category><![CDATA[cdc]]></category>
+		<category><![CDATA[chewing gum]]></category>
+		<category><![CDATA[CJ Beach]]></category>
+		<category><![CDATA[cows]]></category>
+		<category><![CDATA[cvs]]></category>
+		<category><![CDATA[diets]]></category>
+		<category><![CDATA[disney]]></category>
+		<category><![CDATA[Donald Trump]]></category>
+		<category><![CDATA[drones]]></category>
+		<category><![CDATA[Elaina Gomez-Villeda]]></category>
+		<category><![CDATA[Ezra Collective]]></category>
+		<category><![CDATA[florida]]></category>
+		<category><![CDATA[heaven]]></category>
+		<category><![CDATA[Holy Hexes]]></category>
+		<category><![CDATA[Ig Nobel Prize]]></category>
+		<category><![CDATA[japan]]></category>
+		<category><![CDATA[Jay Rockefeller]]></category>
+		<category><![CDATA[jello biafra]]></category>
+		<category><![CDATA[Jennifer Garner]]></category>
+		<category><![CDATA[Jennifer Shuford]]></category>
+		<category><![CDATA[John Anderson]]></category>
+		<category><![CDATA[Juan Atkins]]></category>
+		<category><![CDATA[Justin Trudeau]]></category>
+		<category><![CDATA[katy perry]]></category>
+		<category><![CDATA[Media Monarchy]]></category>
+		<category><![CDATA[microplastics]]></category>
+		<category><![CDATA[Morning Monarchy]]></category>
+		<category><![CDATA[MP3]]></category>
+		<category><![CDATA[murder/mayhem]]></category>
+		<category><![CDATA[new jersey]]></category>
+		<category><![CDATA[obituary]]></category>
+		<category><![CDATA[peanuts]]></category>
+		<category><![CDATA[Pete Hegseth]]></category>
+		<category><![CDATA[Piers Morgan]]></category>
+		<category><![CDATA[Podcast]]></category>
+		<category><![CDATA[prison industry]]></category>
+		<category><![CDATA[Rasputin]]></category>
+		<category><![CDATA[research]]></category>
+		<category><![CDATA[resignation]]></category>
+		<category><![CDATA[Richard Lloyd]]></category>
+		<category><![CDATA[robert de niro]]></category>
+		<category><![CDATA[Rodrigo y Gabriela]]></category>
+		<category><![CDATA[russell brand]]></category>
+		<category><![CDATA[sex crimes]]></category>
+		<category><![CDATA[shooter]]></category>
+		<category><![CDATA[Song Of The Day]]></category>
+		<category><![CDATA[SS United States]]></category>
+		<category><![CDATA[The Olivia Tremor Control]]></category>
+		<category><![CDATA[This Day In History]]></category>
+		<category><![CDATA[Tomb of the Unknown Soldier]]></category>
+		<category><![CDATA[Toukie Smith]]></category>
+		<category><![CDATA[Universal Studios]]></category>
+		<category><![CDATA[UPS]]></category>
+		<category><![CDATA[veterans]]></category>
+		<category><![CDATA[Wandsworth]]></category>
+		<category><![CDATA[washdc]]></category>
+		<category><![CDATA[west virginia]]></category>
+		<category><![CDATA[Wheelchair Sports Camp]]></category>
+		<guid isPermaLink="false">https://mediamonarchy.com/?p=116848</guid>
+
+					<description><![CDATA[Change your stripes, deadly noise disputes and sex crime stings + this day in history w/drugs on drones and our song of the day by Wheelchair Sports Camp x Jello Biafra on your #MorningMonarchy for November 12, 2026.]]></description>
+		
+		
+				<enclosure url="https://mediamonarchy.com/wp-content/uploads/2026/11/20261112_MorningMonarchy.mp3" length="48748450" type="audio/mpeg" />
+
+				<itunes:episodeType>full</itunes:episodeType>
+		<itunes:explicit>false</itunes:explicit>
+		<itunes:duration>1:07:33</itunes:duration>
+<post-id xmlns="com-wordpress:feed-additions:1">116848</post-id>	</item>
+		<item>
+		<title>#MorningMonarchy: November 11, 2026</title>
+		<link>https://mediamonarchy.com/20261111morningmonarchy/</link>
+		
+		<dc:creator><![CDATA[James Evan Pilato]]></dc:creator>
+		<pubDate>Wed, 11 Nov 2026 18:46:49 +0000</pubDate>
+				<category><![CDATA[@MediaMonarchy]]></category>
+		<category><![CDATA[#FoodWorldOrder]]></category>
+		<category><![CDATA[#MorningMonarchy]]></category>
+		<category><![CDATA[Alternative News]]></category>
+		<category><![CDATA[beef]]></category>
+		<category><![CDATA[boycott]]></category>
+		<category><![CDATA[court cases]]></category>
+		<category><![CDATA[cyberattacks]]></category>
+		<category><![CDATA[defamation]]></category>
+		<category><![CDATA[Food World Order]]></category>
+		<category><![CDATA[france]]></category>
+		<category><![CDATA[grocery stores]]></category>
+		<category><![CDATA[homeless]]></category>
+		<category><![CDATA[HUD]]></category>
+		<category><![CDATA[iran]]></category>
+		<category><![CDATA[israel]]></category>
+		<category><![CDATA[John Anderson]]></category>
+		<category><![CDATA[Luke Nickle]]></category>
+		<category><![CDATA[McDonald’s]]></category>
+		<category><![CDATA[McRib]]></category>
+		<category><![CDATA[Media Monarchy]]></category>
+		<category><![CDATA[Morning Monarchy]]></category>
+		<category><![CDATA[Mounsey Minute]]></category>
+		<category><![CDATA[MP3]]></category>
+		<category><![CDATA[north carolina]]></category>
+		<category><![CDATA[out of business]]></category>
+		<category><![CDATA[Outback Steakhouse]]></category>
+		<category><![CDATA[pennsylvania]]></category>
+		<category><![CDATA[philadelphia]]></category>
+		<category><![CDATA[pizza]]></category>
+		<category><![CDATA[Podcast]]></category>
+		<category><![CDATA[Ramps]]></category>
+		<category><![CDATA[restaurants]]></category>
+		<category><![CDATA[Rolling Stone]]></category>
+		<category><![CDATA[snow crabs]]></category>
+		<category><![CDATA[Song Of The Day]]></category>
+		<category><![CDATA[Sparrow Smith]]></category>
+		<category><![CDATA[Spicebush]]></category>
+		<category><![CDATA[The New Christy Minstrels]]></category>
+		<category><![CDATA[theft]]></category>
+		<category><![CDATA[This Day In History]]></category>
+		<category><![CDATA[usda]]></category>
+		<category><![CDATA[west virginia]]></category>
+		<guid isPermaLink="false">https://mediamonarchy.com/?p=116847</guid>
+
+					<description><![CDATA[Crab leg heists, spicebush up your life and a boycott of Jewish-owned restaurants + this day in history w/Rolling Stone defamation and our song of the day by Luke Nickle on your #MorningMonarchy for November 11, 2026.]]></description>
+		
+		
+				<enclosure url="https://mediamonarchy.com/wp-content/uploads/2026/11/20261111_MorningMonarchy.mp3" length="47436856" type="audio/mpeg" />
+
+				<itunes:episodeType>full</itunes:episodeType>
+		<itunes:explicit>false</itunes:explicit>
+		<itunes:duration>1:05:46</itunes:duration>
+<post-id xmlns="com-wordpress:feed-additions:1">116847</post-id>	</item>
+		<item>
+		<title>#MorningMonarchy: November 10, 2026</title>
+		<link>https://mediamonarchy.com/20261110morningmonarchy/</link>
+		
+		<dc:creator><![CDATA[James Evan Pilato]]></dc:creator>
+		<pubDate>Tue, 10 Nov 2026 18:44:05 +0000</pubDate>
+				<category><![CDATA[@MediaMonarchy]]></category>
+		<category><![CDATA[#CyberSpaceWar]]></category>
+		<category><![CDATA[#MorningMonarchy]]></category>
+		<category><![CDATA[Alice Huang]]></category>
+		<category><![CDATA[Alternative News]]></category>
+		<category><![CDATA[banksters]]></category>
+		<category><![CDATA[california]]></category>
+		<category><![CDATA[Carl Stone]]></category>
+		<category><![CDATA[china]]></category>
+		<category><![CDATA[Clinic]]></category>
+		<category><![CDATA[cryptocurrency]]></category>
+		<category><![CDATA[cyber space war]]></category>
+		<category><![CDATA[Cybotron]]></category>
+		<category><![CDATA[elections]]></category>
+		<category><![CDATA[elvis presley]]></category>
+		<category><![CDATA[faa]]></category>
+		<category><![CDATA[Jensen Huang]]></category>
+		<category><![CDATA[Juan Atkins]]></category>
+		<category><![CDATA[lawsuits]]></category>
+		<category><![CDATA[Media Monarchy]]></category>
+		<category><![CDATA[Morning Monarchy]]></category>
+		<category><![CDATA[MP3]]></category>
+		<category><![CDATA[Nvidia]]></category>
+		<category><![CDATA[out of business]]></category>
+		<category><![CDATA[paraguay]]></category>
+		<category><![CDATA[Pete Hegseth]]></category>
+		<category><![CDATA[Podcast]]></category>
+		<category><![CDATA[Portland]]></category>
+		<category><![CDATA[protests]]></category>
+		<category><![CDATA[Salon.com]]></category>
+		<category><![CDATA[Song Of The Day]]></category>
+		<category><![CDATA[spies]]></category>
+		<category><![CDATA[stocks]]></category>
+		<category><![CDATA[Suno]]></category>
+		<category><![CDATA[taxes]]></category>
+		<category><![CDATA[The Itch]]></category>
+		<category><![CDATA[This Day In History]]></category>
+		<category><![CDATA[Thomas Massie]]></category>
+		<category><![CDATA[Tortoise]]></category>
+		<category><![CDATA[Ueno Bank]]></category>
+		<guid isPermaLink="false">https://mediamonarchy.com/?p=116846</guid>
+
+					<description><![CDATA[Launch probes, close websites and digital air traffic control towers are online + this day in history w/Portland protest grows and our song of the day by The Itch on your #MorningMonarchy for November 10, 2026.]]></description>
+		
+		
+				<enclosure url="https://mediamonarchy.com/wp-content/uploads/2026/11/20261110_MorningMonarchy.mp3" length="45254900" type="audio/mpeg" />
+
+				<itunes:episodeType>full</itunes:episodeType>
+		<itunes:explicit>false</itunes:explicit>
+		<itunes:duration>1:02:44</itunes:duration>
+<post-id xmlns="com-wordpress:feed-additions:1">116846</post-id>	</item>
+		<item>
+		<title>#MorningMonarchy: November 9, 2026</title>
+		<link>https://mediamonarchy.com/20261109morningmonarchy/</link>
+		
+		<dc:creator><![CDATA[James Evan Pilato]]></dc:creator>
+		<pubDate>Mon, 09 Nov 2026 18:49:27 +0000</pubDate>
+				<category><![CDATA[@MediaMonarchy]]></category>
+		<category><![CDATA[#Geopolitiks]]></category>
+		<category><![CDATA[#MorningMonarchy]]></category>
+		<category><![CDATA[Alternative News]]></category>
+		<category><![CDATA[benjamin netanyahu]]></category>
+		<category><![CDATA[Black Lips]]></category>
+		<category><![CDATA[Bumsy and The Moochers]]></category>
+		<category><![CDATA[concerts]]></category>
+		<category><![CDATA[democrats]]></category>
+		<category><![CDATA[Donald Trump]]></category>
+		<category><![CDATA[elections]]></category>
+		<category><![CDATA[Geopolitiks]]></category>
+		<category><![CDATA[gop]]></category>
+		<category><![CDATA[impeachment]]></category>
+		<category><![CDATA[israel]]></category>
+		<category><![CDATA[JD Vance]]></category>
+		<category><![CDATA[Kristallnacht]]></category>
+		<category><![CDATA[live nation]]></category>
+		<category><![CDATA[Macklemore]]></category>
+		<category><![CDATA[Madison Square Garden]]></category>
+		<category><![CDATA[Media Monarchy]]></category>
+		<category><![CDATA[Morning Monarchy]]></category>
+		<category><![CDATA[morrissey]]></category>
+		<category><![CDATA[MP3]]></category>
+		<category><![CDATA[MxPx]]></category>
+		<category><![CDATA[Obama]]></category>
+		<category><![CDATA[palestine]]></category>
+		<category><![CDATA[Pete Hegseth]]></category>
+		<category><![CDATA[Podcast]]></category>
+		<category><![CDATA[russell brand]]></category>
+		<category><![CDATA[Song Of The Day]]></category>
+		<category><![CDATA[Stephen Miller]]></category>
+		<category><![CDATA[Television (band)]]></category>
+		<category><![CDATA[This Day In History]]></category>
+		<guid isPermaLink="false">https://mediamonarchy.com/?p=116845</guid>
+
+					<description><![CDATA[Crystal night, impeachment articles and annual military aid + this day in history w/the day after and our song of the day by Bumsy and The Moochers on your #MorningMonarchy for November 9, 2026.]]></description>
+		
+		
+				<enclosure url="https://mediamonarchy.com/wp-content/uploads/2026/11/20261109_MorningMonarchy.mp3" length="44592044" type="audio/mpeg" />
+
+				<itunes:episodeType>full</itunes:episodeType>
+		<itunes:explicit>false</itunes:explicit>
+		<itunes:duration>1:01:49</itunes:duration>
+<post-id xmlns="com-wordpress:feed-additions:1">116845</post-id>	</item>
+		<item>
+		<title>#MorningMonarchy: November 6, 2026</title>
+		<link>https://mediamonarchy.com/20261106morningmonarchy/</link>
+		
+		<dc:creator><![CDATA[James Evan Pilato]]></dc:creator>
+		<pubDate>Fri, 06 Nov 2026 18:59:45 +0000</pubDate>
+				<category><![CDATA[@MediaMonarchy]]></category>
+		<category><![CDATA[#MagazineTime]]></category>
+		<category><![CDATA[#MediaMemes]]></category>
+		<category><![CDATA[#MorningMonarchy]]></category>
+		<category><![CDATA[Albuquerque]]></category>
+		<category><![CDATA[Alternative News]]></category>
+		<category><![CDATA[Bandcamp Friday]]></category>
+		<category><![CDATA[barron trump]]></category>
+		<category><![CDATA[Billboard]]></category>
+		<category><![CDATA[Bobby Pulido]]></category>
+		<category><![CDATA[Carver Cafe]]></category>
+		<category><![CDATA[Chelsea Gods]]></category>
+		<category><![CDATA[court cases]]></category>
+		<category><![CDATA[documentary]]></category>
+		<category><![CDATA[Elastica]]></category>
+		<category><![CDATA[elections]]></category>
+		<category><![CDATA[Elizabeth Holmes]]></category>
+		<category><![CDATA[empanadas]]></category>
+		<category><![CDATA[Fox News]]></category>
+		<category><![CDATA[Garth Brooks]]></category>
+		<category><![CDATA[Hockey]]></category>
+		<category><![CDATA[magazines]]></category>
+		<category><![CDATA[media memes]]></category>
+		<category><![CDATA[Media Monarchy]]></category>
+		<category><![CDATA[MediaMemes]]></category>
+		<category><![CDATA[Michael Jackson]]></category>
+		<category><![CDATA[Mojo Magazine]]></category>
+		<category><![CDATA[Morning Monarchy]]></category>
+		<category><![CDATA[MP3]]></category>
+		<category><![CDATA[new mexico]]></category>
+		<category><![CDATA[New York Post]]></category>
+		<category><![CDATA[nicolas maduro]]></category>
+		<category><![CDATA[oregon]]></category>
+		<category><![CDATA[Podcast]]></category>
+		<category><![CDATA[rape]]></category>
+		<category><![CDATA[restaurants]]></category>
+		<category><![CDATA[rupert murdoch]]></category>
+		<category><![CDATA[russell brand]]></category>
+		<category><![CDATA[russia]]></category>
+		<category><![CDATA[Skechers]]></category>
+		<category><![CDATA[Song Of The Day]]></category>
+		<category><![CDATA[Tape Op]]></category>
+		<category><![CDATA[The Voice]]></category>
+		<category><![CDATA[Theranos]]></category>
+		<category><![CDATA[This Day In History]]></category>
+		<category><![CDATA[Tom Petty]]></category>
+		<category><![CDATA[twilight]]></category>
+		<category><![CDATA[venezuela]]></category>
+		<category><![CDATA[Wire]]></category>
+		<category><![CDATA[You Can See Everything]]></category>
+		<guid isPermaLink="false">https://mediamonarchy.com/?p=116671</guid>
+
+					<description><![CDATA[Twilight cafe, entitled duplicity and Britpop outliers + this day in history w/president empanada and our song of the day by Chelsea Gods on your #MorningMonarchy for November 6, 2026.]]></description>
+		
+		
+				<enclosure url="https://mediamonarchy.com/wp-content/uploads/2026/11/20261106_MorningMonarchy.mp3" length="51536544" type="audio/mpeg" />
+
+				<itunes:episodeType>full</itunes:episodeType>
+		<itunes:explicit>false</itunes:explicit>
+		<itunes:duration>1:11:26</itunes:duration>
+<post-id xmlns="com-wordpress:feed-additions:1">116671</post-id>	</item>
+		<item>
+		<title>#MorningMonarchy: November 5, 2026</title>
+		<link>https://mediamonarchy.com/20261105morningmonarchy/</link>
+		
+		<dc:creator><![CDATA[James Evan Pilato]]></dc:creator>
+		<pubDate>Thu, 05 Nov 2026 18:50:14 +0000</pubDate>
+				<category><![CDATA[@MediaMonarchy]]></category>
+		<category><![CDATA[#HolyHexes]]></category>
+		<category><![CDATA[#MorningMonarchy]]></category>
+		<category><![CDATA[Adam Robinson]]></category>
+		<category><![CDATA[Alternative News]]></category>
+		<category><![CDATA[animals]]></category>
+		<category><![CDATA[assassination]]></category>
+		<category><![CDATA[Carmen]]></category>
+		<category><![CDATA[cats]]></category>
+		<category><![CDATA[Christa Pike]]></category>
+		<category><![CDATA[Cozy Cole]]></category>
+		<category><![CDATA[Daniel “Asia” Jones]]></category>
+		<category><![CDATA[Django Reinhardt]]></category>
+		<category><![CDATA[elections]]></category>
+		<category><![CDATA[football]]></category>
+		<category><![CDATA[Holy Hexes]]></category>
+		<category><![CDATA[Joshua Schulte]]></category>
+		<category><![CDATA[Lindsay Clancy]]></category>
+		<category><![CDATA[Luigi Mangione]]></category>
+		<category><![CDATA[Media Monarchy]]></category>
+		<category><![CDATA[Morning Monarchy]]></category>
+		<category><![CDATA[MP3]]></category>
+		<category><![CDATA[murder/mayhem]]></category>
+		<category><![CDATA[Nathalia Filgueiras]]></category>
+		<category><![CDATA[new mexico]]></category>
+		<category><![CDATA[obituary]]></category>
+		<category><![CDATA[plane crash]]></category>
+		<category><![CDATA[Podcast]]></category>
+		<category><![CDATA[Rachel Apa]]></category>
+		<category><![CDATA[Random Hand]]></category>
+		<category><![CDATA[rhabdomyolysis]]></category>
+		<category><![CDATA[Ryu Murakami]]></category>
+		<category><![CDATA[santa fe]]></category>
+		<category><![CDATA[Song Of The Day]]></category>
+		<category><![CDATA[The Brecker Bros.]]></category>
+		<category><![CDATA[The Lettermen]]></category>
+		<category><![CDATA[The Specials]]></category>
+		<category><![CDATA[This Day In History]]></category>
+		<category><![CDATA[Tony Butala]]></category>
+		<category><![CDATA[Vault 7]]></category>
+		<category><![CDATA[Walter Koenig]]></category>
+		<guid isPermaLink="false">https://mediamonarchy.com/?p=116670</guid>
+
+					<description><![CDATA[Still rescuing cats, Palm Beach plane crash and deemed dead too soon + this day in history w/Vault 7 leaks and our song of the day by Random Hand on your #MorningMonarchy for November 5, 2026.]]></description>
+		
+		
+				<enclosure url="https://mediamonarchy.com/wp-content/uploads/2026/11/20261105_MorningMonarchy.mp3" length="45754731" type="audio/mpeg" />
+
+				<itunes:episodeType>full</itunes:episodeType>
+		<itunes:explicit>false</itunes:explicit>
+		<itunes:duration>1:03:28</itunes:duration>
+<post-id xmlns="com-wordpress:feed-additions:1">116670</post-id>	</item>
+		<item>
+		<title>#MorningMonarchy: November 4, 2026</title>
+		<link>https://mediamonarchy.com/20261104morningmonarchy/</link>
+		
+		<dc:creator><![CDATA[James Evan Pilato]]></dc:creator>
+		<pubDate>Wed, 04 Nov 2026 18:32:27 +0000</pubDate>
+				<category><![CDATA[@MediaMonarchy]]></category>
+		<category><![CDATA[#FoodWorldOrder]]></category>
+		<category><![CDATA[#MorningMonarchy]]></category>
+		<category><![CDATA[Acetaminophen]]></category>
+		<category><![CDATA[alaska]]></category>
+		<category><![CDATA[Alternative News]]></category>
+		<category><![CDATA[belgium]]></category>
+		<category><![CDATA[Billboard]]></category>
+		<category><![CDATA[boeing]]></category>
+		<category><![CDATA[buck owens]]></category>
+		<category><![CDATA[climate control]]></category>
+		<category><![CDATA[congress]]></category>
+		<category><![CDATA[cyberattacks]]></category>
+		<category><![CDATA[Dan Sullivan]]></category>
+		<category><![CDATA[Deb Haaland]]></category>
+		<category><![CDATA[democrats]]></category>
+		<category><![CDATA[Eddy Arnold]]></category>
+		<category><![CDATA[elections]]></category>
+		<category><![CDATA[Ella Langley]]></category>
+		<category><![CDATA[Fentanyl]]></category>
+		<category><![CDATA[floods]]></category>
+		<category><![CDATA[Food World Order]]></category>
+		<category><![CDATA[gop]]></category>
+		<category><![CDATA[kellog's]]></category>
+		<category><![CDATA[Media Monarchy]]></category>
+		<category><![CDATA[Merle Haggard]]></category>
+		<category><![CDATA[Morning Monarchy]]></category>
+		<category><![CDATA[MP3]]></category>
+		<category><![CDATA[new mexico]]></category>
+		<category><![CDATA[New Riders Of The Purple Sage]]></category>
+		<category><![CDATA[Patrick Stewart]]></category>
+		<category><![CDATA[Podcast]]></category>
+		<category><![CDATA[police state]]></category>
+		<category><![CDATA[recalls]]></category>
+		<category><![CDATA[rice]]></category>
+		<category><![CDATA[rice flour]]></category>
+		<category><![CDATA[Rice Krispies]]></category>
+		<category><![CDATA[Song Of The Day]]></category>
+		<category><![CDATA[The Onion]]></category>
+		<category><![CDATA[This Day In History]]></category>
+		<category><![CDATA[Vinyl]]></category>
+		<guid isPermaLink="false">https://mediamonarchy.com/?p=116669</guid>
+
+					<description><![CDATA[Beans on toast, snap crackle no pop and floodwaters force evacuations + this day in history w/Max crashes and our song of the day by Merle Haggard on your #MorningMonarchy for November 4, 2026.]]></description>
+		
+		
+				<enclosure url="https://mediamonarchy.com/wp-content/uploads/2026/11/20261104_MorningMonarchy.mp3" length="42147955" type="audio/mpeg" />
+
+				<itunes:episodeType>full</itunes:episodeType>
+		<itunes:explicit>false</itunes:explicit>
+		<itunes:duration>58:27</itunes:duration>
+<post-id xmlns="com-wordpress:feed-additions:1">116669</post-id>	</item>
+		<item>
+		<title>#MorningMonarchy: November 3, 2026</title>
+		<link>https://mediamonarchy.com/20261103morningmonarchy/</link>
+		
+		<dc:creator><![CDATA[James Evan Pilato]]></dc:creator>
+		<pubDate>Tue, 03 Nov 2026 18:43:22 +0000</pubDate>
+				<category><![CDATA[@MediaMonarchy]]></category>
+		<category><![CDATA[#CyberSpaceWar]]></category>
+		<category><![CDATA[#MorningMonarchy]]></category>
+		<category><![CDATA[alaska]]></category>
+		<category><![CDATA[ALPR]]></category>
+		<category><![CDATA[Alternative News]]></category>
+		<category><![CDATA[Boards Of Canada]]></category>
+		<category><![CDATA[brett ratner]]></category>
+		<category><![CDATA[connecticut]]></category>
+		<category><![CDATA[cyber space war]]></category>
+		<category><![CDATA[cyberattacks]]></category>
+		<category><![CDATA[data center]]></category>
+		<category><![CDATA[democrats]]></category>
+		<category><![CDATA[doj]]></category>
+		<category><![CDATA[elections]]></category>
+		<category><![CDATA[elon musk]]></category>
+		<category><![CDATA[family guy]]></category>
+		<category><![CDATA[france]]></category>
+		<category><![CDATA[gop]]></category>
+		<category><![CDATA[Gorillaz]]></category>
+		<category><![CDATA[Haley Stevens]]></category>
+		<category><![CDATA[homeland stupidity]]></category>
+		<category><![CDATA[illegal]]></category>
+		<category><![CDATA[jesus]]></category>
+		<category><![CDATA[Jo-DBL]]></category>
+		<category><![CDATA[judaism]]></category>
+		<category><![CDATA[Markwayne Mullin]]></category>
+		<category><![CDATA[Media Monarchy]]></category>
+		<category><![CDATA[Morning Monarchy]]></category>
+		<category><![CDATA[MP3]]></category>
+		<category><![CDATA[new mexico]]></category>
+		<category><![CDATA[OpenAI]]></category>
+		<category><![CDATA[pentagon]]></category>
+		<category><![CDATA[Phi Life Cypher]]></category>
+		<category><![CDATA[Podcast]]></category>
+		<category><![CDATA[RAM]]></category>
+		<category><![CDATA[Sam Altman]]></category>
+		<category><![CDATA[Song Of The Day]]></category>
+		<category><![CDATA[star trek]]></category>
+		<category><![CDATA[taxes]]></category>
+		<category><![CDATA[The 8-Bit Guy]]></category>
+		<category><![CDATA[This Day In History]]></category>
+		<category><![CDATA[west virginia]]></category>
+		<category><![CDATA[zelda]]></category>
+		<guid isPermaLink="false">https://mediamonarchy.com/?p=116668</guid>
+
+					<description><![CDATA[Voter rolls, if memory serves and dark skies threatened + this day in history w/awkward auctions and our song of the day by Jo-DBL on your #MorningMonarchy for November 3, 2026.]]></description>
+		
+		
+				<enclosure url="https://mediamonarchy.com/wp-content/uploads/2026/11/20261103_MorningMonarchy.mp3" length="47814682" type="audio/mpeg" />
+
+				<itunes:episodeType>full</itunes:episodeType>
+		<itunes:explicit>false</itunes:explicit>
+		<itunes:duration>1:06:21</itunes:duration>
+<post-id xmlns="com-wordpress:feed-additions:1">116668</post-id>	</item>
+		<item>
+		<title>#MorningMonarchy: November 2, 2026</title>
+		<link>https://mediamonarchy.com/20261102morningmonarchy/</link>
+		
+		<dc:creator><![CDATA[James Evan Pilato]]></dc:creator>
+		<pubDate>Mon, 02 Nov 2026 18:41:59 +0000</pubDate>
+				<category><![CDATA[@MediaMonarchy]]></category>
+		<category><![CDATA[#Geopolitiks]]></category>
+		<category><![CDATA[#MorningMonarchy]]></category>
+		<category><![CDATA[alaska]]></category>
+		<category><![CDATA[Alternative News]]></category>
+		<category><![CDATA[batman]]></category>
+		<category><![CDATA[bbc]]></category>
+		<category><![CDATA[Billboard]]></category>
+		<category><![CDATA[brazil]]></category>
+		<category><![CDATA[california]]></category>
+		<category><![CDATA[Corey Feldman]]></category>
+		<category><![CDATA[Dan Sullivan]]></category>
+		<category><![CDATA[doj]]></category>
+		<category><![CDATA[Donald Trump]]></category>
+		<category><![CDATA[doomsday]]></category>
+		<category><![CDATA[elections]]></category>
+		<category><![CDATA[Fox News]]></category>
+		<category><![CDATA[france]]></category>
+		<category><![CDATA[Geopolitiks]]></category>
+		<category><![CDATA[German]]></category>
+		<category><![CDATA[hiphop]]></category>
+		<category><![CDATA[israel]]></category>
+		<category><![CDATA[lawsuits]]></category>
+		<category><![CDATA[license plates]]></category>
+		<category><![CDATA[Lyor Cohen]]></category>
+		<category><![CDATA[Mary Peltola]]></category>
+		<category><![CDATA[maryland]]></category>
+		<category><![CDATA[Media Monarchy]]></category>
+		<category><![CDATA[mi5]]></category>
+		<category><![CDATA[Morning Monarchy]]></category>
+		<category><![CDATA[MP3]]></category>
+		<category><![CDATA[MxPx]]></category>
+		<category><![CDATA[My Chemical Romance]]></category>
+		<category><![CDATA[nicki minaj]]></category>
+		<category><![CDATA[north carolina]]></category>
+		<category><![CDATA[Podcast]]></category>
+		<category><![CDATA[protests]]></category>
+		<category><![CDATA[russia]]></category>
+		<category><![CDATA[Song Of The Day]]></category>
+		<category><![CDATA[south carolina]]></category>
+		<category><![CDATA[Street Talk Band]]></category>
+		<category><![CDATA[The Not Amused]]></category>
+		<category><![CDATA[The Sphere]]></category>
+		<category><![CDATA[This Day In History]]></category>
+		<category><![CDATA[Treasury Dept.]]></category>
+		<category><![CDATA[US debt]]></category>
+		<guid isPermaLink="false">https://mediamonarchy.com/?p=116667</guid>
+
+					<description><![CDATA[Cult in person, cost-of-living protests and voters say they know the difference + this day in history w/Corey's truth and our song of the day by The Not Amused on your #MorningMonarchy for November 2, 2026.]]></description>
+		
+		
+				<enclosure url="https://mediamonarchy.com/wp-content/uploads/2026/11/20261102_MorningMonarchy.mp3" length="48112407" type="audio/mpeg" />
+
+				<itunes:episodeType>full</itunes:episodeType>
+		<itunes:explicit>false</itunes:explicit>
+		<itunes:duration>1:06:42</itunes:duration>
+<post-id xmlns="com-wordpress:feed-additions:1">116667</post-id>	</item>
+		<item>
+		<title>#MorningMonarchy: October 30, 2026</title>
+		<link>https://mediamonarchy.com/20261030morningmonarchy/</link>
+		
+		<dc:creator><![CDATA[James Evan Pilato]]></dc:creator>
+		<pubDate>Fri, 30 Oct 2026 18:05:16 +0000</pubDate>
+				<category><![CDATA[@MediaMonarchy]]></category>
+		<category><![CDATA[#MediaMemes]]></category>
+		<category><![CDATA[#MorningMonarchy]]></category>
+		<category><![CDATA[#ShocktoberSurprise]]></category>
+		<category><![CDATA[Alternative News]]></category>
+		<category><![CDATA[Best Worst Movie]]></category>
+		<category><![CDATA[Billboard]]></category>
+		<category><![CDATA[Billy Corgan]]></category>
+		<category><![CDATA[Bloody Birthday]]></category>
+		<category><![CDATA[cornell university]]></category>
+		<category><![CDATA[Cronos]]></category>
+		<category><![CDATA[Curse of The Weggy Board]]></category>
+		<category><![CDATA[documentary]]></category>
+		<category><![CDATA[Drake]]></category>
+		<category><![CDATA[Every Time I Die]]></category>
+		<category><![CDATA[Fastway]]></category>
+		<category><![CDATA[france]]></category>
+		<category><![CDATA[halloween]]></category>
+		<category><![CDATA[Harry Houdini]]></category>
+		<category><![CDATA[illuminati card game]]></category>
+		<category><![CDATA[J.T. Sexkik]]></category>
+		<category><![CDATA[lawsuits]]></category>
+		<category><![CDATA[Limoges City Hall]]></category>
+		<category><![CDATA[Linda Cardellini]]></category>
+		<category><![CDATA[media memes]]></category>
+		<category><![CDATA[Media Monarchy]]></category>
+		<category><![CDATA[Morning Monarchy]]></category>
+		<category><![CDATA[morrissey]]></category>
+		<category><![CDATA[MP3]]></category>
+		<category><![CDATA[My Chemical Romance]]></category>
+		<category><![CDATA[netflix]]></category>
+		<category><![CDATA[obituary]]></category>
+		<category><![CDATA[Patrick Stewart]]></category>
+		<category><![CDATA[Podcast]]></category>
+		<category><![CDATA[promis]]></category>
+		<category><![CDATA[psychology]]></category>
+		<category><![CDATA[shocktober]]></category>
+		<category><![CDATA[simpsons]]></category>
+		<category><![CDATA[Song Of The Day]]></category>
+		<category><![CDATA[Spencer Gifts]]></category>
+		<category><![CDATA[spotify]]></category>
+		<category><![CDATA[The Beatles]]></category>
+		<category><![CDATA[TheRealJims]]></category>
+		<category><![CDATA[This Day In History]]></category>
+		<category><![CDATA[Tom Petty]]></category>
+		<category><![CDATA[Troll 2]]></category>
+		<category><![CDATA[Venom]]></category>
+		<category><![CDATA[Whodini]]></category>
+		<guid isPermaLink="false">https://mediamonarchy.com/?p=116558</guid>
+
+					<description><![CDATA[Houdini died 100 years ago, haunted house of rock and the last DJ + this day in history w/Promisgate and our song of the day by Morrissey on your #MorningMonarchy for Shocktober 30, 2026.]]></description>
+		
+		
+				<enclosure url="https://mediamonarchy.com/wp-content/uploads/2026/10/20261030_MorningMonarchy.mp3" length="58364937" type="audio/mpeg" />
+
+				<itunes:episodeType>full</itunes:episodeType>
+		<itunes:explicit>false</itunes:explicit>
+		<itunes:duration>1:20:58</itunes:duration>
+<post-id xmlns="com-wordpress:feed-additions:1">116558</post-id>	</item>
+		<item>
+		<title>#MorningMonarchy: October 29, 2026</title>
+		<link>https://mediamonarchy.com/20261029morningmonarchy/</link>
+		
+		<dc:creator><![CDATA[James Evan Pilato]]></dc:creator>
+		<pubDate>Thu, 29 Oct 2026 17:54:47 +0000</pubDate>
+				<category><![CDATA[@MediaMonarchy]]></category>
+		<category><![CDATA[#HolyHexes]]></category>
+		<category><![CDATA[#MorningMonarchy]]></category>
+		<category><![CDATA[#ShocktoberSurprise]]></category>
+		<category><![CDATA[Alexander brothers]]></category>
+		<category><![CDATA[Alternative News]]></category>
+		<category><![CDATA[amusement parks]]></category>
+		<category><![CDATA[Boogeyman II]]></category>
+		<category><![CDATA[Cesar Chavez]]></category>
+		<category><![CDATA[Covenant shooting]]></category>
+		<category><![CDATA[decapitation]]></category>
+		<category><![CDATA[Dennis Haskins]]></category>
+		<category><![CDATA[Dolores Huerta]]></category>
+		<category><![CDATA[Don't Go In The Woods]]></category>
+		<category><![CDATA[Donnie Iris]]></category>
+		<category><![CDATA[elections]]></category>
+		<category><![CDATA[Eric Bauza]]></category>
+		<category><![CDATA[Farmington]]></category>
+		<category><![CDATA[georgia]]></category>
+		<category><![CDATA[Gerrit Graham]]></category>
+		<category><![CDATA[graduations]]></category>
+		<category><![CDATA[Hassan Jihad Ibn Kariem]]></category>
+		<category><![CDATA[Holy Hexes]]></category>
+		<category><![CDATA[I'Ashea Myles]]></category>
+		<category><![CDATA[Iwo Jima]]></category>
+		<category><![CDATA[Kent Security Services]]></category>
+		<category><![CDATA[lawsuits]]></category>
+		<category><![CDATA[Linda Henning]]></category>
+		<category><![CDATA[Media Monarchy]]></category>
+		<category><![CDATA[Melanie]]></category>
+		<category><![CDATA[mexico]]></category>
+		<category><![CDATA[Morning Monarchy]]></category>
+		<category><![CDATA[morrissey]]></category>
+		<category><![CDATA[MP3]]></category>
+		<category><![CDATA[murder/mayhem]]></category>
+		<category><![CDATA[native americans]]></category>
+		<category><![CDATA[new mexico]]></category>
+		<category><![CDATA[new york city]]></category>
+		<category><![CDATA[obituary]]></category>
+		<category><![CDATA[pennsylvania]]></category>
+		<category><![CDATA[peta]]></category>
+		<category><![CDATA[Pittsburgh]]></category>
+		<category><![CDATA[Podcast]]></category>
+		<category><![CDATA[prison industry]]></category>
+		<category><![CDATA[rats]]></category>
+		<category><![CDATA[Roller Coaster]]></category>
+		<category><![CDATA[seattle]]></category>
+		<category><![CDATA[serial killers]]></category>
+		<category><![CDATA[Shepherdstown]]></category>
+		<category><![CDATA[shocktober]]></category>
+		<category><![CDATA[Song Of The Day]]></category>
+		<category><![CDATA[statues]]></category>
+		<category><![CDATA[Susan Saint James]]></category>
+		<category><![CDATA[ted bundy]]></category>
+		<category><![CDATA[tennessee]]></category>
+		<category><![CDATA[The Boogeyman]]></category>
+		<category><![CDATA[The Neighborhood Kids]]></category>
+		<category><![CDATA[the smiths]]></category>
+		<category><![CDATA[This Day In History]]></category>
+		<category><![CDATA[utah]]></category>
+		<category><![CDATA[Vinyl]]></category>
+		<category><![CDATA[virginia]]></category>
+		<category><![CDATA[west virginia]]></category>
+		<guid isPermaLink="false">https://mediamonarchy.com/?p=116557</guid>
+
+					<description><![CDATA[There's a place in hell for me and my friends, some say I got devil and vicar in a tutu + this day in history w/smoking weed with a cop's lighter and our song of the day by The Neighborhood Kids on your #MorningMonarchy for Shocktober 29, 2026.]]></description>
+		
+		
+				<enclosure url="https://mediamonarchy.com/wp-content/uploads/2026/10/20261029_MorningMonarchy.mp3" length="49236901" type="audio/mpeg" />
+
+				<itunes:episodeType>full</itunes:episodeType>
+		<itunes:explicit>false</itunes:explicit>
+		<itunes:duration>1:08:14</itunes:duration>
+<post-id xmlns="com-wordpress:feed-additions:1">116557</post-id>	</item>
+		<item>
+		<title>#MorningMonarchy: October 28, 2026</title>
+		<link>https://mediamonarchy.com/20261028morningmonarchy/</link>
+		
+		<dc:creator><![CDATA[James Evan Pilato]]></dc:creator>
+		<pubDate>Wed, 28 Oct 2026 17:51:13 +0000</pubDate>
+				<category><![CDATA[@MediaMonarchy]]></category>
+		<category><![CDATA[#FoodWorldOrder]]></category>
+		<category><![CDATA[#MorningMonarchy]]></category>
+		<category><![CDATA[#ShocktoberSurprise]]></category>
+		<category><![CDATA[Albuquerque]]></category>
+		<category><![CDATA[Alternative News]]></category>
+		<category><![CDATA[benjamin netanyahu]]></category>
+		<category><![CDATA[bill gates]]></category>
+		<category><![CDATA[Bryan Andrews]]></category>
+		<category><![CDATA[bundy standoff]]></category>
+		<category><![CDATA[california]]></category>
+		<category><![CDATA[Covid-19]]></category>
+		<category><![CDATA[data center]]></category>
+		<category><![CDATA[Don't Go In The Woods]]></category>
+		<category><![CDATA[eggs]]></category>
+		<category><![CDATA[election]]></category>
+		<category><![CDATA[Ella Langley]]></category>
+		<category><![CDATA[Food World Order]]></category>
+		<category><![CDATA[fraud]]></category>
+		<category><![CDATA[Hany Malek]]></category>
+		<category><![CDATA[Hawaii]]></category>
+		<category><![CDATA[Howie Morales]]></category>
+		<category><![CDATA[israel]]></category>
+		<category><![CDATA[Media Monarchy]]></category>
+		<category><![CDATA[Meta]]></category>
+		<category><![CDATA[Michelle Lujan Grisham]]></category>
+		<category><![CDATA[Morning Monarchy]]></category>
+		<category><![CDATA[MP3]]></category>
+		<category><![CDATA[new mexico]]></category>
+		<category><![CDATA[oracle]]></category>
+		<category><![CDATA[oregon]]></category>
+		<category><![CDATA[planned parenthood]]></category>
+		<category><![CDATA[Podcast]]></category>
+		<category><![CDATA[Portland]]></category>
+		<category><![CDATA[prices]]></category>
+		<category><![CDATA[santa fe]]></category>
+		<category><![CDATA[shocktober]]></category>
+		<category><![CDATA[Song Of The Day]]></category>
+		<category><![CDATA[The B-52's]]></category>
+		<category><![CDATA[The Beast Within]]></category>
+		<category><![CDATA[The Blasters]]></category>
+		<category><![CDATA[This Day In History]]></category>
+		<category><![CDATA[tornados]]></category>
+		<category><![CDATA[Violent Femmes]]></category>
+		<guid isPermaLink="false">https://mediamonarchy.com/?p=116556</guid>
+
+					<description><![CDATA[Medical fraud rings, rotten egg cartels and different attacks expected + this day in history w/standoff leaders acquitted and our song of the day by Bryan Andrews on your #MorningMonarchy for Shocktober 28, 2026.]]></description>
+		
+		
+				<enclosure url="https://mediamonarchy.com/wp-content/uploads/2026/10/20261028_MorningMonarchy.mp3" length="46954057" type="audio/mpeg" />
+
+				<itunes:episodeType>full</itunes:episodeType>
+		<itunes:explicit>false</itunes:explicit>
+		<itunes:duration>1:05:06</itunes:duration>
+<post-id xmlns="com-wordpress:feed-additions:1">116556</post-id>	</item>
+		<item>
+		<title>#MorningMonarchy: October 27, 2026</title>
+		<link>https://mediamonarchy.com/20261027morningmonarchy/</link>
+		
+		<dc:creator><![CDATA[James Evan Pilato]]></dc:creator>
+		<pubDate>Tue, 27 Oct 2026 17:45:29 +0000</pubDate>
+				<category><![CDATA[@MediaMonarchy]]></category>
+		<category><![CDATA[#CyberSpaceWar]]></category>
+		<category><![CDATA[#MorningMonarchy]]></category>
+		<category><![CDATA[#ShocktoberSurprise]]></category>
+		<category><![CDATA[ai]]></category>
+		<category><![CDATA[Alternative News]]></category>
+		<category><![CDATA[arrest]]></category>
+		<category><![CDATA[australia]]></category>
+		<category><![CDATA[bbc]]></category>
+		<category><![CDATA[cryptocurrency]]></category>
+		<category><![CDATA[cyber space war]]></category>
+		<category><![CDATA[cyberattacks]]></category>
+		<category><![CDATA[Deb Haaland]]></category>
+		<category><![CDATA[DJ Jazzy Jeff & The Fresh Prince]]></category>
+		<category><![CDATA[Donald Trump]]></category>
+		<category><![CDATA[Duran Duran]]></category>
+		<category><![CDATA[elections]]></category>
+		<category><![CDATA[fbi]]></category>
+		<category><![CDATA[Helen Haines]]></category>
+		<category><![CDATA[Hunter Biden]]></category>
+		<category><![CDATA[Ilhan Omar]]></category>
+		<category><![CDATA[immigration]]></category>
+		<category><![CDATA[israel]]></category>
+		<category><![CDATA[Kash Patel]]></category>
+		<category><![CDATA[Kuntwork]]></category>
+		<category><![CDATA[Louise Lucas]]></category>
+		<category><![CDATA[Media Monarchy]]></category>
+		<category><![CDATA[microsoft]]></category>
+		<category><![CDATA[MLB]]></category>
+		<category><![CDATA[Morning Monarchy]]></category>
+		<category><![CDATA[morrissey]]></category>
+		<category><![CDATA[MP3]]></category>
+		<category><![CDATA[new mexico]]></category>
+		<category><![CDATA[Obama]]></category>
+		<category><![CDATA[PHP]]></category>
+		<category><![CDATA[Podcast]]></category>
+		<category><![CDATA[police state]]></category>
+		<category><![CDATA[Public Library Association]]></category>
+		<category><![CDATA[Rabbi Chaim Mentz]]></category>
+		<category><![CDATA[russia]]></category>
+		<category><![CDATA[satan]]></category>
+		<category><![CDATA[shocktober]]></category>
+		<category><![CDATA[Song Of The Day]]></category>
+		<category><![CDATA[Starshield]]></category>
+		<category><![CDATA[This Day In History]]></category>
+		<category><![CDATA[uk]]></category>
+		<category><![CDATA[ukraine]]></category>
+		<category><![CDATA[world series]]></category>
+		<guid isPermaLink="false">https://mediamonarchy.com/?p=116555</guid>
+
+					<description><![CDATA[Black earth upon the casket fell, the night boat and a nightmare on my street + this day in history w/Satan 2 and our song of the day by Kuntwork on your #MorningMonarchy for Shocktober 27, 2026.]]></description>
+		
+		
+				<enclosure url="https://mediamonarchy.com/wp-content/uploads/2026/10/20261027_MorningMonarchy.mp3" length="50593863" type="audio/mpeg" />
+
+				<itunes:episodeType>full</itunes:episodeType>
+		<itunes:explicit>false</itunes:explicit>
+		<itunes:duration>1:10:09</itunes:duration>
+<post-id xmlns="com-wordpress:feed-additions:1">116555</post-id>	</item>
+		<item>
+		<title>#MorningMonarchy: October 23, 2026</title>
+		<link>https://mediamonarchy.com/20261023morningmonarchy/</link>
+		
+		<dc:creator><![CDATA[James Evan Pilato]]></dc:creator>
+		<pubDate>Fri, 23 Oct 2026 17:43:46 +0000</pubDate>
+				<category><![CDATA[@MediaMonarchy]]></category>
+		<category><![CDATA[#AlbumAnalysis]]></category>
+		<category><![CDATA[#MediaMemes]]></category>
+		<category><![CDATA[#MorningMonarchy]]></category>
+		<category><![CDATA[#ShocktoberSurprise]]></category>
+		<category><![CDATA[AC/DC]]></category>
+		<category><![CDATA[ai]]></category>
+		<category><![CDATA[Album Analysis]]></category>
+		<category><![CDATA[Alternative News]]></category>
+		<category><![CDATA[Black Sabbath]]></category>
+		<category><![CDATA[clowns]]></category>
+		<category><![CDATA[concerts]]></category>
+		<category><![CDATA[congress]]></category>
+		<category><![CDATA[David Letterman]]></category>
+		<category><![CDATA[Dire Straits]]></category>
+		<category><![CDATA[Donald Trump]]></category>
+		<category><![CDATA[Dr. Phoxotic]]></category>
+		<category><![CDATA[eminem]]></category>
+		<category><![CDATA[Ilhan Omar]]></category>
+		<category><![CDATA[indonesia]]></category>
+		<category><![CDATA[leaks]]></category>
+		<category><![CDATA[Let There Be Rock]]></category>
+		<category><![CDATA[loren coleman]]></category>
+		<category><![CDATA[media memes]]></category>
+		<category><![CDATA[Media Monarchy]]></category>
+		<category><![CDATA[metallica]]></category>
+		<category><![CDATA[Mitch Glazier]]></category>
+		<category><![CDATA[Morning Monarchy]]></category>
+		<category><![CDATA[MP3]]></category>
+		<category><![CDATA[new mexico]]></category>
+		<category><![CDATA[Podcast]]></category>
+		<category><![CDATA[police state]]></category>
+		<category><![CDATA[Primitive Radio Gods]]></category>
+		<category><![CDATA[riaa]]></category>
+		<category><![CDATA[rick rubin]]></category>
+		<category><![CDATA[Rio Grande Gorge Bridge]]></category>
+		<category><![CDATA[satire]]></category>
+		<category><![CDATA[Seinfeld]]></category>
+		<category><![CDATA[shocktober]]></category>
+		<category><![CDATA[Song Of The Day]]></category>
+		<category><![CDATA[StubHub]]></category>
+		<category><![CDATA[suicide]]></category>
+		<category><![CDATA[Taos]]></category>
+		<category><![CDATA[The Apples In Stereo]]></category>
+		<category><![CDATA[The Powerpuff Girls]]></category>
+		<category><![CDATA[This Day In History]]></category>
+		<category><![CDATA[Tom Petty]]></category>
+		<category><![CDATA[Tony Iommi]]></category>
+		<guid isPermaLink="false">https://mediamonarchy.com/?p=116438</guid>
+
+					<description><![CDATA[Bizarre situations, potential grifts and album echoes + this day in history w/creepy clown elections and our song of the day by Dr. Phoxotic on your #MorningMonarchy for Shocktober 23, 2026.]]></description>
+		
+		
+				<enclosure url="https://mediamonarchy.com/wp-content/uploads/2026/10/20261023_MorningMonarchy.mp3" length="55869820" type="audio/mpeg" />
+
+				<itunes:episodeType>full</itunes:episodeType>
+		<itunes:explicit>false</itunes:explicit>
+		<itunes:duration>1:17:30</itunes:duration>
+<post-id xmlns="com-wordpress:feed-additions:1">116438</post-id>	</item>
+		<item>
+		<title>#MorningMonarchy: October 22, 2026</title>
+		<link>https://mediamonarchy.com/20261022morningmonarchy/</link>
+		
+		<dc:creator><![CDATA[James Evan Pilato]]></dc:creator>
+		<pubDate>Thu, 22 Oct 2026 18:06:53 +0000</pubDate>
+				<category><![CDATA[@MediaMonarchy]]></category>
+		<category><![CDATA[#HolyHexes]]></category>
+		<category><![CDATA[#MorningMonarchy]]></category>
+		<category><![CDATA[#ShocktoberSurprise]]></category>
+		<category><![CDATA[2nd amendment]]></category>
+		<category><![CDATA[Aaliyah]]></category>
+		<category><![CDATA[Aaron Carter]]></category>
+		<category><![CDATA[Abby Zwerner]]></category>
+		<category><![CDATA[alex gibney]]></category>
+		<category><![CDATA[Alternative News]]></category>
+		<category><![CDATA[bill gates]]></category>
+		<category><![CDATA[Brendan Nugent]]></category>
+		<category><![CDATA[bruce davis]]></category>
+		<category><![CDATA[Christina Applegate]]></category>
+		<category><![CDATA[Cocteau Twins]]></category>
+		<category><![CDATA[court cases]]></category>
+		<category><![CDATA[crucifixes]]></category>
+		<category><![CDATA[David Bowie]]></category>
+		<category><![CDATA[David Byrne]]></category>
+		<category><![CDATA[Deja Taylor]]></category>
+		<category><![CDATA[DJ Spooky]]></category>
+		<category><![CDATA[e-cigs]]></category>
+		<category><![CDATA[ecuador]]></category>
+		<category><![CDATA[Fentanyl]]></category>
+		<category><![CDATA[Griffin J. John II]]></category>
+		<category><![CDATA[Helen Haines]]></category>
+		<category><![CDATA[Holy Hexes]]></category>
+		<category><![CDATA[Jeffrey Epstein]]></category>
+		<category><![CDATA[Justin Bieber]]></category>
+		<category><![CDATA[Led Zeppelin]]></category>
+		<category><![CDATA[Media Monarchy]]></category>
+		<category><![CDATA[Meta]]></category>
+		<category><![CDATA[Military]]></category>
+		<category><![CDATA[Morning Monarchy]]></category>
+		<category><![CDATA[MP3]]></category>
+		<category><![CDATA[new mexico]]></category>
+		<category><![CDATA[obituary]]></category>
+		<category><![CDATA[oregon]]></category>
+		<category><![CDATA[Owen Hart]]></category>
+		<category><![CDATA[paris]]></category>
+		<category><![CDATA[Patricio Alfredo Sánchez Molinari]]></category>
+		<category><![CDATA[Podcast]]></category>
+		<category><![CDATA[Queen of the Damned]]></category>
+		<category><![CDATA[rappelling]]></category>
+		<category><![CDATA[riots]]></category>
+		<category><![CDATA[Sahara Ray]]></category>
+		<category><![CDATA[Scooby Doo]]></category>
+		<category><![CDATA[Selena Gomez]]></category>
+		<category><![CDATA[sex crimes]]></category>
+		<category><![CDATA[shocktober]]></category>
+		<category><![CDATA[shooter]]></category>
+		<category><![CDATA[Song Of The Day]]></category>
+		<category><![CDATA[The Song Remains the Same]]></category>
+		<category><![CDATA[This Day In History]]></category>
+		<category><![CDATA[Timothy Busfield]]></category>
+		<guid isPermaLink="false">https://mediamonarchy.com/?p=116437</guid>
+
+					<description><![CDATA[Collapsing crucifixes, shooting schools and dismissing charges + this day in history w/Gates met with Epstein many times and our song of the day by David Byrne on your #MorningMonarchy for Shocktober 22, 2026.]]></description>
+		
+		
+				<enclosure url="https://mediamonarchy.com/wp-content/uploads/2026/10/20261022_MorningMonarchy.mp3" length="55968979" type="audio/mpeg" />
+
+				<itunes:episodeType>full</itunes:episodeType>
+		<itunes:explicit>false</itunes:explicit>
+		<itunes:duration>1:17:38</itunes:duration>
+<post-id xmlns="com-wordpress:feed-additions:1">116437</post-id>	</item>
+		<item>
+		<title>#MorningMonarchy: October 21, 2026</title>
+		<link>https://mediamonarchy.com/20261021morningmonarchy/</link>
+		
+		<dc:creator><![CDATA[James Evan Pilato]]></dc:creator>
+		<pubDate>Wed, 21 Oct 2026 17:38:03 +0000</pubDate>
+				<category><![CDATA[@MediaMonarchy]]></category>
+		<category><![CDATA[#FoodWorldOrder]]></category>
+		<category><![CDATA[#MorningMonarchy]]></category>
+		<category><![CDATA[#ShocktoberSurprise]]></category>
+		<category><![CDATA[#WeedWorldOrder]]></category>
+		<category><![CDATA[3D printing]]></category>
+		<category><![CDATA[Alternative News]]></category>
+		<category><![CDATA[asia]]></category>
+		<category><![CDATA[Black Roses]]></category>
+		<category><![CDATA[bloodclots]]></category>
+		<category><![CDATA[brain damage]]></category>
+		<category><![CDATA[Bruce Kluger's MAGA Country]]></category>
+		<category><![CDATA[china]]></category>
+		<category><![CDATA[climate control]]></category>
+		<category><![CDATA[Cold Slither]]></category>
+		<category><![CDATA[colorado]]></category>
+		<category><![CDATA[court cases]]></category>
+		<category><![CDATA[Cracker]]></category>
+		<category><![CDATA[daycares]]></category>
+		<category><![CDATA[fake meat]]></category>
+		<category><![CDATA[Food World Order]]></category>
+		<category><![CDATA[G.I. Joe]]></category>
+		<category><![CDATA[idaho]]></category>
+		<category><![CDATA[israel]]></category>
+		<category><![CDATA[italy]]></category>
+		<category><![CDATA[Jalen Hurts]]></category>
+		<category><![CDATA[K's Choice]]></category>
+		<category><![CDATA[leafly]]></category>
+		<category><![CDATA[maine]]></category>
+		<category><![CDATA[marijuana]]></category>
+		<category><![CDATA[Media Monarchy]]></category>
+		<category><![CDATA[Morning Monarchy]]></category>
+		<category><![CDATA[MP3]]></category>
+		<category><![CDATA[Neowolf]]></category>
+		<category><![CDATA[NFL]]></category>
+		<category><![CDATA[olive oil]]></category>
+		<category><![CDATA[olive trees]]></category>
+		<category><![CDATA[Philadelphia Eagles]]></category>
+		<category><![CDATA[Podcast]]></category>
+		<category><![CDATA[research]]></category>
+		<category><![CDATA[shocktober]]></category>
+		<category><![CDATA[Song Of The Day]]></category>
+		<category><![CDATA[Steakholder Foods]]></category>
+		<category><![CDATA[This Day In History]]></category>
+		<category><![CDATA[uk]]></category>
+		<category><![CDATA[ultra-processed foods]]></category>
+		<category><![CDATA[vaccines]]></category>
+		<category><![CDATA[Vic Chesnutt]]></category>
+		<category><![CDATA[weed world order]]></category>
+		<guid isPermaLink="false">https://mediamonarchy.com/?p=116436</guid>
+
+					<description><![CDATA[Burning the olive branch, hurts don't it and fungicide-laden marijuana in illegal grow houses + this day in history w/Americana's growing influence and our song of the day by Bruce Kluger's MAGA Country on your #MorningMonarchy for Shocktober 21, 2026.]]></description>
+		
+		
+				<enclosure url="https://mediamonarchy.com/wp-content/uploads/2026/10/20261021_MorningMonarchy.mp3" length="48176535" type="audio/mpeg" />
+
+				<itunes:episodeType>full</itunes:episodeType>
+		<itunes:explicit>false</itunes:explicit>
+		<itunes:duration>1:06:47</itunes:duration>
+<post-id xmlns="com-wordpress:feed-additions:1">116436</post-id>	</item>
+		<item>
+		<title>#MorningMonarchy: October 20, 2026</title>
+		<link>https://mediamonarchy.com/20261020morningmonarchy/</link>
+		
+		<dc:creator><![CDATA[James Evan Pilato]]></dc:creator>
+		<pubDate>Tue, 20 Oct 2026 17:24:06 +0000</pubDate>
+				<category><![CDATA[@MediaMonarchy]]></category>
+		<category><![CDATA[#CyberSpaceWar]]></category>
+		<category><![CDATA[#MorningMonarchy]]></category>
+		<category><![CDATA[#ShocktoberSurprise]]></category>
+		<category><![CDATA[Abdulrahman Alfozan]]></category>
+		<category><![CDATA[ALPR]]></category>
+		<category><![CDATA[Alternative News]]></category>
+		<category><![CDATA[arrest]]></category>
+		<category><![CDATA[Attitude For Destruction]]></category>
+		<category><![CDATA[Automan]]></category>
+		<category><![CDATA[Bis]]></category>
+		<category><![CDATA[cyber space war]]></category>
+		<category><![CDATA[drones]]></category>
+		<category><![CDATA[fbi]]></category>
+		<category><![CDATA[Flock]]></category>
+		<category><![CDATA[france]]></category>
+		<category><![CDATA[gambling]]></category>
+		<category><![CDATA[gas]]></category>
+		<category><![CDATA[graffiti]]></category>
+		<category><![CDATA[Joy Electric]]></category>
+		<category><![CDATA[Media Monarchy]]></category>
+		<category><![CDATA[Morning Monarchy]]></category>
+		<category><![CDATA[MP3]]></category>
+		<category><![CDATA[netherlands]]></category>
+		<category><![CDATA[NFL]]></category>
+		<category><![CDATA[Nintendo]]></category>
+		<category><![CDATA[ontario]]></category>
+		<category><![CDATA[OpenAI]]></category>
+		<category><![CDATA[paris]]></category>
+		<category><![CDATA[Podcast]]></category>
+		<category><![CDATA[riots]]></category>
+		<category><![CDATA[Russiagate]]></category>
+		<category><![CDATA[san francisco]]></category>
+		<category><![CDATA[saudi arabia]]></category>
+		<category><![CDATA[Self]]></category>
+		<category><![CDATA[shocktober]]></category>
+		<category><![CDATA[Song Of The Day]]></category>
+		<category><![CDATA[surveillance]]></category>
+		<category><![CDATA[Symphony for the Devil: The World of Type O Negative]]></category>
+		<category><![CDATA[The Legend of Zelda: Ocarina of Time]]></category>
+		<category><![CDATA[The Nation Of Iran]]></category>
+		<category><![CDATA[This Day In History]]></category>
+		<guid isPermaLink="false">https://mediamonarchy.com/?p=116435</guid>
+
+					<description><![CDATA[Planting devices, remaking games and mimicking the flock + this day in history w/fed intelligence and our song of the day by The Nation Of Iran on your #MorningMonarchy for Shocktober 20, 2026.]]></description>
+		
+		
+				<enclosure url="https://mediamonarchy.com/wp-content/uploads/2026/10/20261020_MorningMonarchy.mp3" length="42875572" type="audio/mpeg" />
+
+				<itunes:episodeType>full</itunes:episodeType>
+		<itunes:explicit>false</itunes:explicit>
+		<itunes:duration>59:28</itunes:duration>
+<post-id xmlns="com-wordpress:feed-additions:1">116435</post-id>	</item>
+		<item>
+		<title>#MorningMonarchy: October 19, 2026</title>
+		<link>https://mediamonarchy.com/20261019morningmonarchy/</link>
+		
+		<dc:creator><![CDATA[James Evan Pilato]]></dc:creator>
+		<pubDate>Mon, 19 Oct 2026 17:37:59 +0000</pubDate>
+				<category><![CDATA[@MediaMonarchy]]></category>
+		<category><![CDATA[#Geopolitiks]]></category>
+		<category><![CDATA[#MorningMonarchy]]></category>
+		<category><![CDATA[#ShocktoberSurprise]]></category>
+		<category><![CDATA[Alternative News]]></category>
+		<category><![CDATA[arrest]]></category>
+		<category><![CDATA[Destroy Boys]]></category>
+		<category><![CDATA[Diddy]]></category>
+		<category><![CDATA[documentary]]></category>
+		<category><![CDATA[france]]></category>
+		<category><![CDATA[Geopolitiks]]></category>
+		<category><![CDATA[george soros]]></category>
+		<category><![CDATA[Girls Against Boys]]></category>
+		<category><![CDATA[Global Metal]]></category>
+		<category><![CDATA[Greta Thunberg]]></category>
+		<category><![CDATA[heavy metal music]]></category>
+		<category><![CDATA[israel]]></category>
+		<category><![CDATA[Jerry Seinfeld]]></category>
+		<category><![CDATA[Katie Zacharia]]></category>
+		<category><![CDATA[korn]]></category>
+		<category><![CDATA[marijuana]]></category>
+		<category><![CDATA[Media Monarchy]]></category>
+		<category><![CDATA[Metal: A Headbanger's Journey]]></category>
+		<category><![CDATA[Mighty Mighty Bosstones]]></category>
+		<category><![CDATA[Morning Monarchy]]></category>
+		<category><![CDATA[MP3]]></category>
+		<category><![CDATA[NFL]]></category>
+		<category><![CDATA[Podcast]]></category>
+		<category><![CDATA[prison industry]]></category>
+		<category><![CDATA[protests]]></category>
+		<category><![CDATA[Quantum Leap]]></category>
+		<category><![CDATA[riots]]></category>
+		<category><![CDATA[russia]]></category>
+		<category><![CDATA[sanctions]]></category>
+		<category><![CDATA[shocktober]]></category>
+		<category><![CDATA[Song Of The Day]]></category>
+		<category><![CDATA[This Day In History]]></category>
+		<guid isPermaLink="false">https://mediamonarchy.com/?p=116434</guid>
+
+					<description><![CDATA[Depress secretary, holocaust hecklers and La France en feu + this day in history w/arrest more marijuana and our song of the day by Destroy Boys on your #MorningMonarchy for Shocktober 19, 2026.]]></description>
+		
+		
+				<enclosure url="https://mediamonarchy.com/wp-content/uploads/2026/10/20261019_MorningMonarchy.mp3" length="47906507" type="audio/mpeg" />
+
+				<itunes:episodeType>full</itunes:episodeType>
+		<itunes:explicit>false</itunes:explicit>
+		<itunes:duration>1:06:27</itunes:duration>
+<post-id xmlns="com-wordpress:feed-additions:1">116434</post-id>	</item>
+		<item>
+		<title>#MorningMonarchy: October 16, 2026</title>
+		<link>https://mediamonarchy.com/20261016morningmonarchy/</link>
+		
+		<dc:creator><![CDATA[James Evan Pilato]]></dc:creator>
+		<pubDate>Fri, 16 Oct 2026 18:07:44 +0000</pubDate>
+				<category><![CDATA[@MediaMonarchy]]></category>
+		<category><![CDATA[#BookSmarts]]></category>
+		<category><![CDATA[#MediaMemes]]></category>
+		<category><![CDATA[#MorningMonarchy]]></category>
+		<category><![CDATA[#ShocktoberSurprise]]></category>
+		<category><![CDATA[33]]></category>
+		<category><![CDATA[AFTRA]]></category>
+		<category><![CDATA[ai]]></category>
+		<category><![CDATA[Alternative News]]></category>
+		<category><![CDATA[amazon]]></category>
+		<category><![CDATA[BookSmarts]]></category>
+		<category><![CDATA[Breaking Bad]]></category>
+		<category><![CDATA[Brian Peck]]></category>
+		<category><![CDATA[cerebral palsy]]></category>
+		<category><![CDATA[Christine]]></category>
+		<category><![CDATA[Donald Trump]]></category>
+		<category><![CDATA[Drake Bell]]></category>
+		<category><![CDATA[Duane Davis]]></category>
+		<category><![CDATA[Elastica]]></category>
+		<category><![CDATA[eminem]]></category>
+		<category><![CDATA[Fox News]]></category>
+		<category><![CDATA[friday the 13th]]></category>
+		<category><![CDATA[george harrison]]></category>
+		<category><![CDATA[Ilhan Omar]]></category>
+		<category><![CDATA[kid rock]]></category>
+		<category><![CDATA[Lana Del Rey]]></category>
+		<category><![CDATA[Linda Cardellini]]></category>
+		<category><![CDATA[media memes]]></category>
+		<category><![CDATA[Media Monarchy]]></category>
+		<category><![CDATA[MediaMemes]]></category>
+		<category><![CDATA[michigan]]></category>
+		<category><![CDATA[Morning Monarchy]]></category>
+		<category><![CDATA[MP3]]></category>
+		<category><![CDATA[Nickelodeon]]></category>
+		<category><![CDATA[nicolas cage]]></category>
+		<category><![CDATA[Podcast]]></category>
+		<category><![CDATA[prison industry]]></category>
+		<category><![CDATA[Queen]]></category>
+		<category><![CDATA[RJ Mitte]]></category>
+		<category><![CDATA[SAG]]></category>
+		<category><![CDATA[serial killers]]></category>
+		<category><![CDATA[shocktober]]></category>
+		<category><![CDATA[Song Of The Day]]></category>
+		<category><![CDATA[Spider-Noir]]></category>
+		<category><![CDATA[suicide]]></category>
+		<category><![CDATA[This Day In History]]></category>
+		<category><![CDATA[tupac]]></category>
+		<category><![CDATA[usaid]]></category>
+		<guid isPermaLink="false">https://mediamonarchy.com/?p=116303</guid>
+
+					<description><![CDATA[Breaking badly, stepping into horror and maximum overdrive + this day in history w/hustling up Trump dirt and our song of the day by George Harrison on your #MorningMonarchy for Shocktober 16, 2026.]]></description>
+		
+		
+				<enclosure url="https://mediamonarchy.com/wp-content/uploads/2026/10/20261016_MorningMonarchy.mp3" length="57296735" type="audio/mpeg" />
+
+				<itunes:episodeType>full</itunes:episodeType>
+		<itunes:explicit>false</itunes:explicit>
+		<itunes:duration>1:19:30</itunes:duration>
+<post-id xmlns="com-wordpress:feed-additions:1">116303</post-id>	</item>
+		<item>
+		<title>#MorningMonarchy: October 15, 2026</title>
+		<link>https://mediamonarchy.com/20261015morningmonarchy/</link>
+		
+		<dc:creator><![CDATA[James Evan Pilato]]></dc:creator>
+		<pubDate>Thu, 15 Oct 2026 17:57:47 +0000</pubDate>
+				<category><![CDATA[@MediaMonarchy]]></category>
+		<category><![CDATA[#HolyHexes]]></category>
+		<category><![CDATA[#MorningMonarchy]]></category>
+		<category><![CDATA[#ShocktoberSurprise]]></category>
+		<category><![CDATA[Alternative News]]></category>
+		<category><![CDATA[cancer]]></category>
+		<category><![CDATA[catholic]]></category>
+		<category><![CDATA[children]]></category>
+		<category><![CDATA[Christa Pike]]></category>
+		<category><![CDATA[David Bowie]]></category>
+		<category><![CDATA[Death Proof]]></category>
+		<category><![CDATA[Donald Trump]]></category>
+		<category><![CDATA[Dr. Hannah Terry]]></category>
+		<category><![CDATA[execution]]></category>
+		<category><![CDATA[Found Footage Fest]]></category>
+		<category><![CDATA[fraternities]]></category>
+		<category><![CDATA[hazing]]></category>
+		<category><![CDATA[Holy Hexes]]></category>
+		<category><![CDATA[homosexuality]]></category>
+		<category><![CDATA[Las Cruces]]></category>
+		<category><![CDATA[lethal injection]]></category>
+		<category><![CDATA[livestreaming]]></category>
+		<category><![CDATA[lukas lion]]></category>
+		<category><![CDATA[M83]]></category>
+		<category><![CDATA[Mark Cain]]></category>
+		<category><![CDATA[Media Monarchy]]></category>
+		<category><![CDATA[Morning Monarchy]]></category>
+		<category><![CDATA[MP3]]></category>
+		<category><![CDATA[murder/mayhem]]></category>
+		<category><![CDATA[new mexico]]></category>
+		<category><![CDATA[pentagon]]></category>
+		<category><![CDATA[Podcast]]></category>
+		<category><![CDATA[Pope Leo]]></category>
+		<category><![CDATA[radiohead]]></category>
+		<category><![CDATA[Ronnie Golden]]></category>
+		<category><![CDATA[shigella]]></category>
+		<category><![CDATA[shocktober]]></category>
+		<category><![CDATA[shooter]]></category>
+		<category><![CDATA[Song Of The Day]]></category>
+		<category><![CDATA[Spitting Image]]></category>
+		<category><![CDATA[superbugs]]></category>
+		<category><![CDATA[tennessee]]></category>
+		<category><![CDATA[The Fabulous Poodles]]></category>
+		<category><![CDATA[The Hearse]]></category>
+		<category><![CDATA[The Young Ones]]></category>
+		<category><![CDATA[This Day In History]]></category>
+		<category><![CDATA[WVU]]></category>
+		<category><![CDATA[Zodiacal Zeitgeist]]></category>
+		<guid isPermaLink="false">https://mediamonarchy.com/?p=116302</guid>
+
+					<description><![CDATA[Car chase terror, cosmic conflicts of interest and collegiate allegations + this day in history w/sortition day bomber and our song of the day by Lukas Lion on your #MorningMonarchy for Shocktober 15, 2026.]]></description>
+		
+		
+				<enclosure url="https://mediamonarchy.com/wp-content/uploads/2026/10/20261015_MorningMonarchy.mp3" length="57344320" type="audio/mpeg" />
+
+				<itunes:episodeType>full</itunes:episodeType>
+		<itunes:explicit>false</itunes:explicit>
+		<itunes:duration>1:19:33</itunes:duration>
+<post-id xmlns="com-wordpress:feed-additions:1">116302</post-id>	</item>
+		<item>
+		<title>#MorningMonarchy: October 14, 2026</title>
+		<link>https://mediamonarchy.com/20261014morningmonarchy/</link>
+		
+		<dc:creator><![CDATA[James Evan Pilato]]></dc:creator>
+		<pubDate>Wed, 14 Oct 2026 17:37:26 +0000</pubDate>
+				<category><![CDATA[@MediaMonarchy]]></category>
+		<category><![CDATA[#FoodWorldOrder]]></category>
+		<category><![CDATA[#MorningMonarchy]]></category>
+		<category><![CDATA[#ShocktoberSurprise]]></category>
+		<category><![CDATA[Alternative News]]></category>
+		<category><![CDATA[Celeste Pizza]]></category>
+		<category><![CDATA[climate control]]></category>
+		<category><![CDATA[conagra]]></category>
+		<category><![CDATA[concerts]]></category>
+		<category><![CDATA[Ella Langley]]></category>
+		<category><![CDATA[ExxonMobil]]></category>
+		<category><![CDATA[Food World Order]]></category>
+		<category><![CDATA[Jesse Cook]]></category>
+		<category><![CDATA[johnny cash]]></category>
+		<category><![CDATA[Joy Ride]]></category>
+		<category><![CDATA[Luke Nickle]]></category>
+		<category><![CDATA[Media Monarchy]]></category>
+		<category><![CDATA[Morning Monarchy]]></category>
+		<category><![CDATA[Mounsey Minute]]></category>
+		<category><![CDATA[MP3]]></category>
+		<category><![CDATA[new mexico]]></category>
+		<category><![CDATA[Podcast]]></category>
+		<category><![CDATA[Pozole]]></category>
+		<category><![CDATA[raw milk]]></category>
+		<category><![CDATA[rfk jr]]></category>
+		<category><![CDATA[shocktober]]></category>
+		<category><![CDATA[Song Of The Day]]></category>
+		<category><![CDATA[spacex]]></category>
+		<category><![CDATA[The Cars That Ate Paris]]></category>
+		<category><![CDATA[This Day In History]]></category>
+		<category><![CDATA[Violent Femmes]]></category>
+		<category><![CDATA[west virginia]]></category>
+		<category><![CDATA[Yucky the Yucca]]></category>
+		<guid isPermaLink="false">https://mediamonarchy.com/?p=116301</guid>
+
+					<description><![CDATA[Raw milk misinfo, fiery pozole and new clinic + this day in history w/posting your crimes and our song of the day by Luke Nickle on your #MorningMonarchy for Shocktober 14, 2026.]]></description>
+		
+		
+				<enclosure url="https://mediamonarchy.com/wp-content/uploads/2026/10/20261014_MorningMonarchy.mp3" length="45572463" type="audio/mpeg" />
+
+				<itunes:episodeType>full</itunes:episodeType>
+		<itunes:explicit>false</itunes:explicit>
+		<itunes:duration>1:03:13</itunes:duration>
+<post-id xmlns="com-wordpress:feed-additions:1">116301</post-id>	</item>
+		<item>
+		<title>#MorningMonarchy: October 13, 2026</title>
+		<link>https://mediamonarchy.com/20261013morningmonarchy/</link>
+		
+		<dc:creator><![CDATA[James Evan Pilato]]></dc:creator>
+		<pubDate>Tue, 13 Oct 2026 17:44:52 +0000</pubDate>
+				<category><![CDATA[@MediaMonarchy]]></category>
+		<category><![CDATA[#CyberSpaceWar]]></category>
+		<category><![CDATA[#MorningMonarchy]]></category>
+		<category><![CDATA[#ShocktoberSurprise]]></category>
+		<category><![CDATA[Aesop Rock]]></category>
+		<category><![CDATA[ai]]></category>
+		<category><![CDATA[Alternative News]]></category>
+		<category><![CDATA[amazon]]></category>
+		<category><![CDATA[auto industry]]></category>
+		<category><![CDATA[beastie boys]]></category>
+		<category><![CDATA[Crash!]]></category>
+		<category><![CDATA[cyber space war]]></category>
+		<category><![CDATA[ford]]></category>
+		<category><![CDATA[Honda]]></category>
+		<category><![CDATA[Ilhan Omar]]></category>
+		<category><![CDATA[Killdozer (film)]]></category>
+		<category><![CDATA[Kuntwork]]></category>
+		<category><![CDATA[Media Monarchy]]></category>
+		<category><![CDATA[Morning Monarchy]]></category>
+		<category><![CDATA[MP3]]></category>
+		<category><![CDATA[netherlands]]></category>
+		<category><![CDATA[Oregon Convention Center]]></category>
+		<category><![CDATA[Podcast]]></category>
+		<category><![CDATA[police state]]></category>
+		<category><![CDATA[Portland]]></category>
+		<category><![CDATA[Portland Retro Gaming Expo]]></category>
+		<category><![CDATA[railroads]]></category>
+		<category><![CDATA[Sabine Hossenfelder]]></category>
+		<category><![CDATA[shocktober]]></category>
+		<category><![CDATA[Song Of The Day]]></category>
+		<category><![CDATA[squarepusher]]></category>
+		<category><![CDATA[texting]]></category>
+		<category><![CDATA[This Day In History]]></category>
+		<category><![CDATA[toyota]]></category>
+		<category><![CDATA[video games]]></category>
+		<category><![CDATA[Volkswagen]]></category>
+		<guid isPermaLink="false">https://mediamonarchy.com/?p=116300</guid>
+
+					<description><![CDATA[No cars go, even more retro gaming content and the new about you page + this day in history w/top-earning dead celebrity and our song of the day by Kuntwork on your #MorningMonarchy for Shocktober 13, 2026.]]></description>
+		
+		
+				<enclosure url="https://mediamonarchy.com/wp-content/uploads/2026/10/20261013_MorningMonarchy.mp3" length="45523647" type="audio/mpeg" />
+
+				<itunes:episodeType>full</itunes:episodeType>
+		<itunes:explicit>false</itunes:explicit>
+		<itunes:duration>1:03:07</itunes:duration>
+<post-id xmlns="com-wordpress:feed-additions:1">116300</post-id>	</item>
+		<item>
+		<title>#MorningMonarchy: October 12, 2026</title>
+		<link>https://mediamonarchy.com/20261012morningmonarchy/</link>
+		
+		<dc:creator><![CDATA[James Evan Pilato]]></dc:creator>
+		<pubDate>Mon, 12 Oct 2026 17:38:25 +0000</pubDate>
+				<category><![CDATA[@MediaMonarchy]]></category>
+		<category><![CDATA[#Geopolitiks]]></category>
+		<category><![CDATA[#MorningMonarchy]]></category>
+		<category><![CDATA[#ShocktoberSurprise]]></category>
+		<category><![CDATA[Alien Ant Farm]]></category>
+		<category><![CDATA[Alternative News]]></category>
+		<category><![CDATA[Arcade Fire]]></category>
+		<category><![CDATA[Azealia Banks]]></category>
+		<category><![CDATA[Ben Shapiro]]></category>
+		<category><![CDATA[Columbus/Indigenous Peoples Day]]></category>
+		<category><![CDATA[Danny Trejo]]></category>
+		<category><![CDATA[Donald Trump]]></category>
+		<category><![CDATA[elections]]></category>
+		<category><![CDATA[execution]]></category>
+		<category><![CDATA[film]]></category>
+		<category><![CDATA[firing squad]]></category>
+		<category><![CDATA[Geopolitiks]]></category>
+		<category><![CDATA[Hitler Mussolini]]></category>
+		<category><![CDATA[holidays]]></category>
+		<category><![CDATA[ice]]></category>
+		<category><![CDATA[israel]]></category>
+		<category><![CDATA[livestreaming]]></category>
+		<category><![CDATA[Locked (film)]]></category>
+		<category><![CDATA[Man or Astro-Man?]]></category>
+		<category><![CDATA[Media Monarchy]]></category>
+		<category><![CDATA[montana]]></category>
+		<category><![CDATA[Morning Monarchy]]></category>
+		<category><![CDATA[MP3]]></category>
+		<category><![CDATA[Navi Pillay]]></category>
+		<category><![CDATA[nobel prize]]></category>
+		<category><![CDATA[Pawn Shop (film)]]></category>
+		<category><![CDATA[pentagon]]></category>
+		<category><![CDATA[peru]]></category>
+		<category><![CDATA[Podcast]]></category>
+		<category><![CDATA[Raveonettes]]></category>
+		<category><![CDATA[Renée Good]]></category>
+		<category><![CDATA[shocktober]]></category>
+		<category><![CDATA[Song Of The Day]]></category>
+		<category><![CDATA[Susan Dell]]></category>
+		<category><![CDATA[The California Kid]]></category>
+		<category><![CDATA[This Day In History]]></category>
+		<guid isPermaLink="false">https://mediamonarchy.com/?p=116299</guid>
+
+					<description><![CDATA[Pawn shop productions, livestream firing squads and Mayor Hitler Mussolini + this day in history w/why rappers go to prison and our song of the day by Alien Ant Farm on your #MorningMonarchy for Shocktober 12, 2026.]]></description>
+		
+		
+				<enclosure url="https://mediamonarchy.com/wp-content/uploads/2026/10/20261012_MorningMonarchy.mp3" length="45768427" type="audio/mpeg" />
+
+				<itunes:episodeType>full</itunes:episodeType>
+		<itunes:explicit>false</itunes:explicit>
+		<itunes:duration>1:03:29</itunes:duration>
+<post-id xmlns="com-wordpress:feed-additions:1">116299</post-id>	</item>
+		<item>
+		<title>#MorningMonarchy: October 9, 2026</title>
+		<link>https://mediamonarchy.com/20261009morningmonarchy/</link>
+		
+		<dc:creator><![CDATA[James Evan Pilato]]></dc:creator>
+		<pubDate>Fri, 09 Oct 2026 18:11:31 +0000</pubDate>
+				<category><![CDATA[@MediaMonarchy]]></category>
+		<category><![CDATA[#DeepFocus]]></category>
+		<category><![CDATA[#MediaMemes]]></category>
+		<category><![CDATA[#MorningMonarchy]]></category>
+		<category><![CDATA[#ShocktoberSurprise]]></category>
+		<category><![CDATA[Alternative News]]></category>
+		<category><![CDATA[Carly Rae Jepsen]]></category>
+		<category><![CDATA[concerts]]></category>
+		<category><![CDATA[court cases]]></category>
+		<category><![CDATA[Deep Focus]]></category>
+		<category><![CDATA[Dolly Parton]]></category>
+		<category><![CDATA[Donald Trump]]></category>
+		<category><![CDATA[Eva Marie Saint]]></category>
+		<category><![CDATA[Feminization]]></category>
+		<category><![CDATA[fired]]></category>
+		<category><![CDATA[FKA Twigs]]></category>
+		<category><![CDATA[Fringe]]></category>
+		<category><![CDATA[Harvey Weinstein]]></category>
+		<category><![CDATA[Hayden Panettiere]]></category>
+		<category><![CDATA[Heroes]]></category>
+		<category><![CDATA[I'Ashea Myles]]></category>
+		<category><![CDATA[iran]]></category>
+		<category><![CDATA[israel]]></category>
+		<category><![CDATA[Janet Jackson]]></category>
+		<category><![CDATA[John Oliver]]></category>
+		<category><![CDATA[Kim yo jong]]></category>
+		<category><![CDATA[los angeles]]></category>
+		<category><![CDATA[media memes]]></category>
+		<category><![CDATA[Media Monarchy]]></category>
+		<category><![CDATA[MediaMemes]]></category>
+		<category><![CDATA[Melissa Barrera]]></category>
+		<category><![CDATA[mergers]]></category>
+		<category><![CDATA[Michael Jackson]]></category>
+		<category><![CDATA[Mike Ditka]]></category>
+		<category><![CDATA[miley cyrus]]></category>
+		<category><![CDATA[Morning Monarchy]]></category>
+		<category><![CDATA[MP3]]></category>
+		<category><![CDATA[obituary]]></category>
+		<category><![CDATA[October 7]]></category>
+		<category><![CDATA[Olivia Rodrigo]]></category>
+		<category><![CDATA[paramount]]></category>
+		<category><![CDATA[Podcast]]></category>
+		<category><![CDATA[san diego]]></category>
+		<category><![CDATA[Scary Movie]]></category>
+		<category><![CDATA[Scream]]></category>
+		<category><![CDATA[Shia LaBeouf]]></category>
+		<category><![CDATA[shocktober]]></category>
+		<category><![CDATA[Skeet Ulrich]]></category>
+		<category><![CDATA[Skydance]]></category>
+		<category><![CDATA[Song Of The Day]]></category>
+		<category><![CDATA[The Merkins]]></category>
+		<category><![CDATA[This Day In History]]></category>
+		<category><![CDATA[Tom MacDonald]]></category>
+		<category><![CDATA[Tom Petty]]></category>
+		<category><![CDATA[tony blair]]></category>
+		<category><![CDATA[warner bros.]]></category>
+		<guid isPermaLink="false">https://mediamonarchy.com/?p=116154</guid>
+
+					<description><![CDATA[Take out Los Angeles, merger complete and fringe focus + this day in history w/meet the rising regime star and our song of the day by Tom MacDonald on your #MorningMonarchy for Shocktober 9, 2026.]]></description>
+		
+		
+				<enclosure url="https://mediamonarchy.com/wp-content/uploads/2026/10/20261009_MorningMonarchy.mp3" length="64090548" type="audio/mpeg" />
+
+				<itunes:episodeType>full</itunes:episodeType>
+		<itunes:explicit>false</itunes:explicit>
+		<itunes:duration>1:28:56</itunes:duration>
+<post-id xmlns="com-wordpress:feed-additions:1">116154</post-id>	</item>
+		<item>
+		<title>#MorningMonarchy: October 8, 2026</title>
+		<link>https://mediamonarchy.com/20261008morningmonarchy/</link>
+		
+		<dc:creator><![CDATA[James Evan Pilato]]></dc:creator>
+		<pubDate>Thu, 08 Oct 2026 17:39:46 +0000</pubDate>
+				<category><![CDATA[@MediaMonarchy]]></category>
+		<category><![CDATA[#HolyHexes]]></category>
+		<category><![CDATA[#MorningMonarchy]]></category>
+		<category><![CDATA[#ShocktoberSurprise]]></category>
+		<category><![CDATA[Alternative News]]></category>
+		<category><![CDATA[Bard College]]></category>
+		<category><![CDATA[Christa Pike]]></category>
+		<category><![CDATA[Dennis Hastert]]></category>
+		<category><![CDATA[Donald Trump]]></category>
+		<category><![CDATA[elections]]></category>
+		<category><![CDATA[execution]]></category>
+		<category><![CDATA[Freddie Jackson]]></category>
+		<category><![CDATA[gangs]]></category>
+		<category><![CDATA[Holy Hexes]]></category>
+		<category><![CDATA[I'Ashea Myles]]></category>
+		<category><![CDATA[James Cody Bryant]]></category>
+		<category><![CDATA[Jeffrey Epstein]]></category>
+		<category><![CDATA[Jesse Van Rootselaar]]></category>
+		<category><![CDATA[Jessie Murph]]></category>
+		<category><![CDATA[jim bakker]]></category>
+		<category><![CDATA[Jimmy McCracklin]]></category>
+		<category><![CDATA[Leon Botstein]]></category>
+		<category><![CDATA[Marco Beltrami]]></category>
+		<category><![CDATA[Marjoe Gortner]]></category>
+		<category><![CDATA[Marsha Blackburn]]></category>
+		<category><![CDATA[Media Monarchy]]></category>
+		<category><![CDATA[minnesota]]></category>
+		<category><![CDATA[Morning Monarchy]]></category>
+		<category><![CDATA[MP3]]></category>
+		<category><![CDATA[obituary]]></category>
+		<category><![CDATA[Phil Bredesen]]></category>
+		<category><![CDATA[plague]]></category>
+		<category><![CDATA[Podcast]]></category>
+		<category><![CDATA[Robert Kelker-Kelly]]></category>
+		<category><![CDATA[Scary Movie]]></category>
+		<category><![CDATA[schools]]></category>
+		<category><![CDATA[Scream]]></category>
+		<category><![CDATA[shocktober]]></category>
+		<category><![CDATA[Simon Andriesz]]></category>
+		<category><![CDATA[Sir James Goldsmith]]></category>
+		<category><![CDATA[somalia]]></category>
+		<category><![CDATA[Song Of The Day]]></category>
+		<category><![CDATA[statues]]></category>
+		<category><![CDATA[Stella Lefty]]></category>
+		<category><![CDATA[suicide]]></category>
+		<category><![CDATA[Taos Compound]]></category>
+		<category><![CDATA[taylor swift]]></category>
+		<category><![CDATA[tennessee]]></category>
+		<category><![CDATA[This Day In History]]></category>
+		<category><![CDATA[whistleblowers]]></category>
+		<guid isPermaLink="false">https://mediamonarchy.com/?p=116153</guid>
+
+					<description><![CDATA[Botched executions, pay the lady and found hanged + this day in history w/breaking political silence and our song of the day by Jimmy McCracklin on your #MorningMonarchy for Shocktober 8, 2026.]]></description>
+		
+		
+				<enclosure url="https://mediamonarchy.com/wp-content/uploads/2026/10/20261008_MorningMonarchy.mp3" length="52756497" type="audio/mpeg" />
+
+				<itunes:episodeType>full</itunes:episodeType>
+		<itunes:explicit>false</itunes:explicit>
+		<itunes:duration>1:13:11</itunes:duration>
+<post-id xmlns="com-wordpress:feed-additions:1">116153</post-id>	</item>
+		<item>
+		<title>#MorningMonarchy: October 7, 2026</title>
+		<link>https://mediamonarchy.com/20261007morningmonarchy/</link>
+		
+		<dc:creator><![CDATA[James Evan Pilato]]></dc:creator>
+		<pubDate>Wed, 07 Oct 2026 17:39:29 +0000</pubDate>
+				<category><![CDATA[@MediaMonarchy]]></category>
+		<category><![CDATA[#FoodWorldOrder]]></category>
+		<category><![CDATA[#MorningMonarchy]]></category>
+		<category><![CDATA[#ShocktoberSurprise]]></category>
+		<category><![CDATA[Alternative News]]></category>
+		<category><![CDATA[Collective Soul]]></category>
+		<category><![CDATA[concerts]]></category>
+		<category><![CDATA[Creed]]></category>
+		<category><![CDATA[Dahboo7]]></category>
+		<category><![CDATA[DEI]]></category>
+		<category><![CDATA[Ed Sheeran]]></category>
+		<category><![CDATA[Evan Felker]]></category>
+		<category><![CDATA[Food World Order]]></category>
+		<category><![CDATA[israel]]></category>
+		<category><![CDATA[Macklemore]]></category>
+		<category><![CDATA[Marco Beltrami]]></category>
+		<category><![CDATA[measles]]></category>
+		<category><![CDATA[Media Monarchy]]></category>
+		<category><![CDATA[mmr]]></category>
+		<category><![CDATA[Morning Monarchy]]></category>
+		<category><![CDATA[mosquitoes]]></category>
+		<category><![CDATA[MP3]]></category>
+		<category><![CDATA[October 7]]></category>
+		<category><![CDATA[Old Crow Medicine Show]]></category>
+		<category><![CDATA[Patient Zero]]></category>
+		<category><![CDATA[pennsylvania]]></category>
+		<category><![CDATA[pesticides]]></category>
+		<category><![CDATA[plague]]></category>
+		<category><![CDATA[Podcast]]></category>
+		<category><![CDATA[quarantines]]></category>
+		<category><![CDATA[Robert Kraft]]></category>
+		<category><![CDATA[russia]]></category>
+		<category><![CDATA[Scary Movie]]></category>
+		<category><![CDATA[schools]]></category>
+		<category><![CDATA[Scream]]></category>
+		<category><![CDATA[shocktober]]></category>
+		<category><![CDATA[siberia]]></category>
+		<category><![CDATA[Song Of The Day]]></category>
+		<category><![CDATA[taylor swift]]></category>
+		<category><![CDATA[This Day In History]]></category>
+		<category><![CDATA[Zach Bryan]]></category>
+		<guid isPermaLink="false">https://mediamonarchy.com/?p=116152</guid>
+
+					<description><![CDATA[Razor stadiums, died with measles and patient zero + this day in history w/assimilated into pimping poison and our song of the day by Old Crow Medicine Show on your #MorningMonarchy for Shocktober 7, 2026.]]></description>
+		
+		
+				<enclosure url="https://mediamonarchy.com/wp-content/uploads/2026/10/20261007_MorningMonarchy.mp3" length="49719007" type="audio/mpeg" />
+
+				<itunes:episodeType>full</itunes:episodeType>
+		<itunes:explicit>false</itunes:explicit>
+		<itunes:duration>1:08:55</itunes:duration>
+<post-id xmlns="com-wordpress:feed-additions:1">116152</post-id>	</item>
+		<item>
+		<title>#MorningMonarchy: October 6, 2026</title>
+		<link>https://mediamonarchy.com/20261006morningmonarchy/</link>
+		
+		<dc:creator><![CDATA[James Evan Pilato]]></dc:creator>
+		<pubDate>Tue, 06 Oct 2026 17:32:30 +0000</pubDate>
+				<category><![CDATA[@MediaMonarchy]]></category>
+		<category><![CDATA[#CyberSpaceWar]]></category>
+		<category><![CDATA[#MorningMonarchy]]></category>
+		<category><![CDATA[#ShocktoberSurprise]]></category>
+		<category><![CDATA[4th amendment]]></category>
+		<category><![CDATA[9/11]]></category>
+		<category><![CDATA[Age Verification]]></category>
+		<category><![CDATA[airport security]]></category>
+		<category><![CDATA[alabama]]></category>
+		<category><![CDATA[Alternative News]]></category>
+		<category><![CDATA[amazon]]></category>
+		<category><![CDATA[BOTS Act]]></category>
+		<category><![CDATA[brazil]]></category>
+		<category><![CDATA[cia]]></category>
+		<category><![CDATA[concerts]]></category>
+		<category><![CDATA[coup]]></category>
+		<category><![CDATA[court cases]]></category>
+		<category><![CDATA[cyber space war]]></category>
+		<category><![CDATA[Demi Lovato]]></category>
+		<category><![CDATA[Donald Trump]]></category>
+		<category><![CDATA[elections]]></category>
+		<category><![CDATA[Flávio Bolsonaro]]></category>
+		<category><![CDATA[Flock]]></category>
+		<category><![CDATA[Grok]]></category>
+		<category><![CDATA[GTA6]]></category>
+		<category><![CDATA[Huntleigh]]></category>
+		<category><![CDATA[ICTS]]></category>
+		<category><![CDATA[Intifada]]></category>
+		<category><![CDATA[jfk]]></category>
+		<category><![CDATA[Kunt and the Gang]]></category>
+		<category><![CDATA[Kuntwork]]></category>
+		<category><![CDATA[lbj]]></category>
+		<category><![CDATA[live nation]]></category>
+		<category><![CDATA[Master P]]></category>
+		<category><![CDATA[Media Monarchy]]></category>
+		<category><![CDATA[monopoly]]></category>
+		<category><![CDATA[Morning Monarchy]]></category>
+		<category><![CDATA[MP3]]></category>
+		<category><![CDATA[Nintendo]]></category>
+		<category><![CDATA[Operation Brother Sam]]></category>
+		<category><![CDATA[Podcast]]></category>
+		<category><![CDATA[postal]]></category>
+		<category><![CDATA[Republica]]></category>
+		<category><![CDATA[Scary Movie]]></category>
+		<category><![CDATA[Scream]]></category>
+		<category><![CDATA[shocktober]]></category>
+		<category><![CDATA[Silkk the Shocker]]></category>
+		<category><![CDATA[Song Of The Day]]></category>
+		<category><![CDATA[surveillance]]></category>
+		<category><![CDATA[The Kunts]]></category>
+		<category><![CDATA[This Day In History]]></category>
+		<category><![CDATA[ticketmaster]]></category>
+		<category><![CDATA[TikTok]]></category>
+		<category><![CDATA[usps]]></category>
+		<category><![CDATA[zelda]]></category>
+		<guid isPermaLink="false">https://mediamonarchy.com/?p=116151</guid>
+
+					<description><![CDATA[Smart glasses, game remakes and nighttime access + this day in history w/peer-reviewed anonymous internet vigilantes and our song of the day by Kuntwork on your #MorningMonarchy for Shocktober 6, 2026.]]></description>
+		
+		
+				<enclosure url="https://mediamonarchy.com/wp-content/uploads/2026/10/20261006_MorningMonarchy.mp3" length="46431671" type="audio/mpeg" />
+
+				<itunes:episodeType>full</itunes:episodeType>
+		<itunes:explicit>false</itunes:explicit>
+		<itunes:duration>1:04:25</itunes:duration>
+<post-id xmlns="com-wordpress:feed-additions:1">116151</post-id>	</item>
+		<item>
+		<title>#MorningMonarchy: October 5, 2026</title>
+		<link>https://mediamonarchy.com/20261005morningmonarchy/</link>
+		
+		<dc:creator><![CDATA[James Evan Pilato]]></dc:creator>
+		<pubDate>Mon, 05 Oct 2026 17:34:01 +0000</pubDate>
+				<category><![CDATA[@MediaMonarchy]]></category>
+		<category><![CDATA[#Geopolitiks]]></category>
+		<category><![CDATA[#MorningMonarchy]]></category>
+		<category><![CDATA[#ShocktoberSurprise]]></category>
+		<category><![CDATA[Alternative News]]></category>
+		<category><![CDATA[Birdbrain]]></category>
+		<category><![CDATA[brazil]]></category>
+		<category><![CDATA[bruce springsteen]]></category>
+		<category><![CDATA[cbs]]></category>
+		<category><![CDATA[cnn]]></category>
+		<category><![CDATA[concerts]]></category>
+		<category><![CDATA[documentary]]></category>
+		<category><![CDATA[Ed Sheeran]]></category>
+		<category><![CDATA[elections]]></category>
+		<category><![CDATA[Flávio Bolsonaro]]></category>
+		<category><![CDATA[Fly Dubai hijack]]></category>
+		<category><![CDATA[Geopolitiks]]></category>
+		<category><![CDATA[hijack]]></category>
+		<category><![CDATA[Ice Nine Kills]]></category>
+		<category><![CDATA[israel]]></category>
+		<category><![CDATA[Lula da Silva]]></category>
+		<category><![CDATA[Mckenna Grace]]></category>
+		<category><![CDATA[Media]]></category>
+		<category><![CDATA[Media Monarchy]]></category>
+		<category><![CDATA[Morning Monarchy]]></category>
+		<category><![CDATA[mossad]]></category>
+		<category><![CDATA[movies]]></category>
+		<category><![CDATA[MP3]]></category>
+		<category><![CDATA[MS NOW]]></category>
+		<category><![CDATA[Podcast]]></category>
+		<category><![CDATA[Politico]]></category>
+		<category><![CDATA[recruitment]]></category>
+		<category><![CDATA[Scary Movie]]></category>
+		<category><![CDATA[Scream]]></category>
+		<category><![CDATA[shocktober]]></category>
+		<category><![CDATA[snl]]></category>
+		<category><![CDATA[Song Of The Day]]></category>
+		<category><![CDATA[stocks]]></category>
+		<category><![CDATA[taylor swift]]></category>
+		<category><![CDATA[terrorism]]></category>
+		<category><![CDATA[the bible]]></category>
+		<category><![CDATA[This Day In History]]></category>
+		<category><![CDATA[van morrison]]></category>
+		<guid isPermaLink="false">https://mediamonarchy.com/?p=116150</guid>
+
+					<description><![CDATA[Youth of America, rearranging scars and twisting the knife + this day in history w/the big problem in military recruitment and our song of the day by Van Morrison on your #MorningMonarchy for Shocktober 5, 2026.]]></description>
+		
+		
+				<enclosure url="https://mediamonarchy.com/wp-content/uploads/2026/10/20261005_MorningMonarchy.mp3" length="49211685" type="audio/mpeg" />
+
+				<itunes:episodeType>full</itunes:episodeType>
+		<itunes:explicit>false</itunes:explicit>
+		<itunes:duration>1:08:18</itunes:duration>
+<post-id xmlns="com-wordpress:feed-additions:1">116150</post-id>	</item>
+		<item>
+		<title>#MorningMonarchy: October 2, 2026</title>
+		<link>https://mediamonarchy.com/20261002morningmonarchy/</link>
+		
+		<dc:creator><![CDATA[James Evan Pilato]]></dc:creator>
+		<pubDate>Fri, 02 Oct 2026 17:58:48 +0000</pubDate>
+				<category><![CDATA[@MediaMonarchy]]></category>
+		<category><![CDATA[#MagazineTime]]></category>
+		<category><![CDATA[#MediaMemes]]></category>
+		<category><![CDATA[#MorningMonarchy]]></category>
+		<category><![CDATA[Alternative News]]></category>
+		<category><![CDATA[Astro Burger]]></category>
+		<category><![CDATA[Bandcamp Friday]]></category>
+		<category><![CDATA[Bodega]]></category>
+		<category><![CDATA[california]]></category>
+		<category><![CDATA[cancer]]></category>
+		<category><![CDATA[Chad Gilbert]]></category>
+		<category><![CDATA[Covid-19]]></category>
+		<category><![CDATA[Duncan Sheik]]></category>
+		<category><![CDATA[Ed Sheeran]]></category>
+		<category><![CDATA[los angeles]]></category>
+		<category><![CDATA[Macklemore]]></category>
+		<category><![CDATA[magazines]]></category>
+		<category><![CDATA[media memes]]></category>
+		<category><![CDATA[Media Monarchy]]></category>
+		<category><![CDATA[MediaMemes]]></category>
+		<category><![CDATA[Mike D]]></category>
+		<category><![CDATA[Mojo Magazine]]></category>
+		<category><![CDATA[Morning Monarchy]]></category>
+		<category><![CDATA[MP3]]></category>
+		<category><![CDATA[netflix]]></category>
+		<category><![CDATA[New Found Glory]]></category>
+		<category><![CDATA[obituary]]></category>
+		<category><![CDATA[paramount]]></category>
+		<category><![CDATA[Podcast]]></category>
+		<category><![CDATA[Robert Kraft]]></category>
+		<category><![CDATA[Sandra Bernhard]]></category>
+		<category><![CDATA[Song Of The Day]]></category>
+		<category><![CDATA[Stanford Prison Experiment]]></category>
+		<category><![CDATA[The Foundations]]></category>
+		<category><![CDATA[The Goops]]></category>
+		<category><![CDATA[This Day In History]]></category>
+		<category><![CDATA[Tom Petty]]></category>
+		<category><![CDATA[vaccines]]></category>
+		<guid isPermaLink="false">https://mediamonarchy.com/?p=116014</guid>
+
+					<description><![CDATA[Barely breathing, Paramount relocating and you don't know how it feels + this day in history w/the economics of sports bribery and our song of the day by Bodega on your #MorningMonarchy for October 2, 2026.]]></description>
+		
+		
+				<enclosure url="https://mediamonarchy.com/wp-content/uploads/2026/10/20261002_MorningMonarchy.mp3" length="55133770" type="audio/mpeg" />
+
+				<itunes:episodeType>full</itunes:episodeType>
+		<itunes:explicit>false</itunes:explicit>
+		<itunes:duration>1:16:29</itunes:duration>
+<post-id xmlns="com-wordpress:feed-additions:1">116014</post-id>	</item>
+		<item>
+		<title>#MorningMonarchy: October 1, 2026</title>
+		<link>https://mediamonarchy.com/20261001morningmonarchy/</link>
+		
+		<dc:creator><![CDATA[James Evan Pilato]]></dc:creator>
+		<pubDate>Thu, 01 Oct 2026 17:11:00 +0000</pubDate>
+				<category><![CDATA[@MediaMonarchy]]></category>
+		<category><![CDATA[#HolyHexes]]></category>
+		<category><![CDATA[#MorningMonarchy]]></category>
+		<category><![CDATA[Alternative News]]></category>
+		<category><![CDATA[animals]]></category>
+		<category><![CDATA[Annie Gosfield]]></category>
+		<category><![CDATA[Bang On A Can All-Stars]]></category>
+		<category><![CDATA[Charlie Hunter Quartet]]></category>
+		<category><![CDATA[Chris Brown]]></category>
+		<category><![CDATA[Christa Pike]]></category>
+		<category><![CDATA[CMJ]]></category>
+		<category><![CDATA[court cases]]></category>
+		<category><![CDATA[Covid-19]]></category>
+		<category><![CDATA[cps]]></category>
+		<category><![CDATA[epa]]></category>
+		<category><![CDATA[Eugene Horsch]]></category>
+		<category><![CDATA[execution]]></category>
+		<category><![CDATA[firing squad]]></category>
+		<category><![CDATA[Gurriers]]></category>
+		<category><![CDATA[Guy Kapulnik]]></category>
+		<category><![CDATA[history/mystery]]></category>
+		<category><![CDATA[Holy Hexes]]></category>
+		<category><![CDATA[idaho]]></category>
+		<category><![CDATA[idf]]></category>
+		<category><![CDATA[Jeffrey Epstein]]></category>
+		<category><![CDATA[Josh Shapiro]]></category>
+		<category><![CDATA[King Britt Presents Sylk 130]]></category>
+		<category><![CDATA[lethal injection]]></category>
+		<category><![CDATA[Lindsay Clancy]]></category>
+		<category><![CDATA[los alamos]]></category>
+		<category><![CDATA[massachusetts]]></category>
+		<category><![CDATA[measles]]></category>
+		<category><![CDATA[Media Monarchy]]></category>
+		<category><![CDATA[mmr]]></category>
+		<category><![CDATA[Morning Monarchy]]></category>
+		<category><![CDATA[MP3]]></category>
+		<category><![CDATA[murder]]></category>
+		<category><![CDATA[new mexico]]></category>
+		<category><![CDATA[nih]]></category>
+		<category><![CDATA[pedogate]]></category>
+		<category><![CDATA[pennsylvania]]></category>
+		<category><![CDATA[Podcast]]></category>
+		<category><![CDATA[poisonous mushrooms]]></category>
+		<category><![CDATA[prison industry]]></category>
+		<category><![CDATA[rfk jr]]></category>
+		<category><![CDATA[Song Of The Day]]></category>
+		<category><![CDATA[Stephen Paddock]]></category>
+		<category><![CDATA[suicide]]></category>
+		<category><![CDATA[tennessee]]></category>
+		<category><![CDATA[This Day In History]]></category>
+		<category><![CDATA[torture]]></category>
+		<category><![CDATA[transgender]]></category>
+		<category><![CDATA[tylenol]]></category>
+		<category><![CDATA[Unknown Wanderer]]></category>
+		<guid isPermaLink="false">https://mediamonarchy.com/?p=116013</guid>
+
+					<description><![CDATA[Firing squads, house of horrors and the Epstein Truth Commission + this day in history w/the Vegas shooting and our song of the day by Gurriers on your #MorningMonarchy for October 1, 2026.]]></description>
+		
+		
+				<enclosure url="https://mediamonarchy.com/wp-content/uploads/2026/10/20261001_MorningMonarchy.mp3" length="56761929" type="audio/mpeg" />
+
+				<itunes:episodeType>full</itunes:episodeType>
+		<itunes:explicit>false</itunes:explicit>
+		<itunes:duration>1:18:44</itunes:duration>
+<post-id xmlns="com-wordpress:feed-additions:1">116013</post-id>	</item>
+		<item>
+		<title>#MorningMonarchy: September 30, 2026</title>
+		<link>https://mediamonarchy.com/20260930morningmonarchy/</link>
+		
+		<dc:creator><![CDATA[James Evan Pilato]]></dc:creator>
+		<pubDate>Wed, 30 Sep 2026 17:44:54 +0000</pubDate>
+				<category><![CDATA[@MediaMonarchy]]></category>
+		<category><![CDATA[#FoodWorldOrder]]></category>
+		<category><![CDATA[#MorningMonarchy]]></category>
+		<category><![CDATA[Albuquerque]]></category>
+		<category><![CDATA[Alternative News]]></category>
+		<category><![CDATA[blinded]]></category>
+		<category><![CDATA[brazil]]></category>
+		<category><![CDATA[Buckwheat Zydeco]]></category>
+		<category><![CDATA[canada]]></category>
+		<category><![CDATA[congress]]></category>
+		<category><![CDATA[Denmark]]></category>
+		<category><![CDATA[Dept. Of Energy]]></category>
+		<category><![CDATA[Donald Trump]]></category>
+		<category><![CDATA[ecstasy]]></category>
+		<category><![CDATA[Food World Order]]></category>
+		<category><![CDATA[Garrett Steele]]></category>
+		<category><![CDATA[George W. Bush]]></category>
+		<category><![CDATA[Hank Williams]]></category>
+		<category><![CDATA[heinz]]></category>
+		<category><![CDATA[John McCain]]></category>
+		<category><![CDATA[johnny cash]]></category>
+		<category><![CDATA[kraft]]></category>
+		<category><![CDATA[lawsuits]]></category>
+		<category><![CDATA[light bulbs]]></category>
+		<category><![CDATA[louisiana]]></category>
+		<category><![CDATA[Lula da Silva]]></category>
+		<category><![CDATA[Media Monarchy]]></category>
+		<category><![CDATA[Morning Monarchy]]></category>
+		<category><![CDATA[MP3]]></category>
+		<category><![CDATA[museum]]></category>
+		<category><![CDATA[nestle]]></category>
+		<category><![CDATA[netherlands]]></category>
+		<category><![CDATA[obituary]]></category>
+		<category><![CDATA[out of business]]></category>
+		<category><![CDATA[pennsylvania]]></category>
+		<category><![CDATA[Podcast]]></category>
+		<category><![CDATA[recalls]]></category>
+		<category><![CDATA[Reverend Horton Heat]]></category>
+		<category><![CDATA[soda]]></category>
+		<category><![CDATA[Song Of The Day]]></category>
+		<category><![CDATA[Soundgarden]]></category>
+		<category><![CDATA[the the]]></category>
+		<category><![CDATA[This Day In History]]></category>
+		<category><![CDATA[Tom Woods]]></category>
+		<category><![CDATA[weight loss drugs]]></category>
+		<guid isPermaLink="false">https://mediamonarchy.com/?p=116012</guid>
+
+					<description><![CDATA[Incandescent bulbs, recalled foods and weight-loss blindness + this day in history w/Zydeco is dead and our song of the day by Garrett Steele on your #MorningMonarchy for September 30, 2026.]]></description>
+		
+		
+				<enclosure url="https://mediamonarchy.com/wp-content/uploads/2026/09/20260930_MorningMonarchy.mp3" length="44906681" type="audio/mpeg" />
+
+				<itunes:episodeType>full</itunes:episodeType>
+		<itunes:explicit>false</itunes:explicit>
+		<itunes:duration>1:02:18</itunes:duration>
+<post-id xmlns="com-wordpress:feed-additions:1">116012</post-id>	</item>
+		<item>
+		<title>#MorningMonarchy: September 29, 2026</title>
+		<link>https://mediamonarchy.com/20260929morningmonarchy/</link>
+		
+		<dc:creator><![CDATA[James Evan Pilato]]></dc:creator>
+		<pubDate>Tue, 29 Sep 2026 17:47:28 +0000</pubDate>
+				<category><![CDATA[@MediaMonarchy]]></category>
+		<category><![CDATA[#CyberSpaceWar]]></category>
+		<category><![CDATA[#MorningMonarchy]]></category>
+		<category><![CDATA[Alternative News]]></category>
+		<category><![CDATA[anniversary]]></category>
+		<category><![CDATA[banned]]></category>
+		<category><![CDATA[Bloodhound Gang]]></category>
+		<category><![CDATA[breach]]></category>
+		<category><![CDATA[Castlevania]]></category>
+		<category><![CDATA[Catherine Herridge]]></category>
+		<category><![CDATA[clowns]]></category>
+		<category><![CDATA[CMJ]]></category>
+		<category><![CDATA[cyber space war]]></category>
+		<category><![CDATA[dew]]></category>
+		<category><![CDATA[Dub Narcotic Sound System]]></category>
+		<category><![CDATA[Dungeons & Dragons]]></category>
+		<category><![CDATA[Force majeure]]></category>
+		<category><![CDATA[Lois Maffeo]]></category>
+		<category><![CDATA[lukas lion]]></category>
+		<category><![CDATA[Media Monarchy]]></category>
+		<category><![CDATA[Morning Monarchy]]></category>
+		<category><![CDATA[MP3]]></category>
+		<category><![CDATA[My Favorite]]></category>
+		<category><![CDATA[new mexico]]></category>
+		<category><![CDATA[oracle]]></category>
+		<category><![CDATA[pat robertson]]></category>
+		<category><![CDATA[pennsylvania]]></category>
+		<category><![CDATA[pentagon]]></category>
+		<category><![CDATA[Podcast]]></category>
+		<category><![CDATA[Song Of The Day]]></category>
+		<category><![CDATA[This Day In History]]></category>
+		<category><![CDATA[video games]]></category>
+		<guid isPermaLink="false">https://mediamonarchy.com/?p=116011</guid>
+
+					<description><![CDATA[Forced majeure, Castlevania at 40 and leaf blower wars + this day in history w/Dungeons &#038; Dragons captures its players and our song of the day by Lukas Lion on your #MorningMonarchy for September 29, 2026.]]></description>
+		
+		
+				<enclosure url="https://mediamonarchy.com/wp-content/uploads/2026/09/20260929_MorningMonarchy.mp3" length="46305359" type="audio/mpeg" />
+
+				<itunes:episodeType>full</itunes:episodeType>
+		<itunes:explicit>false</itunes:explicit>
+		<itunes:duration>1:04:13</itunes:duration>
+<post-id xmlns="com-wordpress:feed-additions:1">116011</post-id>	</item>
+		<item>
+		<title>#MorningMonarchy: September 25, 2026</title>
+		<link>https://mediamonarchy.com/20260925morningmonarchy/</link>
+		
+		<dc:creator><![CDATA[James Evan Pilato]]></dc:creator>
+		<pubDate>Fri, 25 Sep 2026 17:19:20 +0000</pubDate>
+				<category><![CDATA[@MediaMonarchy]]></category>
+		<category><![CDATA[#MediaMemes]]></category>
+		<category><![CDATA[#MorningMonarchy]]></category>
+		<category><![CDATA[Alternative News]]></category>
+		<category><![CDATA[media memes]]></category>
+		<category><![CDATA[Media Monarchy]]></category>
+		<category><![CDATA[Morning Monarchy]]></category>
+		<category><![CDATA[MP3]]></category>
+		<category><![CDATA[newspapers]]></category>
+		<category><![CDATA[Podcast]]></category>
+		<category><![CDATA[Slaughter]]></category>
+		<category><![CDATA[Song Of The Day]]></category>
+		<category><![CDATA[This Day In History]]></category>
+		<category><![CDATA[west virginia]]></category>
+		<guid isPermaLink="false">https://mediamonarchy.com/?p=116005</guid>
+
+					<description><![CDATA[Halloween attraction announced and our song of the day by Slaughter on your #MorningMonarchy for September 25, 2026.]]></description>
+		
+		
+				<enclosure url="https://mediamonarchy.com/wp-content/uploads/2026/09/20260925_MorningMonarchy.mp3" length="11560140" type="audio/mpeg" />
+
+				<itunes:episodeType>full</itunes:episodeType>
+		<itunes:explicit>false</itunes:explicit>
+		<itunes:duration>15:38</itunes:duration>
+<post-id xmlns="com-wordpress:feed-additions:1">116005</post-id>	</item>
+		<item>
+		<title>#MorningMonarchy: September 24, 2026</title>
+		<link>https://mediamonarchy.com/20260924morningmonarchy/</link>
+		
+		<dc:creator><![CDATA[James Evan Pilato]]></dc:creator>
+		<pubDate>Thu, 24 Sep 2026 17:40:51 +0000</pubDate>
+				<category><![CDATA[@MediaMonarchy]]></category>
+		<category><![CDATA[#HolyHexes]]></category>
+		<category><![CDATA[#MorningMonarchy]]></category>
+		<category><![CDATA[Alan Silvestri]]></category>
+		<category><![CDATA[Alternative News]]></category>
+		<category><![CDATA[Holy Hexes]]></category>
+		<category><![CDATA[Media Monarchy]]></category>
+		<category><![CDATA[Morning Monarchy]]></category>
+		<category><![CDATA[MP3]]></category>
+		<category><![CDATA[newspapers]]></category>
+		<category><![CDATA[Podcast]]></category>
+		<category><![CDATA[Song Of The Day]]></category>
+		<category><![CDATA[This Day In History]]></category>
+		<category><![CDATA[west virginia]]></category>
+		<guid isPermaLink="false">https://mediamonarchy.com/?p=115999</guid>
+
+					<description><![CDATA[Lesbian mom does not want daughter visiting fundamentalist neighbors and our song of the day by Alan Silvestri on your #MorningMonarchy for September 24, 2026.]]></description>
+		
+		
+				<enclosure url="https://mediamonarchy.com/wp-content/uploads/2026/09/20260924_MorningMonarchy.mp3" length="22582094" type="audio/mpeg" />
+
+				<itunes:episodeType>full</itunes:episodeType>
+		<itunes:explicit>false</itunes:explicit>
+		<itunes:duration>30:53</itunes:duration>
+<post-id xmlns="com-wordpress:feed-additions:1">115999</post-id>	</item>
+	</channel>
+</rss>
