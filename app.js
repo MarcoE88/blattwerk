@@ -37,16 +37,14 @@ const SUGGESTIONS = [
   { title: "Freedom's Phoenix", url: 'https://www.freedomsphoenix.com/', note: 'Ernest Hancock · englisch' },
   { title: 'Larken Rose', url: 'https://larkenrose.com/', note: 'englisch' },
   { title: 'Media Monarchy', url: 'https://mediamonarchy.com/feed/', note: 'englisch' },
-  { title: "Corbett Report \u2013 Artikel", url: 'https://www.corbettreport.com/articlerss.xml', note: 'Artikel · englisch' },
-  { title: "Corbett Report \u2013 Podcast", url: 'https://www.corbettreport.com/newrss.xml', note: 'Podcast-Folgen · englisch' },
-  { title: "Corbett Report \u2013 Interviews", url: 'https://www.corbettreport.com/newinterviewrss.xml', note: 'Interviews · englisch' },
-  { title: "Corbett Report \u2013 Videos", url: 'https://www.corbettreport.com/videorss.xml', note: 'Videos · englisch' },
+  { title: "Corbett Report – Podcast", url: 'https://www.corbettreport.com/newrss.xml', note: 'Podcast-Folgen · englisch' },
+  { title: "Corbett Report – Interviews", url: 'https://www.corbettreport.com/newinterviewrss.xml', note: 'Interviews · englisch' },
+  { title: "Corbett Report – Videos", url: 'https://www.corbettreport.com/videorss.xml', note: 'Videos · englisch' },
   { title: "Questions For Corbett", url: 'https://www.corbettreport.com/qfcrss.xml', note: 'Fragen & Antworten · englisch' },
   { title: "#SolutionsWatch", url: 'https://www.corbettreport.com/solutionswatchrss.xml', note: 'Corbett Report · englisch' },
   { title: "#PropagandaWatch", url: 'https://www.corbettreport.com/propagandawatchrss.xml', note: 'Corbett Report · englisch' },
   { title: "Film, Literature and the New World Order", url: 'https://www.corbettreport.com/flnworss.xml', note: 'Corbett Report · englisch' },
   { title: "Corbett Report Radio", url: 'https://www.corbettreport.com/radiorss.xml', note: 'Radio · englisch' },
-  { title: "The Well-Read Anarchist", url: 'https://www.corbettreport.com/wrarss.xml', note: 'Corbett Report · englisch' },
   { title: 'Antiwar.com News', url: 'https://news.antiwar.com/feed/', note: 'Nachrichten · englisch' },
   { title: 'Consortium News', url: 'https://consortiumnews.com/feed/', note: 'englisch' },
   { title: 'The Grayzone', url: 'https://thegrayzone.com/feed/', note: 'englisch' },
@@ -416,6 +414,7 @@ async function refreshFeed(feed) {
     const changed = [];
     for (const raw of parsed.items) {
       const fresh = makeItem(feed, raw);
+      if (fresh.date < BACKFILL_SINCE && !items.has(fresh.id)) continue; // keine uralten Archiv-Einträge
       const old = items.get(fresh.id);
       if (old) {
         if (old.content !== fresh.content || old.title !== fresh.title) {
