@@ -28,6 +28,32 @@
 	<height>32</height>
 </image> 
 <site xmlns="com-wordpress:feed-additions:1">161910464</site>	<item>
+		<title>&#8220;Do Not Ignore This!&#8221; &#8211; Encryption under attack in latest AI development</title>
+		<link>https://off-guardian.org/2026/12/03/do-not-ignore-this-encryption-under-attack-in-latest-ai-development/</link>
+					<comments>https://off-guardian.org/2026/12/03/do-not-ignore-this-encryption-under-attack-in-latest-ai-development/#comments</comments>
+		
+		<dc:creator><![CDATA[Kit Knightly]]></dc:creator>
+		<pubDate>Thu, 03 Dec 2026 20:30:06 +0000</pubDate>
+				<category><![CDATA[FP Top 2]]></category>
+		<category><![CDATA[latest]]></category>
+		<category><![CDATA[AI]]></category>
+		<category><![CDATA[Anthropic]]></category>
+		<category><![CDATA[CISA]]></category>
+		<category><![CDATA[encryption]]></category>
+		<category><![CDATA[NSA]]></category>
+		<category><![CDATA[OpenAI]]></category>
+		<category><![CDATA[quantum computers]]></category>
+		<category><![CDATA[Unshadowed]]></category>
+		<guid isPermaLink="false">https://off-guardian.org/?p=104000</guid>
+
+					<description><![CDATA[The data encryption methods vital to the function of the internet may have been compromised, and we need to adapt &#8220;post-quantum&#8221; cryptographic methods as soon as possible. That&#8217;s according to the eight tech giants &#8211; Microsoft, Anthropic, Cloudflare, Google, Amazon, OpenAI, Apple and Oracle &#8211; who released a joint statement late last night. The statement &#8230;]]></description>
+		
+					<wfw:commentRss>https://off-guardian.org/2026/12/03/do-not-ignore-this-encryption-under-attack-in-latest-ai-development/feed/</wfw:commentRss>
+			<slash:comments>81</slash:comments>
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">104000</post-id>	</item>
+		<item>
 		<title>Wendell Berry Remembered (1934 –2026): The Preservation of Possibility</title>
 		<link>https://off-guardian.org/2026/12/02/wendell-berry-remembered-1934-2026-the-preservation-of-possibility/</link>
 					<comments>https://off-guardian.org/2026/12/02/wendell-berry-remembered-1934-2026-the-preservation-of-possibility/#comments</comments>
@@ -229,36 +255,6 @@
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">103905</post-id>	</item>
-		<item>
-		<title>The End of Man: The Real Danger Isn’t Artificial Intelligence</title>
-		<link>https://off-guardian.org/2026/11/27/the-end-of-man-the-real-danger-isnt-artificial-intelligence/</link>
-					<comments>https://off-guardian.org/2026/11/27/the-end-of-man-the-real-danger-isnt-artificial-intelligence/#comments</comments>
-		
-		<dc:creator><![CDATA[ADMIN TEAM]]></dc:creator>
-		<pubDate>Fri, 27 Nov 2026 04:00:06 +0000</pubDate>
-				<category><![CDATA[AI]]></category>
-		<category><![CDATA[John Whitehead]]></category>
-		<category><![CDATA[latest]]></category>
-		<category><![CDATA[United States]]></category>
-		<category><![CDATA[2001 a space odyssey]]></category>
-		<category><![CDATA[Donald trump]]></category>
-		<category><![CDATA[FAA]]></category>
-		<category><![CDATA[FBI]]></category>
-		<category><![CDATA[films and television]]></category>
-		<category><![CDATA[hacking]]></category>
-		<category><![CDATA[rogue]]></category>
-		<category><![CDATA[rogue AI]]></category>
-		<category><![CDATA[united states]]></category>
-		<category><![CDATA[Wall-E]]></category>
-		<guid isPermaLink="false">https://off-guardian.org/?p=103836</guid>
-
-					<description><![CDATA[“Things fall apart; the centre cannot hold.” W.B. Yeats, “The Second Coming” We have been suffering through a veritable cascade of technological failures. First came a massive Microsoft outage that disrupted Outlook and other online services around the globe. Then came a nationwide ground stop that brought air travel across America to a standstill, disrupting &#8230;]]></description>
-		
-					<wfw:commentRss>https://off-guardian.org/2026/11/27/the-end-of-man-the-real-danger-isnt-artificial-intelligence/feed/</wfw:commentRss>
-			<slash:comments>37</slash:comments>
-		
-		
-		<post-id xmlns="com-wordpress:feed-additions:1">103836</post-id>	</item>
 	</channel>
 </rss>
 
@@ -267,5 +263,5 @@ Performance optimized by W3 Total Cache. Learn more: https://www.boldgrid.com/w3
 
 Page Caching using Disk: Enhanced (Requested URI contains query) 
 
-Served from: off-guardian.org @ 2026-12-09 18:59:31 by W3 Total Cache
+Served from: off-guardian.org @ 2026-12-09 20:19:02 by W3 Total Cache
 -->

@@ -28,6 +28,36 @@
 	<height>32</height>
 </image> 
 <site xmlns="com-wordpress:feed-additions:1">161910464</site>	<item>
+		<title>The End of Man: The Real Danger Isn’t Artificial Intelligence</title>
+		<link>https://off-guardian.org/2026/11/27/the-end-of-man-the-real-danger-isnt-artificial-intelligence/</link>
+					<comments>https://off-guardian.org/2026/11/27/the-end-of-man-the-real-danger-isnt-artificial-intelligence/#comments</comments>
+		
+		<dc:creator><![CDATA[ADMIN TEAM]]></dc:creator>
+		<pubDate>Fri, 27 Nov 2026 04:00:06 +0000</pubDate>
+				<category><![CDATA[AI]]></category>
+		<category><![CDATA[John Whitehead]]></category>
+		<category><![CDATA[latest]]></category>
+		<category><![CDATA[United States]]></category>
+		<category><![CDATA[2001 a space odyssey]]></category>
+		<category><![CDATA[Donald trump]]></category>
+		<category><![CDATA[FAA]]></category>
+		<category><![CDATA[FBI]]></category>
+		<category><![CDATA[films and television]]></category>
+		<category><![CDATA[hacking]]></category>
+		<category><![CDATA[rogue]]></category>
+		<category><![CDATA[rogue AI]]></category>
+		<category><![CDATA[united states]]></category>
+		<category><![CDATA[Wall-E]]></category>
+		<guid isPermaLink="false">https://off-guardian.org/?p=103836</guid>
+
+					<description><![CDATA[“Things fall apart; the centre cannot hold.” W.B. Yeats, “The Second Coming” We have been suffering through a veritable cascade of technological failures. First came a massive Microsoft outage that disrupted Outlook and other online services around the globe. Then came a nationwide ground stop that brought air travel across America to a standstill, disrupting &#8230;]]></description>
+		
+					<wfw:commentRss>https://off-guardian.org/2026/11/27/the-end-of-man-the-real-danger-isnt-artificial-intelligence/feed/</wfw:commentRss>
+			<slash:comments>37</slash:comments>
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">103836</post-id>	</item>
+		<item>
 		<title>This Thanksgiving in the New Normal &#8211; 2026 Edition</title>
 		<link>https://off-guardian.org/2026/11/26/this-thanksgiving-in-the-new-normal-2026-edition/</link>
 					<comments>https://off-guardian.org/2026/11/26/this-thanksgiving-in-the-new-normal-2026-edition/#comments</comments>
@@ -229,33 +259,6 @@
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">103808</post-id>	</item>
-		<item>
-		<title>Raw Milk &#8211; The First Food</title>
-		<link>https://off-guardian.org/2026/11/19/raw-milk-the-first-food/</link>
-					<comments>https://off-guardian.org/2026/11/19/raw-milk-the-first-food/#comments</comments>
-		
-		<dc:creator><![CDATA[ADMIN TEAM]]></dc:creator>
-		<pubDate>Thu, 19 Nov 2026 21:00:43 +0000</pubDate>
-				<category><![CDATA[agriculture]]></category>
-		<category><![CDATA[latest]]></category>
-		<category><![CDATA[war on food]]></category>
-		<category><![CDATA[farming]]></category>
-		<category><![CDATA[Frances O'Neill]]></category>
-		<category><![CDATA[Kefir]]></category>
-		<category><![CDATA[Louis Pasteur]]></category>
-		<category><![CDATA[pasteurisation]]></category>
-		<category><![CDATA[raw milk]]></category>
-		<category><![CDATA[Sam Bailey]]></category>
-		<category><![CDATA[TB]]></category>
-		<guid isPermaLink="false">https://off-guardian.org/?p=103792</guid>
-
-					<description><![CDATA[What is milk? Milk is a liquid food expressed by an adult female mammal to feed her infant offspring. Milk alone can sustain optimum healthy life for the duration of infancy. When this period of infancy ends or the mother’s milk is unavailable people have used animal milk as a substitute, particularly that of cows. &#8230;]]></description>
-		
-					<wfw:commentRss>https://off-guardian.org/2026/11/19/raw-milk-the-first-food/feed/</wfw:commentRss>
-			<slash:comments>70</slash:comments>
-		
-		
-		<post-id xmlns="com-wordpress:feed-additions:1">103792</post-id>	</item>
 	</channel>
 </rss>
 
@@ -264,5 +267,5 @@ Performance optimized by W3 Total Cache. Learn more: https://www.boldgrid.com/w3
 
 Page Caching using Disk: Enhanced (Requested URI contains query) 
 
-Served from: off-guardian.org @ 2026-12-09 18:59:32 by W3 Total Cache
+Served from: off-guardian.org @ 2026-12-09 20:19:03 by W3 Total Cache
 -->

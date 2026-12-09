@@ -12,7 +12,7 @@
 	<atom:link href="https://off-guardian.org/feed/" rel="self" type="application/rss+xml" />
 	<link>https://off-guardian.org</link>
 	<description>because facts really should be sacred</description>
-	<lastBuildDate>Tue, 08 Dec 2026 16:36:21 +0000</lastBuildDate>
+	<lastBuildDate>Wed, 09 Dec 2026 19:45:05 +0000</lastBuildDate>
 	<language>en-US</language>
 	<sy:updatePeriod>
 	hourly	</sy:updatePeriod>
@@ -28,6 +28,29 @@
 	<height>32</height>
 </image> 
 <site xmlns="com-wordpress:feed-additions:1">161910464</site>	<item>
+		<title>UK Publishes &#8220;Social Media Ban&#8221; Regulations&#8230;Digital ID Looms</title>
+		<link>https://off-guardian.org/2026/12/09/uk-publishes-social-media-ban-regulations-digital-id-looms/</link>
+					<comments>https://off-guardian.org/2026/12/09/uk-publishes-social-media-ban-regulations-digital-id-looms/#respond</comments>
+		
+		<dc:creator><![CDATA[Kit Knightly]]></dc:creator>
+		<pubDate>Wed, 09 Dec 2026 20:00:02 +0000</pubDate>
+				<category><![CDATA[Digital ID]]></category>
+		<category><![CDATA[FP Top 1]]></category>
+		<category><![CDATA[latest]]></category>
+		<category><![CDATA[Australia]]></category>
+		<category><![CDATA[digital id]]></category>
+		<category><![CDATA[Japan]]></category>
+		<category><![CDATA[social media ban]]></category>
+		<guid isPermaLink="false">https://off-guardian.org/?p=104107</guid>
+
+					<description><![CDATA[Yesterday the UK&#8217;s Parliament published the regulations governing the &#8220;social media ban&#8221;, which will come into force on the 26th May of next year. From that date Meta, X, TikTok, BlueSky, Discord and perhaps as many as two hundred further platforms will be required to apply &#8220;vigorous&#8221; age verification checks to ensure nobody under 16 &#8230;]]></description>
+		
+					<wfw:commentRss>https://off-guardian.org/2026/12/09/uk-publishes-social-media-ban-regulations-digital-id-looms/feed/</wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">104107</post-id>	</item>
+		<item>
 		<title>Quick Take&#8230;the UN&#8217;s Water Summit Begins!</title>
 		<link>https://off-guardian.org/2026/12/08/quick-take-the-uns-water-summit-begins/</link>
 					<comments>https://off-guardian.org/2026/12/08/quick-take-the-uns-water-summit-begins/#comments</comments>
@@ -49,7 +72,7 @@
 					<description><![CDATA[A few months ago we started a series on the emerging narrative of &#8220;water bankruptcy&#8221;. In part one we discussed the increasingly hysterical coverages of water consumption by data centres &#8211; sorry, that would be water &#8220;guzzling&#8221;. How those water usage statistics are being misrepresented to spread a generalised panic about the public water supply. &#8230;]]></description>
 		
 					<wfw:commentRss>https://off-guardian.org/2026/12/08/quick-take-the-uns-water-summit-begins/feed/</wfw:commentRss>
-			<slash:comments>33</slash:comments>
+			<slash:comments>34</slash:comments>
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">104093</post-id>	</item>
@@ -70,7 +93,7 @@
 					<description><![CDATA[In Part 1, we noted that there is currently nothing we can identify as a real Truth Movement (TM). There is no corresponding sociopolitical movement that is engaged in any sustained campaigns based upon its members’—T-Mers’—shared appreciation of the “truth.” Indeed, the T-Mers’ unifying “truth” has yet to be agreed. In Part 2, we defined &#8230;]]></description>
 		
 					<wfw:commentRss>https://off-guardian.org/2026/12/08/forming-a-universal-truth-movement-part-3/feed/</wfw:commentRss>
-			<slash:comments>30</slash:comments>
+			<slash:comments>31</slash:comments>
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">104067</post-id>	</item>
@@ -216,32 +239,6 @@
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">103932</post-id>	</item>
-		<item>
-		<title>&#8220;Do Not Ignore This!&#8221; &#8211; Encryption under attack in latest AI development</title>
-		<link>https://off-guardian.org/2026/12/03/do-not-ignore-this-encryption-under-attack-in-latest-ai-development/</link>
-					<comments>https://off-guardian.org/2026/12/03/do-not-ignore-this-encryption-under-attack-in-latest-ai-development/#comments</comments>
-		
-		<dc:creator><![CDATA[Kit Knightly]]></dc:creator>
-		<pubDate>Thu, 03 Dec 2026 20:30:06 +0000</pubDate>
-				<category><![CDATA[FP Top 2]]></category>
-		<category><![CDATA[latest]]></category>
-		<category><![CDATA[AI]]></category>
-		<category><![CDATA[Anthropic]]></category>
-		<category><![CDATA[CISA]]></category>
-		<category><![CDATA[encryption]]></category>
-		<category><![CDATA[NSA]]></category>
-		<category><![CDATA[OpenAI]]></category>
-		<category><![CDATA[quantum computers]]></category>
-		<category><![CDATA[Unshadowed]]></category>
-		<guid isPermaLink="false">https://off-guardian.org/?p=104000</guid>
-
-					<description><![CDATA[The data encryption methods vital to the function of the internet may have been compromised, and we need to adapt &#8220;post-quantum&#8221; cryptographic methods as soon as possible. That&#8217;s according to the eight tech giants &#8211; Microsoft, Anthropic, Cloudflare, Google, Amazon, OpenAI, Apple and Oracle &#8211; who released a joint statement late last night. The statement &#8230;]]></description>
-		
-					<wfw:commentRss>https://off-guardian.org/2026/12/03/do-not-ignore-this-encryption-under-attack-in-latest-ai-development/feed/</wfw:commentRss>
-			<slash:comments>81</slash:comments>
-		
-		
-		<post-id xmlns="com-wordpress:feed-additions:1">104000</post-id>	</item>
 	</channel>
 </rss>
 
@@ -250,5 +247,5 @@ Performance optimized by W3 Total Cache. Learn more: https://www.boldgrid.com/w3
 
 Page Caching using Disk: Enhanced (Response sets a cookie or cart token) 
 
-Served from: off-guardian.org @ 2026-12-09 18:59:29 by W3 Total Cache
+Served from: off-guardian.org @ 2026-12-09 20:18:59 by W3 Total Cache
 -->

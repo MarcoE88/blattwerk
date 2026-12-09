@@ -12,7 +12,7 @@
 	<atom:link href="https://news.antiwar.com/feed/?paged=3" rel="self" type="application/rss+xml" />
 	<link>https://news.antiwar.com</link>
 	<description>Original and up-to-date news</description>
-	<lastBuildDate>Mon, 07 Dec 2026 00:51:47 +0000</lastBuildDate>
+	<lastBuildDate>Mon, 07 Dec 2026 01:30:37 +0000</lastBuildDate>
 	<language>en-US</language>
 	<sy:updatePeriod>
 	hourly	</sy:updatePeriod>
@@ -20,6 +20,26 @@
 	1	</sy:updateFrequency>
 	<generator>https://wordpress.org/?v=7.2</generator>
 <site xmlns="com-wordpress:feed-additions:1">63342337</site>	<item>
+		<title>Zelensky Says He Wants Ukraine Under the UK’s Nuclear Umbrella</title>
+		<link>https://news.antiwar.com/2026/12/06/zelensky-says-he-wants-ukraine-under-the-uks-nuclear-umbrella/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=zelensky-says-he-wants-ukraine-under-the-uks-nuclear-umbrella</link>
+					<comments>https://news.antiwar.com/2026/12/06/zelensky-says-he-wants-ukraine-under-the-uks-nuclear-umbrella/#comments</comments>
+		
+		<dc:creator><![CDATA[Dave DeCamp]]></dc:creator>
+		<pubDate>Mon, 07 Dec 2026 01:30:29 +0000</pubDate>
+				<category><![CDATA[News]]></category>
+		<category><![CDATA[Russia]]></category>
+		<category><![CDATA[UK]]></category>
+		<category><![CDATA[Ukraine]]></category>
+		<guid isPermaLink="false">https://news.antiwar.com/?p=177713</guid>
+
+					<description><![CDATA[Ukrainian President Volodymyr Zelensky has said he wants Ukraine under the United Kingdom&#8217;s nuclear umbrella as part of post-war security guarantees. Zelensky made the comments in an interview with The Telegraph when asked if the security guarantees should include extending the UK&#8217;s nuclear deterrent to Ukraine. &#8220;Nobody in Ukraine now trusts in something like just [&#8230;]]]></description>
+		
+					<wfw:commentRss>https://news.antiwar.com/2026/12/06/zelensky-says-he-wants-ukraine-under-the-uks-nuclear-umbrella/feed/</wfw:commentRss>
+			<slash:comments>54</slash:comments>
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">177713</post-id>	</item>
+		<item>
 		<title>US Military Executes Two People in Caribbean Boat Strike</title>
 		<link>https://news.antiwar.com/2026/12/06/us-military-executes-two-people-in-caribbean-boat-strike/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=us-military-executes-two-people-in-caribbean-boat-strike</link>
 					<comments>https://news.antiwar.com/2026/12/06/us-military-executes-two-people-in-caribbean-boat-strike/#comments</comments>
@@ -188,24 +208,5 @@
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">177663</post-id>	</item>
-		<item>
-		<title>US General Claims International Force Will Deploy to Gaza in 60 Days; Israel Continues Attacks</title>
-		<link>https://news.antiwar.com/2026/12/03/us-general-claims-international-force-will-deploy-to-gaza-in-60-days-israel-continues-attacks/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=us-general-claims-international-force-will-deploy-to-gaza-in-60-days-israel-continues-attacks</link>
-					<comments>https://news.antiwar.com/2026/12/03/us-general-claims-international-force-will-deploy-to-gaza-in-60-days-israel-continues-attacks/#comments</comments>
-		
-		<dc:creator><![CDATA[Dave DeCamp]]></dc:creator>
-		<pubDate>Thu, 03 Dec 2026 21:51:26 +0000</pubDate>
-				<category><![CDATA[News]]></category>
-		<category><![CDATA[Gaza]]></category>
-		<category><![CDATA[Israel]]></category>
-		<guid isPermaLink="false">https://news.antiwar.com/?p=177656</guid>
-
-					<description><![CDATA[A US general claimed on Thursday that an international force of up to 500 troops will deploy to Gaza within the next 60 days, comments that come as the Israeli military continues attacks in Gaza in violation of the US-backed ceasefire deal. Maj. Gen. Jasper Jeffers, who was put in command of the International Stabilization [&#8230;]]]></description>
-		
-					<wfw:commentRss>https://news.antiwar.com/2026/12/03/us-general-claims-international-force-will-deploy-to-gaza-in-60-days-israel-continues-attacks/feed/</wfw:commentRss>
-			<slash:comments>57</slash:comments>
-		
-		
-		<post-id xmlns="com-wordpress:feed-additions:1">177656</post-id>	</item>
 	</channel>
 </rss>
