@@ -56,6 +56,37 @@ xmlns:rawvoice="https://blubrry.com/developer/rawvoice-rss/"
 	<podcast:funding url="https://www.mediamonarchy.com/join">Join the Media Monarchy Community!</podcast:funding>
 	<podcast:podping usesPodping="true" />
 <site xmlns="com-wordpress:feed-additions:1">152532594</site>	<item>
+		<title>#MorningMonarchy: September 24, 2026</title>
+		<link>https://mediamonarchy.com/20260924morningmonarchy/</link>
+		
+		<dc:creator><![CDATA[James Evan Pilato]]></dc:creator>
+		<pubDate>Thu, 24 Sep 2026 17:40:51 +0000</pubDate>
+				<category><![CDATA[@MediaMonarchy]]></category>
+		<category><![CDATA[#HolyHexes]]></category>
+		<category><![CDATA[#MorningMonarchy]]></category>
+		<category><![CDATA[Alan Silvestri]]></category>
+		<category><![CDATA[Alternative News]]></category>
+		<category><![CDATA[Holy Hexes]]></category>
+		<category><![CDATA[Media Monarchy]]></category>
+		<category><![CDATA[Morning Monarchy]]></category>
+		<category><![CDATA[MP3]]></category>
+		<category><![CDATA[newspapers]]></category>
+		<category><![CDATA[Podcast]]></category>
+		<category><![CDATA[Song Of The Day]]></category>
+		<category><![CDATA[This Day In History]]></category>
+		<category><![CDATA[west virginia]]></category>
+		<guid isPermaLink="false">https://mediamonarchy.com/?p=115999</guid>
+
+					<description><![CDATA[Lesbian mom does not want daughter visiting fundamentalist neighbors and our song of the day by Alan Silvestri on your #MorningMonarchy for September 24, 2026.]]></description>
+		
+		
+				<enclosure url="https://mediamonarchy.com/wp-content/uploads/2026/09/20260924_MorningMonarchy.mp3" length="22582094" type="audio/mpeg" />
+
+				<itunes:episodeType>full</itunes:episodeType>
+		<itunes:explicit>false</itunes:explicit>
+		<itunes:duration>30:53</itunes:duration>
+<post-id xmlns="com-wordpress:feed-additions:1">115999</post-id>	</item>
+		<item>
 		<title>#MorningMonarchy: September 23, 2026</title>
 		<link>https://mediamonarchy.com/20260923morningmonarchy/</link>
 		
@@ -2035,39 +2066,5 @@ xmlns:rawvoice="https://blubrry.com/developer/rawvoice-rss/"
 		<itunes:explicit>false</itunes:explicit>
 		<itunes:duration>1:06:02</itunes:duration>
 <post-id xmlns="com-wordpress:feed-additions:1">114919</post-id>	</item>
-		<item>
-		<title>#MorningMonarchy: July 15, 2026</title>
-		<link>https://mediamonarchy.com/20260715morningmonarchy/</link>
-		
-		<dc:creator><![CDATA[James Evan Pilato]]></dc:creator>
-		<pubDate>Wed, 15 Jul 2026 17:33:02 +0000</pubDate>
-				<category><![CDATA[@MediaMonarchy]]></category>
-		<category><![CDATA[#FoodWorldOrder]]></category>
-		<category><![CDATA[#MorningMonarchy]]></category>
-		<category><![CDATA[#WeedWorldOrder]]></category>
-		<category><![CDATA[Alternative News]]></category>
-		<category><![CDATA[Beachwood Sparks]]></category>
-		<category><![CDATA[Food World Order]]></category>
-		<category><![CDATA[Jackie DeShannon]]></category>
-		<category><![CDATA[Jordan Smart]]></category>
-		<category><![CDATA[Media Monarchy]]></category>
-		<category><![CDATA[Morning Monarchy]]></category>
-		<category><![CDATA[MP3]]></category>
-		<category><![CDATA[Podcast]]></category>
-		<category><![CDATA[Song Of The Day]]></category>
-		<category><![CDATA[This Day In History]]></category>
-		<category><![CDATA[weed world order]]></category>
-		<category><![CDATA[Willow Avalon]]></category>
-		<guid isPermaLink="false">https://mediamonarchy.com/?p=114918</guid>
-
-					<description><![CDATA[Energy rates, coffee tariffs and skunk guns + this day in history w/dairy farms and our song of the day by Jordan Smart on your #MorningMonarchy for July 15, 2026.]]></description>
-		
-		
-				<enclosure url="https://mediamonarchy.com/wp-content/uploads/2026/07/20260715_MorningMonarchy.mp3" length="47070714" type="audio/mpeg" />
-
-				<itunes:episodeType>full</itunes:episodeType>
-		<itunes:explicit>false</itunes:explicit>
-		<itunes:duration>1:05:16</itunes:duration>
-<post-id xmlns="com-wordpress:feed-additions:1">114918</post-id>	</item>
 	</channel>
 </rss>

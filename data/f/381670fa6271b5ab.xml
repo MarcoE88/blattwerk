@@ -15,7 +15,7 @@ xmlns:rawvoice="https://blubrry.com/developer/rawvoice-rss/"
 	<atom:link href="https://mediamonarchy.com/feed/" rel="self" type="application/rss+xml" />
 	<link>https://mediamonarchy.com</link>
 	<description>Since 2005</description>
-	<lastBuildDate>Tue, 08 Dec 2026 18:48:42 +0000</lastBuildDate>
+	<lastBuildDate>Wed, 09 Dec 2026 18:46:43 +0000</lastBuildDate>
 	<language>en-US</language>
 	<sy:updatePeriod>
 	hourly	</sy:updatePeriod>
@@ -56,6 +56,71 @@ xmlns:rawvoice="https://blubrry.com/developer/rawvoice-rss/"
 	<podcast:funding url="https://www.mediamonarchy.com/join">Join the Media Monarchy Community!</podcast:funding>
 	<podcast:podping usesPodping="true" />
 <site xmlns="com-wordpress:feed-additions:1">152532594</site>	<item>
+		<title>#MorningMonarchy: December 9, 2026</title>
+		<link>https://mediamonarchy.com/20261209morningmonarchy/</link>
+		
+		<dc:creator><![CDATA[James Evan Pilato]]></dc:creator>
+		<pubDate>Wed, 09 Dec 2026 18:46:41 +0000</pubDate>
+				<category><![CDATA[@MediaMonarchy]]></category>
+		<category><![CDATA[#FoodWorldOrder]]></category>
+		<category><![CDATA[#MorningMonarchy]]></category>
+		<category><![CDATA[Air Quality Act]]></category>
+		<category><![CDATA[Alternative News]]></category>
+		<category><![CDATA[apps]]></category>
+		<category><![CDATA[Billy Strings]]></category>
+		<category><![CDATA[Built Bars]]></category>
+		<category><![CDATA[california]]></category>
+		<category><![CDATA[Carrie Underwood]]></category>
+		<category><![CDATA[Charley Crockett]]></category>
+		<category><![CDATA[Clear Skies Act]]></category>
+		<category><![CDATA[congress]]></category>
+		<category><![CDATA[Donald Trump]]></category>
+		<category><![CDATA[farming]]></category>
+		<category><![CDATA[Food World Order]]></category>
+		<category><![CDATA[geoengineering]]></category>
+		<category><![CDATA[grammys]]></category>
+		<category><![CDATA[Grant Maloy Smith]]></category>
+		<category><![CDATA[hershey]]></category>
+		<category><![CDATA[hhs]]></category>
+		<category><![CDATA[japan]]></category>
+		<category><![CDATA[Joe Biden]]></category>
+		<category><![CDATA[john wayne]]></category>
+		<category><![CDATA[lawsuits]]></category>
+		<category><![CDATA[Luke Nickle]]></category>
+		<category><![CDATA[McDonald’s]]></category>
+		<category><![CDATA[McRib]]></category>
+		<category><![CDATA[measles]]></category>
+		<category><![CDATA[Media Monarchy]]></category>
+		<category><![CDATA[Morning Monarchy]]></category>
+		<category><![CDATA[Mounsey Minute]]></category>
+		<category><![CDATA[MP3]]></category>
+		<category><![CDATA[nuclear]]></category>
+		<category><![CDATA[Ocular]]></category>
+		<category><![CDATA[Podcast]]></category>
+		<category><![CDATA[rfk jr]]></category>
+		<category><![CDATA[sellouts]]></category>
+		<category><![CDATA[smartphones]]></category>
+		<category><![CDATA[Song Of The Day]]></category>
+		<category><![CDATA[tennessee]]></category>
+		<category><![CDATA[This Day In History]]></category>
+		<category><![CDATA[Thomas Massie]]></category>
+		<category><![CDATA[utah]]></category>
+		<category><![CDATA[vaccines]]></category>
+		<category><![CDATA[vegetarian]]></category>
+		<category><![CDATA[weather control]]></category>
+		<category><![CDATA[west virginia]]></category>
+		<guid isPermaLink="false">https://mediamonarchy.com/?p=117585</guid>
+
+					<description><![CDATA[Clear skies act, food for real eyes and full liability protection + this day in history w/hot cultural trends that marketers need to know and our song of the day by Luke Nickle on your #MorningMonarchy for December 9, 2026.]]></description>
+		
+		
+				<enclosure url="https://mediamonarchy.com/wp-content/uploads/2026/12/20261209_MorningMonarchy.mp3" length="44528761" type="audio/mpeg" />
+
+				<itunes:episodeType>full</itunes:episodeType>
+		<itunes:explicit>false</itunes:explicit>
+		<itunes:duration>1:01:28</itunes:duration>
+<post-id xmlns="com-wordpress:feed-additions:1">117585</post-id>	</item>
+		<item>
 		<title>#MorningMonarchy: December 8, 2026</title>
 		<link>https://mediamonarchy.com/20261208morningmonarchy/</link>
 		
@@ -3019,36 +3084,5 @@ xmlns:rawvoice="https://blubrry.com/developer/rawvoice-rss/"
 		<itunes:explicit>false</itunes:explicit>
 		<itunes:duration>15:38</itunes:duration>
 <post-id xmlns="com-wordpress:feed-additions:1">116005</post-id>	</item>
-		<item>
-		<title>#MorningMonarchy: September 24, 2026</title>
-		<link>https://mediamonarchy.com/20260924morningmonarchy/</link>
-		
-		<dc:creator><![CDATA[James Evan Pilato]]></dc:creator>
-		<pubDate>Thu, 24 Sep 2026 17:40:51 +0000</pubDate>
-				<category><![CDATA[@MediaMonarchy]]></category>
-		<category><![CDATA[#HolyHexes]]></category>
-		<category><![CDATA[#MorningMonarchy]]></category>
-		<category><![CDATA[Alan Silvestri]]></category>
-		<category><![CDATA[Alternative News]]></category>
-		<category><![CDATA[Holy Hexes]]></category>
-		<category><![CDATA[Media Monarchy]]></category>
-		<category><![CDATA[Morning Monarchy]]></category>
-		<category><![CDATA[MP3]]></category>
-		<category><![CDATA[newspapers]]></category>
-		<category><![CDATA[Podcast]]></category>
-		<category><![CDATA[Song Of The Day]]></category>
-		<category><![CDATA[This Day In History]]></category>
-		<category><![CDATA[west virginia]]></category>
-		<guid isPermaLink="false">https://mediamonarchy.com/?p=115999</guid>
-
-					<description><![CDATA[Lesbian mom does not want daughter visiting fundamentalist neighbors and our song of the day by Alan Silvestri on your #MorningMonarchy for September 24, 2026.]]></description>
-		
-		
-				<enclosure url="https://mediamonarchy.com/wp-content/uploads/2026/09/20260924_MorningMonarchy.mp3" length="22582094" type="audio/mpeg" />
-
-				<itunes:episodeType>full</itunes:episodeType>
-		<itunes:explicit>false</itunes:explicit>
-		<itunes:duration>30:53</itunes:duration>
-<post-id xmlns="com-wordpress:feed-additions:1">115999</post-id>	</item>
 	</channel>
 </rss>
