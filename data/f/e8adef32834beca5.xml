@@ -12,7 +12,7 @@
 	<atom:link href="https://consortiumnews.com/feed/" rel="self" type="application/rss+xml" />
 	<link>https://consortiumnews.com</link>
 	<description>Volume 31, Number 339— Tuesday,  December 8,  2026</description>
-	<lastBuildDate>Wed, 09 Dec 2026 03:07:09 +0000</lastBuildDate>
+	<lastBuildDate>Wed, 09 Dec 2026 15:03:51 +0000</lastBuildDate>
 	<language>en</language>
 	<sy:updatePeriod>
 	hourly	</sy:updatePeriod>
@@ -20,9 +20,38 @@
 	1	</sy:updateFrequency>
 	<generator>https://wordpress.org/?v=7.2</generator>
 	<item>
+		<title>Britain’s Cyber Offensive</title>
+		<link>https://consortiumnews.com/2026/12/09/britains-cyber-offensive/</link>
+					<comments>https://consortiumnews.com/2026/12/09/britains-cyber-offensive/#respond</comments>
+		
+		<dc:creator><![CDATA[corinna barnard]]></dc:creator>
+		<pubDate>Wed, 09 Dec 2026 17:00:35 +0000</pubDate>
+				<category><![CDATA[Advanced Technologies]]></category>
+		<category><![CDATA[Commentary]]></category>
+		<category><![CDATA[Russia]]></category>
+		<category><![CDATA[U.S.]]></category>
+		<category><![CDATA[United Kingdon]]></category>
+		<category><![CDATA[Cyber-Warfare]]></category>
+		<category><![CDATA[cyberattack]]></category>
+		<category><![CDATA[Edward Snowden]]></category>
+		<category><![CDATA[Government Communications Headquarters (GCHQ)]]></category>
+		<category><![CDATA[Joint Threat Research and Intelligence Group (JTRIG)]]></category>
+		<category><![CDATA[Mark Curtis]]></category>
+		<category><![CDATA[National Cyber Force]]></category>
+		<category><![CDATA[Stuxnet Virus]]></category>
+		<guid isPermaLink="false">https://consortiumnews.com/?p=156090</guid>
+
+					<description><![CDATA[While full of claims about Russian cyber attacks, Britain is increasing its own offensive cyber operations — openly saying it’s a “world leader,” writes Mark Curtis. By Mark Curtis Declassified UK Almost every month sees new claims by the U.K. government&#8230;<p class="more-link-p"><a class="more-link" href="https://consortiumnews.com/2026/12/09/britains-cyber-offensive/">Read more &#8594;</a></p>]]></description>
+		
+					<wfw:commentRss>https://consortiumnews.com/2026/12/09/britains-cyber-offensive/feed/</wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+			</item>
+		<item>
 		<title>Congress Expected to Drop US-Israel Military Integration</title>
 		<link>https://consortiumnews.com/2026/12/08/congress-expected-to-drop-us-israel-military-integration/</link>
-					<comments>https://consortiumnews.com/2026/12/08/congress-expected-to-drop-us-israel-military-integration/#respond</comments>
+					<comments>https://consortiumnews.com/2026/12/08/congress-expected-to-drop-us-israel-military-integration/#comments</comments>
 		
 		<dc:creator><![CDATA[corinna barnard]]></dc:creator>
 		<pubDate>Wed, 09 Dec 2026 03:00:13 +0000</pubDate>
@@ -40,7 +69,7 @@
 					<description><![CDATA[Congress is expected to strip U.S.-Israeli military and intelligence cooperation from the final version of the military funding bill, The Washington Post reports. By Dave DeCamp Antiwar.com The Washington Post has reported that the final version of the 2027 National&#8230;<p class="more-link-p"><a class="more-link" href="https://consortiumnews.com/2026/12/08/congress-expected-to-drop-us-israel-military-integration/">Read more &#8594;</a></p>]]></description>
 		
 					<wfw:commentRss>https://consortiumnews.com/2026/12/08/congress-expected-to-drop-us-israel-military-integration/feed/</wfw:commentRss>
-			<slash:comments>0</slash:comments>
+			<slash:comments>2</slash:comments>
 		
 		
 			</item>
@@ -94,7 +123,7 @@
 					<description><![CDATA[The deliberate C.I.A. concealment of information found in a new congressional report on the declassified Kennedy files should be treated as an argument for continuing the investigation, not ending it, writes Stefano Vaccara. By Stefano Vaccara Visti da New York&#8230;<p class="more-link-p"><a class="more-link" href="https://consortiumnews.com/2026/12/08/us-congress-report-confirms-jfk-cover-up/">Read more &#8594;</a></p>]]></description>
 		
 					<wfw:commentRss>https://consortiumnews.com/2026/12/08/us-congress-report-confirms-jfk-cover-up/feed/</wfw:commentRss>
-			<slash:comments>5</slash:comments>
+			<slash:comments>14</slash:comments>
 		
 		
 			</item>
@@ -123,7 +152,7 @@
 					<description><![CDATA[The lesson taught abroad &#8212; that civilian deaths are inevitable, investigations are secret and responsibility may be postponed indefinitely &#8212; is brought home, writes Judge Andrew P. Napolitano. By Andrew P. Napolitano A government that treats war as an ordinary instrument&#8230;<p class="more-link-p"><a class="more-link" href="https://consortiumnews.com/2026/12/08/war-its-offspring/">Read more &#8594;</a></p>]]></description>
 		
 					<wfw:commentRss>https://consortiumnews.com/2026/12/08/war-its-offspring/feed/</wfw:commentRss>
-			<slash:comments>2</slash:comments>
+			<slash:comments>5</slash:comments>
 		
 		
 			</item>
@@ -150,7 +179,7 @@
 					<description><![CDATA[Israel’s daily attacks in its territorial conquest of Syria betray a  form of psychological warfare known as “searing of consciousness” that is integral to its military doctrine, writes Ramzy Baroud.   By Ramzy Baroud Z Network Israeli raids in Syria are&#8230;<p class="more-link-p"><a class="more-link" href="https://consortiumnews.com/2026/12/08/why-israel-is-humiliating-syria/">Read more &#8594;</a></p>]]></description>
 		
 					<wfw:commentRss>https://consortiumnews.com/2026/12/08/why-israel-is-humiliating-syria/feed/</wfw:commentRss>
-			<slash:comments>5</slash:comments>
+			<slash:comments>9</slash:comments>
 		
 		
 			</item>
@@ -196,7 +225,7 @@
 					<description><![CDATA[Under questioning, the AI chatbot admitted it&#8217;s being trained to protect Israel. But that doesn&#8217;t mean it&#8217;s &#8220;learning&#8221; or &#8220;being honest.&#8221; By Jonathan Cook Jonathan-Cook.net I posted on social media a few days ago a revealing interaction between Anthropic’s AI&#8230;<p class="more-link-p"><a class="more-link" href="https://consortiumnews.com/2026/12/07/jonathan-cook-anthropics-claude-ai-confesses-its-been-trained-to-protect-israel/">Read more &#8594;</a></p>]]></description>
 		
 					<wfw:commentRss>https://consortiumnews.com/2026/12/07/jonathan-cook-anthropics-claude-ai-confesses-its-been-trained-to-protect-israel/feed/</wfw:commentRss>
-			<slash:comments>11</slash:comments>
+			<slash:comments>12</slash:comments>
 		
 		
 			</item>
@@ -260,7 +289,7 @@
 					<description><![CDATA[The documentary, which begins streaming for free on The Guardian website Monday, simultaneously exposes Israel’s high-tech genocide in Gaza and the malign silence at the core of Israeli society that allows it to go on, writes Stefan Moore. By Stefan&#8230;<p class="more-link-p"><a class="more-link" href="https://consortiumnews.com/2026/12/07/naza-inside-israels-annihilation-machine/">Read more &#8594;</a></p>]]></description>
 		
 					<wfw:commentRss>https://consortiumnews.com/2026/12/07/naza-inside-israels-annihilation-machine/feed/</wfw:commentRss>
-			<slash:comments>7</slash:comments>
+			<slash:comments>8</slash:comments>
 		
 		
 			</item>
@@ -295,7 +324,7 @@
 					<description><![CDATA[An apparently faked transcript between the French and British leaders was close enough to the truth to set off serious alarms in Moscow. With Rick Wolff &#38; Patrick Henningsen.Watch the replay. By Joe Lauria Special to Consortium News Years of&#8230;<p class="more-link-p"><a class="more-link" href="https://consortiumnews.com/2026/12/05/watch-twtw-russia-on-edge/">Read more &#8594;</a></p>]]></description>
 		
 					<wfw:commentRss>https://consortiumnews.com/2026/12/05/watch-twtw-russia-on-edge/feed/</wfw:commentRss>
-			<slash:comments>26</slash:comments>
+			<slash:comments>28</slash:comments>
 		
 		
 			</item>
@@ -326,32 +355,6 @@
 		
 					<wfw:commentRss>https://consortiumnews.com/2026/12/04/patrick-lawrence-being-against-for-a-war/feed/</wfw:commentRss>
 			<slash:comments>44</slash:comments>
-		
-		
-			</item>
-		<item>
-		<title>US Says International Force Will Deploy to Gaza in 60 Days</title>
-		<link>https://consortiumnews.com/2026/12/04/us-says-international-force-will-deploy-to-gaza-in-60-days/</link>
-					<comments>https://consortiumnews.com/2026/12/04/us-says-international-force-will-deploy-to-gaza-in-60-days/#comments</comments>
-		
-		<dc:creator><![CDATA[corinna barnard]]></dc:creator>
-		<pubDate>Fri, 04 Dec 2026 16:03:09 +0000</pubDate>
-				<category><![CDATA[Gaza]]></category>
-		<category><![CDATA[Israel]]></category>
-		<category><![CDATA[Military]]></category>
-		<category><![CDATA[Palestine]]></category>
-		<category><![CDATA[Dave DeCamp]]></category>
-		<category><![CDATA[Gaza peace process]]></category>
-		<category><![CDATA[Hamas]]></category>
-		<category><![CDATA[International Gaza Support Center]]></category>
-		<category><![CDATA[Maj. Gen. Jasper Jeffers]]></category>
-		<category><![CDATA[National Committee for the Administration of Gaza (NCAG)]]></category>
-		<guid isPermaLink="false">https://consortiumnews.com/?p=156199</guid>
-
-					<description><![CDATA[A U.S. general said that the force would build a base in Rafah, southern Gaza, which has essentially been entirely destroyed by the IDF and is under Israeli control, Dave DeCamp reports.  By Dave DeCamp Antiwar.com A U.S. general claimed&#8230;<p class="more-link-p"><a class="more-link" href="https://consortiumnews.com/2026/12/04/us-says-international-force-will-deploy-to-gaza-in-60-days/">Read more &#8594;</a></p>]]></description>
-		
-					<wfw:commentRss>https://consortiumnews.com/2026/12/04/us-says-international-force-will-deploy-to-gaza-in-60-days/feed/</wfw:commentRss>
-			<slash:comments>15</slash:comments>
 		
 		
 			</item>
