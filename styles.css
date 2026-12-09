@@ -409,6 +409,10 @@ input[type="range"] { flex: 1; max-width: 60%; accent-color: var(--blue); }
 .about { text-align: center; color: var(--fg-faint); font-size: 12.5px; margin-top: 22px; }
 code { font-family: ui-monospace, Menlo, monospace; font-size: .92em; }
 
+#push-code, #push-secret { width: 100%; font: 12px ui-monospace, Menlo, monospace; padding: 10px; border-radius: 10px; border: 1px solid var(--line); background: var(--bg); color: var(--fg); margin: 8px 0; -webkit-user-select: all; user-select: all; }
+#push-code-box { display: flex; flex-direction: column; margin-top: 8px; }
+#push-code-box[hidden] { display: none; }
+
 /* ---------- Toast ---------- */
 #toast {
   position: fixed; left: 50%; bottom: calc(28px + var(--safe-bottom)); z-index: 20;

@@ -157,6 +157,23 @@
       <span>Beim Öffnen aktualisieren</span>
       <input type="checkbox" id="auto-refresh" class="switch">
     </label>
+    <label class="row switch-row">
+      <span>Zahl am App-Symbol<small>Zeigt die ungelesenen Artikel als roten Punkt am Icon (iOS fragt einmal nach der Erlaubnis für Mitteilungen).</small></span>
+      <input type="checkbox" id="badge" class="switch">
+    </label>
+    <div class="row column">
+      <span class="row-label">Push-Benachrichtigungen</span>
+      <small id="push-status">Bei neuen Artikeln eine Mitteilung erhalten.</small>
+      <button class="secondary-btn" id="btn-push">Benachrichtigungen aktivieren</button>
+      <div id="push-code-box" hidden>
+        <small><b>Schritt 1 – geheimer Schlüssel (nur einmal):</b> Kopieren, auf GitHub als Secret mit dem Namen <code>VAPID_PRIVATE_KEY</code> einfügen und speichern. Diesen Schlüssel niemandem schicken.</small>
+        <textarea id="push-secret" readonly rows="2"></textarea>
+        <button class="secondary-btn" id="btn-copy-secret">Kopieren &amp; GitHub öffnen</button>
+        <small style="margin-top:14px"><b>Schritt 2 – Gerätecode:</b> Kopieren und im Chat an Claude schicken.</small>
+        <textarea id="push-code" readonly rows="4"></textarea>
+        <button class="primary-btn" id="btn-copy-push">Gerätecode kopieren</button>
+      </div>
+    </div>
     <div class="row column">
       <span class="row-label">Eigener CORS-Proxy (optional)</span>
       <input type="url" id="custom-proxy" placeholder="https://mein-proxy.workers.dev/?url={url}" autocomplete="off" autocapitalize="off" spellcheck="false">

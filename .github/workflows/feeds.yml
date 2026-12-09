@@ -26,6 +26,10 @@ jobs:
           node-version: 22
       - run: npm ci --no-audit --no-fund --prefix scripts
       - run: node scripts/fetch-feeds.mjs
+      - name: Push-Benachrichtigungen
+        run: node scripts/push.mjs
+        env:
+          VAPID_PRIVATE_KEY: ${{ secrets.VAPID_PRIVATE_KEY }}
       - name: Änderungen speichern
         run: |
           git config user.name "github-actions[bot]"

@@ -4,6 +4,7 @@
   "type": "module",
   "dependencies": {
     "@mozilla/readability": "^0.6.0",
-    "jsdom": "^26.0.0"
+    "jsdom": "^26.0.0",
+    "web-push": "^3.6.7"
   }
 }

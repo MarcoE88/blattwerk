@@ -23,7 +23,7 @@ const FONTS = [
 const MARGINS = { s: 16, m: 26, l: 40 };
 const DEFAULT_SETTINGS = {
   theme: 'paper', font: 'newyork', fontSize: 22, lineHeight: 1.6, margin: 'm',
-  layout: 'pages', justify: true, autoFullText: true, showImages: true, autoRefresh: true, proxy: '',
+  layout: 'pages', justify: true, autoFullText: true, showImages: true, autoRefresh: true, proxy: '', badge: true,
 };
 const settings = Object.assign({}, DEFAULT_SETTINGS, JSON.parse(localStorage.getItem('bw.settings') || '{}'));
 const saveSettings = () => localStorage.setItem('bw.settings', JSON.stringify(settings));
@@ -605,6 +605,7 @@ function renderList(keepScroll) {
       : '<strong>Keine Artikel</strong>Ziehe neue Artikel mit dem Pfeil oben rechts.';
   }
   $('#btn-mark-all').hidden = !unread;
+  updateBadge();
   sc.scrollTop = keepScroll ? top : 0;
 }
 
@@ -943,6 +944,8 @@ function syncTypeSheet() {
   $('#auto-fulltext').checked = settings.autoFullText;
   $('#show-images').checked = settings.showImages;
   $('#auto-refresh').checked = settings.autoRefresh;
+  $('#badge').checked = settings.badge;
+  syncPushUi();
   if (document.activeElement !== $('#custom-proxy')) $('#custom-proxy').value = settings.proxy;
 }
 const setSetting = (k, v) => { settings[k] = v; saveSettings(); applySettings(); };
@@ -958,6 +961,73 @@ $('#justify').addEventListener('change', (e) => setSetting('justify', e.target.c
 $('#auto-fulltext').addEventListener('change', (e) => setSetting('autoFullText', e.target.checked));
 $('#show-images').addEventListener('change', (e) => { setSetting('showImages', e.target.checked); renderList(true); });
 $('#auto-refresh').addEventListener('change', (e) => setSetting('autoRefresh', e.target.checked));
+$('#badge').addEventListener('change', async (e) => {
+  setSetting('badge', e.target.checked);
+  if (e.target.checked && 'Notification' in window && Notification.permission === 'default') await Notification.requestPermission();
+  updateBadge();
+});
+
+/* ---------------- Badge & Push ---------------- */
+const isStandalone = () => matchMedia('(display-mode: standalone)').matches || navigator.standalone === true;
+
+function updateBadge() {
+  if (!('setAppBadge' in navigator)) return;
+  const n = settings.badge ? listFor('all', 'unread').length : 0;
+  (n ? navigator.setAppBadge(n) : navigator.clearAppBadge()).catch(() => {});
+}
+
+function syncPushUi() {
+  const st = $('#push-status'), btn = $('#btn-push');
+  if (!('serviceWorker' in navigator) || !('PushManager' in window)) {
+    st.textContent = isStandalone() ? 'Dieses Gerät unterstützt keine Push-Mitteilungen.' : 'Erst über Safari → Teilen → „Zum Home-Bildschirm“ installieren und die App von dort öffnen.';
+    btn.hidden = true; return;
+  }
+  btn.hidden = false;
+  if (Notification.permission === 'denied') { st.textContent = 'Mitteilungen sind blockiert. Erlaube sie in den iOS-Einstellungen → Mitteilungen → Blattwerk.'; btn.hidden = true; }
+  else if (localStorage.getItem('bw.pushCode')) { st.textContent = 'Auf diesem Gerät eingerichtet.'; btn.textContent = 'Codes erneut anzeigen'; }
+}
+
+const bytesToB64 = (buf) => btoa(String.fromCharCode(...new Uint8Array(buf))).replace(/\+/g, '-').replace(/\//g, '_').replace(/=+$/, '');
+// Eigenes VAPID-Schlüsselpaar, nur auf diesem Gerät erzeugt und gespeichert
+async function vapidKeys() {
+  const saved = JSON.parse(localStorage.getItem('bw.vapid') || 'null');
+  if (saved) return saved;
+  const kp = await crypto.subtle.generateKey({ name: 'ECDSA', namedCurve: 'P-256' }, true, ['sign']);
+  const keys = {
+    publicKey: bytesToB64(await crypto.subtle.exportKey('raw', kp.publicKey)),
+    privateKey: (await crypto.subtle.exportKey('jwk', kp.privateKey)).d,
+  };
+  localStorage.setItem('bw.vapid', JSON.stringify(keys));
+  return keys;
+}
+const b64ToBytes = (b) => { const p = '='.repeat((4 - (b.length % 4)) % 4); const s = atob((b + p).replace(/-/g, '+').replace(/_/g, '/')); return Uint8Array.from(s, (c) => c.charCodeAt(0)); };
+
+$('#btn-push').addEventListener('click', async () => {
+  try {
+    if (Notification.permission !== 'granted' && (await Notification.requestPermission()) !== 'granted') { syncPushUi(); return; }
+    const reg = await navigator.serviceWorker.ready;
+    const keys = await vapidKeys();
+    let sub = await reg.pushManager.getSubscription();
+    if (sub && localStorage.getItem('bw.pushKeyUsed') !== keys.publicKey) { await sub.unsubscribe(); sub = null; }
+    if (!sub) sub = await reg.pushManager.subscribe({ userVisibleOnly: true, applicationServerKey: b64ToBytes(keys.publicKey) });
+    localStorage.setItem('bw.pushKeyUsed', keys.publicKey);
+    const code = 'BW-PUSH:' + btoa(JSON.stringify({ subscription: sub.toJSON(), publicKey: keys.publicKey, feeds: feeds.map((f) => f.url), name: navigator.platform || 'Gerät' }));
+    localStorage.setItem('bw.pushCode', code);
+    $('#push-code').value = code;
+    $('#push-secret').value = keys.privateKey;
+    $('#push-code-box').hidden = false;
+    syncPushUi(); updateBadge();
+  } catch (err) { toast('Aktivieren fehlgeschlagen: ' + err.message); }
+});
+$('#btn-copy-secret').addEventListener('click', async () => {
+  try { await navigator.clipboard.writeText($('#push-secret').value); toast('Schlüssel kopiert'); } catch { $('#push-secret').select(); }
+  window.open('https://github.com/MarcoE88/blattwerk/settings/secrets/actions/new', '_blank', 'noopener');
+});
+$('#btn-copy-push').addEventListener('click', async () => {
+  const code = $('#push-code').value;
+  try { await navigator.clipboard.writeText(code); toast('Code kopiert – jetzt im Chat einfügen'); }
+  catch { $('#push-code').select(); toast('Code markiert – jetzt kopieren'); }
+});
 $('#custom-proxy').addEventListener('change', (e) => {
   const v = e.target.value.trim();
   if (v && !v.includes('{url}')) { toast('Die Adresse muss {url} enthalten'); return; }
