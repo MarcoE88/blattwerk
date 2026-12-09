@@ -12,7 +12,7 @@
 	<atom:link href="https://news.antiwar.com/feed/?paged=4" rel="self" type="application/rss+xml" />
 	<link>https://news.antiwar.com</link>
 	<description>Original and up-to-date news</description>
-	<lastBuildDate>Thu, 03 Dec 2026 19:03:55 +0000</lastBuildDate>
+	<lastBuildDate>Thu, 03 Dec 2026 20:01:06 +0000</lastBuildDate>
 	<language>en-US</language>
 	<sy:updatePeriod>
 	hourly	</sy:updatePeriod>
@@ -20,6 +20,26 @@
 	1	</sy:updateFrequency>
 	<generator>https://wordpress.org/?v=7.1.5</generator>
 <site xmlns="com-wordpress:feed-additions:1">63342337</site>	<item>
+		<title>Human Rights Watch Faults Israel for Unlawful Killing of Syrian Man With Down Syndrome</title>
+		<link>https://news.antiwar.com/2026/12/03/human-rights-watch-faults-israel-for-unlawful-killing-of-syrian-man-with-down-syndrome/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=human-rights-watch-faults-israel-for-unlawful-killing-of-syrian-man-with-down-syndrome</link>
+					<comments>https://news.antiwar.com/2026/12/03/human-rights-watch-faults-israel-for-unlawful-killing-of-syrian-man-with-down-syndrome/#comments</comments>
+		
+		<dc:creator><![CDATA[Jason Ditz]]></dc:creator>
+		<pubDate>Thu, 03 Dec 2026 20:01:06 +0000</pubDate>
+				<category><![CDATA[News]]></category>
+		<category><![CDATA[Israel]]></category>
+		<category><![CDATA[Quneitra]]></category>
+		<category><![CDATA[Syria]]></category>
+		<guid isPermaLink="false">https://news.antiwar.com/?p=177647</guid>
+
+					<description><![CDATA[Human Rights Watch has issued a new report related to the late October incident in which Israeli troops shot and killed a 47-year old man who had Down Syndrome. They concluded the killing was likely unlawful and urged a full investigation into the incident. The incident happened in the Daraa Governorate, where the man, Ali [&#8230;]]]></description>
+		
+					<wfw:commentRss>https://news.antiwar.com/2026/12/03/human-rights-watch-faults-israel-for-unlawful-killing-of-syrian-man-with-down-syndrome/feed/</wfw:commentRss>
+			<slash:comments>6</slash:comments>
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">177647</post-id>	</item>
+		<item>
 		<title>France Aims to Merge US-Israel-Lebanon Deal With UNSC Resolution 1701</title>
 		<link>https://news.antiwar.com/2026/12/03/france-aims-to-merge-us-israel-lebanon-deal-with-unsc-resolution-1701/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=france-aims-to-merge-us-israel-lebanon-deal-with-unsc-resolution-1701</link>
 					<comments>https://news.antiwar.com/2026/12/03/france-aims-to-merge-us-israel-lebanon-deal-with-unsc-resolution-1701/#comments</comments>
@@ -189,23 +209,5 @@
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">177605</post-id>	</item>
-		<item>
-		<title>US Has Launched at Least 104 Airstrikes in Somalia This Year</title>
-		<link>https://news.antiwar.com/2026/12/01/us-has-launched-at-least-104-airstrikes-in-somalia-this-year/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=us-has-launched-at-least-104-airstrikes-in-somalia-this-year</link>
-					<comments>https://news.antiwar.com/2026/12/01/us-has-launched-at-least-104-airstrikes-in-somalia-this-year/#comments</comments>
-		
-		<dc:creator><![CDATA[Dave DeCamp]]></dc:creator>
-		<pubDate>Tue, 01 Dec 2026 22:35:59 +0000</pubDate>
-				<category><![CDATA[News]]></category>
-		<category><![CDATA[Somalia]]></category>
-		<guid isPermaLink="false">https://news.antiwar.com/?p=177599</guid>
-
-					<description><![CDATA[The US has launched a minimum of 104 airstrikes in Somalia this year, according to the official count from US Africa Command, a record-shattering bombing campaign in the country that receives virtually no US media coverage. The latest airstrike announced by AFRICOM took place on November 29 and was launched about 75 miles northwest of [&#8230;]]]></description>
-		
-					<wfw:commentRss>https://news.antiwar.com/2026/12/01/us-has-launched-at-least-104-airstrikes-in-somalia-this-year/feed/</wfw:commentRss>
-			<slash:comments>2</slash:comments>
-		
-		
-		<post-id xmlns="com-wordpress:feed-additions:1">177599</post-id>	</item>
 	</channel>
 </rss>

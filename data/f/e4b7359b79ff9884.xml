@@ -12,7 +12,7 @@
 	<atom:link href="https://news.antiwar.com/feed/?paged=62" rel="self" type="application/rss+xml" />
 	<link>https://news.antiwar.com</link>
 	<description>Original and up-to-date news</description>
-	<lastBuildDate>Thu, 20 Aug 2026 02:17:32 +0000</lastBuildDate>
+	<lastBuildDate>Thu, 20 Aug 2026 19:10:57 +0000</lastBuildDate>
 	<language>en-US</language>
 	<sy:updatePeriod>
 	hourly	</sy:updatePeriod>
@@ -20,6 +20,23 @@
 	1	</sy:updateFrequency>
 	<generator>https://wordpress.org/?v=7.1.5</generator>
 <site xmlns="com-wordpress:feed-additions:1">63342337</site>	<item>
+		<title>North Korea Conducts Third Missile Test This Month</title>
+		<link>https://news.antiwar.com/2026/08/20/north-korea-conducts-third-missile-test-this-month/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=north-korea-conducts-third-missile-test-this-month</link>
+					<comments>https://news.antiwar.com/2026/08/20/north-korea-conducts-third-missile-test-this-month/#comments</comments>
+		
+		<dc:creator><![CDATA[Kyle Anzalone]]></dc:creator>
+		<pubDate>Thu, 20 Aug 2026 19:10:57 +0000</pubDate>
+				<category><![CDATA[News]]></category>
+		<guid isPermaLink="false">https://news.antiwar.com/?p=175094</guid>
+
+					<description><![CDATA[North Korea test-fired several short-range ballistic missiles as the US and South Korea are engaging in war games.  The South Korean military reported the North Korean missile test on Thursday. The missile launch occurred after President Trump requested a meeting with Supreme Leader Kim.  When asked by a reporter if he planned to meet with [&#8230;]]]></description>
+		
+					<wfw:commentRss>https://news.antiwar.com/2026/08/20/north-korea-conducts-third-missile-test-this-month/feed/</wfw:commentRss>
+			<slash:comments>6</slash:comments>
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">175094</post-id>	</item>
+		<item>
 		<title>Trump Says He&#8217;s Launching the &#8216;Most Crushing Economic Operation Ever&#8217; Against Iran</title>
 		<link>https://news.antiwar.com/2026/08/19/trump-says-hes-launching-the-most-crushing-economic-operation-ever-against-iran/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=trump-says-hes-launching-the-most-crushing-economic-operation-ever-against-iran</link>
 					<comments>https://news.antiwar.com/2026/08/19/trump-says-hes-launching-the-most-crushing-economic-operation-ever-against-iran/#comments</comments>
@@ -187,24 +204,5 @@
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">175040</post-id>	</item>
-		<item>
-		<title>Russian Strikes in Kharkiv Kill 10 as Ukraine Launches Hundreds of Drones at Moscow</title>
-		<link>https://news.antiwar.com/2026/08/18/russia-strikes-in-kharkiv-kill-10-as-ukraine-launches-hundreds-of-drones-at-moscow/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=russia-strikes-in-kharkiv-kill-10-as-ukraine-launches-hundreds-of-drones-at-moscow</link>
-					<comments>https://news.antiwar.com/2026/08/18/russia-strikes-in-kharkiv-kill-10-as-ukraine-launches-hundreds-of-drones-at-moscow/#comments</comments>
-		
-		<dc:creator><![CDATA[Dave DeCamp]]></dc:creator>
-		<pubDate>Tue, 18 Aug 2026 19:45:43 +0000</pubDate>
-				<category><![CDATA[News]]></category>
-		<category><![CDATA[Russia]]></category>
-		<category><![CDATA[Ukraine]]></category>
-		<guid isPermaLink="false">https://news.antiwar.com/?p=175033</guid>
-
-					<description><![CDATA[Russian strikes in Ukraine&#8217;s northeastern Kharkiv region killed at least 10 civilians on Tuesday as Ukrainian forces launched another major drone barrage into Russian territory. According to Oleg Synegubov, the governor of Ukraine&#8217;s Kharkiv Oblast, the two Russian missiles struck the village of Pechenihy, damaging a cafe, private homes, shops, and setting multiple cars on [&#8230;]]]></description>
-		
-					<wfw:commentRss>https://news.antiwar.com/2026/08/18/russia-strikes-in-kharkiv-kill-10-as-ukraine-launches-hundreds-of-drones-at-moscow/feed/</wfw:commentRss>
-			<slash:comments>7</slash:comments>
-		
-		
-		<post-id xmlns="com-wordpress:feed-additions:1">175033</post-id>	</item>
 	</channel>
 </rss>

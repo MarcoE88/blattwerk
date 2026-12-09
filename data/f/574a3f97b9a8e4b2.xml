@@ -20,6 +20,25 @@
 	1	</sy:updateFrequency>
 	<generator>https://wordpress.org/?v=7.1.5</generator>
 <site xmlns="com-wordpress:feed-additions:1">63342337</site>	<item>
+		<title>Yemen&#8217;s Ansar Allah Strikes Saudi Arabia&#8217;s Largest Oil Refinery</title>
+		<link>https://news.antiwar.com/2026/11/25/yemens-ansar-allah-strikes-saudi-arabias-largest-oil-refinery/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=yemens-ansar-allah-strikes-saudi-arabias-largest-oil-refinery</link>
+					<comments>https://news.antiwar.com/2026/11/25/yemens-ansar-allah-strikes-saudi-arabias-largest-oil-refinery/#comments</comments>
+		
+		<dc:creator><![CDATA[Dave DeCamp]]></dc:creator>
+		<pubDate>Wed, 25 Nov 2026 21:11:12 +0000</pubDate>
+				<category><![CDATA[News]]></category>
+		<category><![CDATA[Saudi Arabia]]></category>
+		<category><![CDATA[Yemen]]></category>
+		<guid isPermaLink="false">https://news.antiwar.com/?p=177464</guid>
+
+					<description><![CDATA[Ansar Allah, also known as the Houthis, announced on Wednesday that its forces struck Saudi Arabia&#8217;s Ras Tanura oil refinery, the largest in the country, as Riyadh continues to struggle to repel attacks from Yemen. Satellite imagery shows thick black smoke billowing over the refinery, while Turki Al-Maliki, spokesman for the Saudi coalition executing the [&#8230;]]]></description>
+		
+					<wfw:commentRss>https://news.antiwar.com/2026/11/25/yemens-ansar-allah-strikes-saudi-arabias-largest-oil-refinery/feed/</wfw:commentRss>
+			<slash:comments>6</slash:comments>
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">177464</post-id>	</item>
+		<item>
 		<title>Two Libyan Naval Officers Die From Wounds Sustained in Ukrainian Attack on Benghazi Port</title>
 		<link>https://news.antiwar.com/2026/11/25/two-libyan-naval-officers-die-from-wounds-sustained-in-ukrainian-attack-on-benghazi-port/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=two-libyan-naval-officers-die-from-wounds-sustained-in-ukrainian-attack-on-benghazi-port</link>
 					<comments>https://news.antiwar.com/2026/11/25/two-libyan-naval-officers-die-from-wounds-sustained-in-ukrainian-attack-on-benghazi-port/#comments</comments>
@@ -192,25 +211,5 @@
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">177434</post-id>	</item>
-		<item>
-		<title>Lebanese President: UNIFIL Replacement Must Be Under UN Banner</title>
-		<link>https://news.antiwar.com/2026/11/24/lebanese-president-unifil-replacement-must-be-under-un-banner/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=lebanese-president-unifil-replacement-must-be-under-un-banner</link>
-					<comments>https://news.antiwar.com/2026/11/24/lebanese-president-unifil-replacement-must-be-under-un-banner/#comments</comments>
-		
-		<dc:creator><![CDATA[Jason Ditz]]></dc:creator>
-		<pubDate>Tue, 24 Nov 2026 19:13:57 +0000</pubDate>
-				<category><![CDATA[News]]></category>
-		<category><![CDATA[Israel]]></category>
-		<category><![CDATA[Lebanon]]></category>
-		<category><![CDATA[UNIFIL]]></category>
-		<guid isPermaLink="false">https://news.antiwar.com/?p=177432</guid>
-
-					<description><![CDATA[Lebanese President Joseph Aoun seems to be further complicating the discussions regarding what, if anything, is going to replace the UN Interim Force in Lebanon (UNIFIL) when it’s mandate ends at the end of December. Aoun is now saying any replacement will need to also fly the UN flag. It’s not clear, in context, exactly [&#8230;]]]></description>
-		
-					<wfw:commentRss>https://news.antiwar.com/2026/11/24/lebanese-president-unifil-replacement-must-be-under-un-banner/feed/</wfw:commentRss>
-			<slash:comments>2</slash:comments>
-		
-		
-		<post-id xmlns="com-wordpress:feed-additions:1">177432</post-id>	</item>
 	</channel>
 </rss>

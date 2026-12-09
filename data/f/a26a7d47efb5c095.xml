@@ -12,7 +12,7 @@
 	<atom:link href="https://news.antiwar.com/feed/?paged=36" rel="self" type="application/rss+xml" />
 	<link>https://news.antiwar.com</link>
 	<description>Original and up-to-date news</description>
-	<lastBuildDate>Wed, 07 Oct 2026 19:52:58 +0000</lastBuildDate>
+	<lastBuildDate>Wed, 07 Oct 2026 20:17:59 +0000</lastBuildDate>
 	<language>en-US</language>
 	<sy:updatePeriod>
 	hourly	</sy:updatePeriod>
@@ -20,6 +20,25 @@
 	1	</sy:updateFrequency>
 	<generator>https://wordpress.org/?v=7.1.5</generator>
 <site xmlns="com-wordpress:feed-additions:1">63342337</site>	<item>
+		<title>&#8216;Massive&#8217; Russian Attack on Ukraine Kills at Least 25</title>
+		<link>https://news.antiwar.com/2026/10/07/massive-russian-attack-on-ukraine-kills-at-least-25/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=massive-russian-attack-on-ukraine-kills-at-least-25</link>
+					<comments>https://news.antiwar.com/2026/10/07/massive-russian-attack-on-ukraine-kills-at-least-25/#comments</comments>
+		
+		<dc:creator><![CDATA[Dave DeCamp]]></dc:creator>
+		<pubDate>Wed, 07 Oct 2026 20:17:48 +0000</pubDate>
+				<category><![CDATA[News]]></category>
+		<category><![CDATA[Russia]]></category>
+		<category><![CDATA[Ukraine]]></category>
+		<guid isPermaLink="false">https://news.antiwar.com/?p=176259</guid>
+
+					<description><![CDATA[At least 25 civilians were killed during a major Russian bombardment across Ukraine on Wednesday, according to Ukrainian officials, strikes that came a day after Ukrainian forces launched nearly 900 drones into Russia. The majority of the dead were killed by strikes that hit an apartment block in Pryluky, a city in Ukraine&#8217;s northern Chernihiv [&#8230;]]]></description>
+		
+					<wfw:commentRss>https://news.antiwar.com/2026/10/07/massive-russian-attack-on-ukraine-kills-at-least-25/feed/</wfw:commentRss>
+			<slash:comments>16</slash:comments>
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">176259</post-id>	</item>
+		<item>
 		<title>Israeli Forces Shoot and Wound Another Civilian in Southwest Syria</title>
 		<link>https://news.antiwar.com/2026/10/07/israeli-forces-shoot-and-wound-another-civilian-in-southwest-syria/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=israeli-forces-shoot-and-wound-another-civilian-in-southwest-syria</link>
 					<comments>https://news.antiwar.com/2026/10/07/israeli-forces-shoot-and-wound-another-civilian-in-southwest-syria/#respond</comments>
@@ -192,24 +211,5 @@
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">176222</post-id>	</item>
-		<item>
-		<title>Israeli Attacks in Gaza Kill at Least Two Palestinians as IDF Continues Constant Ceasefire Violations</title>
-		<link>https://news.antiwar.com/2026/10/06/israeli-attacks-in-gaza-kill-at-least-two-palestinians-as-idf-continues-constant-ceasefire-violations/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=israeli-attacks-in-gaza-kill-at-least-two-palestinians-as-idf-continues-constant-ceasefire-violations</link>
-					<comments>https://news.antiwar.com/2026/10/06/israeli-attacks-in-gaza-kill-at-least-two-palestinians-as-idf-continues-constant-ceasefire-violations/#comments</comments>
-		
-		<dc:creator><![CDATA[Dave DeCamp]]></dc:creator>
-		<pubDate>Tue, 06 Oct 2026 16:30:02 +0000</pubDate>
-				<category><![CDATA[News]]></category>
-		<category><![CDATA[Gaza]]></category>
-		<category><![CDATA[Israel]]></category>
-		<guid isPermaLink="false">https://news.antiwar.com/?p=176219</guid>
-
-					<description><![CDATA[Israeli attacks in Gaza on Tuesday have killed at least two Palestinians, according to reports from the Strip, as the IDF continues its constant violations of the US-backed ceasefire deal that was signed nearly a year ago. The Palestinian news agency WAFA reported that a young man, identified as Mohammed al-Yazji, was killed by an [&#8230;]]]></description>
-		
-					<wfw:commentRss>https://news.antiwar.com/2026/10/06/israeli-attacks-in-gaza-kill-at-least-two-palestinians-as-idf-continues-constant-ceasefire-violations/feed/</wfw:commentRss>
-			<slash:comments>2</slash:comments>
-		
-		
-		<post-id xmlns="com-wordpress:feed-additions:1">176219</post-id>	</item>
 	</channel>
 </rss>

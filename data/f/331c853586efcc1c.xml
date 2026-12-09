@@ -12,7 +12,7 @@
 	<atom:link href="https://news.antiwar.com/feed/?paged=79" rel="self" type="application/rss+xml" />
 	<link>https://news.antiwar.com</link>
 	<description>Original and up-to-date news</description>
-	<lastBuildDate>Tue, 21 Jul 2026 16:58:56 +0000</lastBuildDate>
+	<lastBuildDate>Tue, 21 Jul 2026 17:19:36 +0000</lastBuildDate>
 	<language>en-US</language>
 	<sy:updatePeriod>
 	hourly	</sy:updatePeriod>
@@ -20,6 +20,25 @@
 	1	</sy:updateFrequency>
 	<generator>https://wordpress.org/?v=7.1.5</generator>
 <site xmlns="com-wordpress:feed-additions:1">63342337</site>	<item>
+		<title>&#8216;The Current Situation Is Best&#8217;: Smotrich Says Israel Has No Interest in Joining US Attacks on Iran</title>
+		<link>https://news.antiwar.com/2026/07/21/the-current-situation-is-best-for-us-smotrich-says-israel-has-no-interest-in-joining-us-attacks-on-iran/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=the-current-situation-is-best-for-us-smotrich-says-israel-has-no-interest-in-joining-us-attacks-on-iran</link>
+					<comments>https://news.antiwar.com/2026/07/21/the-current-situation-is-best-for-us-smotrich-says-israel-has-no-interest-in-joining-us-attacks-on-iran/#comments</comments>
+		
+		<dc:creator><![CDATA[Dave DeCamp]]></dc:creator>
+		<pubDate>Tue, 21 Jul 2026 17:18:57 +0000</pubDate>
+				<category><![CDATA[News]]></category>
+		<category><![CDATA[Iran]]></category>
+		<category><![CDATA[Israel]]></category>
+		<guid isPermaLink="false">https://news.antiwar.com/?p=174276</guid>
+
+					<description><![CDATA[Israeli Finance Minister Bezalel Smotrich on Tuesday said it was &#8220;best&#8221; for Israel to stay out of the current conflict between the US and Iran, as the US continues bombing the Islamic Republic, and Iranian missiles and drones continue to target bases in Arab states across the region but have so far spared Israel. &#8220;The [&#8230;]]]></description>
+		
+					<wfw:commentRss>https://news.antiwar.com/2026/07/21/the-current-situation-is-best-for-us-smotrich-says-israel-has-no-interest-in-joining-us-attacks-on-iran/feed/</wfw:commentRss>
+			<slash:comments>20</slash:comments>
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">174276</post-id>	</item>
+		<item>
 		<title>Israeli Airstrike in Gaza Kills Family of Six as They Sleep</title>
 		<link>https://news.antiwar.com/2026/07/21/israeli-airstrike-in-gaza-kills-family-of-six-as-they-sleep/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=israeli-airstrike-in-gaza-kills-family-of-six-as-they-sleep</link>
 					<comments>https://news.antiwar.com/2026/07/21/israeli-airstrike-in-gaza-kills-family-of-six-as-they-sleep/#comments</comments>
@@ -190,24 +209,5 @@
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">174223</post-id>	</item>
-		<item>
-		<title>Yemeni Forces Announce Maritime Blockade on Saudi Arabia</title>
-		<link>https://news.antiwar.com/2026/07/20/yemeni-forces-announce-maritime-blockade-on-saudi-arabia/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=yemeni-forces-announce-maritime-blockade-on-saudi-arabia</link>
-					<comments>https://news.antiwar.com/2026/07/20/yemeni-forces-announce-maritime-blockade-on-saudi-arabia/#comments</comments>
-		
-		<dc:creator><![CDATA[Dave DeCamp]]></dc:creator>
-		<pubDate>Mon, 20 Jul 2026 16:56:53 +0000</pubDate>
-				<category><![CDATA[News]]></category>
-		<category><![CDATA[Saudi Arabia]]></category>
-		<category><![CDATA[Yemen]]></category>
-		<guid isPermaLink="false">https://news.antiwar.com/?p=174222</guid>
-
-					<description><![CDATA[Yemen&#8217;s Houthis, officially known as Ansar Allah, announced on Monday that its forces were imposing a maritime blockade on Saudi Arabia, a move that came a week after the Saudis bombed the Sanaa International Airport in Yemen. Ansar Allah military spokesman Yahya Saree said the blockade was a response to the long-standing Saudi blockade on [&#8230;]]]></description>
-		
-					<wfw:commentRss>https://news.antiwar.com/2026/07/20/yemeni-forces-announce-maritime-blockade-on-saudi-arabia/feed/</wfw:commentRss>
-			<slash:comments>4</slash:comments>
-		
-		
-		<post-id xmlns="com-wordpress:feed-additions:1">174222</post-id>	</item>
 	</channel>
 </rss>

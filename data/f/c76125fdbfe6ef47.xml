@@ -12,7 +12,7 @@
 	<atom:link href="https://news.antiwar.com/feed/?paged=31" rel="self" type="application/rss+xml" />
 	<link>https://news.antiwar.com</link>
 	<description>Original and up-to-date news</description>
-	<lastBuildDate>Thu, 15 Oct 2026 20:52:03 +0000</lastBuildDate>
+	<lastBuildDate>Thu, 15 Oct 2026 21:41:16 +0000</lastBuildDate>
 	<language>en-US</language>
 	<sy:updatePeriod>
 	hourly	</sy:updatePeriod>
@@ -20,6 +20,25 @@
 	1	</sy:updateFrequency>
 	<generator>https://wordpress.org/?v=7.1.5</generator>
 <site xmlns="com-wordpress:feed-additions:1">63342337</site>	<item>
+		<title>Ukraine Hits Russian Oil Refinery as Zelensky Says He&#8217;s &#8216;Done&#8217; With Trump&#8217;s Energy Truce</title>
+		<link>https://news.antiwar.com/2026/10/15/ukraine-hits-russian-oil-refinery-as-zelensky-says-hes-done-with-trumps-energy-truce/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=ukraine-hits-russian-oil-refinery-as-zelensky-says-hes-done-with-trumps-energy-truce</link>
+					<comments>https://news.antiwar.com/2026/10/15/ukraine-hits-russian-oil-refinery-as-zelensky-says-hes-done-with-trumps-energy-truce/#comments</comments>
+		
+		<dc:creator><![CDATA[Dave DeCamp]]></dc:creator>
+		<pubDate>Thu, 15 Oct 2026 21:41:08 +0000</pubDate>
+				<category><![CDATA[News]]></category>
+		<category><![CDATA[Russia]]></category>
+		<category><![CDATA[Ukraine]]></category>
+		<guid isPermaLink="false">https://news.antiwar.com/?p=176479</guid>
+
+					<description><![CDATA[A Ukrainian drone attack hit an oil refinery inside Russia on Thursday as Ukrainian President Volodymyr Zelensky said that he was &#8220;done&#8221; with an energy ceasefire that was announced by President Trump on Sunday. While there was never any real truce agreement between the two sides, Ukraine did appear to refrain from hitting Russian refineries [&#8230;]]]></description>
+		
+					<wfw:commentRss>https://news.antiwar.com/2026/10/15/ukraine-hits-russian-oil-refinery-as-zelensky-says-hes-done-with-trumps-energy-truce/feed/</wfw:commentRss>
+			<slash:comments>26</slash:comments>
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">176479</post-id>	</item>
+		<item>
 		<title>Israel Cuts Off Commercial Goods From Entering Gaza as It Continues Attacks</title>
 		<link>https://news.antiwar.com/2026/10/15/israel-cuts-off-commercial-goods-from-entering-gaza-as-it-continues-attacks/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=israel-cuts-off-commercial-goods-from-entering-gaza-as-it-continues-attacks</link>
 					<comments>https://news.antiwar.com/2026/10/15/israel-cuts-off-commercial-goods-from-entering-gaza-as-it-continues-attacks/#comments</comments>
@@ -188,25 +207,5 @@
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">176437</post-id>	</item>
-		<item>
-		<title>Israeli Troops Expel Shepherds, Damage Water Tank in Southwest Syria</title>
-		<link>https://news.antiwar.com/2026/10/14/israeli-troops-expel-shepherds-damage-water-tank-in-southwest-syria/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=israeli-troops-expel-shepherds-damage-water-tank-in-southwest-syria</link>
-					<comments>https://news.antiwar.com/2026/10/14/israeli-troops-expel-shepherds-damage-water-tank-in-southwest-syria/#respond</comments>
-		
-		<dc:creator><![CDATA[Jason Ditz]]></dc:creator>
-		<pubDate>Wed, 14 Oct 2026 18:29:07 +0000</pubDate>
-				<category><![CDATA[News]]></category>
-		<category><![CDATA[Israel]]></category>
-		<category><![CDATA[Quneitra]]></category>
-		<category><![CDATA[Syria]]></category>
-		<guid isPermaLink="false">https://news.antiwar.com/?p=176435</guid>
-
-					<description><![CDATA[Israeli troops continued cross-border operations into southwest Syria’s Quneitra and Daraa Governorates again today, harassing civilians and damaging and confiscating private property in the areas. Troops backed by eight military vehicles entered the area west of Mazraat al-Hanout, in Quneitra’s countryside, expelling a number of shepherds from the area, and opening fire on a civilian [&#8230;]]]></description>
-		
-					<wfw:commentRss>https://news.antiwar.com/2026/10/14/israeli-troops-expel-shepherds-damage-water-tank-in-southwest-syria/feed/</wfw:commentRss>
-			<slash:comments>0</slash:comments>
-		
-		
-		<post-id xmlns="com-wordpress:feed-additions:1">176435</post-id>	</item>
 	</channel>
 </rss>

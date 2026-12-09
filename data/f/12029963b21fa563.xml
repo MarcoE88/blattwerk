@@ -12,7 +12,7 @@
 	<atom:link href="https://news.antiwar.com/feed/?paged=51" rel="self" type="application/rss+xml" />
 	<link>https://news.antiwar.com</link>
 	<description>Original and up-to-date news</description>
-	<lastBuildDate>Wed, 09 Sep 2026 21:11:34 +0000</lastBuildDate>
+	<lastBuildDate>Wed, 09 Sep 2026 22:54:53 +0000</lastBuildDate>
 	<language>en-US</language>
 	<sy:updatePeriod>
 	hourly	</sy:updatePeriod>
@@ -20,6 +20,25 @@
 	1	</sy:updateFrequency>
 	<generator>https://wordpress.org/?v=7.1.5</generator>
 <site xmlns="com-wordpress:feed-additions:1">63342337</site>	<item>
+		<title>Death Toll in US-Backed Saudi Strike on Yemen Prison Rises to 23</title>
+		<link>https://news.antiwar.com/2026/09/09/death-toll-in-us-backed-saudi-strike-on-yemen-prison-rises-to-23/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=death-toll-in-us-backed-saudi-strike-on-yemen-prison-rises-to-23</link>
+					<comments>https://news.antiwar.com/2026/09/09/death-toll-in-us-backed-saudi-strike-on-yemen-prison-rises-to-23/#comments</comments>
+		
+		<dc:creator><![CDATA[Dave DeCamp]]></dc:creator>
+		<pubDate>Wed, 09 Sep 2026 22:16:32 +0000</pubDate>
+				<category><![CDATA[News]]></category>
+		<category><![CDATA[Saudi Arabia]]></category>
+		<category><![CDATA[Yemen]]></category>
+		<guid isPermaLink="false">https://news.antiwar.com/?p=175575</guid>
+
+					<description><![CDATA[The death toll in the September 7 Saudi strike on a prison in Yemen&#8217;s northern al-Jawf province has risen to 23 as rescue workers have pulled more bodies out of the rubble, The Associated Press reported on Wednesday. Initial reports said that at least seven people, including a child, were killed by the airstrike, but [&#8230;]]]></description>
+		
+					<wfw:commentRss>https://news.antiwar.com/2026/09/09/death-toll-in-us-backed-saudi-strike-on-yemen-prison-rises-to-23/feed/</wfw:commentRss>
+			<slash:comments>2</slash:comments>
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">175575</post-id>	</item>
+		<item>
 		<title>Report: Pakistan Likely To Carry Out Airstrikes in Yemen at Saudi Request</title>
 		<link>https://news.antiwar.com/2026/09/09/report-pakistan-likely-to-carry-out-airstrikes-in-yemen-at-saudi-request/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=report-pakistan-likely-to-carry-out-airstrikes-in-yemen-at-saudi-request</link>
 					<comments>https://news.antiwar.com/2026/09/09/report-pakistan-likely-to-carry-out-airstrikes-in-yemen-at-saudi-request/#comments</comments>
@@ -187,24 +206,5 @@
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">175539</post-id>	</item>
-		<item>
-		<title>Israeli Attacks in Gaza Kill at Least One Palestinian, Wound 15 Others</title>
-		<link>https://news.antiwar.com/2026/09/08/israeli-attacks-in-gaza-kill-at-least-one-palestinian-wound-15-others/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=israeli-attacks-in-gaza-kill-at-least-one-palestinian-wound-15-others</link>
-					<comments>https://news.antiwar.com/2026/09/08/israeli-attacks-in-gaza-kill-at-least-one-palestinian-wound-15-others/#comments</comments>
-		
-		<dc:creator><![CDATA[Dave DeCamp]]></dc:creator>
-		<pubDate>Tue, 08 Sep 2026 19:08:49 +0000</pubDate>
-				<category><![CDATA[News]]></category>
-		<category><![CDATA[Gaza]]></category>
-		<category><![CDATA[Israel]]></category>
-		<guid isPermaLink="false">https://news.antiwar.com/?p=175536</guid>
-
-					<description><![CDATA[Israeli attacks in Gaza on Tuesday killed at least one Palestinian and wounded 15 others, the Palestinian news agency WAFA has reported, as the IDF continues its constant violations of the US-backed ceasefire deal. Sources at the al-Awda Hospital told WAFA that the body of one slain Palestinian and 11 injured people were brought to [&#8230;]]]></description>
-		
-					<wfw:commentRss>https://news.antiwar.com/2026/09/08/israeli-attacks-in-gaza-kill-at-least-one-palestinian-wound-15-others/feed/</wfw:commentRss>
-			<slash:comments>3</slash:comments>
-		
-		
-		<post-id xmlns="com-wordpress:feed-additions:1">175536</post-id>	</item>
 	</channel>
 </rss>

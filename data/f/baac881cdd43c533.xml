@@ -20,6 +20,26 @@
 	1	</sy:updateFrequency>
 	<generator>https://wordpress.org/?v=7.1.5</generator>
 <site xmlns="com-wordpress:feed-additions:1">63342337</site>	<item>
+		<title>Lebanese President: UNIFIL Replacement Must Be Under UN Banner</title>
+		<link>https://news.antiwar.com/2026/11/24/lebanese-president-unifil-replacement-must-be-under-un-banner/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=lebanese-president-unifil-replacement-must-be-under-un-banner</link>
+					<comments>https://news.antiwar.com/2026/11/24/lebanese-president-unifil-replacement-must-be-under-un-banner/#comments</comments>
+		
+		<dc:creator><![CDATA[Jason Ditz]]></dc:creator>
+		<pubDate>Tue, 24 Nov 2026 19:13:57 +0000</pubDate>
+				<category><![CDATA[News]]></category>
+		<category><![CDATA[Israel]]></category>
+		<category><![CDATA[Lebanon]]></category>
+		<category><![CDATA[UNIFIL]]></category>
+		<guid isPermaLink="false">https://news.antiwar.com/?p=177432</guid>
+
+					<description><![CDATA[Lebanese President Joseph Aoun seems to be further complicating the discussions regarding what, if anything, is going to replace the UN Interim Force in Lebanon (UNIFIL) when it’s mandate ends at the end of December. Aoun is now saying any replacement will need to also fly the UN flag. It’s not clear, in context, exactly [&#8230;]]]></description>
+		
+					<wfw:commentRss>https://news.antiwar.com/2026/11/24/lebanese-president-unifil-replacement-must-be-under-un-banner/feed/</wfw:commentRss>
+			<slash:comments>2</slash:comments>
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">177432</post-id>	</item>
+		<item>
 		<title>Israel Steps Up Strikes Across Southern Lebanon, Home Destruction Surges</title>
 		<link>https://news.antiwar.com/2026/11/24/israel-steps-up-strikes-across-southern-lebanon-home-destruction-surges/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=israel-steps-up-strikes-across-southern-lebanon-home-destruction-surges</link>
 					<comments>https://news.antiwar.com/2026/11/24/israel-steps-up-strikes-across-southern-lebanon-home-destruction-surges/#comments</comments>
@@ -187,26 +207,5 @@
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">177394</post-id>	</item>
-		<item>
-		<title>Zelensky Takes Credit for Attack on Russian Warship in Libyan Port of Benghazi</title>
-		<link>https://news.antiwar.com/2026/11/23/zelensky-takes-credit-for-attack-on-russian-warship-in-libyan-port-of-benghazi/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=zelensky-takes-credit-for-attack-on-russian-warship-in-libyan-port-of-benghazi</link>
-					<comments>https://news.antiwar.com/2026/11/23/zelensky-takes-credit-for-attack-on-russian-warship-in-libyan-port-of-benghazi/#comments</comments>
-		
-		<dc:creator><![CDATA[Dave DeCamp]]></dc:creator>
-		<pubDate>Mon, 23 Nov 2026 18:18:23 +0000</pubDate>
-				<category><![CDATA[News]]></category>
-		<category><![CDATA[Libya]]></category>
-		<category><![CDATA[Russia]]></category>
-		<category><![CDATA[Ukraine]]></category>
-		<guid isPermaLink="false">https://news.antiwar.com/?p=177389</guid>
-
-					<description><![CDATA[Ukrainian President Volodymyr Zelensky on Monday said Ukrainian forces were responsible for what he called an &#8220;exemplary operation&#8221; targeting a Russian warship docked in the Libyan port of Benghazi and a separate drone attack on a Russian cargo ship off the Libyan coast. Zelensky said that the Russian warship, the Merkury, was sunk in the [&#8230;]]]></description>
-		
-					<wfw:commentRss>https://news.antiwar.com/2026/11/23/zelensky-takes-credit-for-attack-on-russian-warship-in-libyan-port-of-benghazi/feed/</wfw:commentRss>
-			<slash:comments>39</slash:comments>
-		
-		<enclosure url="https://news.antiwar.com/wp-content/uploads/2026/11/Libya-Drone.mp4" length="1983295" type="video/mp4" />
-
-		<post-id xmlns="com-wordpress:feed-additions:1">177389</post-id>	</item>
 	</channel>
 </rss>

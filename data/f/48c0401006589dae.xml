@@ -12,7 +12,7 @@
 	<atom:link href="https://news.antiwar.com/feed/?paged=7" rel="self" type="application/rss+xml" />
 	<link>https://news.antiwar.com</link>
 	<description>Original and up-to-date news</description>
-	<lastBuildDate>Sun, 29 Nov 2026 20:00:18 +0000</lastBuildDate>
+	<lastBuildDate>Sun, 29 Nov 2026 20:46:35 +0000</lastBuildDate>
 	<language>en-US</language>
 	<sy:updatePeriod>
 	hourly	</sy:updatePeriod>
@@ -20,6 +20,24 @@
 	1	</sy:updateFrequency>
 	<generator>https://wordpress.org/?v=7.1.5</generator>
 <site xmlns="com-wordpress:feed-additions:1">63342337</site>	<item>
+		<title>Bessent Mocks Iranian Efforts To Conserve Energy Amid US Blockade and Escalating Sanctions</title>
+		<link>https://news.antiwar.com/2026/11/29/bessent-mocks-iranian-efforts-to-conserve-energy-amid-us-blockade-and-escalating-sanctions/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=bessent-mocks-iranian-efforts-to-conserve-energy-amid-us-blockade-and-escalating-sanctions</link>
+					<comments>https://news.antiwar.com/2026/11/29/bessent-mocks-iranian-efforts-to-conserve-energy-amid-us-blockade-and-escalating-sanctions/#comments</comments>
+		
+		<dc:creator><![CDATA[Dave DeCamp]]></dc:creator>
+		<pubDate>Sun, 29 Nov 2026 20:46:27 +0000</pubDate>
+				<category><![CDATA[News]]></category>
+		<category><![CDATA[Iran]]></category>
+		<guid isPermaLink="false">https://news.antiwar.com/?p=177506</guid>
+
+					<description><![CDATA[US Treasury Secretary Scott Bessent on Friday mocked Iranian President Masoud Pezeshkian&#8217;s efforts to encourage Iranians to conserve energy as Iran&#8217;s civilian population faces shortages due to the US blockade and escalating economic sanctions. &#8220;Good job, guys. Have a wonderful winter,&#8221; Bessent wrote on X in response to a report about footage aired by Iranian [&#8230;]]]></description>
+		
+					<wfw:commentRss>https://news.antiwar.com/2026/11/29/bessent-mocks-iranian-efforts-to-conserve-energy-amid-us-blockade-and-escalating-sanctions/feed/</wfw:commentRss>
+			<slash:comments>13</slash:comments>
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">177506</post-id>	</item>
+		<item>
 		<title>US Bombs Chinese-Owned Bulk Carrier That It Says Attempted To Run Iran Blockade</title>
 		<link>https://news.antiwar.com/2026/11/29/us-bombs-chinese-owned-bulk-carrier-that-it-says-attempted-to-run-iran-blockade/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=us-bombs-chinese-owned-bulk-carrier-that-it-says-attempted-to-run-iran-blockade</link>
 					<comments>https://news.antiwar.com/2026/11/29/us-bombs-chinese-owned-bulk-carrier-that-it-says-attempted-to-run-iran-blockade/#comments</comments>
@@ -189,24 +207,5 @@
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">177467</post-id>	</item>
-		<item>
-		<title>Yemen&#8217;s Ansar Allah Strikes Saudi Arabia&#8217;s Largest Oil Refinery</title>
-		<link>https://news.antiwar.com/2026/11/25/yemens-ansar-allah-strikes-saudi-arabias-largest-oil-refinery/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=yemens-ansar-allah-strikes-saudi-arabias-largest-oil-refinery</link>
-					<comments>https://news.antiwar.com/2026/11/25/yemens-ansar-allah-strikes-saudi-arabias-largest-oil-refinery/#comments</comments>
-		
-		<dc:creator><![CDATA[Dave DeCamp]]></dc:creator>
-		<pubDate>Wed, 25 Nov 2026 21:11:12 +0000</pubDate>
-				<category><![CDATA[News]]></category>
-		<category><![CDATA[Saudi Arabia]]></category>
-		<category><![CDATA[Yemen]]></category>
-		<guid isPermaLink="false">https://news.antiwar.com/?p=177464</guid>
-
-					<description><![CDATA[Ansar Allah, also known as the Houthis, announced on Wednesday that its forces struck Saudi Arabia&#8217;s Ras Tanura oil refinery, the largest in the country, as Riyadh continues to struggle to repel attacks from Yemen. Satellite imagery shows thick black smoke billowing over the refinery, while Turki Al-Maliki, spokesman for the Saudi coalition executing the [&#8230;]]]></description>
-		
-					<wfw:commentRss>https://news.antiwar.com/2026/11/25/yemens-ansar-allah-strikes-saudi-arabias-largest-oil-refinery/feed/</wfw:commentRss>
-			<slash:comments>6</slash:comments>
-		
-		
-		<post-id xmlns="com-wordpress:feed-additions:1">177464</post-id>	</item>
 	</channel>
 </rss>

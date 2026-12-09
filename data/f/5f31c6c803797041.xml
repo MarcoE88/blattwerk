@@ -12,7 +12,7 @@
 	<atom:link href="https://news.antiwar.com/feed/?paged=14" rel="self" type="application/rss+xml" />
 	<link>https://news.antiwar.com</link>
 	<description>Original and up-to-date news</description>
-	<lastBuildDate>Tue, 17 Nov 2026 01:58:23 +0000</lastBuildDate>
+	<lastBuildDate>Tue, 17 Nov 2026 03:37:35 +0000</lastBuildDate>
 	<language>en-US</language>
 	<sy:updatePeriod>
 	hourly	</sy:updatePeriod>
@@ -20,6 +20,26 @@
 	1	</sy:updateFrequency>
 	<generator>https://wordpress.org/?v=7.1.5</generator>
 <site xmlns="com-wordpress:feed-additions:1">63342337</site>	<item>
+		<title>Two Detained as Israel Steps Up Raids on Southwest Syria</title>
+		<link>https://news.antiwar.com/2026/11/16/two-detained-as-israel-steps-up-raids-on-southwest-syria/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=two-detained-as-israel-steps-up-raids-on-southwest-syria</link>
+					<comments>https://news.antiwar.com/2026/11/16/two-detained-as-israel-steps-up-raids-on-southwest-syria/#respond</comments>
+		
+		<dc:creator><![CDATA[Jason Ditz]]></dc:creator>
+		<pubDate>Mon, 16 Nov 2026 20:00:44 +0000</pubDate>
+				<category><![CDATA[News]]></category>
+		<category><![CDATA[Israel]]></category>
+		<category><![CDATA[Quneitra]]></category>
+		<category><![CDATA[Syria]]></category>
+		<guid isPermaLink="false">https://news.antiwar.com/?p=177214</guid>
+
+					<description><![CDATA[Weekend raids against the Quneitra town of Jbata al-Khashab saw Israeli forces searching multiple civilian homes and detaining at least three civilians. One of the three was released almost immediately, but the other two remain in custody, their fates unknown. As is generally the case with such detentions, the IDF did not issue any statement [&#8230;]]]></description>
+		
+					<wfw:commentRss>https://news.antiwar.com/2026/11/16/two-detained-as-israel-steps-up-raids-on-southwest-syria/feed/</wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">177214</post-id>	</item>
+		<item>
 		<title>Israel Launches Overnight Raid on South Lebanon Town, Captures Two Brothers</title>
 		<link>https://news.antiwar.com/2026/11/16/israel-launches-overnight-raid-on-south-lebanon-town-captures-two-brothers/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=israel-launches-overnight-raid-on-south-lebanon-town-captures-two-brothers</link>
 					<comments>https://news.antiwar.com/2026/11/16/israel-launches-overnight-raid-on-south-lebanon-town-captures-two-brothers/#comments</comments>
@@ -181,24 +201,5 @@
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">177178</post-id>	</item>
-		<item>
-		<title>Putin Rejects Idea of Demilitarized &#8216;Grey Zones&#8217; as Part of Ukraine Settlement</title>
-		<link>https://news.antiwar.com/2026/11/12/putin-rejects-idea-of-demilitarized-grey-zones-as-part-of-ukraine-settlement/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=putin-rejects-idea-of-demilitarized-grey-zones-as-part-of-ukraine-settlement</link>
-					<comments>https://news.antiwar.com/2026/11/12/putin-rejects-idea-of-demilitarized-grey-zones-as-part-of-ukraine-settlement/#comments</comments>
-		
-		<dc:creator><![CDATA[Dave DeCamp]]></dc:creator>
-		<pubDate>Fri, 13 Nov 2026 01:10:35 +0000</pubDate>
-				<category><![CDATA[News]]></category>
-		<category><![CDATA[Russia]]></category>
-		<category><![CDATA[Ukraine]]></category>
-		<guid isPermaLink="false">https://news.antiwar.com/?p=177169</guid>
-
-					<description><![CDATA[Russian President Vladimir Putin on Thursday rejected the idea of establishing demilitarized &#8220;grey zones&#8221; as part of a potential Ukraine peace deal and restated his long-standing objection to a Western troop presence in Ukraine. Putin made the comments at the opening of a meeting with US envoy Steve Witkoff and President Trump&#8217;s son-in-law, Jared Kushner, [&#8230;]]]></description>
-		
-					<wfw:commentRss>https://news.antiwar.com/2026/11/12/putin-rejects-idea-of-demilitarized-grey-zones-as-part-of-ukraine-settlement/feed/</wfw:commentRss>
-			<slash:comments>100</slash:comments>
-		
-		
-		<post-id xmlns="com-wordpress:feed-additions:1">177169</post-id>	</item>
 	</channel>
 </rss>

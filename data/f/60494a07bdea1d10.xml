@@ -12,7 +12,7 @@
 	<atom:link href="https://news.antiwar.com/feed/?paged=55" rel="self" type="application/rss+xml" />
 	<link>https://news.antiwar.com</link>
 	<description>Original and up-to-date news</description>
-	<lastBuildDate>Wed, 02 Sep 2026 17:09:13 +0000</lastBuildDate>
+	<lastBuildDate>Wed, 02 Sep 2026 17:50:35 +0000</lastBuildDate>
 	<language>en-US</language>
 	<sy:updatePeriod>
 	hourly	</sy:updatePeriod>
@@ -20,6 +20,25 @@
 	1	</sy:updateFrequency>
 	<generator>https://wordpress.org/?v=7.1.5</generator>
 <site xmlns="com-wordpress:feed-additions:1">63342337</site>	<item>
+		<title>Israeli Defense Minister Says Ethnic Cleansing Is the Only &#8216;Real Solution&#8217; for Gaza</title>
+		<link>https://news.antiwar.com/2026/09/02/israeli-defense-minister-says-ethnic-cleansing-is-the-only-real-solution-for-gaza/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=israeli-defense-minister-says-ethnic-cleansing-is-the-only-real-solution-for-gaza</link>
+					<comments>https://news.antiwar.com/2026/09/02/israeli-defense-minister-says-ethnic-cleansing-is-the-only-real-solution-for-gaza/#comments</comments>
+		
+		<dc:creator><![CDATA[Dave DeCamp]]></dc:creator>
+		<pubDate>Wed, 02 Sep 2026 17:50:26 +0000</pubDate>
+				<category><![CDATA[News]]></category>
+		<category><![CDATA[Gaza]]></category>
+		<category><![CDATA[Israel]]></category>
+		<guid isPermaLink="false">https://news.antiwar.com/?p=175399</guid>
+
+					<description><![CDATA[Israeli Defense Minister Israel Katz said on Wednesday that the only &#8220;real solution&#8221; for Gaza was the ethnic cleansing of the Palestinian population, which he calls &#8220;migration,&#8221; and vowed that Israel will achieve this goal. &#8220;There is no real solution for Gaza in the end without migration,&#8221; Katz told reporters at a conference hosted by [&#8230;]]]></description>
+		
+					<wfw:commentRss>https://news.antiwar.com/2026/09/02/israeli-defense-minister-says-ethnic-cleansing-is-the-only-real-solution-for-gaza/feed/</wfw:commentRss>
+			<slash:comments>40</slash:comments>
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">175399</post-id>	</item>
+		<item>
 		<title>Israeli Attacks Kill at Least Two Palestinians in Gaza as IDF Continues Constant Ceasefire Violations</title>
 		<link>https://news.antiwar.com/2026/09/02/israeli-attacks-kill-at-least-two-palestinians-in-gaza-as-idf-continues-constant-ceasefire-violations/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=israeli-attacks-kill-at-least-two-palestinians-in-gaza-as-idf-continues-constant-ceasefire-violations</link>
 					<comments>https://news.antiwar.com/2026/09/02/israeli-attacks-kill-at-least-two-palestinians-in-gaza-as-idf-continues-constant-ceasefire-violations/#comments</comments>
@@ -188,24 +207,5 @@
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">175352</post-id>	</item>
-		<item>
-		<title>Israeli Strikes Kill Four Palestinians, Including Two Children, During Ground Raid in Gaza City</title>
-		<link>https://news.antiwar.com/2026/09/01/israeli-strikes-kill-four-palestinians-including-two-children-during-ground-raid-in-gaza-city/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=israeli-strikes-kill-four-palestinians-including-two-children-during-ground-raid-in-gaza-city</link>
-					<comments>https://news.antiwar.com/2026/09/01/israeli-strikes-kill-four-palestinians-including-two-children-during-ground-raid-in-gaza-city/#comments</comments>
-		
-		<dc:creator><![CDATA[Dave DeCamp]]></dc:creator>
-		<pubDate>Tue, 01 Sep 2026 17:06:46 +0000</pubDate>
-				<category><![CDATA[News]]></category>
-		<category><![CDATA[Gaza]]></category>
-		<category><![CDATA[Israel]]></category>
-		<guid isPermaLink="false">https://news.antiwar.com/?p=175346</guid>
-
-					<description><![CDATA[Israeli strikes pounded Gaza City during a ground raid on Tuesday, killing at least four Palestinians, including two children, as the IDF continues its constant violations of the October 2025 ceasefire deal. Initial Israeli reports said the ground raid may have been carried out by an Israeli-backed Palestinian militia, though Israeli Prime Minister Benjamin Netanyahu [&#8230;]]]></description>
-		
-					<wfw:commentRss>https://news.antiwar.com/2026/09/01/israeli-strikes-kill-four-palestinians-including-two-children-during-ground-raid-in-gaza-city/feed/</wfw:commentRss>
-			<slash:comments>15</slash:comments>
-		
-		
-		<post-id xmlns="com-wordpress:feed-additions:1">175346</post-id>	</item>
 	</channel>
 </rss>

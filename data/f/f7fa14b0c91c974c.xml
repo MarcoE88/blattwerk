@@ -12,7 +12,7 @@
 	<atom:link href="https://news.antiwar.com/feed/?paged=53" rel="self" type="application/rss+xml" />
 	<link>https://news.antiwar.com</link>
 	<description>Original and up-to-date news</description>
-	<lastBuildDate>Sun, 06 Sep 2026 22:48:13 +0000</lastBuildDate>
+	<lastBuildDate>Mon, 07 Sep 2026 17:23:24 +0000</lastBuildDate>
 	<language>en-US</language>
 	<sy:updatePeriod>
 	hourly	</sy:updatePeriod>
@@ -20,6 +20,25 @@
 	1	</sy:updateFrequency>
 	<generator>https://wordpress.org/?v=7.1.5</generator>
 <site xmlns="com-wordpress:feed-additions:1">63342337</site>	<item>
+		<title>Israeli Attacks in Gaza Over 24 Hours Kill at Least Five Palestinians, Including Two Children</title>
+		<link>https://news.antiwar.com/2026/09/07/israeli-attacks-in-gaza-over-24-hours-kill-at-least-five-palestinians-including-two-children/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=israeli-attacks-in-gaza-over-24-hours-kill-at-least-five-palestinians-including-two-children</link>
+					<comments>https://news.antiwar.com/2026/09/07/israeli-attacks-in-gaza-over-24-hours-kill-at-least-five-palestinians-including-two-children/#comments</comments>
+		
+		<dc:creator><![CDATA[Dave DeCamp]]></dc:creator>
+		<pubDate>Mon, 07 Sep 2026 17:23:15 +0000</pubDate>
+				<category><![CDATA[News]]></category>
+		<category><![CDATA[Gaza]]></category>
+		<category><![CDATA[Israel]]></category>
+		<guid isPermaLink="false">https://news.antiwar.com/?p=175485</guid>
+
+					<description><![CDATA[Gaza&#8217;s Health Ministry said on Monday that Israeli attacks over the previous 24-hour period killed at least five Palestinians, including two young children, as the IDF continues its constant violations of the US-backed ceasefire deal. The first child killed on Sunday was Wafaa Aqila, a seven-year-old girl who was killed alongside her father when an [&#8230;]]]></description>
+		
+					<wfw:commentRss>https://news.antiwar.com/2026/09/07/israeli-attacks-in-gaza-over-24-hours-kill-at-least-five-palestinians-including-two-children/feed/</wfw:commentRss>
+			<slash:comments>17</slash:comments>
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">175485</post-id>	</item>
+		<item>
 		<title>US Forces Interdict and Sink Alleged Drug-Linked Boat Near Ecuador for the Fourth Time</title>
 		<link>https://news.antiwar.com/2026/09/06/us-forces-interdict-and-sink-alleged-drug-linked-boat-near-ecuador-for-the-fourth-time/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=us-forces-interdict-and-sink-alleged-drug-linked-boat-near-ecuador-for-the-fourth-time</link>
 					<comments>https://news.antiwar.com/2026/09/06/us-forces-interdict-and-sink-alleged-drug-linked-boat-near-ecuador-for-the-fourth-time/#comments</comments>
@@ -188,23 +207,5 @@
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">175440</post-id>	</item>
-		<item>
-		<title>Ansar Allah Launches Major Attacks Targeting Saudi-Backed Forces in Yemen</title>
-		<link>https://news.antiwar.com/2026/09/03/ansar-allah-launches-major-attacks-targeting-saudi-backed-forces-in-yemen/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=ansar-allah-launches-major-attacks-targeting-saudi-backed-forces-in-yemen</link>
-					<comments>https://news.antiwar.com/2026/09/03/ansar-allah-launches-major-attacks-targeting-saudi-backed-forces-in-yemen/#comments</comments>
-		
-		<dc:creator><![CDATA[Dave DeCamp]]></dc:creator>
-		<pubDate>Thu, 03 Sep 2026 21:03:08 +0000</pubDate>
-				<category><![CDATA[News]]></category>
-		<category><![CDATA[Yemen]]></category>
-		<guid isPermaLink="false">https://news.antiwar.com/?p=175434</guid>
-
-					<description><![CDATA[Yemen&#8217;s Ansar Allah, also known as the Houthis, launched significant strikes on Thursday targeting Saudi-backed forces inside Yemen. Yahya Saree, spokesman for the Ansar Allah-led Yemeni Armed Forces, said that drone attacks targeted &#8220;Saudi enemy gatherings and vehicles on several fronts&#8221; but didn&#8217;t specify exactly where the operations were carried out. Saudi media reported that [&#8230;]]]></description>
-		
-					<wfw:commentRss>https://news.antiwar.com/2026/09/03/ansar-allah-launches-major-attacks-targeting-saudi-backed-forces-in-yemen/feed/</wfw:commentRss>
-			<slash:comments>26</slash:comments>
-		
-		
-		<post-id xmlns="com-wordpress:feed-additions:1">175434</post-id>	</item>
 	</channel>
 </rss>

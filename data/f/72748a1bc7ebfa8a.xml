@@ -12,7 +12,7 @@
 	<atom:link href="https://news.antiwar.com/feed/?paged=13" rel="self" type="application/rss+xml" />
 	<link>https://news.antiwar.com</link>
 	<description>Original and up-to-date news</description>
-	<lastBuildDate>Tue, 17 Nov 2026 19:28:24 +0000</lastBuildDate>
+	<lastBuildDate>Wed, 18 Nov 2026 01:45:18 +0000</lastBuildDate>
 	<language>en-US</language>
 	<sy:updatePeriod>
 	hourly	</sy:updatePeriod>
@@ -20,6 +20,24 @@
 	1	</sy:updateFrequency>
 	<generator>https://wordpress.org/?v=7.1.5</generator>
 <site xmlns="com-wordpress:feed-additions:1">63342337</site>	<item>
+		<title>US Bombs Multiple Locations on Iran&#8217;s Qeshm Island as War Continues To Escalate</title>
+		<link>https://news.antiwar.com/2026/11/17/us-bombs-multiple-locations-on-irans-qeshm-island-as-war-continues-to-escalate/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=us-bombs-multiple-locations-on-irans-qeshm-island-as-war-continues-to-escalate</link>
+					<comments>https://news.antiwar.com/2026/11/17/us-bombs-multiple-locations-on-irans-qeshm-island-as-war-continues-to-escalate/#comments</comments>
+		
+		<dc:creator><![CDATA[Dave DeCamp]]></dc:creator>
+		<pubDate>Tue, 17 Nov 2026 21:06:08 +0000</pubDate>
+				<category><![CDATA[News]]></category>
+		<category><![CDATA[Iran]]></category>
+		<guid isPermaLink="false">https://news.antiwar.com/?p=177257</guid>
+
+					<description><![CDATA[Iranian media reported on Tuesday that US strikes hit &#8220;several locations&#8221; on Iran&#8217;s Qeshm Island, an attack that came after Iran&#8217;s Islamic Revolutionary Guard Corps (IRGC) said it targeted a US radar in Bahrain, as the war continues to escalate. The IRGC said that it targeted the Sheikh Isa Airbase in Bahrain in &#8220;response to [&#8230;]]]></description>
+		
+					<wfw:commentRss>https://news.antiwar.com/2026/11/17/us-bombs-multiple-locations-on-irans-qeshm-island-as-war-continues-to-escalate/feed/</wfw:commentRss>
+			<slash:comments>14</slash:comments>
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">177257</post-id>	</item>
+		<item>
 		<title>As Israeli Incursions Soar, Syrians Fear the ‘Golanizing’ of Quneitra</title>
 		<link>https://news.antiwar.com/2026/11/17/as-israeli-incursions-soar-syrians-fear-the-golanizing-of-quneitra/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=as-israeli-incursions-soar-syrians-fear-the-golanizing-of-quneitra</link>
 					<comments>https://news.antiwar.com/2026/11/17/as-israeli-incursions-soar-syrians-fear-the-golanizing-of-quneitra/#comments</comments>
@@ -187,25 +205,5 @@
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">177213</post-id>	</item>
-		<item>
-		<title>Two Detained as Israel Steps Up Raids on Southwest Syria</title>
-		<link>https://news.antiwar.com/2026/11/16/two-detained-as-israel-steps-up-raids-on-southwest-syria/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=two-detained-as-israel-steps-up-raids-on-southwest-syria</link>
-					<comments>https://news.antiwar.com/2026/11/16/two-detained-as-israel-steps-up-raids-on-southwest-syria/#respond</comments>
-		
-		<dc:creator><![CDATA[Jason Ditz]]></dc:creator>
-		<pubDate>Mon, 16 Nov 2026 20:00:44 +0000</pubDate>
-				<category><![CDATA[News]]></category>
-		<category><![CDATA[Israel]]></category>
-		<category><![CDATA[Quneitra]]></category>
-		<category><![CDATA[Syria]]></category>
-		<guid isPermaLink="false">https://news.antiwar.com/?p=177214</guid>
-
-					<description><![CDATA[Weekend raids against the Quneitra town of Jbata al-Khashab saw Israeli forces searching multiple civilian homes and detaining at least three civilians. One of the three was released almost immediately, but the other two remain in custody, their fates unknown. As is generally the case with such detentions, the IDF did not issue any statement [&#8230;]]]></description>
-		
-					<wfw:commentRss>https://news.antiwar.com/2026/11/16/two-detained-as-israel-steps-up-raids-on-southwest-syria/feed/</wfw:commentRss>
-			<slash:comments>0</slash:comments>
-		
-		
-		<post-id xmlns="com-wordpress:feed-additions:1">177214</post-id>	</item>
 	</channel>
 </rss>

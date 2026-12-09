@@ -12,7 +12,7 @@
 	<atom:link href="https://news.antiwar.com/feed/?paged=50" rel="self" type="application/rss+xml" />
 	<link>https://news.antiwar.com</link>
 	<description>Original and up-to-date news</description>
-	<lastBuildDate>Sun, 13 Sep 2026 16:46:37 +0000</lastBuildDate>
+	<lastBuildDate>Sun, 13 Sep 2026 18:02:19 +0000</lastBuildDate>
 	<language>en-US</language>
 	<sy:updatePeriod>
 	hourly	</sy:updatePeriod>
@@ -20,6 +20,25 @@
 	1	</sy:updateFrequency>
 	<generator>https://wordpress.org/?v=7.1.5</generator>
 <site xmlns="com-wordpress:feed-additions:1">63342337</site>	<item>
+		<title>Israeli Strike on Car in Gaza City Kills Two as IDF Continues Constant Ceasefire Violations</title>
+		<link>https://news.antiwar.com/2026/09/13/israeli-strike-on-car-in-gaza-city-kills-two-as-idf-continues-constant-ceasefire-violations/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=israeli-strike-on-car-in-gaza-city-kills-two-as-idf-continues-constant-ceasefire-violations</link>
+					<comments>https://news.antiwar.com/2026/09/13/israeli-strike-on-car-in-gaza-city-kills-two-as-idf-continues-constant-ceasefire-violations/#comments</comments>
+		
+		<dc:creator><![CDATA[Dave DeCamp]]></dc:creator>
+		<pubDate>Sun, 13 Sep 2026 17:02:26 +0000</pubDate>
+				<category><![CDATA[News]]></category>
+		<category><![CDATA[Gaza]]></category>
+		<category><![CDATA[Israel]]></category>
+		<guid isPermaLink="false">https://news.antiwar.com/?p=175618</guid>
+
+					<description><![CDATA[An Israeli strike on a vehicle in Gaza City killed at least two Palestinians, the Palestinian news agency WAFA has reported, as the IDF continues its constant violations of the US-backed ceasefire deal. The WAFA report said that the car was targeted in the Tal al-Hawa neighborhood of Gaza City, and medical sources told Reuters [&#8230;]]]></description>
+		
+					<wfw:commentRss>https://news.antiwar.com/2026/09/13/israeli-strike-on-car-in-gaza-city-kills-two-as-idf-continues-constant-ceasefire-violations/feed/</wfw:commentRss>
+			<slash:comments>139</slash:comments>
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">175618</post-id>	</item>
+		<item>
 		<title>After Destroying South Lebanon Tunnels, Israel Continues to Shell Surrounding Area</title>
 		<link>https://news.antiwar.com/2026/09/13/after-destroying-south-lebanon-tunnels-israel-continues-to-shell-surrounding-area/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=after-destroying-south-lebanon-tunnels-israel-continues-to-shell-surrounding-area</link>
 					<comments>https://news.antiwar.com/2026/09/13/after-destroying-south-lebanon-tunnels-israel-continues-to-shell-surrounding-area/#comments</comments>
@@ -182,24 +201,5 @@
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">175582</post-id>	</item>
-		<item>
-		<title>Death Toll in US-Backed Saudi Strike on Yemen Prison Rises to 23</title>
-		<link>https://news.antiwar.com/2026/09/09/death-toll-in-us-backed-saudi-strike-on-yemen-prison-rises-to-23/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=death-toll-in-us-backed-saudi-strike-on-yemen-prison-rises-to-23</link>
-					<comments>https://news.antiwar.com/2026/09/09/death-toll-in-us-backed-saudi-strike-on-yemen-prison-rises-to-23/#comments</comments>
-		
-		<dc:creator><![CDATA[Dave DeCamp]]></dc:creator>
-		<pubDate>Wed, 09 Sep 2026 22:16:32 +0000</pubDate>
-				<category><![CDATA[News]]></category>
-		<category><![CDATA[Saudi Arabia]]></category>
-		<category><![CDATA[Yemen]]></category>
-		<guid isPermaLink="false">https://news.antiwar.com/?p=175575</guid>
-
-					<description><![CDATA[The death toll in the September 7 Saudi strike on a prison in Yemen&#8217;s northern al-Jawf province has risen to 23 as rescue workers have pulled more bodies out of the rubble, The Associated Press reported on Wednesday. Initial reports said that at least seven people, including a child, were killed by the airstrike, but [&#8230;]]]></description>
-		
-					<wfw:commentRss>https://news.antiwar.com/2026/09/09/death-toll-in-us-backed-saudi-strike-on-yemen-prison-rises-to-23/feed/</wfw:commentRss>
-			<slash:comments>2</slash:comments>
-		
-		
-		<post-id xmlns="com-wordpress:feed-additions:1">175575</post-id>	</item>
 	</channel>
 </rss>

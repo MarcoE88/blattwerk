@@ -12,7 +12,7 @@
 	<atom:link href="https://news.antiwar.com/feed/?paged=11" rel="self" type="application/rss+xml" />
 	<link>https://news.antiwar.com</link>
 	<description>Original and up-to-date news</description>
-	<lastBuildDate>Fri, 20 Nov 2026 03:28:18 +0000</lastBuildDate>
+	<lastBuildDate>Sun, 22 Nov 2026 18:52:33 +0000</lastBuildDate>
 	<language>en-US</language>
 	<sy:updatePeriod>
 	hourly	</sy:updatePeriod>
@@ -20,6 +20,24 @@
 	1	</sy:updateFrequency>
 	<generator>https://wordpress.org/?v=7.1.5</generator>
 <site xmlns="com-wordpress:feed-additions:1">63342337</site>	<item>
+		<title>Iran&#8217;s IRGC Says It Targeted US Bases in Bahrain With Drone and Missile Attacks</title>
+		<link>https://news.antiwar.com/2026/11/22/irans-irgc-says-it-targeted-us-bases-in-bahrain-with-drone-and-missile-attacks/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=irans-irgc-says-it-targeted-us-bases-in-bahrain-with-drone-and-missile-attacks</link>
+					<comments>https://news.antiwar.com/2026/11/22/irans-irgc-says-it-targeted-us-bases-in-bahrain-with-drone-and-missile-attacks/#comments</comments>
+		
+		<dc:creator><![CDATA[Dave DeCamp]]></dc:creator>
+		<pubDate>Sun, 22 Nov 2026 18:52:25 +0000</pubDate>
+				<category><![CDATA[News]]></category>
+		<category><![CDATA[Iran]]></category>
+		<guid isPermaLink="false">https://news.antiwar.com/?p=177352</guid>
+
+					<description><![CDATA[Iran&#8217;s Islamic Revolutionary Guard Corps (IRGC) said in a statement on Saturday night that its forces launched missile and drone attacks on two US bases in Bahrain in response to US drone incursions and &#8220;broader hostile actions&#8221; by the US military. According to Al Jazeera, Iran said the attacks were also a response to a [&#8230;]]]></description>
+		
+					<wfw:commentRss>https://news.antiwar.com/2026/11/22/irans-irgc-says-it-targeted-us-bases-in-bahrain-with-drone-and-missile-attacks/feed/</wfw:commentRss>
+			<slash:comments>8</slash:comments>
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">177352</post-id>	</item>
+		<item>
 		<title>Israeli Ambassador to Americans: Your Soldiers Will Return to Their Families Once Iran Is &#8216;Defeated&#8217;</title>
 		<link>https://news.antiwar.com/2026/11/19/israeli-ambassador-to-americans-your-soldiers-will-return-to-their-families-once-iran-is-defeated/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=israeli-ambassador-to-americans-your-soldiers-will-return-to-their-families-once-iran-is-defeated</link>
 					<comments>https://news.antiwar.com/2026/11/19/israeli-ambassador-to-americans-your-soldiers-will-return-to-their-families-once-iran-is-defeated/#comments</comments>
@@ -191,23 +209,5 @@
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">177314</post-id>	</item>
-		<item>
-		<title>Report: Pentagon Has Not Disclosed Most US Strikes on Iran in Past Two Months</title>
-		<link>https://news.antiwar.com/2026/11/18/report-pentagon-has-not-disclosed-most-us-strikes-on-iran-in-past-two-months/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=report-pentagon-has-not-disclosed-most-us-strikes-on-iran-in-past-two-months</link>
-					<comments>https://news.antiwar.com/2026/11/18/report-pentagon-has-not-disclosed-most-us-strikes-on-iran-in-past-two-months/#comments</comments>
-		
-		<dc:creator><![CDATA[Dave DeCamp]]></dc:creator>
-		<pubDate>Thu, 19 Nov 2026 01:46:27 +0000</pubDate>
-				<category><![CDATA[News]]></category>
-		<category><![CDATA[Iran]]></category>
-		<guid isPermaLink="false">https://news.antiwar.com/?p=177305</guid>
-
-					<description><![CDATA[While President Trump has claimed this month that the US war with Iran is &#8220;effectively over,&#8221; the US and Iran continue to trade strikes nearly every day, and most of the recent US attacks haven&#8217;t been disclosed by the Pentagon, according to a report from NBC News. Some of the recent US strikes against Iranian [&#8230;]]]></description>
-		
-					<wfw:commentRss>https://news.antiwar.com/2026/11/18/report-pentagon-has-not-disclosed-most-us-strikes-on-iran-in-past-two-months/feed/</wfw:commentRss>
-			<slash:comments>41</slash:comments>
-		
-		
-		<post-id xmlns="com-wordpress:feed-additions:1">177305</post-id>	</item>
 	</channel>
 </rss>

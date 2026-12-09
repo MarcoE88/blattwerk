@@ -12,7 +12,7 @@
 	<atom:link href="https://news.antiwar.com/feed/?paged=46" rel="self" type="application/rss+xml" />
 	<link>https://news.antiwar.com</link>
 	<description>Original and up-to-date news</description>
-	<lastBuildDate>Sun, 20 Sep 2026 19:11:27 +0000</lastBuildDate>
+	<lastBuildDate>Sun, 20 Sep 2026 20:27:57 +0000</lastBuildDate>
 	<language>en-US</language>
 	<sy:updatePeriod>
 	hourly	</sy:updatePeriod>
@@ -20,6 +20,25 @@
 	1	</sy:updateFrequency>
 	<generator>https://wordpress.org/?v=7.1.5</generator>
 <site xmlns="com-wordpress:feed-additions:1">63342337</site>	<item>
+		<title>Israeli Attacks in Gaza Kill at Least Seven Palestinians Over Three Days</title>
+		<link>https://news.antiwar.com/2026/09/20/israeli-attacks-in-gaza-kill-at-least-seven-palestinians-over-three-days/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=israeli-attacks-in-gaza-kill-at-least-seven-palestinians-over-three-days</link>
+					<comments>https://news.antiwar.com/2026/09/20/israeli-attacks-in-gaza-kill-at-least-seven-palestinians-over-three-days/#comments</comments>
+		
+		<dc:creator><![CDATA[Dave DeCamp]]></dc:creator>
+		<pubDate>Sun, 20 Sep 2026 20:27:48 +0000</pubDate>
+				<category><![CDATA[News]]></category>
+		<category><![CDATA[Gaza]]></category>
+		<category><![CDATA[Israel]]></category>
+		<guid isPermaLink="false">https://news.antiwar.com/?p=175803</guid>
+
+					<description><![CDATA[Israeli attacks in Gaza have killed at least seven Palestinians and injured 38, according to numbers from Gaza&#8217;s Health Ministry, as the IDF continues its constant violations of the so-called ceasefire deal that was signed in October 2025. The Health Ministry said on Saturday that over the previous 48-hour period, the IDF had killed at [&#8230;]]]></description>
+		
+					<wfw:commentRss>https://news.antiwar.com/2026/09/20/israeli-attacks-in-gaza-kill-at-least-seven-palestinians-over-three-days/feed/</wfw:commentRss>
+			<slash:comments>5</slash:comments>
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">175803</post-id>	</item>
+		<item>
 		<title>Ukraine Launches Over 1,000 Drones Into Russia as Part of &#8216;Largest Attack&#8217; on Moscow</title>
 		<link>https://news.antiwar.com/2026/09/20/ukraine-launches-over-1000-drones-into-russia-as-part-of-largest-attack-on-moscow/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=ukraine-launches-over-1000-drones-into-russia-as-part-of-largest-attack-on-moscow</link>
 					<comments>https://news.antiwar.com/2026/09/20/ukraine-launches-over-1000-drones-into-russia-as-part-of-largest-attack-on-moscow/#comments</comments>
@@ -180,22 +199,5 @@
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">175760</post-id>	</item>
-		<item>
-		<title>South Korea Considering What Role It Can Play in the Strait of Hormuz</title>
-		<link>https://news.antiwar.com/2026/09/17/south-korea-considering-what-role-it-can-play-in-the-strait-of-hormuz/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=south-korea-considering-what-role-it-can-play-in-the-strait-of-hormuz</link>
-					<comments>https://news.antiwar.com/2026/09/17/south-korea-considering-what-role-it-can-play-in-the-strait-of-hormuz/#comments</comments>
-		
-		<dc:creator><![CDATA[Kyle Anzalone]]></dc:creator>
-		<pubDate>Thu, 17 Sep 2026 15:29:20 +0000</pubDate>
-				<category><![CDATA[News]]></category>
-		<guid isPermaLink="false">https://news.antiwar.com/?p=175755</guid>
-
-					<description><![CDATA[South Korean officials said Seoul is discussing what role the country could play in efforts to secure navigation through the Strait of Hormuz. So far, South Korea has refused to participate in the US war against Iran, drawing President Donald Trump&#8217;s ire.  First Vice Foreign Minister Park Yoon-joo told the National Assembly, &#8220;The government is [&#8230;]]]></description>
-		
-					<wfw:commentRss>https://news.antiwar.com/2026/09/17/south-korea-considering-what-role-it-can-play-in-the-strait-of-hormuz/feed/</wfw:commentRss>
-			<slash:comments>3</slash:comments>
-		
-		
-		<post-id xmlns="com-wordpress:feed-additions:1">175755</post-id>	</item>
 	</channel>
 </rss>

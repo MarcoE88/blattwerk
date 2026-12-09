@@ -12,7 +12,7 @@
 	<atom:link href="https://news.antiwar.com/feed/?paged=28" rel="self" type="application/rss+xml" />
 	<link>https://news.antiwar.com</link>
 	<description>Original and up-to-date news</description>
-	<lastBuildDate>Wed, 21 Oct 2026 18:28:54 +0000</lastBuildDate>
+	<lastBuildDate>Wed, 21 Oct 2026 19:02:50 +0000</lastBuildDate>
 	<language>en-US</language>
 	<sy:updatePeriod>
 	hourly	</sy:updatePeriod>
@@ -20,6 +20,26 @@
 	1	</sy:updateFrequency>
 	<generator>https://wordpress.org/?v=7.1.5</generator>
 <site xmlns="com-wordpress:feed-additions:1">63342337</site>	<item>
+		<title>NATO Deploys Planes, Drones, and Radar Systems to the Black Sea</title>
+		<link>https://news.antiwar.com/2026/10/21/nato-sends-planes-drones-and-radar-systems-to-the-black-sea/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=nato-sends-planes-drones-and-radar-systems-to-the-black-sea</link>
+					<comments>https://news.antiwar.com/2026/10/21/nato-sends-planes-drones-and-radar-systems-to-the-black-sea/#comments</comments>
+		
+		<dc:creator><![CDATA[John Weeks]]></dc:creator>
+		<pubDate>Wed, 21 Oct 2026 19:02:14 +0000</pubDate>
+				<category><![CDATA[News]]></category>
+		<category><![CDATA[Bulgaria]]></category>
+		<category><![CDATA[Russia]]></category>
+		<category><![CDATA[Ukraine]]></category>
+		<guid isPermaLink="false">https://news.antiwar.com/?p=176611</guid>
+
+					<description><![CDATA[On Tuesday, Bulgarian Prime Minister Rumen Radev disclosed that a US Navy P-8A Poseidon maritime patrol and reconnaissance aircraft, tasked to NATO, had begun patrols over the Black Sea. Bulgaria, which joined NATO in 2004, the EU in 2007 and the “Eurozone” this year, requested NATO assistance following escalating drone attacks on merchant ships in [&#8230;]]]></description>
+		
+					<wfw:commentRss>https://news.antiwar.com/2026/10/21/nato-sends-planes-drones-and-radar-systems-to-the-black-sea/feed/</wfw:commentRss>
+			<slash:comments>3</slash:comments>
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">176611</post-id>	</item>
+		<item>
 		<title>US and UAE Launch Airstrikes Against al-Shabaab in Northern Somalia</title>
 		<link>https://news.antiwar.com/2026/10/21/us-and-uae-launch-airstrikes-against-al-shabaab-in-northern-somalia/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=us-and-uae-launch-airstrikes-against-al-shabaab-in-northern-somalia</link>
 					<comments>https://news.antiwar.com/2026/10/21/us-and-uae-launch-airstrikes-against-al-shabaab-in-northern-somalia/#comments</comments>
@@ -191,25 +211,5 @@
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">176569</post-id>	</item>
-		<item>
-		<title>Israeli Defense Minister Accuses Lebanon Army of Negligence, Dials Up Threats</title>
-		<link>https://news.antiwar.com/2026/10/20/israeli-defense-minister-accuses-lebanon-army-of-negligence-dials-up-threats/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=israeli-defense-minister-accuses-lebanon-army-of-negligence-dials-up-threats</link>
-					<comments>https://news.antiwar.com/2026/10/20/israeli-defense-minister-accuses-lebanon-army-of-negligence-dials-up-threats/#comments</comments>
-		
-		<dc:creator><![CDATA[Jason Ditz]]></dc:creator>
-		<pubDate>Tue, 20 Oct 2026 17:49:06 +0000</pubDate>
-				<category><![CDATA[News]]></category>
-		<category><![CDATA[Israel]]></category>
-		<category><![CDATA[Lebanon]]></category>
-		<category><![CDATA[State Dept]]></category>
-		<guid isPermaLink="false">https://news.antiwar.com/?p=176565</guid>
-
-					<description><![CDATA[A week before the Israeli elections, their assorted offensive wars are becoming a particularly important issue, and high ranking figures are attaching themselves to various hawkish narratives, particularly as related to the ongoing invasion and occupation of southern Lebanon. Defense Minister Israel Katz has been at the fore in this regard. Last week he threatened [&#8230;]]]></description>
-		
-					<wfw:commentRss>https://news.antiwar.com/2026/10/20/israeli-defense-minister-accuses-lebanon-army-of-negligence-dials-up-threats/feed/</wfw:commentRss>
-			<slash:comments>2</slash:comments>
-		
-		
-		<post-id xmlns="com-wordpress:feed-additions:1">176565</post-id>	</item>
 	</channel>
 </rss>

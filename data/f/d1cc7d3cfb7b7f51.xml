@@ -12,7 +12,7 @@
 	<atom:link href="https://news.antiwar.com/feed/?paged=56" rel="self" type="application/rss+xml" />
 	<link>https://news.antiwar.com</link>
 	<description>Original and up-to-date news</description>
-	<lastBuildDate>Mon, 31 Aug 2026 23:34:59 +0000</lastBuildDate>
+	<lastBuildDate>Tue, 01 Sep 2026 17:12:34 +0000</lastBuildDate>
 	<language>en-US</language>
 	<sy:updatePeriod>
 	hourly	</sy:updatePeriod>
@@ -20,6 +20,25 @@
 	1	</sy:updateFrequency>
 	<generator>https://wordpress.org/?v=7.1.5</generator>
 <site xmlns="com-wordpress:feed-additions:1">63342337</site>	<item>
+		<title>Israeli Strikes Kill Four Palestinians, Including Two Children, During Ground Raid in Gaza City</title>
+		<link>https://news.antiwar.com/2026/09/01/israeli-strikes-kill-four-palestinians-including-two-children-during-ground-raid-in-gaza-city/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=israeli-strikes-kill-four-palestinians-including-two-children-during-ground-raid-in-gaza-city</link>
+					<comments>https://news.antiwar.com/2026/09/01/israeli-strikes-kill-four-palestinians-including-two-children-during-ground-raid-in-gaza-city/#comments</comments>
+		
+		<dc:creator><![CDATA[Dave DeCamp]]></dc:creator>
+		<pubDate>Tue, 01 Sep 2026 17:06:46 +0000</pubDate>
+				<category><![CDATA[News]]></category>
+		<category><![CDATA[Gaza]]></category>
+		<category><![CDATA[Israel]]></category>
+		<guid isPermaLink="false">https://news.antiwar.com/?p=175346</guid>
+
+					<description><![CDATA[Israeli strikes pounded Gaza City during a ground raid on Tuesday, killing at least four Palestinians, including two children, as the IDF continues its constant violations of the October 2025 ceasefire deal. Initial Israeli reports said the ground raid may have been carried out by an Israeli-backed Palestinian militia, though Israeli Prime Minister Benjamin Netanyahu [&#8230;]]]></description>
+		
+					<wfw:commentRss>https://news.antiwar.com/2026/09/01/israeli-strikes-kill-four-palestinians-including-two-children-during-ground-raid-in-gaza-city/feed/</wfw:commentRss>
+			<slash:comments>15</slash:comments>
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">175346</post-id>	</item>
+		<item>
 		<title>Turkish F-16s Launch Airstrikes Near Mogadishu as US-Backed Somali Government Fights Major Battle With al-Shabaab</title>
 		<link>https://news.antiwar.com/2026/08/31/turkish-f-16s-launch-airstrikes-near-mogadishu-as-us-backed-somali-govt-fights-major-battle-with-al-shabaab/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=turkish-f-16s-launch-airstrikes-near-mogadishu-as-us-backed-somali-govt-fights-major-battle-with-al-shabaab</link>
 					<comments>https://news.antiwar.com/2026/08/31/turkish-f-16s-launch-airstrikes-near-mogadishu-as-us-backed-somali-govt-fights-major-battle-with-al-shabaab/#comments</comments>
@@ -187,23 +206,5 @@
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">175301</post-id>	</item>
-		<item>
-		<title>Trump and Rodriguez Announce US-Venezuela Oil Deal</title>
-		<link>https://news.antiwar.com/2026/08/30/trump-and-rodriguez-announce-us-venezuela-oil-deal/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=trump-and-rodriguez-announce-us-venezuela-oil-deal</link>
-					<comments>https://news.antiwar.com/2026/08/30/trump-and-rodriguez-announce-us-venezuela-oil-deal/#comments</comments>
-		
-		<dc:creator><![CDATA[Dave DeCamp]]></dc:creator>
-		<pubDate>Sun, 30 Aug 2026 20:05:40 +0000</pubDate>
-				<category><![CDATA[News]]></category>
-		<category><![CDATA[Venezuela]]></category>
-		<guid isPermaLink="false">https://news.antiwar.com/?p=175297</guid>
-
-					<description><![CDATA[President Trump and Acting Venezuelan President Delcy Rodriguez have announced that Washington and Caracas have reached a major oil deal, which comes nearly nine months after the US attack on Venezuela to abduct President Nicolas Maduro. Trump first announced the new oil deal, writing on Truth Social on Friday that the US, through a private [&#8230;]]]></description>
-		
-					<wfw:commentRss>https://news.antiwar.com/2026/08/30/trump-and-rodriguez-announce-us-venezuela-oil-deal/feed/</wfw:commentRss>
-			<slash:comments>14</slash:comments>
-		
-		
-		<post-id xmlns="com-wordpress:feed-additions:1">175297</post-id>	</item>
 	</channel>
 </rss>

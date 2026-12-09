@@ -12,7 +12,7 @@
 	<atom:link href="https://news.antiwar.com/feed/?paged=47" rel="self" type="application/rss+xml" />
 	<link>https://news.antiwar.com</link>
 	<description>Original and up-to-date news</description>
-	<lastBuildDate>Thu, 17 Sep 2026 00:19:55 +0000</lastBuildDate>
+	<lastBuildDate>Thu, 17 Sep 2026 15:42:29 +0000</lastBuildDate>
 	<language>en-US</language>
 	<sy:updatePeriod>
 	hourly	</sy:updatePeriod>
@@ -20,6 +20,23 @@
 	1	</sy:updateFrequency>
 	<generator>https://wordpress.org/?v=7.1.5</generator>
 <site xmlns="com-wordpress:feed-additions:1">63342337</site>	<item>
+		<title>South Korea Considering What Role It Can Play in the Strait of Hormuz</title>
+		<link>https://news.antiwar.com/2026/09/17/south-korea-considering-what-role-it-can-play-in-the-strait-of-hormuz/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=south-korea-considering-what-role-it-can-play-in-the-strait-of-hormuz</link>
+					<comments>https://news.antiwar.com/2026/09/17/south-korea-considering-what-role-it-can-play-in-the-strait-of-hormuz/#comments</comments>
+		
+		<dc:creator><![CDATA[Kyle Anzalone]]></dc:creator>
+		<pubDate>Thu, 17 Sep 2026 15:29:20 +0000</pubDate>
+				<category><![CDATA[News]]></category>
+		<guid isPermaLink="false">https://news.antiwar.com/?p=175755</guid>
+
+					<description><![CDATA[South Korean officials said Seoul is discussing what role the country could play in efforts to secure navigation through the Strait of Hormuz. So far, South Korea has refused to participate in the US war against Iran, drawing President Donald Trump&#8217;s ire.  First Vice Foreign Minister Park Yoon-joo told the National Assembly, &#8220;The government is [&#8230;]]]></description>
+		
+					<wfw:commentRss>https://news.antiwar.com/2026/09/17/south-korea-considering-what-role-it-can-play-in-the-strait-of-hormuz/feed/</wfw:commentRss>
+			<slash:comments>3</slash:comments>
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">175755</post-id>	</item>
+		<item>
 		<title>Rep. Gregory Meeks Says He Will Not Clear Massive $2.8 Billion Bomb Transfer to Israel &#8216;At This Time&#8217;</title>
 		<link>https://news.antiwar.com/2026/09/16/rep-gregory-meeks-says-he-will-not-clear-massive-2-8-billion-bomb-transfer-to-israel-at-this-time/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=rep-gregory-meeks-says-he-will-not-clear-massive-2-8-billion-bomb-transfer-to-israel-at-this-time</link>
 					<comments>https://news.antiwar.com/2026/09/16/rep-gregory-meeks-says-he-will-not-clear-massive-2-8-billion-bomb-transfer-to-israel-at-this-time/#comments</comments>
@@ -189,24 +206,5 @@
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">175701</post-id>	</item>
-		<item>
-		<title>Ukraine and Russia Continue Attacks on Energy Sites Despite Trump Claiming They Agreed To Stop</title>
-		<link>https://news.antiwar.com/2026/09/15/ukraine-and-russia-continue-attacks-on-energy-sites-despite-trump-claiming-they-agreed-to-stop/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=ukraine-and-russia-continue-attacks-on-energy-sites-despite-trump-claiming-they-agreed-to-stop</link>
-					<comments>https://news.antiwar.com/2026/09/15/ukraine-and-russia-continue-attacks-on-energy-sites-despite-trump-claiming-they-agreed-to-stop/#comments</comments>
-		
-		<dc:creator><![CDATA[Dave DeCamp]]></dc:creator>
-		<pubDate>Tue, 15 Sep 2026 23:05:04 +0000</pubDate>
-				<category><![CDATA[News]]></category>
-		<category><![CDATA[Russia]]></category>
-		<category><![CDATA[Ukraine]]></category>
-		<guid isPermaLink="false">https://news.antiwar.com/?p=175694</guid>
-
-					<description><![CDATA[Ukraine and Russia continued targeting energy infrastructure in attacks on Tuesday despite President Trump claiming a day earlier that the two sides had agreed to halt such strikes. Kremlin spokesman Dmitry Peskov said on Tuesday that Trump&#8217;s suggestion was a &#8220;good idea&#8221; but said that, overnight, the &#8220;Ukrainians attempted to strike one of the energy [&#8230;]]]></description>
-		
-					<wfw:commentRss>https://news.antiwar.com/2026/09/15/ukraine-and-russia-continue-attacks-on-energy-sites-despite-trump-claiming-they-agreed-to-stop/feed/</wfw:commentRss>
-			<slash:comments>3</slash:comments>
-		
-		
-		<post-id xmlns="com-wordpress:feed-additions:1">175694</post-id>	</item>
 	</channel>
 </rss>

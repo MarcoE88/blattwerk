@@ -12,7 +12,7 @@
 	<atom:link href="https://news.antiwar.com/feed/?paged=16" rel="self" type="application/rss+xml" />
 	<link>https://news.antiwar.com</link>
 	<description>Original and up-to-date news</description>
-	<lastBuildDate>Wed, 11 Nov 2026 19:29:01 +0000</lastBuildDate>
+	<lastBuildDate>Wed, 11 Nov 2026 20:03:41 +0000</lastBuildDate>
 	<language>en-US</language>
 	<sy:updatePeriod>
 	hourly	</sy:updatePeriod>
@@ -20,6 +20,25 @@
 	1	</sy:updateFrequency>
 	<generator>https://wordpress.org/?v=7.1.5</generator>
 <site xmlns="com-wordpress:feed-additions:1">63342337</site>	<item>
+		<title>Israeli Strikes Kill at Least Four Palestinians in Gaza as Relentless Attacks Continue</title>
+		<link>https://news.antiwar.com/2026/11/11/israeli-strikes-kill-at-least-four-palestinians-in-gaza-as-relentless-attacks-continue/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=israeli-strikes-kill-at-least-four-palestinians-in-gaza-as-relentless-attacks-continue</link>
+					<comments>https://news.antiwar.com/2026/11/11/israeli-strikes-kill-at-least-four-palestinians-in-gaza-as-relentless-attacks-continue/#comments</comments>
+		
+		<dc:creator><![CDATA[Dave DeCamp]]></dc:creator>
+		<pubDate>Wed, 11 Nov 2026 20:03:33 +0000</pubDate>
+				<category><![CDATA[News]]></category>
+		<category><![CDATA[Gaza]]></category>
+		<category><![CDATA[Palestine]]></category>
+		<guid isPermaLink="false">https://news.antiwar.com/?p=177134</guid>
+
+					<description><![CDATA[Israeli attacks in Gaza killed at least four Palestinians, medical sources told WAFA, as the Israeli military continues its constant violations of the US-backed ceasefire deal. One Israeli strike targeted a tent in a crowded camp in Gaza City, killing two brothers, identified as Mahmoud and Jamil al-Absi. Later in the day, another Palestinian injured [&#8230;]]]></description>
+		
+					<wfw:commentRss>https://news.antiwar.com/2026/11/11/israeli-strikes-kill-at-least-four-palestinians-in-gaza-as-relentless-attacks-continue/feed/</wfw:commentRss>
+			<slash:comments>4</slash:comments>
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">177134</post-id>	</item>
+		<item>
 		<title>US Envoy Denounces UNIFIL as ‘Human Shields for Terrorists’</title>
 		<link>https://news.antiwar.com/2026/11/11/us-envoy-denounces-unifil-as-human-shields-for-terrorists/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=us-envoy-denounces-unifil-as-human-shields-for-terrorists</link>
 					<comments>https://news.antiwar.com/2026/11/11/us-envoy-denounces-unifil-as-human-shields-for-terrorists/#comments</comments>
@@ -185,24 +204,5 @@
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">177095</post-id>	</item>
-		<item>
-		<title>Democratic Senator Says &#8216;Beauty&#8217; of Ukraine War Is Paying Ukrainians To Kill Russians</title>
-		<link>https://news.antiwar.com/2026/11/10/democratic-senator-says-beauty-of-ukraine-war-is-paying-ukrainians-to-kill-russians/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=democratic-senator-says-beauty-of-ukraine-war-is-paying-ukrainians-to-kill-russians</link>
-					<comments>https://news.antiwar.com/2026/11/10/democratic-senator-says-beauty-of-ukraine-war-is-paying-ukrainians-to-kill-russians/#comments</comments>
-		
-		<dc:creator><![CDATA[Dave DeCamp]]></dc:creator>
-		<pubDate>Tue, 10 Nov 2026 20:06:31 +0000</pubDate>
-				<category><![CDATA[News]]></category>
-		<category><![CDATA[Russia]]></category>
-		<category><![CDATA[Ukraine]]></category>
-		<guid isPermaLink="false">https://news.antiwar.com/?p=177092</guid>
-
-					<description><![CDATA[Sen. Ruben Gallego (D-AZ) said on Monday that the &#8220;beauty&#8221; of the nearly five-year-old Russia-Ukraine war is the fact that the US is &#8220;paying Ukrainians to kill Russians.&#8221; Gallego, who joined the Senate last after serving in the House for about 10 years, made the comment on X, where he insisted that Ukraine could win [&#8230;]]]></description>
-		
-					<wfw:commentRss>https://news.antiwar.com/2026/11/10/democratic-senator-says-beauty-of-ukraine-war-is-paying-ukrainians-to-kill-russians/feed/</wfw:commentRss>
-			<slash:comments>27</slash:comments>
-		
-		
-		<post-id xmlns="com-wordpress:feed-additions:1">177092</post-id>	</item>
 	</channel>
 </rss>

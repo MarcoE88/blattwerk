@@ -12,7 +12,7 @@
 	<atom:link href="https://news.antiwar.com/feed/?paged=65" rel="self" type="application/rss+xml" />
 	<link>https://news.antiwar.com</link>
 	<description>Original and up-to-date news</description>
-	<lastBuildDate>Sun, 16 Aug 2026 17:02:33 +0000</lastBuildDate>
+	<lastBuildDate>Mon, 17 Aug 2026 02:13:13 +0000</lastBuildDate>
 	<language>en-US</language>
 	<sy:updatePeriod>
 	hourly	</sy:updatePeriod>
@@ -20,6 +20,26 @@
 	1	</sy:updateFrequency>
 	<generator>https://wordpress.org/?v=7.1.5</generator>
 <site xmlns="com-wordpress:feed-additions:1">63342337</site>	<item>
+		<title>Aftermath of Saturday Strikes Leave Future of Israel-Lebanon Talks in Doubt</title>
+		<link>https://news.antiwar.com/2026/08/16/aftermath-of-saturday-strikes-leave-future-of-israel-lebanon-talks-in-doubt/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=aftermath-of-saturday-strikes-leave-future-of-israel-lebanon-talks-in-doubt</link>
+					<comments>https://news.antiwar.com/2026/08/16/aftermath-of-saturday-strikes-leave-future-of-israel-lebanon-talks-in-doubt/#comments</comments>
+		
+		<dc:creator><![CDATA[Jason Ditz]]></dc:creator>
+		<pubDate>Sun, 16 Aug 2026 17:04:17 +0000</pubDate>
+				<category><![CDATA[News]]></category>
+		<category><![CDATA[Hezbollah]]></category>
+		<category><![CDATA[Israel]]></category>
+		<category><![CDATA[Lebanon]]></category>
+		<guid isPermaLink="false">https://news.antiwar.com/?p=174946</guid>
+
+					<description><![CDATA[The future of Israel-Lebanon talks were already in significant doubt last week, with Israel openly talking about a long-term occupation and the talks apparently adjourned until September. Saturday’s attack adds substantially to the questions. On Saturday, Israeli forces attacked and killed at least 11 people and wounded 19 others. Women and children were among the [&#8230;]]]></description>
+		
+					<wfw:commentRss>https://news.antiwar.com/2026/08/16/aftermath-of-saturday-strikes-leave-future-of-israel-lebanon-talks-in-doubt/feed/</wfw:commentRss>
+			<slash:comments>3</slash:comments>
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">174946</post-id>	</item>
+		<item>
 		<title>&#8216;They&#8217;re Not Even People&#8217;: Ben Gvir Says Israel Should Kill 30-40 Palestinians in Gaza Every Night</title>
 		<link>https://news.antiwar.com/2026/08/16/theyre-not-even-people-ben-gvir-says-israel-should-kill-30-40-palestinians-in-gaza-every-night/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=theyre-not-even-people-ben-gvir-says-israel-should-kill-30-40-palestinians-in-gaza-every-night</link>
 					<comments>https://news.antiwar.com/2026/08/16/theyre-not-even-people-ben-gvir-says-israel-should-kill-30-40-palestinians-in-gaza-every-night/#comments</comments>
@@ -191,24 +211,5 @@
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">174897</post-id>	</item>
-		<item>
-		<title>Israel Assassinates Gaza Police Official as It Continues Violating Ceasefire</title>
-		<link>https://news.antiwar.com/2026/08/13/israel-assassinates-gaza-police-official-as-it-continues-violating-ceasefire/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=israel-assassinates-gaza-police-official-as-it-continues-violating-ceasefire</link>
-					<comments>https://news.antiwar.com/2026/08/13/israel-assassinates-gaza-police-official-as-it-continues-violating-ceasefire/#comments</comments>
-		
-		<dc:creator><![CDATA[Dave DeCamp]]></dc:creator>
-		<pubDate>Thu, 13 Aug 2026 17:21:00 +0000</pubDate>
-				<category><![CDATA[News]]></category>
-		<category><![CDATA[Gaza]]></category>
-		<category><![CDATA[Israel]]></category>
-		<guid isPermaLink="false">https://news.antiwar.com/?p=174893</guid>
-
-					<description><![CDATA[Israel assassinated a police official in Gaza on Thursday, the Quds News Network reported, as the IDF continues its constant violations of the October 2025 ceasefire deal despite President Trump recently announcing that a deal had been reached on Hamas disarmament. The Quds report said that the official, Col. Jamal Abu Kumeil, was the chief [&#8230;]]]></description>
-		
-					<wfw:commentRss>https://news.antiwar.com/2026/08/13/israel-assassinates-gaza-police-official-as-it-continues-violating-ceasefire/feed/</wfw:commentRss>
-			<slash:comments>36</slash:comments>
-		
-		
-		<post-id xmlns="com-wordpress:feed-additions:1">174893</post-id>	</item>
 	</channel>
 </rss>

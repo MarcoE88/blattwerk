@@ -12,7 +12,7 @@
 	<atom:link href="https://news.antiwar.com/feed/?paged=17" rel="self" type="application/rss+xml" />
 	<link>https://news.antiwar.com</link>
 	<description>Original and up-to-date news</description>
-	<lastBuildDate>Tue, 10 Nov 2026 18:42:58 +0000</lastBuildDate>
+	<lastBuildDate>Wed, 11 Nov 2026 02:49:56 +0000</lastBuildDate>
 	<language>en-US</language>
 	<sy:updatePeriod>
 	hourly	</sy:updatePeriod>
@@ -20,6 +20,25 @@
 	1	</sy:updateFrequency>
 	<generator>https://wordpress.org/?v=7.1.5</generator>
 <site xmlns="com-wordpress:feed-additions:1">63342337</site>	<item>
+		<title>Democratic Senator Says &#8216;Beauty&#8217; of Ukraine War Is Paying Ukrainians To Kill Russians</title>
+		<link>https://news.antiwar.com/2026/11/10/democratic-senator-says-beauty-of-ukraine-war-is-paying-ukrainians-to-kill-russians/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=democratic-senator-says-beauty-of-ukraine-war-is-paying-ukrainians-to-kill-russians</link>
+					<comments>https://news.antiwar.com/2026/11/10/democratic-senator-says-beauty-of-ukraine-war-is-paying-ukrainians-to-kill-russians/#comments</comments>
+		
+		<dc:creator><![CDATA[Dave DeCamp]]></dc:creator>
+		<pubDate>Tue, 10 Nov 2026 20:06:31 +0000</pubDate>
+				<category><![CDATA[News]]></category>
+		<category><![CDATA[Russia]]></category>
+		<category><![CDATA[Ukraine]]></category>
+		<guid isPermaLink="false">https://news.antiwar.com/?p=177092</guid>
+
+					<description><![CDATA[Sen. Ruben Gallego (D-AZ) said on Monday that the &#8220;beauty&#8221; of the nearly five-year-old Russia-Ukraine war is the fact that the US is &#8220;paying Ukrainians to kill Russians.&#8221; Gallego, who joined the Senate last after serving in the House for about 10 years, made the comment on X, where he insisted that Ukraine could win [&#8230;]]]></description>
+		
+					<wfw:commentRss>https://news.antiwar.com/2026/11/10/democratic-senator-says-beauty-of-ukraine-war-is-paying-ukrainians-to-kill-russians/feed/</wfw:commentRss>
+			<slash:comments>27</slash:comments>
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">177092</post-id>	</item>
+		<item>
 		<title>Israeli Attacks in Gaza Kill Seven Palestinians, Including Father and 13-Year-Old Son</title>
 		<link>https://news.antiwar.com/2026/11/10/israeli-attacks-in-gaza-kill-seven-palestinians-including-father-and-13-year-old-son/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=israeli-attacks-in-gaza-kill-seven-palestinians-including-father-and-13-year-old-son</link>
 					<comments>https://news.antiwar.com/2026/11/10/israeli-attacks-in-gaza-kill-seven-palestinians-including-father-and-13-year-old-son/#comments</comments>
@@ -189,24 +208,5 @@
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">177047</post-id>	</item>
-		<item>
-		<title>Palestinians Mourn Dead After Sand Embankment Collapse as Israeli Attacks Continue in Gaza</title>
-		<link>https://news.antiwar.com/2026/11/09/palestinians-mourn-dead-after-sand-embankment-collapse-as-israeli-attacks-continue-in-gaza/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=palestinians-mourn-dead-after-sand-embankment-collapse-as-israeli-attacks-continue-in-gaza</link>
-					<comments>https://news.antiwar.com/2026/11/09/palestinians-mourn-dead-after-sand-embankment-collapse-as-israeli-attacks-continue-in-gaza/#comments</comments>
-		
-		<dc:creator><![CDATA[Dave DeCamp]]></dc:creator>
-		<pubDate>Mon, 09 Nov 2026 18:25:57 +0000</pubDate>
-				<category><![CDATA[News]]></category>
-		<category><![CDATA[Gaza]]></category>
-		<category><![CDATA[Israel]]></category>
-		<guid isPermaLink="false">https://news.antiwar.com/?p=177045</guid>
-
-					<description><![CDATA[Palestinians in Gaza on Monday mourned the dead after a large sand embankment collapsed on tents due to torrential rains, as the Israeli military continues launching attacks across the besieged territory. The sand embankment collapsed on tents in a crowded camp sheltering families displaced by Israel&#8217;s genocidal campaign in Deir el-Balah, central Gaza, killing one [&#8230;]]]></description>
-		
-					<wfw:commentRss>https://news.antiwar.com/2026/11/09/palestinians-mourn-dead-after-sand-embankment-collapse-as-israeli-attacks-continue-in-gaza/feed/</wfw:commentRss>
-			<slash:comments>7</slash:comments>
-		
-		
-		<post-id xmlns="com-wordpress:feed-additions:1">177045</post-id>	</item>
 	</channel>
 </rss>

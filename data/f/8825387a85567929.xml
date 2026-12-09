@@ -12,7 +12,7 @@
 	<atom:link href="https://news.antiwar.com/feed/?paged=43" rel="self" type="application/rss+xml" />
 	<link>https://news.antiwar.com</link>
 	<description>Original and up-to-date news</description>
-	<lastBuildDate>Thu, 24 Sep 2026 18:29:24 +0000</lastBuildDate>
+	<lastBuildDate>Fri, 25 Sep 2026 02:45:12 +0000</lastBuildDate>
 	<language>en-US</language>
 	<sy:updatePeriod>
 	hourly	</sy:updatePeriod>
@@ -20,6 +20,26 @@
 	1	</sy:updateFrequency>
 	<generator>https://wordpress.org/?v=7.1.5</generator>
 <site xmlns="com-wordpress:feed-additions:1">63342337</site>	<item>
+		<title>Shepherds Increasingly the Target of Israel’s Southwest Syria Detentions</title>
+		<link>https://news.antiwar.com/2026/09/24/shepherds-increasingly-the-target-of-israels-southwest-syria-detentions/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=shepherds-increasingly-the-target-of-israels-southwest-syria-detentions</link>
+					<comments>https://news.antiwar.com/2026/09/24/shepherds-increasingly-the-target-of-israels-southwest-syria-detentions/#comments</comments>
+		
+		<dc:creator><![CDATA[Jason Ditz]]></dc:creator>
+		<pubDate>Thu, 24 Sep 2026 18:13:57 +0000</pubDate>
+				<category><![CDATA[News]]></category>
+		<category><![CDATA[Israel]]></category>
+		<category><![CDATA[Quneitra]]></category>
+		<category><![CDATA[Syria]]></category>
+		<guid isPermaLink="false">https://news.antiwar.com/?p=175954</guid>
+
+					<description><![CDATA[Israeli forces continue to raid southwestern Syria on a daily basis, raiding towns and setting up checkpoints. This week, the increasing trend is for them to harass shepherds operating in the countryside of Quneitra Governorate. On Tuesday, a shepherd was captured on the outskirts of al-Rafid, a Quneitra village. Israeli troops came, detained him, and [&#8230;]]]></description>
+		
+					<wfw:commentRss>https://news.antiwar.com/2026/09/24/shepherds-increasingly-the-target-of-israels-southwest-syria-detentions/feed/</wfw:commentRss>
+			<slash:comments>1</slash:comments>
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">175954</post-id>	</item>
+		<item>
 		<title>Bessent Says He&#8217;s Not Sure How Iranian Officials Will Get Home From UN Due to US Airline Sanctions</title>
 		<link>https://news.antiwar.com/2026/09/24/bessent-says-hes-not-sure-how-iranian-officials-will-get-home-from-un-due-to-us-airline-sanctions/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=bessent-says-hes-not-sure-how-iranian-officials-will-get-home-from-un-due-to-us-airline-sanctions</link>
 					<comments>https://news.antiwar.com/2026/09/24/bessent-says-hes-not-sure-how-iranian-officials-will-get-home-from-un-due-to-us-airline-sanctions/#comments</comments>
@@ -185,25 +205,5 @@
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">175918</post-id>	</item>
-		<item>
-		<title>Top Hezbollah MP Sets Out ‘Red Lines,’ Conditions Disarmament Talks on Israeli Withdrawal</title>
-		<link>https://news.antiwar.com/2026/09/23/top-hezbollah-mp-sets-out-red-lines-conditions-disarmament-talks-on-israeli-withdrawal/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=top-hezbollah-mp-sets-out-red-lines-conditions-disarmament-talks-on-israeli-withdrawal</link>
-					<comments>https://news.antiwar.com/2026/09/23/top-hezbollah-mp-sets-out-red-lines-conditions-disarmament-talks-on-israeli-withdrawal/#respond</comments>
-		
-		<dc:creator><![CDATA[Jason Ditz]]></dc:creator>
-		<pubDate>Wed, 23 Sep 2026 17:06:17 +0000</pubDate>
-				<category><![CDATA[News]]></category>
-		<category><![CDATA[Hezbollah]]></category>
-		<category><![CDATA[Israel]]></category>
-		<category><![CDATA[Lebanon]]></category>
-		<guid isPermaLink="false">https://news.antiwar.com/?p=175903</guid>
-
-					<description><![CDATA[MP Mohammad Raad, the head of Hezbollah’s political wing, has given a new interview with al-Modon in which he set out “red lines” related to ways in which Hezbollah would agree to enter into talks on disarmament and the granting of a full state monopoly on arms. Raad said that any comprehensive security agreement would [&#8230;]]]></description>
-		
-					<wfw:commentRss>https://news.antiwar.com/2026/09/23/top-hezbollah-mp-sets-out-red-lines-conditions-disarmament-talks-on-israeli-withdrawal/feed/</wfw:commentRss>
-			<slash:comments>0</slash:comments>
-		
-		
-		<post-id xmlns="com-wordpress:feed-additions:1">175903</post-id>	</item>
 	</channel>
 </rss>

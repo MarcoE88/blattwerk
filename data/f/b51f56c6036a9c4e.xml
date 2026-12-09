@@ -12,7 +12,7 @@
 	<atom:link href="https://news.antiwar.com/feed/?paged=22" rel="self" type="application/rss+xml" />
 	<link>https://news.antiwar.com</link>
 	<description>Original and up-to-date news</description>
-	<lastBuildDate>Sun, 01 Nov 2026 21:48:00 +0000</lastBuildDate>
+	<lastBuildDate>Mon, 02 Nov 2026 01:05:26 +0000</lastBuildDate>
 	<language>en-US</language>
 	<sy:updatePeriod>
 	hourly	</sy:updatePeriod>
@@ -20,6 +20,24 @@
 	1	</sy:updateFrequency>
 	<generator>https://wordpress.org/?v=7.1.5</generator>
 <site xmlns="com-wordpress:feed-additions:1">63342337</site>	<item>
+		<title>Iran and Qatar Hold Third Day of Talks as US, Israel Prepare To Launch Potential New Attacks</title>
+		<link>https://news.antiwar.com/2026/11/01/iran-and-qatar-hold-third-day-of-talks-as-us-israel-prepare-for-potential-new-attacks/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=iran-and-qatar-hold-third-day-of-talks-as-us-israel-prepare-for-potential-new-attacks</link>
+					<comments>https://news.antiwar.com/2026/11/01/iran-and-qatar-hold-third-day-of-talks-as-us-israel-prepare-for-potential-new-attacks/#comments</comments>
+		
+		<dc:creator><![CDATA[Dave DeCamp]]></dc:creator>
+		<pubDate>Sun, 01 Nov 2026 23:19:46 +0000</pubDate>
+				<category><![CDATA[News]]></category>
+		<category><![CDATA[Iran]]></category>
+		<guid isPermaLink="false">https://news.antiwar.com/?p=176857</guid>
+
+					<description><![CDATA[Iranian officials were in Doha on Sunday for the third day of talks with Qatari mediators on a potential deal to open the Strait of Hormuz as the US and Israel continue to prepare for renewed attacks on Iran. Iranian Foreign Minister Abbas Araghchi confirmed that Iran was continuing talks with Qatar but that it [&#8230;]]]></description>
+		
+					<wfw:commentRss>https://news.antiwar.com/2026/11/01/iran-and-qatar-hold-third-day-of-talks-as-us-israel-prepare-for-potential-new-attacks/feed/</wfw:commentRss>
+			<slash:comments>8</slash:comments>
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">176857</post-id>	</item>
+		<item>
 		<title>Syria Says It&#8217;s Considering Joining the Mecca Defense Pact</title>
 		<link>https://news.antiwar.com/2026/11/01/syria-says-its-considering-joining-the-mecca-defense-pact/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=syria-says-its-considering-joining-the-mecca-defense-pact</link>
 					<comments>https://news.antiwar.com/2026/11/01/syria-says-its-considering-joining-the-mecca-defense-pact/#comments</comments>
@@ -191,23 +209,5 @@
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">176821</post-id>	</item>
-		<item>
-		<title>Ghalibaf Says No Progress in US Talks Unless Iran&#8217;s &#8216;Seven Conditions&#8217; Are Met</title>
-		<link>https://news.antiwar.com/2026/10/29/ghalibaf-says-no-progress-in-us-talks-unless-irans-seven-conditions-are-met/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=ghalibaf-says-no-progress-in-us-talks-unless-irans-seven-conditions-are-met</link>
-					<comments>https://news.antiwar.com/2026/10/29/ghalibaf-says-no-progress-in-us-talks-unless-irans-seven-conditions-are-met/#comments</comments>
-		
-		<dc:creator><![CDATA[Dave DeCamp]]></dc:creator>
-		<pubDate>Thu, 29 Oct 2026 19:41:37 +0000</pubDate>
-				<category><![CDATA[News]]></category>
-		<category><![CDATA[Iran]]></category>
-		<guid isPermaLink="false">https://news.antiwar.com/?p=176815</guid>
-
-					<description><![CDATA[Iranian Parliament Speaker Mohammad Bagher Ghalibaf said on Thursday that there would be no progress in negotiations with the US until the US accepts Iran&#8217;s &#8220;seven conditions,&#8221; comments that come amid reports that US Vice President JD Vance has sent a message to Mogsen Rezaei, the head of Iran&#8217;s Supreme National Security Council. &#8220;Iran’s conditions [&#8230;]]]></description>
-		
-					<wfw:commentRss>https://news.antiwar.com/2026/10/29/ghalibaf-says-no-progress-in-us-talks-unless-irans-seven-conditions-are-met/feed/</wfw:commentRss>
-			<slash:comments>31</slash:comments>
-		
-		
-		<post-id xmlns="com-wordpress:feed-additions:1">176815</post-id>	</item>
 	</channel>
 </rss>

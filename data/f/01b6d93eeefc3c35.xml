@@ -12,7 +12,7 @@
 	<atom:link href="https://news.antiwar.com/feed/?paged=76" rel="self" type="application/rss+xml" />
 	<link>https://news.antiwar.com</link>
 	<description>Original and up-to-date news</description>
-	<lastBuildDate>Sun, 26 Jul 2026 22:33:25 +0000</lastBuildDate>
+	<lastBuildDate>Mon, 27 Jul 2026 16:31:35 +0000</lastBuildDate>
 	<language>en-US</language>
 	<sy:updatePeriod>
 	hourly	</sy:updatePeriod>
@@ -20,6 +20,24 @@
 	1	</sy:updateFrequency>
 	<generator>https://wordpress.org/?v=7.1.5</generator>
 <site xmlns="com-wordpress:feed-additions:1">63342337</site>	<item>
+		<title>Pentagon Database Shows More Than 200 US Casualties in Iran War Since July 7</title>
+		<link>https://news.antiwar.com/2026/07/27/pentagon-database-shows-more-than-200-us-casualties-in-iran-war-since-july-7/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=pentagon-database-shows-more-than-200-us-casualties-in-iran-war-since-july-7</link>
+					<comments>https://news.antiwar.com/2026/07/27/pentagon-database-shows-more-than-200-us-casualties-in-iran-war-since-july-7/#comments</comments>
+		
+		<dc:creator><![CDATA[Dave DeCamp]]></dc:creator>
+		<pubDate>Mon, 27 Jul 2026 16:31:24 +0000</pubDate>
+				<category><![CDATA[News]]></category>
+		<category><![CDATA[Iran]]></category>
+		<guid isPermaLink="false">https://news.antiwar.com/?p=174412</guid>
+
+					<description><![CDATA[Since July 7, four US troops have been killed, and more than 200 have been wounded in the Iran war, according to the Pentagon&#8217;s official casualty database, known as the Defense Casualty Analysis System. The four dead US soldiers include three who were killed in a July 17 Iranian missile attack on a US base [&#8230;]]]></description>
+		
+					<wfw:commentRss>https://news.antiwar.com/2026/07/27/pentagon-database-shows-more-than-200-us-casualties-in-iran-war-since-july-7/feed/</wfw:commentRss>
+			<slash:comments>25</slash:comments>
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">174412</post-id>	</item>
+		<item>
 		<title>&#8216;I Almost Cried&#8217;: Unreleased Documentary Footage Shows Lindsey Graham Celebrating Start of Iran War</title>
 		<link>https://news.antiwar.com/2026/07/26/i-almost-cried-unreleased-documentary-footage-shows-lindsey-graham-celebrating-start-of-iran-war/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=i-almost-cried-unreleased-documentary-footage-shows-lindsey-graham-celebrating-start-of-iran-war</link>
 					<comments>https://news.antiwar.com/2026/07/26/i-almost-cried-unreleased-documentary-footage-shows-lindsey-graham-celebrating-start-of-iran-war/#comments</comments>
@@ -185,24 +203,5 @@
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">174374</post-id>	</item>
-		<item>
-		<title>Ukrainian Drone Attacks on Russia Kill Four, Including a Three-Year-Old Boy</title>
-		<link>https://news.antiwar.com/2026/07/23/ukrainian-drone-attacks-on-russia-kill-four-including-a-three-year-old-boy/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=ukrainian-drone-attacks-on-russia-kill-four-including-a-three-year-old-boy</link>
-					<comments>https://news.antiwar.com/2026/07/23/ukrainian-drone-attacks-on-russia-kill-four-including-a-three-year-old-boy/#comments</comments>
-		
-		<dc:creator><![CDATA[Dave DeCamp]]></dc:creator>
-		<pubDate>Thu, 23 Jul 2026 22:40:01 +0000</pubDate>
-				<category><![CDATA[News]]></category>
-		<category><![CDATA[Russia]]></category>
-		<category><![CDATA[Ukraine]]></category>
-		<guid isPermaLink="false">https://news.antiwar.com/?p=174368</guid>
-
-					<description><![CDATA[US-backed Ukrainian drone attacks on Russia on Thursday killed at least four people, according to local authorities, including a three-year-old boy in the Voronezh Oblast. Voronezh Governor Alexander Gusev said 36 Ukrainian drones were shot down over the region and that the boy was killed when one crashed and caused a fire in his home. [&#8230;]]]></description>
-		
-					<wfw:commentRss>https://news.antiwar.com/2026/07/23/ukrainian-drone-attacks-on-russia-kill-four-including-a-three-year-old-boy/feed/</wfw:commentRss>
-			<slash:comments>82</slash:comments>
-		
-		
-		<post-id xmlns="com-wordpress:feed-additions:1">174368</post-id>	</item>
 	</channel>
 </rss>

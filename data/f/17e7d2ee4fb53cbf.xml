@@ -12,7 +12,7 @@
 	<atom:link href="https://news.antiwar.com/feed/?paged=33" rel="self" type="application/rss+xml" />
 	<link>https://news.antiwar.com</link>
 	<description>Original and up-to-date news</description>
-	<lastBuildDate>Tue, 13 Oct 2026 17:30:28 +0000</lastBuildDate>
+	<lastBuildDate>Tue, 13 Oct 2026 17:42:05 +0000</lastBuildDate>
 	<language>en-US</language>
 	<sy:updatePeriod>
 	hourly	</sy:updatePeriod>
@@ -20,6 +20,25 @@
 	1	</sy:updateFrequency>
 	<generator>https://wordpress.org/?v=7.1.5</generator>
 <site xmlns="com-wordpress:feed-additions:1">63342337</site>	<item>
+		<title>Israel Has Now Destroyed at Least 48 Southern Lebanese Villages</title>
+		<link>https://news.antiwar.com/2026/10/13/israel-has-now-destroyed-at-least-48-southern-lebanese-villages/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=israel-has-now-destroyed-at-least-48-southern-lebanese-villages</link>
+					<comments>https://news.antiwar.com/2026/10/13/israel-has-now-destroyed-at-least-48-southern-lebanese-villages/#comments</comments>
+		
+		<dc:creator><![CDATA[Jason Ditz]]></dc:creator>
+		<pubDate>Tue, 13 Oct 2026 17:42:05 +0000</pubDate>
+				<category><![CDATA[News]]></category>
+		<category><![CDATA[Israel]]></category>
+		<category><![CDATA[Lebanon]]></category>
+		<guid isPermaLink="false">https://news.antiwar.com/?p=176385</guid>
+
+					<description><![CDATA[Since relatively early in the current Israeli invasion of southern Lebanon, the IDF has made a priority of destroying Lebanese villages en masse. In late June, Defense Minister Israel Katz said that certain Lebanese villages would have to “disappear,” and over the course of the summer, that’s exactly what has happened. The latest analysis of [&#8230;]]]></description>
+		
+					<wfw:commentRss>https://news.antiwar.com/2026/10/13/israel-has-now-destroyed-at-least-48-southern-lebanese-villages/feed/</wfw:commentRss>
+			<slash:comments>6</slash:comments>
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">176385</post-id>	</item>
+		<item>
 		<title>Saudi Airstrikes Hit Girls&#8217; School and Health Center in Yemen, Killing Five Civilians: Yemeni Media</title>
 		<link>https://news.antiwar.com/2026/10/13/saudi-airstrikes-hit-girls-school-and-health-center-in-yemen-killing-five-civilians-yemeni-media/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=saudi-airstrikes-hit-girls-school-and-health-center-in-yemen-killing-five-civilians-yemeni-media</link>
 					<comments>https://news.antiwar.com/2026/10/13/saudi-airstrikes-hit-girls-school-and-health-center-in-yemen-killing-five-civilians-yemeni-media/#comments</comments>
@@ -190,23 +209,5 @@
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">176346</post-id>	</item>
-		<item>
-		<title>Iran&#8217;s Security Chief Says US&#8217;s Latest Response in Negotiations Is &#8216;Inadequate&#8217;</title>
-		<link>https://news.antiwar.com/2026/10/11/irans-security-chief-says-uss-latest-response-in-negotiations-is-inadequate/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=irans-security-chief-says-uss-latest-response-in-negotiations-is-inadequate</link>
-					<comments>https://news.antiwar.com/2026/10/11/irans-security-chief-says-uss-latest-response-in-negotiations-is-inadequate/#comments</comments>
-		
-		<dc:creator><![CDATA[Dave DeCamp]]></dc:creator>
-		<pubDate>Mon, 12 Oct 2026 00:07:17 +0000</pubDate>
-				<category><![CDATA[News]]></category>
-		<category><![CDATA[Iran]]></category>
-		<guid isPermaLink="false">https://news.antiwar.com/?p=176339</guid>
-
-					<description><![CDATA[The head of Iran&#8217;s Supreme National Security Council said on Sunday that the US response to an Iranian proposal to end the conflict was &#8220;inadequate,&#8221; as there&#8217;s still no sign of progress in recent indirect talks between the two sides. Mohsen Rezaei told Iran&#8217;s PressTV that Iran had presented the US with seven conditions, and [&#8230;]]]></description>
-		
-					<wfw:commentRss>https://news.antiwar.com/2026/10/11/irans-security-chief-says-uss-latest-response-in-negotiations-is-inadequate/feed/</wfw:commentRss>
-			<slash:comments>3</slash:comments>
-		
-		
-		<post-id xmlns="com-wordpress:feed-additions:1">176339</post-id>	</item>
 	</channel>
 </rss>

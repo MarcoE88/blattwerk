@@ -12,7 +12,7 @@
 	<atom:link href="https://news.antiwar.com/feed/?paged=21" rel="self" type="application/rss+xml" />
 	<link>https://news.antiwar.com</link>
 	<description>Original and up-to-date news</description>
-	<lastBuildDate>Tue, 03 Nov 2026 17:42:07 +0000</lastBuildDate>
+	<lastBuildDate>Tue, 03 Nov 2026 17:59:19 +0000</lastBuildDate>
 	<language>en-US</language>
 	<sy:updatePeriod>
 	hourly	</sy:updatePeriod>
@@ -20,6 +20,27 @@
 	1	</sy:updateFrequency>
 	<generator>https://wordpress.org/?v=7.1.5</generator>
 <site xmlns="com-wordpress:feed-additions:1">63342337</site>	<item>
+		<title>France Launches Israeli War Crimes Inquiry Over Lebanon</title>
+		<link>https://news.antiwar.com/2026/11/03/france-launches-israeli-war-crimes-inquiry-over-lebanon/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=france-launches-israeli-war-crimes-inquiry-over-lebanon</link>
+					<comments>https://news.antiwar.com/2026/11/03/france-launches-israeli-war-crimes-inquiry-over-lebanon/#comments</comments>
+		
+		<dc:creator><![CDATA[Jason Ditz]]></dc:creator>
+		<pubDate>Tue, 03 Nov 2026 17:59:19 +0000</pubDate>
+				<category><![CDATA[News]]></category>
+		<category><![CDATA[France]]></category>
+		<category><![CDATA[Israel]]></category>
+		<category><![CDATA[Lebanon]]></category>
+		<category><![CDATA[war crimes]]></category>
+		<guid isPermaLink="false">https://news.antiwar.com/?p=176910</guid>
+
+					<description><![CDATA[Israel is in the process of invading and occupying southern Lebanon. That’s not unusual, of course, and they’ve launched multiple invasions of southern Lebanon in recent years, largely with little to no legal consequence. The Paris Judicial Court’s crimes against humanity unit today reported they are appointing a pair of investigating judges to war crimes [&#8230;]]]></description>
+		
+					<wfw:commentRss>https://news.antiwar.com/2026/11/03/france-launches-israeli-war-crimes-inquiry-over-lebanon/feed/</wfw:commentRss>
+			<slash:comments>8</slash:comments>
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">176910</post-id>	</item>
+		<item>
 		<title>Trump&#8217;s Statement on Ending Israel&#8217;s Military Aid by Year&#8217;s End Aligns With Netanyahu Push for Deeper Military Integration</title>
 		<link>https://news.antiwar.com/2026/11/03/trumps-statement-on-ending-israels-military-aid-by-years-end-aligns-with-netanyahu-backed-push-for-deeper-military-integration/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=trumps-statement-on-ending-israels-military-aid-by-years-end-aligns-with-netanyahu-backed-push-for-deeper-military-integration</link>
 					<comments>https://news.antiwar.com/2026/11/03/trumps-statement-on-ending-israels-military-aid-by-years-end-aligns-with-netanyahu-backed-push-for-deeper-military-integration/#comments</comments>
@@ -188,23 +209,5 @@
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">176867</post-id>	</item>
-		<item>
-		<title>Iran and Qatar Hold Third Day of Talks as US, Israel Prepare To Launch Potential New Attacks</title>
-		<link>https://news.antiwar.com/2026/11/01/iran-and-qatar-hold-third-day-of-talks-as-us-israel-prepare-for-potential-new-attacks/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=iran-and-qatar-hold-third-day-of-talks-as-us-israel-prepare-for-potential-new-attacks</link>
-					<comments>https://news.antiwar.com/2026/11/01/iran-and-qatar-hold-third-day-of-talks-as-us-israel-prepare-for-potential-new-attacks/#comments</comments>
-		
-		<dc:creator><![CDATA[Dave DeCamp]]></dc:creator>
-		<pubDate>Sun, 01 Nov 2026 23:19:46 +0000</pubDate>
-				<category><![CDATA[News]]></category>
-		<category><![CDATA[Iran]]></category>
-		<guid isPermaLink="false">https://news.antiwar.com/?p=176857</guid>
-
-					<description><![CDATA[Iranian officials were in Doha on Sunday for the third day of talks with Qatari mediators on a potential deal to open the Strait of Hormuz as the US and Israel continue to prepare for renewed attacks on Iran. Iranian Foreign Minister Abbas Araghchi confirmed that Iran was continuing talks with Qatar but that it [&#8230;]]]></description>
-		
-					<wfw:commentRss>https://news.antiwar.com/2026/11/01/iran-and-qatar-hold-third-day-of-talks-as-us-israel-prepare-for-potential-new-attacks/feed/</wfw:commentRss>
-			<slash:comments>8</slash:comments>
-		
-		
-		<post-id xmlns="com-wordpress:feed-additions:1">176857</post-id>	</item>
 	</channel>
 </rss>

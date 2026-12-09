@@ -12,7 +12,7 @@
 	<atom:link href="https://news.antiwar.com/feed/?paged=10" rel="self" type="application/rss+xml" />
 	<link>https://news.antiwar.com</link>
 	<description>Original and up-to-date news</description>
-	<lastBuildDate>Mon, 23 Nov 2026 18:01:26 +0000</lastBuildDate>
+	<lastBuildDate>Mon, 23 Nov 2026 18:18:32 +0000</lastBuildDate>
 	<language>en-US</language>
 	<sy:updatePeriod>
 	hourly	</sy:updatePeriod>
@@ -20,6 +20,27 @@
 	1	</sy:updateFrequency>
 	<generator>https://wordpress.org/?v=7.1.5</generator>
 <site xmlns="com-wordpress:feed-additions:1">63342337</site>	<item>
+		<title>Zelensky Takes Credit for Attack on Russian Warship in Libyan Port of Benghazi</title>
+		<link>https://news.antiwar.com/2026/11/23/zelensky-takes-credit-for-attack-on-russian-warship-in-libyan-port-of-benghazi/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=zelensky-takes-credit-for-attack-on-russian-warship-in-libyan-port-of-benghazi</link>
+					<comments>https://news.antiwar.com/2026/11/23/zelensky-takes-credit-for-attack-on-russian-warship-in-libyan-port-of-benghazi/#comments</comments>
+		
+		<dc:creator><![CDATA[Dave DeCamp]]></dc:creator>
+		<pubDate>Mon, 23 Nov 2026 18:18:23 +0000</pubDate>
+				<category><![CDATA[News]]></category>
+		<category><![CDATA[Libya]]></category>
+		<category><![CDATA[Russia]]></category>
+		<category><![CDATA[Ukraine]]></category>
+		<guid isPermaLink="false">https://news.antiwar.com/?p=177389</guid>
+
+					<description><![CDATA[Ukrainian President Volodymyr Zelensky on Monday said Ukrainian forces were responsible for what he called an &#8220;exemplary operation&#8221; targeting a Russian warship docked in the Libyan port of Benghazi and a separate drone attack on a Russian cargo ship off the Libyan coast. Zelensky said that the Russian warship, the Merkury, was sunk in the [&#8230;]]]></description>
+		
+					<wfw:commentRss>https://news.antiwar.com/2026/11/23/zelensky-takes-credit-for-attack-on-russian-warship-in-libyan-port-of-benghazi/feed/</wfw:commentRss>
+			<slash:comments>39</slash:comments>
+		
+		<enclosure url="https://news.antiwar.com/wp-content/uploads/2026/11/Libya-Drone.mp4" length="1983295" type="video/mp4" />
+
+		<post-id xmlns="com-wordpress:feed-additions:1">177389</post-id>	</item>
+		<item>
 		<title>Lebanese PM Accuses Israel of Using Schoolchildren for Propaganda</title>
 		<link>https://news.antiwar.com/2026/11/23/lebanese-pm-accuses-israel-of-using-schoolchildren-for-propaganda/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=lebanese-pm-accuses-israel-of-using-schoolchildren-for-propaganda</link>
 					<comments>https://news.antiwar.com/2026/11/23/lebanese-pm-accuses-israel-of-using-schoolchildren-for-propaganda/#respond</comments>
@@ -193,23 +214,5 @@
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">177354</post-id>	</item>
-		<item>
-		<title>Iran&#8217;s IRGC Says It Targeted US Bases in Bahrain With Drone and Missile Attacks</title>
-		<link>https://news.antiwar.com/2026/11/22/irans-irgc-says-it-targeted-us-bases-in-bahrain-with-drone-and-missile-attacks/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=irans-irgc-says-it-targeted-us-bases-in-bahrain-with-drone-and-missile-attacks</link>
-					<comments>https://news.antiwar.com/2026/11/22/irans-irgc-says-it-targeted-us-bases-in-bahrain-with-drone-and-missile-attacks/#comments</comments>
-		
-		<dc:creator><![CDATA[Dave DeCamp]]></dc:creator>
-		<pubDate>Sun, 22 Nov 2026 18:52:25 +0000</pubDate>
-				<category><![CDATA[News]]></category>
-		<category><![CDATA[Iran]]></category>
-		<guid isPermaLink="false">https://news.antiwar.com/?p=177352</guid>
-
-					<description><![CDATA[Iran&#8217;s Islamic Revolutionary Guard Corps (IRGC) said in a statement on Saturday night that its forces launched missile and drone attacks on two US bases in Bahrain in response to US drone incursions and &#8220;broader hostile actions&#8221; by the US military. According to Al Jazeera, Iran said the attacks were also a response to a [&#8230;]]]></description>
-		
-					<wfw:commentRss>https://news.antiwar.com/2026/11/22/irans-irgc-says-it-targeted-us-bases-in-bahrain-with-drone-and-missile-attacks/feed/</wfw:commentRss>
-			<slash:comments>8</slash:comments>
-		
-		
-		<post-id xmlns="com-wordpress:feed-additions:1">177352</post-id>	</item>
 	</channel>
 </rss>

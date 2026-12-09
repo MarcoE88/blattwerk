@@ -12,7 +12,7 @@
 	<atom:link href="https://news.antiwar.com/feed/?paged=52" rel="self" type="application/rss+xml" />
 	<link>https://news.antiwar.com</link>
 	<description>Original and up-to-date news</description>
-	<lastBuildDate>Tue, 08 Sep 2026 18:21:41 +0000</lastBuildDate>
+	<lastBuildDate>Tue, 08 Sep 2026 19:08:58 +0000</lastBuildDate>
 	<language>en-US</language>
 	<sy:updatePeriod>
 	hourly	</sy:updatePeriod>
@@ -20,6 +20,25 @@
 	1	</sy:updateFrequency>
 	<generator>https://wordpress.org/?v=7.1.5</generator>
 <site xmlns="com-wordpress:feed-additions:1">63342337</site>	<item>
+		<title>Israeli Attacks in Gaza Kill at Least One Palestinian, Wound 15 Others</title>
+		<link>https://news.antiwar.com/2026/09/08/israeli-attacks-in-gaza-kill-at-least-one-palestinian-wound-15-others/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=israeli-attacks-in-gaza-kill-at-least-one-palestinian-wound-15-others</link>
+					<comments>https://news.antiwar.com/2026/09/08/israeli-attacks-in-gaza-kill-at-least-one-palestinian-wound-15-others/#comments</comments>
+		
+		<dc:creator><![CDATA[Dave DeCamp]]></dc:creator>
+		<pubDate>Tue, 08 Sep 2026 19:08:49 +0000</pubDate>
+				<category><![CDATA[News]]></category>
+		<category><![CDATA[Gaza]]></category>
+		<category><![CDATA[Israel]]></category>
+		<guid isPermaLink="false">https://news.antiwar.com/?p=175536</guid>
+
+					<description><![CDATA[Israeli attacks in Gaza on Tuesday killed at least one Palestinian and wounded 15 others, the Palestinian news agency WAFA has reported, as the IDF continues its constant violations of the US-backed ceasefire deal. Sources at the al-Awda Hospital told WAFA that the body of one slain Palestinian and 11 injured people were brought to [&#8230;]]]></description>
+		
+					<wfw:commentRss>https://news.antiwar.com/2026/09/08/israeli-attacks-in-gaza-kill-at-least-one-palestinian-wound-15-others/feed/</wfw:commentRss>
+			<slash:comments>3</slash:comments>
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">175536</post-id>	</item>
+		<item>
 		<title>UN Security Council Mulls Lebanon Peacekeepers’ Future as Mandate End Approaches</title>
 		<link>https://news.antiwar.com/2026/09/08/un-security-council-mulls-lebanon-peacekeepers-future-as-mandate-end-approaches/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=un-security-council-mulls-lebanon-peacekeepers-future-as-mandate-end-approaches</link>
 					<comments>https://news.antiwar.com/2026/09/08/un-security-council-mulls-lebanon-peacekeepers-future-as-mandate-end-approaches/#comments</comments>
@@ -190,24 +209,5 @@
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">175486</post-id>	</item>
-		<item>
-		<title>Israeli Attacks in Gaza Over 24 Hours Kill at Least Five Palestinians, Including Two Children</title>
-		<link>https://news.antiwar.com/2026/09/07/israeli-attacks-in-gaza-over-24-hours-kill-at-least-five-palestinians-including-two-children/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=israeli-attacks-in-gaza-over-24-hours-kill-at-least-five-palestinians-including-two-children</link>
-					<comments>https://news.antiwar.com/2026/09/07/israeli-attacks-in-gaza-over-24-hours-kill-at-least-five-palestinians-including-two-children/#comments</comments>
-		
-		<dc:creator><![CDATA[Dave DeCamp]]></dc:creator>
-		<pubDate>Mon, 07 Sep 2026 17:23:15 +0000</pubDate>
-				<category><![CDATA[News]]></category>
-		<category><![CDATA[Gaza]]></category>
-		<category><![CDATA[Israel]]></category>
-		<guid isPermaLink="false">https://news.antiwar.com/?p=175485</guid>
-
-					<description><![CDATA[Gaza&#8217;s Health Ministry said on Monday that Israeli attacks over the previous 24-hour period killed at least five Palestinians, including two young children, as the IDF continues its constant violations of the US-backed ceasefire deal. The first child killed on Sunday was Wafaa Aqila, a seven-year-old girl who was killed alongside her father when an [&#8230;]]]></description>
-		
-					<wfw:commentRss>https://news.antiwar.com/2026/09/07/israeli-attacks-in-gaza-over-24-hours-kill-at-least-five-palestinians-including-two-children/feed/</wfw:commentRss>
-			<slash:comments>17</slash:comments>
-		
-		
-		<post-id xmlns="com-wordpress:feed-additions:1">175485</post-id>	</item>
 	</channel>
 </rss>

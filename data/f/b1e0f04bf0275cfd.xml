@@ -12,7 +12,7 @@
 	<atom:link href="https://news.antiwar.com/feed/?paged=80" rel="self" type="application/rss+xml" />
 	<link>https://news.antiwar.com</link>
 	<description>Original and up-to-date news</description>
-	<lastBuildDate>Mon, 20 Jul 2026 02:43:15 +0000</lastBuildDate>
+	<lastBuildDate>Mon, 20 Jul 2026 16:57:01 +0000</lastBuildDate>
 	<language>en-US</language>
 	<sy:updatePeriod>
 	hourly	</sy:updatePeriod>
@@ -20,6 +20,25 @@
 	1	</sy:updateFrequency>
 	<generator>https://wordpress.org/?v=7.1.5</generator>
 <site xmlns="com-wordpress:feed-additions:1">63342337</site>	<item>
+		<title>Yemeni Forces Announce Maritime Blockade on Saudi Arabia</title>
+		<link>https://news.antiwar.com/2026/07/20/yemeni-forces-announce-maritime-blockade-on-saudi-arabia/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=yemeni-forces-announce-maritime-blockade-on-saudi-arabia</link>
+					<comments>https://news.antiwar.com/2026/07/20/yemeni-forces-announce-maritime-blockade-on-saudi-arabia/#comments</comments>
+		
+		<dc:creator><![CDATA[Dave DeCamp]]></dc:creator>
+		<pubDate>Mon, 20 Jul 2026 16:56:53 +0000</pubDate>
+				<category><![CDATA[News]]></category>
+		<category><![CDATA[Saudi Arabia]]></category>
+		<category><![CDATA[Yemen]]></category>
+		<guid isPermaLink="false">https://news.antiwar.com/?p=174222</guid>
+
+					<description><![CDATA[Yemen&#8217;s Houthis, officially known as Ansar Allah, announced on Monday that its forces were imposing a maritime blockade on Saudi Arabia, a move that came a week after the Saudis bombed the Sanaa International Airport in Yemen. Ansar Allah military spokesman Yahya Saree said the blockade was a response to the long-standing Saudi blockade on [&#8230;]]]></description>
+		
+					<wfw:commentRss>https://news.antiwar.com/2026/07/20/yemeni-forces-announce-maritime-blockade-on-saudi-arabia/feed/</wfw:commentRss>
+			<slash:comments>4</slash:comments>
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">174222</post-id>	</item>
+		<item>
 		<title>US Deploying Additional Warplanes to Middle East as It Prepares To Escalate Iran War</title>
 		<link>https://news.antiwar.com/2026/07/19/us-deploying-additional-warplanes-to-middle-east-as-it-prepares-to-escalate-iran-war/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=us-deploying-additional-warplanes-to-middle-east-as-it-prepares-to-escalate-iran-war</link>
 					<comments>https://news.antiwar.com/2026/07/19/us-deploying-additional-warplanes-to-middle-east-as-it-prepares-to-escalate-iran-war/#comments</comments>
@@ -188,23 +207,5 @@
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">174167</post-id>	</item>
-		<item>
-		<title>US Approves Nearly $2 Billion Arms Sale for Saudi Arabia After Escalation in Yemen</title>
-		<link>https://news.antiwar.com/2026/07/16/us-approves-nearly-2-billion-arms-sale-for-saudi-arabia-after-escalation-in-yemen/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=us-approves-nearly-2-billion-arms-sale-for-saudi-arabia-after-escalation-in-yemen</link>
-					<comments>https://news.antiwar.com/2026/07/16/us-approves-nearly-2-billion-arms-sale-for-saudi-arabia-after-escalation-in-yemen/#comments</comments>
-		
-		<dc:creator><![CDATA[Dave DeCamp]]></dc:creator>
-		<pubDate>Thu, 16 Jul 2026 21:39:38 +0000</pubDate>
-				<category><![CDATA[News]]></category>
-		<category><![CDATA[Saudi Arabia]]></category>
-		<guid isPermaLink="false">https://news.antiwar.com/?p=174162</guid>
-
-					<description><![CDATA[The State Department announced on Wednesday that it approved a potential $1.96 billion weapons sale for Saudi Arabia, just days after Riyadh bombed the Sanaa International Airport in Yemen, shattering a fragile truce with Ansar Allah, also known as the Houthis, that had held relatively well since 2022. The arms sale includes up to 20,000 [&#8230;]]]></description>
-		
-					<wfw:commentRss>https://news.antiwar.com/2026/07/16/us-approves-nearly-2-billion-arms-sale-for-saudi-arabia-after-escalation-in-yemen/feed/</wfw:commentRss>
-			<slash:comments>39</slash:comments>
-		
-		
-		<post-id xmlns="com-wordpress:feed-additions:1">174162</post-id>	</item>
 	</channel>
 </rss>

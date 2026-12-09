@@ -12,7 +12,7 @@
 	<atom:link href="https://news.antiwar.com/feed/?paged=35" rel="self" type="application/rss+xml" />
 	<link>https://news.antiwar.com</link>
 	<description>Original and up-to-date news</description>
-	<lastBuildDate>Thu, 08 Oct 2026 20:52:45 +0000</lastBuildDate>
+	<lastBuildDate>Thu, 08 Oct 2026 21:56:09 +0000</lastBuildDate>
 	<language>en-US</language>
 	<sy:updatePeriod>
 	hourly	</sy:updatePeriod>
@@ -20,6 +20,25 @@
 	1	</sy:updateFrequency>
 	<generator>https://wordpress.org/?v=7.1.5</generator>
 <site xmlns="com-wordpress:feed-additions:1">63342337</site>	<item>
+		<title>At Least 33 Killed as Russian Glide Bomb Hits Buses in Eastern Ukraine</title>
+		<link>https://news.antiwar.com/2026/10/08/at-least-33-killed-as-russian-glide-bomb-hits-buses-in-eastern-ukraine/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=at-least-33-killed-as-russian-glide-bomb-hits-buses-in-eastern-ukraine</link>
+					<comments>https://news.antiwar.com/2026/10/08/at-least-33-killed-as-russian-glide-bomb-hits-buses-in-eastern-ukraine/#comments</comments>
+		
+		<dc:creator><![CDATA[Dave DeCamp]]></dc:creator>
+		<pubDate>Thu, 08 Oct 2026 21:56:01 +0000</pubDate>
+				<category><![CDATA[News]]></category>
+		<category><![CDATA[Russia]]></category>
+		<category><![CDATA[Ukraine]]></category>
+		<guid isPermaLink="false">https://news.antiwar.com/?p=176296</guid>
+
+					<description><![CDATA[At least 33 people were killed, and 18 were injured when a Russian bomb exploded next to passenger buses in Kramatorsk, a city in the Ukrainian-controlled part of the Donetsk Oblast near the frontline, according to Ukrainian officials. Police identified the weapon as a glide bomb and said it hit when two city buses were [&#8230;]]]></description>
+		
+					<wfw:commentRss>https://news.antiwar.com/2026/10/08/at-least-33-killed-as-russian-glide-bomb-hits-buses-in-eastern-ukraine/feed/</wfw:commentRss>
+			<slash:comments>61</slash:comments>
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">176296</post-id>	</item>
+		<item>
 		<title>Saudi Airstrike on Passenger Vehicle in Yemen Kills at Least Two Civilians, Injures Children: Health Ministry</title>
 		<link>https://news.antiwar.com/2026/10/08/saudi-airstrike-on-passenger-vehicle-in-yemen-kills-at-least-two-civilians-injures-children-health-ministry/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=saudi-airstrike-on-passenger-vehicle-in-yemen-kills-at-least-two-civilians-injures-children-health-ministry</link>
 					<comments>https://news.antiwar.com/2026/10/08/saudi-airstrike-on-passenger-vehicle-in-yemen-kills-at-least-two-civilians-injures-children-health-ministry/#comments</comments>
@@ -190,24 +209,5 @@
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">176243</post-id>	</item>
-		<item>
-		<title>&#8216;Massive&#8217; Russian Attack on Ukraine Kills at Least 25</title>
-		<link>https://news.antiwar.com/2026/10/07/massive-russian-attack-on-ukraine-kills-at-least-25/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=massive-russian-attack-on-ukraine-kills-at-least-25</link>
-					<comments>https://news.antiwar.com/2026/10/07/massive-russian-attack-on-ukraine-kills-at-least-25/#comments</comments>
-		
-		<dc:creator><![CDATA[Dave DeCamp]]></dc:creator>
-		<pubDate>Wed, 07 Oct 2026 20:17:48 +0000</pubDate>
-				<category><![CDATA[News]]></category>
-		<category><![CDATA[Russia]]></category>
-		<category><![CDATA[Ukraine]]></category>
-		<guid isPermaLink="false">https://news.antiwar.com/?p=176259</guid>
-
-					<description><![CDATA[At least 25 civilians were killed during a major Russian bombardment across Ukraine on Wednesday, according to Ukrainian officials, strikes that came a day after Ukrainian forces launched nearly 900 drones into Russia. The majority of the dead were killed by strikes that hit an apartment block in Pryluky, a city in Ukraine&#8217;s northern Chernihiv [&#8230;]]]></description>
-		
-					<wfw:commentRss>https://news.antiwar.com/2026/10/07/massive-russian-attack-on-ukraine-kills-at-least-25/feed/</wfw:commentRss>
-			<slash:comments>16</slash:comments>
-		
-		
-		<post-id xmlns="com-wordpress:feed-additions:1">176259</post-id>	</item>
 	</channel>
 </rss>

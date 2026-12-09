@@ -20,6 +20,23 @@
 	1	</sy:updateFrequency>
 	<generator>https://wordpress.org/?v=7.1.5</generator>
 <site xmlns="com-wordpress:feed-additions:1">63342337</site>	<item>
+		<title>North Korea Condemns ‘Hostile’ US Weapons Sales to South Korea</title>
+		<link>https://news.antiwar.com/2026/08/27/north-korea-condemns-hostile-us-weapons-sales-to-south-korea/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=north-korea-condemns-hostile-us-weapons-sales-to-south-korea</link>
+					<comments>https://news.antiwar.com/2026/08/27/north-korea-condemns-hostile-us-weapons-sales-to-south-korea/#comments</comments>
+		
+		<dc:creator><![CDATA[Kyle Anzalone]]></dc:creator>
+		<pubDate>Thu, 27 Aug 2026 16:39:46 +0000</pubDate>
+				<category><![CDATA[News]]></category>
+		<guid isPermaLink="false">https://news.antiwar.com/?p=175257</guid>
+
+					<description><![CDATA[North Korea said that a US sale of Sidewinder air-to-air missiles to South Korea is evidence of Washington’s hostile policy towards Pyongyang.  “The US approved the sale of various lethal equipment worth an astronomical sum of money, including the latest air-to-air missiles, new-type helicopters for naval operation, attack helicopters and precisely guided bombs, encouraging the [&#8230;]]]></description>
+		
+					<wfw:commentRss>https://news.antiwar.com/2026/08/27/north-korea-condemns-hostile-us-weapons-sales-to-south-korea/feed/</wfw:commentRss>
+			<slash:comments>1</slash:comments>
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">175257</post-id>	</item>
+		<item>
 		<title>Newlywed Woman Slain in Israeli Airstrike Against Lebanon Village</title>
 		<link>https://news.antiwar.com/2026/08/27/newlywed-woman-slain-in-israeli-airstrike-against-lebanon-village/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=newlywed-woman-slain-in-israeli-airstrike-against-lebanon-village</link>
 					<comments>https://news.antiwar.com/2026/08/27/newlywed-woman-slain-in-israeli-airstrike-against-lebanon-village/#comments</comments>
@@ -179,24 +196,5 @@
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">175223</post-id>	</item>
-		<item>
-		<title>Israeli DM Vows IDF Troops Will Remain in Syrian ‘Buffer Zone’</title>
-		<link>https://news.antiwar.com/2026/08/26/israeli-dm-idf-troops-will-remain-in-syrian-buffer-zone/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=israeli-dm-idf-troops-will-remain-in-syrian-buffer-zone</link>
-					<comments>https://news.antiwar.com/2026/08/26/israeli-dm-idf-troops-will-remain-in-syrian-buffer-zone/#comments</comments>
-		
-		<dc:creator><![CDATA[Jason Ditz]]></dc:creator>
-		<pubDate>Wed, 26 Aug 2026 18:35:38 +0000</pubDate>
-				<category><![CDATA[News]]></category>
-		<category><![CDATA[Israel]]></category>
-		<category><![CDATA[Syria]]></category>
-		<guid isPermaLink="false">https://news.antiwar.com/?p=175203</guid>
-
-					<description><![CDATA[Israeli Defense Minister Israel Katz visited Mount Hermon, inside what was once the UNDOF-controlled “demilitarized zone” in southwest Syria, but which is presently presented as a “buffer zone” entirely under Israeli military occupation. That occupation, according to Katz, will be open-ended. Israel invaded and occupied the demilitarized zone in December of 2024, immediately following the [&#8230;]]]></description>
-		
-					<wfw:commentRss>https://news.antiwar.com/2026/08/26/israeli-dm-idf-troops-will-remain-in-syrian-buffer-zone/feed/</wfw:commentRss>
-			<slash:comments>16</slash:comments>
-		
-		
-		<post-id xmlns="com-wordpress:feed-additions:1">175203</post-id>	</item>
 	</channel>
 </rss>

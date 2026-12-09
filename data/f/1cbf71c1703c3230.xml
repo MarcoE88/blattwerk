@@ -12,7 +12,7 @@
 	<atom:link href="https://news.antiwar.com/feed/?paged=60" rel="self" type="application/rss+xml" />
 	<link>https://news.antiwar.com</link>
 	<description>Original and up-to-date news</description>
-	<lastBuildDate>Mon, 24 Aug 2026 21:54:14 +0000</lastBuildDate>
+	<lastBuildDate>Mon, 24 Aug 2026 23:28:03 +0000</lastBuildDate>
 	<language>en-US</language>
 	<sy:updatePeriod>
 	hourly	</sy:updatePeriod>
@@ -20,6 +20,23 @@
 	1	</sy:updateFrequency>
 	<generator>https://wordpress.org/?v=7.1.5</generator>
 <site xmlns="com-wordpress:feed-additions:1">63342337</site>	<item>
+		<title>Zelensky Continues To Oppose Wartime Democracy Amidst Escalated Election Demands</title>
+		<link>https://news.antiwar.com/2026/08/24/zelensky-continues-to-oppose-wartime-democracy-amidst-escalated-election-demands/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=zelensky-continues-to-oppose-wartime-democracy-amidst-escalated-election-demands</link>
+					<comments>https://news.antiwar.com/2026/08/24/zelensky-continues-to-oppose-wartime-democracy-amidst-escalated-election-demands/#comments</comments>
+		
+		<dc:creator><![CDATA[John Weeks]]></dc:creator>
+		<pubDate>Mon, 24 Aug 2026 23:28:03 +0000</pubDate>
+				<category><![CDATA[News]]></category>
+		<guid isPermaLink="false">https://news.antiwar.com/?p=175174</guid>
+
+					<description><![CDATA[Ukrainian President Volodymyr Zelensky is facing mounting pressure to hold elections. The Ukrainian leader was elected to a five-year term in 2019, which expired in May 2024.  Last week, Ukraine&#8217;s former defense minister Mykhailo Fedorov publicly called for elections, breaking what has been characterized as a &#8220;wartime taboo&#8221; within the nation&#8217;s elite. He continued to [&#8230;]]]></description>
+		
+					<wfw:commentRss>https://news.antiwar.com/2026/08/24/zelensky-continues-to-oppose-wartime-democracy-amidst-escalated-election-demands/feed/</wfw:commentRss>
+			<slash:comments>8</slash:comments>
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">175174</post-id>	</item>
+		<item>
 		<title>Israeli Drone Strike Kills Two Lebanese Teens in Southern Lebanon</title>
 		<link>https://news.antiwar.com/2026/08/24/israeli-drone-strike-kills-two-lebanese-teens-in-southern-lebanon/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=israeli-drone-strike-kills-two-lebanese-teens-in-southern-lebanon</link>
 					<comments>https://news.antiwar.com/2026/08/24/israeli-drone-strike-kills-two-lebanese-teens-in-southern-lebanon/#comments</comments>
@@ -177,22 +194,5 @@
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">175135</post-id>	</item>
-		<item>
-		<title>GOP Senate Candidate Mike Rogers Rejects Direct AIPAC Support</title>
-		<link>https://news.antiwar.com/2026/08/23/mike-rogers-rejects-direct-aipac-support/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=mike-rogers-rejects-direct-aipac-support</link>
-					<comments>https://news.antiwar.com/2026/08/23/mike-rogers-rejects-direct-aipac-support/#comments</comments>
-		
-		<dc:creator><![CDATA[Kyle Anzalone]]></dc:creator>
-		<pubDate>Sun, 23 Aug 2026 19:28:59 +0000</pubDate>
-				<category><![CDATA[News]]></category>
-		<guid isPermaLink="false">https://news.antiwar.com/?p=175131</guid>
-
-					<description><![CDATA[Michigan Republican Senate candidate Mike Rogers has informed the Americans-Israel Political Action Committee (AIPAC) that it does not want direct support. However, Rogers’ campaign is encouraging AIPAC donors to contribute to his PAC.  According to Axios, AIPAC was prepared to launch ads in favor of Rogers following Abdul El-Sayed winning the Democratic primary over AIPAC-backed [&#8230;]]]></description>
-		
-					<wfw:commentRss>https://news.antiwar.com/2026/08/23/mike-rogers-rejects-direct-aipac-support/feed/</wfw:commentRss>
-			<slash:comments>6</slash:comments>
-		
-		
-		<post-id xmlns="com-wordpress:feed-additions:1">175131</post-id>	</item>
 	</channel>
 </rss>

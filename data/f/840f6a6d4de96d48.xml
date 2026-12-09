@@ -12,7 +12,7 @@
 	<atom:link href="https://news.antiwar.com/feed/?paged=57" rel="self" type="application/rss+xml" />
 	<link>https://news.antiwar.com</link>
 	<description>Original and up-to-date news</description>
-	<lastBuildDate>Sun, 30 Aug 2026 18:59:53 +0000</lastBuildDate>
+	<lastBuildDate>Sun, 30 Aug 2026 20:05:48 +0000</lastBuildDate>
 	<language>en-US</language>
 	<sy:updatePeriod>
 	hourly	</sy:updatePeriod>
@@ -20,6 +20,24 @@
 	1	</sy:updateFrequency>
 	<generator>https://wordpress.org/?v=7.1.5</generator>
 <site xmlns="com-wordpress:feed-additions:1">63342337</site>	<item>
+		<title>Trump and Rodriguez Announce US-Venezuela Oil Deal</title>
+		<link>https://news.antiwar.com/2026/08/30/trump-and-rodriguez-announce-us-venezuela-oil-deal/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=trump-and-rodriguez-announce-us-venezuela-oil-deal</link>
+					<comments>https://news.antiwar.com/2026/08/30/trump-and-rodriguez-announce-us-venezuela-oil-deal/#comments</comments>
+		
+		<dc:creator><![CDATA[Dave DeCamp]]></dc:creator>
+		<pubDate>Sun, 30 Aug 2026 20:05:40 +0000</pubDate>
+				<category><![CDATA[News]]></category>
+		<category><![CDATA[Venezuela]]></category>
+		<guid isPermaLink="false">https://news.antiwar.com/?p=175297</guid>
+
+					<description><![CDATA[President Trump and Acting Venezuelan President Delcy Rodriguez have announced that Washington and Caracas have reached a major oil deal, which comes nearly nine months after the US attack on Venezuela to abduct President Nicolas Maduro. Trump first announced the new oil deal, writing on Truth Social on Friday that the US, through a private [&#8230;]]]></description>
+		
+					<wfw:commentRss>https://news.antiwar.com/2026/08/30/trump-and-rodriguez-announce-us-venezuela-oil-deal/feed/</wfw:commentRss>
+			<slash:comments>14</slash:comments>
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">175297</post-id>	</item>
+		<item>
 		<title>Amid Tensions With Syrian Government, Druze Leader Says His Community Is &#8216;Part of Israel&#8217;</title>
 		<link>https://news.antiwar.com/2026/08/30/amid-tensions-with-syrian-government-druze-leader-says-his-community-is-part-of-israel/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=amid-tensions-with-syrian-government-druze-leader-says-his-community-is-part-of-israel</link>
 					<comments>https://news.antiwar.com/2026/08/30/amid-tensions-with-syrian-government-druze-leader-says-his-community-is-part-of-israel/#comments</comments>
@@ -182,22 +200,5 @@
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">175261</post-id>	</item>
-		<item>
-		<title>North Korea Condemns ‘Hostile’ US Weapons Sales to South Korea</title>
-		<link>https://news.antiwar.com/2026/08/27/north-korea-condemns-hostile-us-weapons-sales-to-south-korea/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=north-korea-condemns-hostile-us-weapons-sales-to-south-korea</link>
-					<comments>https://news.antiwar.com/2026/08/27/north-korea-condemns-hostile-us-weapons-sales-to-south-korea/#comments</comments>
-		
-		<dc:creator><![CDATA[Kyle Anzalone]]></dc:creator>
-		<pubDate>Thu, 27 Aug 2026 16:39:46 +0000</pubDate>
-				<category><![CDATA[News]]></category>
-		<guid isPermaLink="false">https://news.antiwar.com/?p=175257</guid>
-
-					<description><![CDATA[North Korea said that a US sale of Sidewinder air-to-air missiles to South Korea is evidence of Washington’s hostile policy towards Pyongyang.  “The US approved the sale of various lethal equipment worth an astronomical sum of money, including the latest air-to-air missiles, new-type helicopters for naval operation, attack helicopters and precisely guided bombs, encouraging the [&#8230;]]]></description>
-		
-					<wfw:commentRss>https://news.antiwar.com/2026/08/27/north-korea-condemns-hostile-us-weapons-sales-to-south-korea/feed/</wfw:commentRss>
-			<slash:comments>1</slash:comments>
-		
-		
-		<post-id xmlns="com-wordpress:feed-additions:1">175257</post-id>	</item>
 	</channel>
 </rss>

@@ -12,7 +12,7 @@
 	<atom:link href="https://news.antiwar.com/feed/?paged=37" rel="self" type="application/rss+xml" />
 	<link>https://news.antiwar.com</link>
 	<description>Original and up-to-date news</description>
-	<lastBuildDate>Tue, 06 Oct 2026 16:02:49 +0000</lastBuildDate>
+	<lastBuildDate>Wed, 07 Oct 2026 17:42:11 +0000</lastBuildDate>
 	<language>en-US</language>
 	<sy:updatePeriod>
 	hourly	</sy:updatePeriod>
@@ -20,6 +20,25 @@
 	1	</sy:updateFrequency>
 	<generator>https://wordpress.org/?v=7.1.5</generator>
 <site xmlns="com-wordpress:feed-additions:1">63342337</site>	<item>
+		<title>Israeli Attacks in Gaza Kill at Least Two Palestinians as IDF Continues Constant Ceasefire Violations</title>
+		<link>https://news.antiwar.com/2026/10/06/israeli-attacks-in-gaza-kill-at-least-two-palestinians-as-idf-continues-constant-ceasefire-violations/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=israeli-attacks-in-gaza-kill-at-least-two-palestinians-as-idf-continues-constant-ceasefire-violations</link>
+					<comments>https://news.antiwar.com/2026/10/06/israeli-attacks-in-gaza-kill-at-least-two-palestinians-as-idf-continues-constant-ceasefire-violations/#comments</comments>
+		
+		<dc:creator><![CDATA[Dave DeCamp]]></dc:creator>
+		<pubDate>Tue, 06 Oct 2026 16:30:02 +0000</pubDate>
+				<category><![CDATA[News]]></category>
+		<category><![CDATA[Gaza]]></category>
+		<category><![CDATA[Israel]]></category>
+		<guid isPermaLink="false">https://news.antiwar.com/?p=176219</guid>
+
+					<description><![CDATA[Israeli attacks in Gaza on Tuesday have killed at least two Palestinians, according to reports from the Strip, as the IDF continues its constant violations of the US-backed ceasefire deal that was signed nearly a year ago. The Palestinian news agency WAFA reported that a young man, identified as Mohammed al-Yazji, was killed by an [&#8230;]]]></description>
+		
+					<wfw:commentRss>https://news.antiwar.com/2026/10/06/israeli-attacks-in-gaza-kill-at-least-two-palestinians-as-idf-continues-constant-ceasefire-violations/feed/</wfw:commentRss>
+			<slash:comments>2</slash:comments>
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">176219</post-id>	</item>
+		<item>
 		<title>US To Deploy Anti-Ship Missile System To Japanese Island Near Taiwan</title>
 		<link>https://news.antiwar.com/2026/10/06/us-to-deploy-anti-ship-missile-system-to-japanese-island-near-taiwan/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=us-to-deploy-anti-ship-missile-system-to-japanese-island-near-taiwan</link>
 					<comments>https://news.antiwar.com/2026/10/06/us-to-deploy-anti-ship-missile-system-to-japanese-island-near-taiwan/#comments</comments>
@@ -195,24 +214,5 @@
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">176182</post-id>	</item>
-		<item>
-		<title>&#8216;How Long, O Lord?&#8217;: Pope Leo Offers Prayers for Gaza After IDF Kills Two Christian Women</title>
-		<link>https://news.antiwar.com/2026/10/05/how-long-o-lord-pope-leo-offers-prayers-for-gaza-after-idf-kills-two-christian-women/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=how-long-o-lord-pope-leo-offers-prayers-for-gaza-after-idf-kills-two-christian-women</link>
-					<comments>https://news.antiwar.com/2026/10/05/how-long-o-lord-pope-leo-offers-prayers-for-gaza-after-idf-kills-two-christian-women/#comments</comments>
-		
-		<dc:creator><![CDATA[Dave DeCamp]]></dc:creator>
-		<pubDate>Mon, 05 Oct 2026 16:54:05 +0000</pubDate>
-				<category><![CDATA[News]]></category>
-		<category><![CDATA[Gaza]]></category>
-		<category><![CDATA[Israel]]></category>
-		<guid isPermaLink="false">https://news.antiwar.com/?p=176175</guid>
-
-					<description><![CDATA[Pope Leo XIV has offered prayers for Gaza following the Israeli strike that killed two Christian women in the besieged Palestinian territory, according to Father Gabriel Romanelli, a priest at the Holy Family Catholic Church in Gaza City. Romanelli, who is from Argentina, said in a YouTube video that Leo wrote to him after the [&#8230;]]]></description>
-		
-					<wfw:commentRss>https://news.antiwar.com/2026/10/05/how-long-o-lord-pope-leo-offers-prayers-for-gaza-after-idf-kills-two-christian-women/feed/</wfw:commentRss>
-			<slash:comments>15</slash:comments>
-		
-		
-		<post-id xmlns="com-wordpress:feed-additions:1">176175</post-id>	</item>
 	</channel>
 </rss>

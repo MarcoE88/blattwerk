@@ -20,6 +20,25 @@
 	1	</sy:updateFrequency>
 	<generator>https://wordpress.org/?v=7.1.5</generator>
 <site xmlns="com-wordpress:feed-additions:1">63342337</site>	<item>
+		<title>Israeli Strike on Gaza City Apartment Kills Hamas Military Chief and Two Children</title>
+		<link>https://news.antiwar.com/2026/12/06/israeli-strike-on-gaza-city-apartment-kills-hamas-military-chief-and-two-children/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=israeli-strike-on-gaza-city-apartment-kills-hamas-military-chief-and-two-children</link>
+					<comments>https://news.antiwar.com/2026/12/06/israeli-strike-on-gaza-city-apartment-kills-hamas-military-chief-and-two-children/#comments</comments>
+		
+		<dc:creator><![CDATA[Dave DeCamp]]></dc:creator>
+		<pubDate>Sun, 06 Dec 2026 20:05:58 +0000</pubDate>
+				<category><![CDATA[News]]></category>
+		<category><![CDATA[Gaza]]></category>
+		<category><![CDATA[Israel]]></category>
+		<guid isPermaLink="false">https://news.antiwar.com/?p=177697</guid>
+
+					<description><![CDATA[An Israeli missile slammed into an apartment in Gaza City early Sunday, killing at least six people, including the commander of Hamas&#8217;s military wing, the al-Qassam Brigade, and two children. Hamas confirmed that the al-Qassam chief, Nafez Sbeih, was killed in the attack, along with three other Qassam officials. According to the Anadolu Agency, Hamas identified [&#8230;]]]></description>
+		
+					<wfw:commentRss>https://news.antiwar.com/2026/12/06/israeli-strike-on-gaza-city-apartment-kills-hamas-military-chief-and-two-children/feed/</wfw:commentRss>
+			<slash:comments>20</slash:comments>
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">177697</post-id>	</item>
+		<item>
 		<title>Lebanese PM Reports Over 111 Wounded in Hezbollah Protests in Beirut</title>
 		<link>https://news.antiwar.com/2026/12/06/lebanese-pm-reports-over-80-wounded-in-hezbollah-protests-in-beirut/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=lebanese-pm-reports-over-80-wounded-in-hezbollah-protests-in-beirut</link>
 					<comments>https://news.antiwar.com/2026/12/06/lebanese-pm-reports-over-80-wounded-in-hezbollah-protests-in-beirut/#comments</comments>
@@ -185,25 +204,5 @@
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">177649</post-id>	</item>
-		<item>
-		<title>Human Rights Watch Faults Israel for Unlawful Killing of Syrian Man With Down Syndrome</title>
-		<link>https://news.antiwar.com/2026/12/03/human-rights-watch-faults-israel-for-unlawful-killing-of-syrian-man-with-down-syndrome/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=human-rights-watch-faults-israel-for-unlawful-killing-of-syrian-man-with-down-syndrome</link>
-					<comments>https://news.antiwar.com/2026/12/03/human-rights-watch-faults-israel-for-unlawful-killing-of-syrian-man-with-down-syndrome/#comments</comments>
-		
-		<dc:creator><![CDATA[Jason Ditz]]></dc:creator>
-		<pubDate>Thu, 03 Dec 2026 20:01:06 +0000</pubDate>
-				<category><![CDATA[News]]></category>
-		<category><![CDATA[Israel]]></category>
-		<category><![CDATA[Quneitra]]></category>
-		<category><![CDATA[Syria]]></category>
-		<guid isPermaLink="false">https://news.antiwar.com/?p=177647</guid>
-
-					<description><![CDATA[Human Rights Watch has issued a new report related to the late October incident in which Israeli troops shot and killed a 47-year old man who had Down Syndrome. They concluded the killing was likely unlawful and urged a full investigation into the incident. The incident happened in the Daraa Governorate, where the man, Ali [&#8230;]]]></description>
-		
-					<wfw:commentRss>https://news.antiwar.com/2026/12/03/human-rights-watch-faults-israel-for-unlawful-killing-of-syrian-man-with-down-syndrome/feed/</wfw:commentRss>
-			<slash:comments>6</slash:comments>
-		
-		
-		<post-id xmlns="com-wordpress:feed-additions:1">177647</post-id>	</item>
 	</channel>
 </rss>

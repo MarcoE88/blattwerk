@@ -12,7 +12,7 @@
 	<atom:link href="https://news.antiwar.com/feed/?paged=59" rel="self" type="application/rss+xml" />
 	<link>https://news.antiwar.com</link>
 	<description>Original and up-to-date news</description>
-	<lastBuildDate>Wed, 26 Aug 2026 18:33:46 +0000</lastBuildDate>
+	<lastBuildDate>Thu, 27 Aug 2026 01:56:27 +0000</lastBuildDate>
 	<language>en-US</language>
 	<sy:updatePeriod>
 	hourly	</sy:updatePeriod>
@@ -20,6 +20,25 @@
 	1	</sy:updateFrequency>
 	<generator>https://wordpress.org/?v=7.1.5</generator>
 <site xmlns="com-wordpress:feed-additions:1">63342337</site>	<item>
+		<title>Israeli DM Vows IDF Troops Will Remain in Syrian ‘Buffer Zone’</title>
+		<link>https://news.antiwar.com/2026/08/26/israeli-dm-idf-troops-will-remain-in-syrian-buffer-zone/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=israeli-dm-idf-troops-will-remain-in-syrian-buffer-zone</link>
+					<comments>https://news.antiwar.com/2026/08/26/israeli-dm-idf-troops-will-remain-in-syrian-buffer-zone/#comments</comments>
+		
+		<dc:creator><![CDATA[Jason Ditz]]></dc:creator>
+		<pubDate>Wed, 26 Aug 2026 18:35:38 +0000</pubDate>
+				<category><![CDATA[News]]></category>
+		<category><![CDATA[Israel]]></category>
+		<category><![CDATA[Syria]]></category>
+		<guid isPermaLink="false">https://news.antiwar.com/?p=175203</guid>
+
+					<description><![CDATA[Israeli Defense Minister Israel Katz visited Mount Hermon, inside what was once the UNDOF-controlled “demilitarized zone” in southwest Syria, but which is presently presented as a “buffer zone” entirely under Israeli military occupation. That occupation, according to Katz, will be open-ended. Israel invaded and occupied the demilitarized zone in December of 2024, immediately following the [&#8230;]]]></description>
+		
+					<wfw:commentRss>https://news.antiwar.com/2026/08/26/israeli-dm-idf-troops-will-remain-in-syrian-buffer-zone/feed/</wfw:commentRss>
+			<slash:comments>16</slash:comments>
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">175203</post-id>	</item>
+		<item>
 		<title>Iran, Oman Reach Strait of Hormuz Revenue Sharing Deal</title>
 		<link>https://news.antiwar.com/2026/08/26/iran-oman-reach-strait-of-hormuz-revenue-sharing-deal/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=iran-oman-reach-strait-of-hormuz-revenue-sharing-deal</link>
 					<comments>https://news.antiwar.com/2026/08/26/iran-oman-reach-strait-of-hormuz-revenue-sharing-deal/#comments</comments>
@@ -175,22 +194,5 @@
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">175177</post-id>	</item>
-		<item>
-		<title>Zelensky Continues To Oppose Wartime Democracy Amidst Escalated Election Demands</title>
-		<link>https://news.antiwar.com/2026/08/24/zelensky-continues-to-oppose-wartime-democracy-amidst-escalated-election-demands/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=zelensky-continues-to-oppose-wartime-democracy-amidst-escalated-election-demands</link>
-					<comments>https://news.antiwar.com/2026/08/24/zelensky-continues-to-oppose-wartime-democracy-amidst-escalated-election-demands/#comments</comments>
-		
-		<dc:creator><![CDATA[John Weeks]]></dc:creator>
-		<pubDate>Mon, 24 Aug 2026 23:28:03 +0000</pubDate>
-				<category><![CDATA[News]]></category>
-		<guid isPermaLink="false">https://news.antiwar.com/?p=175174</guid>
-
-					<description><![CDATA[Ukrainian President Volodymyr Zelensky is facing mounting pressure to hold elections. The Ukrainian leader was elected to a five-year term in 2019, which expired in May 2024.  Last week, Ukraine&#8217;s former defense minister Mykhailo Fedorov publicly called for elections, breaking what has been characterized as a &#8220;wartime taboo&#8221; within the nation&#8217;s elite. He continued to [&#8230;]]]></description>
-		
-					<wfw:commentRss>https://news.antiwar.com/2026/08/24/zelensky-continues-to-oppose-wartime-democracy-amidst-escalated-election-demands/feed/</wfw:commentRss>
-			<slash:comments>8</slash:comments>
-		
-		
-		<post-id xmlns="com-wordpress:feed-additions:1">175174</post-id>	</item>
 	</channel>
 </rss>

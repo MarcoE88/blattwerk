@@ -20,6 +20,25 @@
 	1	</sy:updateFrequency>
 	<generator>https://wordpress.org/?v=7.1.5</generator>
 <site xmlns="com-wordpress:feed-additions:1">63342337</site>	<item>
+		<title>Trump To Meet Zelensky on Tuesday Following Massive Ukrainian Drone Attack on Russia</title>
+		<link>https://news.antiwar.com/2026/09/21/trump-to-meet-zelensky-on-tuesday-following-massive-ukrainian-drone-attack-on-russia/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=trump-to-meet-zelensky-on-tuesday-following-massive-ukrainian-drone-attack-on-russia</link>
+					<comments>https://news.antiwar.com/2026/09/21/trump-to-meet-zelensky-on-tuesday-following-massive-ukrainian-drone-attack-on-russia/#comments</comments>
+		
+		<dc:creator><![CDATA[Dave DeCamp]]></dc:creator>
+		<pubDate>Mon, 21 Sep 2026 20:48:56 +0000</pubDate>
+				<category><![CDATA[News]]></category>
+		<category><![CDATA[Russia]]></category>
+		<category><![CDATA[Ukraine]]></category>
+		<guid isPermaLink="false">https://news.antiwar.com/?p=175850</guid>
+
+					<description><![CDATA[President Trump is set to meet with Ukrainian President Volodymyr Zelensky in New York City on Tuesday on the sidelines of the UN General Assembly following Ukraine&#8217;s massive weekend drone attack on Russia, which included attacks on Russian oil refineries. Trump has been calling for Ukraine to halt attacks on Russia&#8217;s oil infrastructure and reportedly [&#8230;]]]></description>
+		
+					<wfw:commentRss>https://news.antiwar.com/2026/09/21/trump-to-meet-zelensky-on-tuesday-following-massive-ukrainian-drone-attack-on-russia/feed/</wfw:commentRss>
+			<slash:comments>10</slash:comments>
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">175850</post-id>	</item>
+		<item>
 		<title>Israeli Troops Destroy Former Syrian Military Sites on Mount Hermon</title>
 		<link>https://news.antiwar.com/2026/09/21/israeli-troops-destroy-former-syrian-military-sites-on-mount-hermon/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=israeli-troops-destroy-former-syrian-military-sites-on-mount-hermon</link>
 					<comments>https://news.antiwar.com/2026/09/21/israeli-troops-destroy-former-syrian-military-sites-on-mount-hermon/#respond</comments>
@@ -189,24 +208,5 @@
 		<enclosure url="https://news.antiwar.com/wp-content/uploads/2026/09/6xezSFg2K_N2mjHF.mp4" length="342239" type="video/mp4" />
 
 		<post-id xmlns="com-wordpress:feed-additions:1">175810</post-id>	</item>
-		<item>
-		<title>Israeli Attacks in Gaza Kill at Least Seven Palestinians Over Three Days</title>
-		<link>https://news.antiwar.com/2026/09/20/israeli-attacks-in-gaza-kill-at-least-seven-palestinians-over-three-days/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=israeli-attacks-in-gaza-kill-at-least-seven-palestinians-over-three-days</link>
-					<comments>https://news.antiwar.com/2026/09/20/israeli-attacks-in-gaza-kill-at-least-seven-palestinians-over-three-days/#comments</comments>
-		
-		<dc:creator><![CDATA[Dave DeCamp]]></dc:creator>
-		<pubDate>Sun, 20 Sep 2026 20:27:48 +0000</pubDate>
-				<category><![CDATA[News]]></category>
-		<category><![CDATA[Gaza]]></category>
-		<category><![CDATA[Israel]]></category>
-		<guid isPermaLink="false">https://news.antiwar.com/?p=175803</guid>
-
-					<description><![CDATA[Israeli attacks in Gaza have killed at least seven Palestinians and injured 38, according to numbers from Gaza&#8217;s Health Ministry, as the IDF continues its constant violations of the so-called ceasefire deal that was signed in October 2025. The Health Ministry said on Saturday that over the previous 48-hour period, the IDF had killed at [&#8230;]]]></description>
-		
-					<wfw:commentRss>https://news.antiwar.com/2026/09/20/israeli-attacks-in-gaza-kill-at-least-seven-palestinians-over-three-days/feed/</wfw:commentRss>
-			<slash:comments>5</slash:comments>
-		
-		
-		<post-id xmlns="com-wordpress:feed-additions:1">175803</post-id>	</item>
 	</channel>
 </rss>

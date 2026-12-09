@@ -20,6 +20,26 @@
 	1	</sy:updateFrequency>
 	<generator>https://wordpress.org/?v=7.1.5</generator>
 <site xmlns="com-wordpress:feed-additions:1">63342337</site>	<item>
+		<title>Israel Accuses Hezbollah of &#8216;Ceasefire Violation&#8217; Despite Continued IDF Occupation and Attacks</title>
+		<link>https://news.antiwar.com/2026/07/29/israel-accuses-hezbollah-of-ceasefire-violation-despite-continued-idf-occupation-and-attacks/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=israel-accuses-hezbollah-of-ceasefire-violation-despite-continued-idf-occupation-and-attacks</link>
+					<comments>https://news.antiwar.com/2026/07/29/israel-accuses-hezbollah-of-ceasefire-violation-despite-continued-idf-occupation-and-attacks/#comments</comments>
+		
+		<dc:creator><![CDATA[Jason Ditz]]></dc:creator>
+		<pubDate>Wed, 29 Jul 2026 17:49:40 +0000</pubDate>
+				<category><![CDATA[News]]></category>
+		<category><![CDATA[Hezbollah]]></category>
+		<category><![CDATA[Israel]]></category>
+		<category><![CDATA[Lebanon]]></category>
+		<guid isPermaLink="false">https://news.antiwar.com/?p=174498</guid>
+
+					<description><![CDATA[An explosive drone believed to belong to Hezbollah attacked an unmanned, armored Israeli bulldozer overnight, and while there were no casualties in the incident, Israeli officials are denouncing the incident and claiming it amounts to a “blatant violation” of the ceasefire agreement. Hezbollah was never a party to the Israel-Lebanon framework agreement signed last month [&#8230;]]]></description>
+		
+					<wfw:commentRss>https://news.antiwar.com/2026/07/29/israel-accuses-hezbollah-of-ceasefire-violation-despite-continued-idf-occupation-and-attacks/feed/</wfw:commentRss>
+			<slash:comments>7</slash:comments>
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">174498</post-id>	</item>
+		<item>
 		<title>Israeli Strikes in Gaza Kill at Least Two Palestinians</title>
 		<link>https://news.antiwar.com/2026/07/29/israeli-strikes-in-gaza-kill-at-least-two-palestinians/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=israeli-strikes-in-gaza-kill-at-least-two-palestinians</link>
 					<comments>https://news.antiwar.com/2026/07/29/israeli-strikes-in-gaza-kill-at-least-two-palestinians/#comments</comments>
@@ -189,24 +209,5 @@
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">174460</post-id>	</item>
-		<item>
-		<title>Drone Strikes Pound Southern Lebanon Apartment Building as Israeli Demolitions Continue</title>
-		<link>https://news.antiwar.com/2026/07/28/drone-strikes-pound-southern-lebanon-apartment-building-as-israeli-demolitions-continue/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=drone-strikes-pound-southern-lebanon-apartment-building-as-israeli-demolitions-continue</link>
-					<comments>https://news.antiwar.com/2026/07/28/drone-strikes-pound-southern-lebanon-apartment-building-as-israeli-demolitions-continue/#respond</comments>
-		
-		<dc:creator><![CDATA[Jason Ditz]]></dc:creator>
-		<pubDate>Tue, 28 Jul 2026 18:10:36 +0000</pubDate>
-				<category><![CDATA[News]]></category>
-		<category><![CDATA[Israel]]></category>
-		<category><![CDATA[Lebanon]]></category>
-		<guid isPermaLink="false">https://news.antiwar.com/?p=174454</guid>
-
-					<description><![CDATA[Israeli drones carried out multiple strikes against an apartment complex in the city of Nabatieh al-Fawqa today, doing substantial damage and setting fire to the building. Exact number of casualties have yet to be confirmed in this incident. Bombing and demolition operations continued apace elsewhere across southern Lebanon, with explosions reported in Bint Jbeil and [&#8230;]]]></description>
-		
-					<wfw:commentRss>https://news.antiwar.com/2026/07/28/drone-strikes-pound-southern-lebanon-apartment-building-as-israeli-demolitions-continue/feed/</wfw:commentRss>
-			<slash:comments>0</slash:comments>
-		
-		
-		<post-id xmlns="com-wordpress:feed-additions:1">174454</post-id>	</item>
 	</channel>
 </rss>

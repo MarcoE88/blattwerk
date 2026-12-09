@@ -20,6 +20,24 @@
 	1	</sy:updateFrequency>
 	<generator>https://wordpress.org/?v=7.1.5</generator>
 <site xmlns="com-wordpress:feed-additions:1">63342337</site>	<item>
+		<title>US Has Launched at Least 104 Airstrikes in Somalia This Year</title>
+		<link>https://news.antiwar.com/2026/12/01/us-has-launched-at-least-104-airstrikes-in-somalia-this-year/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=us-has-launched-at-least-104-airstrikes-in-somalia-this-year</link>
+					<comments>https://news.antiwar.com/2026/12/01/us-has-launched-at-least-104-airstrikes-in-somalia-this-year/#comments</comments>
+		
+		<dc:creator><![CDATA[Dave DeCamp]]></dc:creator>
+		<pubDate>Tue, 01 Dec 2026 22:35:59 +0000</pubDate>
+				<category><![CDATA[News]]></category>
+		<category><![CDATA[Somalia]]></category>
+		<guid isPermaLink="false">https://news.antiwar.com/?p=177599</guid>
+
+					<description><![CDATA[The US has launched a minimum of 104 airstrikes in Somalia this year, according to the official count from US Africa Command, a record-shattering bombing campaign in the country that receives virtually no US media coverage. The latest airstrike announced by AFRICOM took place on November 29 and was launched about 75 miles northwest of [&#8230;]]]></description>
+		
+					<wfw:commentRss>https://news.antiwar.com/2026/12/01/us-has-launched-at-least-104-airstrikes-in-somalia-this-year/feed/</wfw:commentRss>
+			<slash:comments>2</slash:comments>
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">177599</post-id>	</item>
+		<item>
 		<title>US Executes Six People in Latest Caribbean Boat Strike</title>
 		<link>https://news.antiwar.com/2026/12/01/us-executes-six-people-in-latest-caribbean-boat-strike/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=us-executes-six-people-in-latest-caribbean-boat-strike</link>
 					<comments>https://news.antiwar.com/2026/12/01/us-executes-six-people-in-latest-caribbean-boat-strike/#comments</comments>
@@ -188,24 +206,5 @@
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">177559</post-id>	</item>
-		<item>
-		<title>Estonia Shuts Border With Russia for Six Months</title>
-		<link>https://news.antiwar.com/2026/11/30/estonia-says-its-shutting-border-with-russia-for-six-months/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=estonia-says-its-shutting-border-with-russia-for-six-months</link>
-					<comments>https://news.antiwar.com/2026/11/30/estonia-says-its-shutting-border-with-russia-for-six-months/#respond</comments>
-		
-		<dc:creator><![CDATA[Dave DeCamp]]></dc:creator>
-		<pubDate>Tue, 01 Dec 2026 00:30:51 +0000</pubDate>
-				<category><![CDATA[News]]></category>
-		<category><![CDATA[Estonia]]></category>
-		<category><![CDATA[Russia]]></category>
-		<guid isPermaLink="false">https://news.antiwar.com/?p=177552</guid>
-
-					<description><![CDATA[Estonia announced on Monday that it was shutting its border crossings with Russia for at least six months as tensions between the small NATO country and Moscow continue to rise. Estonian officials said the border closure, which doesn&#8217;t apply to rail freight shipments, was done over allegations that Russian intelligence was involved in a foiled [&#8230;]]]></description>
-		
-					<wfw:commentRss>https://news.antiwar.com/2026/11/30/estonia-says-its-shutting-border-with-russia-for-six-months/feed/</wfw:commentRss>
-			<slash:comments>0</slash:comments>
-		
-		
-		<post-id xmlns="com-wordpress:feed-additions:1">177552</post-id>	</item>
 	</channel>
 </rss>

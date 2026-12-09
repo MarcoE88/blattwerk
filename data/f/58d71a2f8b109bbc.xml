@@ -12,7 +12,7 @@
 	<atom:link href="https://news.antiwar.com/feed/?paged=38" rel="self" type="application/rss+xml" />
 	<link>https://news.antiwar.com</link>
 	<description>Original and up-to-date news</description>
-	<lastBuildDate>Mon, 05 Oct 2026 00:32:40 +0000</lastBuildDate>
+	<lastBuildDate>Mon, 05 Oct 2026 16:54:14 +0000</lastBuildDate>
 	<language>en-US</language>
 	<sy:updatePeriod>
 	hourly	</sy:updatePeriod>
@@ -20,6 +20,25 @@
 	1	</sy:updateFrequency>
 	<generator>https://wordpress.org/?v=7.1.5</generator>
 <site xmlns="com-wordpress:feed-additions:1">63342337</site>	<item>
+		<title>&#8216;How Long, O Lord?&#8217;: Pope Leo Offers Prayers for Gaza After IDF Kills Two Christian Women</title>
+		<link>https://news.antiwar.com/2026/10/05/how-long-o-lord-pope-leo-offers-prayers-for-gaza-after-idf-kills-two-christian-women/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=how-long-o-lord-pope-leo-offers-prayers-for-gaza-after-idf-kills-two-christian-women</link>
+					<comments>https://news.antiwar.com/2026/10/05/how-long-o-lord-pope-leo-offers-prayers-for-gaza-after-idf-kills-two-christian-women/#comments</comments>
+		
+		<dc:creator><![CDATA[Dave DeCamp]]></dc:creator>
+		<pubDate>Mon, 05 Oct 2026 16:54:05 +0000</pubDate>
+				<category><![CDATA[News]]></category>
+		<category><![CDATA[Gaza]]></category>
+		<category><![CDATA[Israel]]></category>
+		<guid isPermaLink="false">https://news.antiwar.com/?p=176175</guid>
+
+					<description><![CDATA[Pope Leo XIV has offered prayers for Gaza following the Israeli strike that killed two Christian women in the besieged Palestinian territory, according to Father Gabriel Romanelli, a priest at the Holy Family Catholic Church in Gaza City. Romanelli, who is from Argentina, said in a YouTube video that Leo wrote to him after the [&#8230;]]]></description>
+		
+					<wfw:commentRss>https://news.antiwar.com/2026/10/05/how-long-o-lord-pope-leo-offers-prayers-for-gaza-after-idf-kills-two-christian-women/feed/</wfw:commentRss>
+			<slash:comments>15</slash:comments>
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">176175</post-id>	</item>
+		<item>
 		<title>Pentagon Raises Combat Pay for the First Time Since 2002 as Iran War Continues</title>
 		<link>https://news.antiwar.com/2026/10/04/pentagon-raises-combat-pay-for-the-first-time-since-2002-as-iran-war-continues/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=pentagon-raises-combat-pay-for-the-first-time-since-2002-as-iran-war-continues</link>
 					<comments>https://news.antiwar.com/2026/10/04/pentagon-raises-combat-pay-for-the-first-time-since-2002-as-iran-war-continues/#comments</comments>
@@ -186,22 +205,5 @@
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">176132</post-id>	</item>
-		<item>
-		<title>Pentagon Announces Plan To Launch ‘Autonomous Warfare Command’ To Leverage ‘Super Intelligence’ In Warfare</title>
-		<link>https://news.antiwar.com/2026/10/01/pentagon-announces-plan-to-launch-autonomous-warfare-command-to-leverage-super-intelligence-in-warfare/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=pentagon-announces-plan-to-launch-autonomous-warfare-command-to-leverage-super-intelligence-in-warfare</link>
-					<comments>https://news.antiwar.com/2026/10/01/pentagon-announces-plan-to-launch-autonomous-warfare-command-to-leverage-super-intelligence-in-warfare/#comments</comments>
-		
-		<dc:creator><![CDATA[John Weeks]]></dc:creator>
-		<pubDate>Thu, 01 Oct 2026 21:31:50 +0000</pubDate>
-				<category><![CDATA[News]]></category>
-		<guid isPermaLink="false">https://news.antiwar.com/?p=176134</guid>
-
-					<description><![CDATA[US Secretary of War Pete Hegseth on Wednesday announced plans to create a new four-star combatant command to leverage AI in warfare. During a &#8220;State of the Force&#8221; address at Marine Corps Base Quantico, Virginia, Hegseth said the Autonomous Warfare Command (AUTOWARCOM) would be tasked with scaling &#8220;autonomous and robotic capabilities across the Joint Force [&#8230;]]]></description>
-		
-					<wfw:commentRss>https://news.antiwar.com/2026/10/01/pentagon-announces-plan-to-launch-autonomous-warfare-command-to-leverage-super-intelligence-in-warfare/feed/</wfw:commentRss>
-			<slash:comments>42</slash:comments>
-		
-		
-		<post-id xmlns="com-wordpress:feed-additions:1">176134</post-id>	</item>
 	</channel>
 </rss>

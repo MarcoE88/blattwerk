@@ -12,7 +12,7 @@
 	<atom:link href="https://news.antiwar.com/feed/?paged=66" rel="self" type="application/rss+xml" />
 	<link>https://news.antiwar.com</link>
 	<description>Original and up-to-date news</description>
-	<lastBuildDate>Wed, 12 Aug 2026 22:55:12 +0000</lastBuildDate>
+	<lastBuildDate>Thu, 13 Aug 2026 17:27:08 +0000</lastBuildDate>
 	<language>en-US</language>
 	<sy:updatePeriod>
 	hourly	</sy:updatePeriod>
@@ -20,6 +20,25 @@
 	1	</sy:updateFrequency>
 	<generator>https://wordpress.org/?v=7.1.5</generator>
 <site xmlns="com-wordpress:feed-additions:1">63342337</site>	<item>
+		<title>Israel Assassinates Gaza Police Official as It Continues Violating Ceasefire</title>
+		<link>https://news.antiwar.com/2026/08/13/israel-assassinates-gaza-police-official-as-it-continues-violating-ceasefire/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=israel-assassinates-gaza-police-official-as-it-continues-violating-ceasefire</link>
+					<comments>https://news.antiwar.com/2026/08/13/israel-assassinates-gaza-police-official-as-it-continues-violating-ceasefire/#comments</comments>
+		
+		<dc:creator><![CDATA[Dave DeCamp]]></dc:creator>
+		<pubDate>Thu, 13 Aug 2026 17:21:00 +0000</pubDate>
+				<category><![CDATA[News]]></category>
+		<category><![CDATA[Gaza]]></category>
+		<category><![CDATA[Israel]]></category>
+		<guid isPermaLink="false">https://news.antiwar.com/?p=174893</guid>
+
+					<description><![CDATA[Israel assassinated a police official in Gaza on Thursday, the Quds News Network reported, as the IDF continues its constant violations of the October 2025 ceasefire deal despite President Trump recently announcing that a deal had been reached on Hamas disarmament. The Quds report said that the official, Col. Jamal Abu Kumeil, was the chief [&#8230;]]]></description>
+		
+					<wfw:commentRss>https://news.antiwar.com/2026/08/13/israel-assassinates-gaza-police-official-as-it-continues-violating-ceasefire/feed/</wfw:commentRss>
+			<slash:comments>36</slash:comments>
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">174893</post-id>	</item>
+		<item>
 		<title>Iranian Official Denies There Have Been Talks Between the US and Iran on Extending MoU Ceasefire</title>
 		<link>https://news.antiwar.com/2026/08/12/iranian-official-denies-there-have-been-talks-between-the-us-and-iran-on-extending-mou-ceasefire/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=iranian-official-denies-there-have-been-talks-between-the-us-and-iran-on-extending-mou-ceasefire</link>
 					<comments>https://news.antiwar.com/2026/08/12/iranian-official-denies-there-have-been-talks-between-the-us-and-iran-on-extending-mou-ceasefire/#comments</comments>
@@ -188,24 +207,5 @@
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">174845</post-id>	</item>
-		<item>
-		<title>Report: Turkey Suspects Israel Fabricated Trump Assassination Plot To Derail US-Iran Diplomacy</title>
-		<link>https://news.antiwar.com/2026/08/11/report-turkey-suspects-israel-fabricated-trump-assassination-plot-to-derail-us-iran-diplomacy/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=report-turkey-suspects-israel-fabricated-trump-assassination-plot-to-derail-us-iran-diplomacy</link>
-					<comments>https://news.antiwar.com/2026/08/11/report-turkey-suspects-israel-fabricated-trump-assassination-plot-to-derail-us-iran-diplomacy/#comments</comments>
-		
-		<dc:creator><![CDATA[Dave DeCamp]]></dc:creator>
-		<pubDate>Tue, 11 Aug 2026 21:00:21 +0000</pubDate>
-				<category><![CDATA[News]]></category>
-		<category><![CDATA[Iran]]></category>
-		<category><![CDATA[Turkey]]></category>
-		<guid isPermaLink="false">https://news.antiwar.com/?p=174840</guid>
-
-					<description><![CDATA[Turkish officials suspect that an Israeli intelligence report about an Iranian plot to assassinate President Trump at the NATO summit in Ankara last month was a ruse designed to derail diplomacy between the US and Iran, Middle East Eye reported on Tuesday. The Washington Post first reported on Monday that the US thought there was [&#8230;]]]></description>
-		
-					<wfw:commentRss>https://news.antiwar.com/2026/08/11/report-turkey-suspects-israel-fabricated-trump-assassination-plot-to-derail-us-iran-diplomacy/feed/</wfw:commentRss>
-			<slash:comments>71</slash:comments>
-		
-		
-		<post-id xmlns="com-wordpress:feed-additions:1">174840</post-id>	</item>
 	</channel>
 </rss>
