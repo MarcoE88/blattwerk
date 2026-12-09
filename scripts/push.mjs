@@ -39,7 +39,8 @@ function readFeed(url) {
     const l = Array.from(e.children).find((x) => x.localName === 'link');
     const g = Array.from(e.children).find((x) => x.localName === 'guid' || x.localName === 'id');
     const link = l ? (l.getAttribute('href') || l.textContent.trim()) : '';
-    return { id: (g && g.textContent.trim()) || link || t, title: t.replace(/<[^>]+>/g, '').trim() };
+    const d = Array.from(e.children).find((x) => ['pubdate', 'date', 'published', 'updated'].includes(x.localName.toLowerCase()));
+    return { id: (g && g.textContent.trim()) || link || t, title: t.replace(/<[^>]+>/g, '').trim(), date: d ? Date.parse(d.textContent.trim()) : NaN };
   });
   return { title: title.trim(), items };
 }
@@ -51,10 +52,11 @@ for (const url of feedUrls) {
   if (!feed) continue;
   const known = new Set(seen[url] || []);
   if (seen[url]) {
-    const n = feed.items.filter((i) => !known.has(i.id));
+    const recent = Date.now() - 3 * 864e5; // nur wirklich neue Beiträge, keine Archiv-Einträge
+    const n = feed.items.filter((i) => !known.has(i.id) && !(i.date < recent));
     if (n.length) fresh[url] = { title: feed.title, items: n };
   }
-  seen[url] = [...new Set([...feed.items.map((i) => i.id), ...(seen[url] || [])])].slice(0, 400);
+  seen[url] = [...new Set([...feed.items.map((i) => i.id), ...(seen[url] || [])])].slice(0, Math.max(1000, feed.items.length));
 }
 fs.writeFileSync(path.join(PUSH, 'seen.json'), JSON.stringify(seen));
 
