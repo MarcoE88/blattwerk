@@ -62,11 +62,11 @@ function parseItems(text) {
   let dom;
   try { dom = new JSDOM(text, { contentType: 'text/xml', virtualConsole: quiet }); } catch { return null; }
   const doc = dom.window.document;
-  if (doc.getElementsByTagName('parsererror').length) return null;
+  if (doc.getElementsByTagName('parsererror').length) { dom.window.close(); return null; }
   const root = (doc.documentElement.localName || '').toLowerCase();
-  if (!['rss', 'rdf', 'feed'].includes(root)) return null;
+  if (!['rss', 'rdf', 'feed'].includes(root)) { dom.window.close(); return null; }
   const kid = (el, ...n) => { for (const x of el.children) if (n.includes(x.localName.toLowerCase())) return x; return null; };
-  return Array.from(doc.querySelectorAll('item, entry')).map((e) => {
+  const result = Array.from(doc.querySelectorAll('item, entry')).map((e) => {
     let link = '';
     const l = Array.from(e.children).filter((x) => x.localName === 'link');
     const alt = l.find((x) => (x.getAttribute('rel') || 'alternate') === 'alternate') || l[0];
@@ -75,16 +75,21 @@ function parseItems(text) {
     if (!link && g && /^https?:/.test(g.textContent.trim())) link = g.textContent.trim();
     const d = kid(e, 'pubdate', 'date', 'published', 'updated');
     const c = kid(e, 'encoded', 'content') || kid(e, 'description', 'summary');
-    const textLen = c ? new JSDOM('<body>' + c.textContent, { virtualConsole: quiet }).window.document.body.textContent.replace(/\s+/g, ' ').trim().length : 0;
+    const textLen = c ? c.textContent.replace(/<[^>]*>/g, ' ').replace(/&[#\w]+;/g, ' ').replace(/\s+/g, ' ').trim().length : 0;
     return { link, date: d ? Date.parse(d.textContent.trim()) : NaN, textLen };
   });
+  dom.window.close();
+  return result;
 }
 
 function discover(html, pageUrl) {
-  const doc = new JSDOM(html, { virtualConsole: quiet }).window.document;
+  const win = new JSDOM(html, { virtualConsole: quiet }).window;
+  const doc = win.document;
   const l = doc.querySelector('link[rel~="alternate"][type*="rss"], link[rel~="alternate"][type*="atom"], link[rel~="alternate"][type*="feed"]');
-  if (!l) return null;
-  try { return new URL(l.getAttribute('href'), pageUrl).href; } catch { return null; }
+  const href = l && l.getAttribute('href');
+  win.close();
+  if (!href) return null;
+  try { return new URL(href, pageUrl).href; } catch { return null; }
 }
 
 const fullCandidates = [];
@@ -139,7 +144,8 @@ async function doFull(link) {
   const { buf, type } = await get(link);
   const html = decode(buf, type);
   const dom = new JSDOM(html, { url: link, virtualConsole: quiet });
-  const art = new Readability(dom.window.document, { charThreshold: 300 }).parse();
+  let art;
+  try { art = new Readability(dom.window.document, { charThreshold: 300 }).parse(); } finally { dom.window.close(); }
   if (!art || !art.content || (art.textContent || '').trim().length < 200) throw new Error('kein Artikeltext');
   fs.writeFileSync(abs, JSON.stringify({ html: art.content, byline: art.byline || '', fetched: Date.now() }));
   index.full[link] = file;

@@ -25,7 +25,7 @@ jobs:
         with:
           node-version: 22
       - run: npm ci --no-audit --no-fund --prefix scripts
-      - run: node scripts/fetch-feeds.mjs
+      - run: node --max-old-space-size=6144 scripts/fetch-feeds.mjs
       - name: Push-Benachrichtigungen
         run: node scripts/push.mjs
         env:

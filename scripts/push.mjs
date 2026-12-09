@@ -32,7 +32,8 @@ function readFeed(url) {
     file = index.files[alt];
   }
   let doc;
-  try { doc = new JSDOM(fs.readFileSync(path.join(DATA, file)), { contentType: 'text/xml', virtualConsole: quiet }).window.document; } catch { return null; }
+  let win;
+  try { win = new JSDOM(fs.readFileSync(path.join(DATA, file)), { contentType: 'text/xml', virtualConsole: quiet }).window; doc = win.document; } catch { return null; }
   const title = (doc.querySelector('channel > title, feed > title') || {}).textContent || new URL(url).hostname;
   const items = Array.from(doc.querySelectorAll('item, entry')).map((e) => {
     const t = (Array.from(e.children).find((x) => x.localName === 'title') || {}).textContent || '';
@@ -42,6 +43,7 @@ function readFeed(url) {
     const d = Array.from(e.children).find((x) => ['pubdate', 'date', 'published', 'updated'].includes(x.localName.toLowerCase()));
     return { id: (g && g.textContent.trim()) || link || t, title: t.replace(/<[^>]+>/g, '').trim(), date: d ? Date.parse(d.textContent.trim()) : NaN };
   });
+  win.close();
   return { title: title.trim(), items };
 }
 
