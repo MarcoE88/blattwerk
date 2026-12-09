@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>urn:uuid:5b5c8d6d-a32f-4621-8f96-5caa114f82f7</id>
     <title/>
-    <updated>2026-12-09T14:02:00.000Z</updated>
+    <updated>2026-12-09T23:00:00.000Z</updated>
     <generator>Heise - Content</generator>
     <author>
         <name>Telepolis</name>
@@ -10,6 +10,15 @@
     </author>
     <link rel="alternate" href="https://www.telepolis.de/feed.xml"/>
     <rights>Copyright (c) Heise Medien</rights>
+    <entry>
+        <title type="html"><![CDATA[Chinesische Sonde entnimmt erstmals Proben von einem Asteroiden]]></title>
+        <id>urn:bid:5216568</id>
+        <link href="https://www.telepolis.de/article/Chinesische-Sonde-entnimmt-erstmals-Proben-von-einem-Asteroiden-11554683.html"/>
+        <updated>2026-12-09T23:00:00.000Z</updated>
+        <summary type="html"><![CDATA[Tianwen-2 hat auf dem Asteroiden Kamoʻoalewa Material eingesammelt. Damit ist China das dritte Land, dem das gelingt. Offen ist, woher der Brocken stammt.]]></summary>
+        <content type="html"><![CDATA[<section><a href="https://www.telepolis.de/article/Chinesische-Sonde-entnimmt-erstmals-Proben-von-einem-Asteroiden-11554683.html"><img src="https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/1/6/5/6/8/Tianwen-2_Image_of_Kamo__oalewa_from_300_meters-d931bf6dac04bc56.png?height=300&amp;org_if_sml=1&amp;q=75" alt="Komet vor Kosmos"/></a><p>Tianwen-2 hat auf dem Asteroiden Kamoʻoalewa Material eingesammelt. Damit ist China das dritte Land, dem das gelingt. Offen ist, woher der Brocken stammt.</p></section>]]></content>
+        <published>2026-12-09T23:00:00.000Z</published>
+    </entry>
     <entry>
         <title type="html"><![CDATA[Integrationsbarometer: Wer würde Deutschland mit der Waffe verteidigen?]]></title>
         <id>urn:bid:5216669</id>
@@ -900,14 +909,5 @@
         <summary type="html"><![CDATA[Ein ukrainischer Präsidentenberater meldet den Abschuss einer russischen Jet-Drohne per Laser. Unabhängig bestätigt ist der Treffer des Systems Blysk nicht.]]></summary>
         <content type="html"><![CDATA[<section><a href="https://www.telepolis.de/article/Ukraine-meldet-ersten-Abschuss-einer-Jet-Drohne-mit-Laserwaffe-11539533.html"><img src="https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/0/8/8/8/6/Master_Lange_1-065abdef7b4709c4-917021beee14f14d.jpeg?height=300&amp;org_if_sml=1&amp;q=75" alt="Ein Soldat bedient eine Waffe, die auf Flugobjekte im Himmel zielt."/></a><p>Ein ukrainischer Präsidentenberater meldet den Abschuss einer russischen Jet-Drohne per Laser. Unabhängig bestätigt ist der Treffer des Systems Blysk nicht.</p></section>]]></content>
         <published>2026-11-26T16:15:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Erbschaftsteuer-Trick: Wie Milliardenvermögen fast steuerfrei vererbt werden]]></title>
-        <id>urn:bid:5208803</id>
-        <link href="https://www.telepolis.de/article/Erbschaftsteuer-Trick-Wie-Milliardenvermoegen-fast-steuerfrei-vererbt-werden-11539369.html"/>
-        <updated>2026-11-26T14:40:00.000Z</updated>
-        <summary type="html"><![CDATA[34 Fälle, 3,7 Milliarden Euro Steuererlass: Die Grünen fordern, die Verschonungsbedarfsprüfung abzuschaffen. Auch die SPD denkt um.]]></summary>
-        <content type="html"><![CDATA[<section><a href="https://www.telepolis.de/article/Erbschaftsteuer-Trick-Wie-Milliardenvermoegen-fast-steuerfrei-vererbt-werden-11539369.html"><img src="https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/0/8/8/0/3/shutterstock_2726721623-6b0b52dc847171f0.jpeg?height=300&amp;org_if_sml=1&amp;q=75" alt="Ein Testament, ein Hausmodell auf Geldstapeln, ein Auto und ein Stift."/></a><p>34 Fälle, 3,7 Milliarden Euro Steuererlass: Die Grünen fordern, die Verschonungsbedarfsprüfung abzuschaffen. Auch die SPD denkt um.</p></section>]]></content>
-        <published>2026-11-26T14:40:00.000Z</published>
     </entry>
 </feed>
