@@ -15,7 +15,10 @@ const ROOT = path.resolve(path.dirname(new URL(import.meta.url).pathname), '..')
 const DATA = path.join(ROOT, 'data');
 const BACKFILL_SINCE = Date.parse('2026-01-01T00:00:00+01:00');
 const KEEP_DAYS = 400;
-const MAX_FULL_PER_RUN = 400;
+const MAX_FULL_PER_RUN = 150;
+const STARTED = Date.now();
+const FEED_BUDGET_MS = 10 * 60e3;   // Feeds inkl. ältere Seiten
+const TOTAL_BUDGET_MS = 16 * 60e3;  // danach Volltexte abbrechen
 const UA = 'Mozilla/5.0 (Macintosh; Intel Mac OS X 14_0) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.0 Safari/605.1.15';
 
 const quiet = new VirtualConsole();
@@ -34,7 +37,7 @@ const index = { updated: new Date().toISOString(), files: {}, full: {}, errors: 
 async function get(url) {
   const r = await fetch(url, {
     headers: { 'User-Agent': UA, Accept: 'application/rss+xml, application/atom+xml, application/xml;q=0.9, text/xml;q=0.9, text/html;q=0.8, */*;q=0.5', 'Accept-Language': 'de,en;q=0.8' },
-    redirect: 'follow', signal: AbortSignal.timeout(30000),
+    redirect: 'follow', signal: AbortSignal.timeout(20000),
   });
   if (!r.ok) throw new Error('HTTP ' + r.status);
   const buf = Buffer.from(await r.arrayBuffer());
@@ -104,7 +107,15 @@ async function doFeed(url) {
   const all = [...items];
   if (canPage(feedUrl) && items.length && !items.some((i) => i.date < BACKFILL_SINCE)) {
     for (let n = 2; n <= 80; n++) {
+      if (Date.now() - STARTED > FEED_BUDGET_MS) break;
       const pu = pagedUrl(feedUrl, n);
+      if (prev.files[pu] && fs.existsSync(path.join(DATA, prev.files[pu])) && n > 3) { // ältere Seiten ändern sich kaum
+        const its = parseItems(fs.readFileSync(path.join(DATA, prev.files[pu]), 'utf8')) || [];
+        index.files[pu] = prev.files[pu];
+        all.push(...its);
+        if (!its.length || its.some((i) => i.date < BACKFILL_SINCE)) break;
+        continue;
+      }
       try {
         const r = await get(pu);
         const its = parseItems(decode(r.buf, r.type));
@@ -153,13 +164,15 @@ await Promise.all(Array.from({ length: 4 }, async () => {
 // Volltexte (bereits geholte werden wiederverwendet)
 let j = 0, fresh = 0;
 const fullErr = {};
+const hostFails = {};
 const links = [...new Set(fullCandidates)];
 await Promise.all(Array.from({ length: 4 }, async () => {
   while (j < links.length) {
     const link = links[j++];
-    if (!prev.full[link] && fresh >= MAX_FULL_PER_RUN) continue;
+    const host = new URL(link).hostname;
+    if (!prev.full[link] && (fresh >= MAX_FULL_PER_RUN || Date.now() - STARTED > TOTAL_BUDGET_MS || (hostFails[host] || 0) >= 5)) { if (prev.full[link]) index.full[link] = prev.full[link]; continue; }
     try { if ((await doFull(link)) === 'new') fresh++; }
-    catch (e) { const k = new URL(link).hostname + ': ' + e.message; fullErr[k] = (fullErr[k] || 0) + 1; }
+    catch (e) { const k = host + ': ' + e.message; fullErr[k] = (fullErr[k] || 0) + 1; hostFails[host] = (hostFails[host] || 0) + 1; }
   }
 }));
 // Volltexte, die gerade nicht mehr im Feed stehen, noch eine Weile behalten
