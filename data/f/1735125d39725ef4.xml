@@ -12,7 +12,7 @@
 	<atom:link href="https://news.antiwar.com/feed/?paged=3" rel="self" type="application/rss+xml" />
 	<link>https://news.antiwar.com</link>
 	<description>Original and up-to-date news</description>
-	<lastBuildDate>Mon, 07 Dec 2026 01:30:37 +0000</lastBuildDate>
+	<lastBuildDate>Mon, 07 Dec 2026 18:25:49 +0000</lastBuildDate>
 	<language>en-US</language>
 	<sy:updatePeriod>
 	hourly	</sy:updatePeriod>
@@ -20,6 +20,26 @@
 	1	</sy:updateFrequency>
 	<generator>https://wordpress.org/?v=7.2</generator>
 <site xmlns="com-wordpress:feed-additions:1">63342337</site>	<item>
+		<title>US Pushes Lebanon for Violent Crackdown as Protests Continues Into Second Week</title>
+		<link>https://news.antiwar.com/2026/12/07/us-pushes-lebanon-for-violent-crackdown-as-protests-continues-into-second-week/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=us-pushes-lebanon-for-violent-crackdown-as-protests-continues-into-second-week</link>
+					<comments>https://news.antiwar.com/2026/12/07/us-pushes-lebanon-for-violent-crackdown-as-protests-continues-into-second-week/#comments</comments>
+		
+		<dc:creator><![CDATA[Jason Ditz]]></dc:creator>
+		<pubDate>Mon, 07 Dec 2026 18:25:49 +0000</pubDate>
+				<category><![CDATA[News]]></category>
+		<category><![CDATA[Hezbollah]]></category>
+		<category><![CDATA[Lebanon]]></category>
+		<category><![CDATA[State Dept]]></category>
+		<guid isPermaLink="false">https://news.antiwar.com/?p=177717</guid>
+
+					<description><![CDATA[The increasingly violent demonstrations in and around the Lebanese capital city of Beirut have entered their second week, with no end in sight and the incidents drawing increasing international attention, particularly from the US. The protests are pro-Hezbollah and anti-disarmament, which runs afoul of the US agenda in Lebanon. Reports say they’ve been pressing the [&#8230;]]]></description>
+		
+					<wfw:commentRss>https://news.antiwar.com/2026/12/07/us-pushes-lebanon-for-violent-crackdown-as-protests-continues-into-second-week/feed/</wfw:commentRss>
+			<slash:comments>2</slash:comments>
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">177717</post-id>	</item>
+		<item>
 		<title>Zelensky Says He Wants Ukraine Under the UK’s Nuclear Umbrella</title>
 		<link>https://news.antiwar.com/2026/12/06/zelensky-says-he-wants-ukraine-under-the-uks-nuclear-umbrella/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=zelensky-says-he-wants-ukraine-under-the-uks-nuclear-umbrella</link>
 					<comments>https://news.antiwar.com/2026/12/06/zelensky-says-he-wants-ukraine-under-the-uks-nuclear-umbrella/#comments</comments>
@@ -190,23 +210,5 @@
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">177667</post-id>	</item>
-		<item>
-		<title>US Army Working To Establish Data-Sharing &#8216;Kill Web&#8217; Across NATO&#8217;s Eastern Flank for Potential War With Russia</title>
-		<link>https://news.antiwar.com/2026/12/03/us-army-working-to-establish-data-sharing-kill-web-across-natos-eastern-flank-for-potential-war-with-russia/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=us-army-working-to-establish-data-sharing-kill-web-across-natos-eastern-flank-for-potential-war-with-russia</link>
-					<comments>https://news.antiwar.com/2026/12/03/us-army-working-to-establish-data-sharing-kill-web-across-natos-eastern-flank-for-potential-war-with-russia/#comments</comments>
-		
-		<dc:creator><![CDATA[Dave DeCamp]]></dc:creator>
-		<pubDate>Fri, 04 Dec 2026 01:40:11 +0000</pubDate>
-				<category><![CDATA[News]]></category>
-		<category><![CDATA[Iran]]></category>
-		<guid isPermaLink="false">https://news.antiwar.com/?p=177663</guid>
-
-					<description><![CDATA[The acting commander of US Army Europe and Africa said on Thursday that the US military is working to create a data-sharing &#8220;kill web&#8221; across NATO&#8217;s &#8220;eastern flank&#8221; in Eastern Europe as part of the preparations for a potential future war with Russia. Maj. Gen. Christopher R. Norrie made the comments at the 2026 LANDEURO [&#8230;]]]></description>
-		
-					<wfw:commentRss>https://news.antiwar.com/2026/12/03/us-army-working-to-establish-data-sharing-kill-web-across-natos-eastern-flank-for-potential-war-with-russia/feed/</wfw:commentRss>
-			<slash:comments>72</slash:comments>
-		
-		
-		<post-id xmlns="com-wordpress:feed-additions:1">177663</post-id>	</item>
 	</channel>
 </rss>

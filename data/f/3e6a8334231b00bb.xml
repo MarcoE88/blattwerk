@@ -12,7 +12,7 @@
 	<atom:link href="https://news.antiwar.com/feed/" rel="self" type="application/rss+xml" />
 	<link>https://news.antiwar.com</link>
 	<description>Original and up-to-date news</description>
-	<lastBuildDate>Wed, 09 Dec 2026 19:32:43 +0000</lastBuildDate>
+	<lastBuildDate>Wed, 09 Dec 2026 21:26:34 +0000</lastBuildDate>
 	<language>en-US</language>
 	<sy:updatePeriod>
 	hourly	</sy:updatePeriod>
@@ -20,9 +20,27 @@
 	1	</sy:updateFrequency>
 	<generator>https://wordpress.org/?v=7.2</generator>
 <site xmlns="com-wordpress:feed-additions:1">63342337</site>	<item>
+		<title>House Passes Government Funding Bill That Doesn&#8217;t Restrict Iran War</title>
+		<link>https://news.antiwar.com/2026/12/09/house-passes-government-funding-bill-that-doesnt-restrict-iran-war/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=house-passes-government-funding-bill-that-doesnt-restrict-iran-war</link>
+					<comments>https://news.antiwar.com/2026/12/09/house-passes-government-funding-bill-that-doesnt-restrict-iran-war/#respond</comments>
+		
+		<dc:creator><![CDATA[Dave DeCamp]]></dc:creator>
+		<pubDate>Wed, 09 Dec 2026 21:24:29 +0000</pubDate>
+				<category><![CDATA[News]]></category>
+		<category><![CDATA[Iran]]></category>
+		<guid isPermaLink="false">https://news.antiwar.com/?p=177802</guid>
+
+					<description><![CDATA[The House on Wednesday passed a continuing resolution to fund the government into late March that doesn&#8217;t include any restrictions on President Trump&#8217;s war with Iran despite the overwhelming public opposition to the conflict. It&#8217;s unclear if the bill will make it through the Senate, as GOP senators are looking for a larger funding package [&#8230;]]]></description>
+		
+					<wfw:commentRss>https://news.antiwar.com/2026/12/09/house-passes-government-funding-bill-that-doesnt-restrict-iran-war/feed/</wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">177802</post-id>	</item>
+		<item>
 		<title>Hezbollah Calls General Strike, Expands Protests Into Predominantly Christians Areas Near Beirut</title>
 		<link>https://news.antiwar.com/2026/12/09/hezbollah-calls-general-strike-expands-protests-into-predominantly-christians-areas-near-beirut/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=hezbollah-calls-general-strike-expands-protests-into-predominantly-christians-areas-near-beirut</link>
-					<comments>https://news.antiwar.com/2026/12/09/hezbollah-calls-general-strike-expands-protests-into-predominantly-christians-areas-near-beirut/#respond</comments>
+					<comments>https://news.antiwar.com/2026/12/09/hezbollah-calls-general-strike-expands-protests-into-predominantly-christians-areas-near-beirut/#comments</comments>
 		
 		<dc:creator><![CDATA[Jason Ditz]]></dc:creator>
 		<pubDate>Wed, 09 Dec 2026 19:32:43 +0000</pubDate>
@@ -35,7 +53,7 @@
 					<description><![CDATA[On Tuesday, Lebanese President Joseph Aoun doubled down on expanding the criminal trials against Hezbollah figures related to the seizure of a truckload of explosives in October, declaring that there was “no turning back.” Wednesday, Hezbollah escalated matters as well. Hezbollah declared a nationwide strike on Wednesday starting at 9:00 AM, and expanded the areas [&#8230;]]]></description>
 		
 					<wfw:commentRss>https://news.antiwar.com/2026/12/09/hezbollah-calls-general-strike-expands-protests-into-predominantly-christians-areas-near-beirut/feed/</wfw:commentRss>
-			<slash:comments>0</slash:comments>
+			<slash:comments>1</slash:comments>
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">177791</post-id>	</item>
@@ -109,7 +127,7 @@
 					<description><![CDATA[Updated on December 8, 2026 at 8:37 pm EST The final version of the massive 2027 National Defense Authorization Act (NDAA) unveiled by Congress on Tuesday doesn&#8217;t include amendments that would mandate increased US-Israeli military and intelligence cooperation, despite the measures being included in both the House and Senate initial drafts of the bill. The [&#8230;]]]></description>
 		
 					<wfw:commentRss>https://news.antiwar.com/2026/12/08/congress-expected-to-remove-us-israeli-military-integration-provision-from-ndaa/feed/</wfw:commentRss>
-			<slash:comments>27</slash:comments>
+			<slash:comments>28</slash:comments>
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">177771</post-id>	</item>
@@ -147,7 +165,7 @@
 					<description><![CDATA[Ukrainian President Volodymyr Zelensky on Tuesday said that US troops should remain in Europe to keep Russia from going &#8220;further,&#8221; as the Trump administration is telling Democrats it will withdraw troops and cut support for Ukraine if a deal isn&#8217;t reached to fund the government beyond Friday. &#8220;I think the most important thing is that [&#8230;]]]></description>
 		
 					<wfw:commentRss>https://news.antiwar.com/2026/12/08/zelensky-says-us-troops-in-europe-needed-to-keep-russia-from-going-further/feed/</wfw:commentRss>
-			<slash:comments>18</slash:comments>
+			<slash:comments>19</slash:comments>
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">177765</post-id>	</item>
@@ -167,7 +185,7 @@
 					<description><![CDATA[Israel’s use of glyphosate and other herbicides in substantial toxic risk at high exposure levels remains a topic of discussion for various human rights groups and other monitors, and the legal implications of their use has been approached by a new study from the Peace Research Institute Frankfurt (PRIF). PRIF’s new study (PDF) approaches the [&#8230;]]]></description>
 		
 					<wfw:commentRss>https://news.antiwar.com/2026/12/08/study-israeli-herbicide-use-in-syria-might-not-violate-cwc-but-likely-remains-illegal/feed/</wfw:commentRss>
-			<slash:comments>6</slash:comments>
+			<slash:comments>7</slash:comments>
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">177762</post-id>	</item>
@@ -189,24 +207,5 @@
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">177760</post-id>	</item>
-		<item>
-		<title>Despite Protests, Lebanese President Orders Courts to Continue Explosives Trial</title>
-		<link>https://news.antiwar.com/2026/12/08/despite-protests-lebanese-president-orders-courts-to-continue-explosives-trial/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=despite-protests-lebanese-president-orders-courts-to-continue-explosives-trial</link>
-					<comments>https://news.antiwar.com/2026/12/08/despite-protests-lebanese-president-orders-courts-to-continue-explosives-trial/#respond</comments>
-		
-		<dc:creator><![CDATA[Jason Ditz]]></dc:creator>
-		<pubDate>Tue, 08 Dec 2026 18:10:58 +0000</pubDate>
-				<category><![CDATA[News]]></category>
-		<category><![CDATA[Hezbollah]]></category>
-		<category><![CDATA[Lebanon]]></category>
-		<guid isPermaLink="false">https://news.antiwar.com/?p=177758</guid>
-
-					<description><![CDATA[Pro-Hezbollah demonstrations continue to rage across Lebanon, with the at least 115 security forces, a combination or soldiers and police, reported wounded as of Monday. At issue is the government attempts to prosecute Hezbollah members for a smuggling incident in October. Back in early October, the Lebanese government seized a truckload of explosives in the [&#8230;]]]></description>
-		
-					<wfw:commentRss>https://news.antiwar.com/2026/12/08/despite-protests-lebanese-president-orders-courts-to-continue-explosives-trial/feed/</wfw:commentRss>
-			<slash:comments>0</slash:comments>
-		
-		
-		<post-id xmlns="com-wordpress:feed-additions:1">177758</post-id>	</item>
 	</channel>
 </rss>
