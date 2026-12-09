@@ -1,0 +1,261 @@
+<?xml version="1.0" encoding="UTF-8"?><rss version="2.0"
+	xmlns:content="http://purl.org/rss/1.0/modules/content/"
+	xmlns:wfw="http://wellformedweb.org/CommentAPI/"
+	xmlns:dc="http://purl.org/dc/elements/1.1/"
+	xmlns:atom="http://www.w3.org/2005/Atom"
+	xmlns:sy="http://purl.org/rss/1.0/modules/syndication/"
+	xmlns:slash="http://purl.org/rss/1.0/modules/slash/"
+	xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd"
+xmlns:podcast="https://podcastindex.org/namespace/1.0"
+xmlns:rawvoice="https://blubrry.com/developer/rawvoice-rss/"
+>
+
+<channel>
+	<title>Page 6 &#8211; The Corbett Report</title>
+	<atom:link href="https://corbettreport.com/feed/?paged=6" rel="self" type="application/rss+xml" />
+	<link>https://corbettreport.com</link>
+	<description>Open Source Intelligence News</description>
+	<lastBuildDate>Wed, 19 Aug 2026 23:01:16 +0000</lastBuildDate>
+	<language>en-US</language>
+	<sy:updatePeriod>
+	hourly	</sy:updatePeriod>
+	<sy:updateFrequency>
+	1	</sy:updateFrequency>
+	
+
+<image>
+	<url>https://corbettreport.com/wp-content/uploads/2016/10/cropped-podcastlogonewnew-32x32.jpg</url>
+	<title>Page 6 &#8211; The Corbett Report</title>
+	<link>https://corbettreport.com</link>
+	<width>32</width>
+	<height>32</height>
+</image> 
+	<atom:link rel="hub" href="https://pubsubhubbub.appspot.com/" />
+	<itunes:author>James Corbett</itunes:author>
+	<itunes:explicit>false</itunes:explicit>
+	<itunes:image href="https://corbettreport.com/wp-content/uploads/2024/02/podcastlogo2024.jpg" />
+	<itunes:owner>
+		<itunes:name>James Corbett</itunes:name>
+		<itunes:email>corbett@corbettreport.com</itunes:email>
+	</itunes:owner>
+	<copyright>The Corbett Report</copyright>
+	<podcast:license>The Corbett Report</podcast:license>
+	<podcast:medium>podcast</podcast:medium>
+	<image>
+		<title>Page 6 &#8211; The Corbett Report</title>
+		<url>https://corbettreport.com/wp-content/uploads/2024/02/podcastlogo2024.jpg</url>
+		<link>https://corbettreport.com</link>
+	</image>
+	<podcast:podping usesPodping="true" />
+	<item>
+		<title>James The Fact Checker? &#8211; Subscriber Exclusive #142</title>
+		<link>https://corbettreport.com/james-the-fact-checker/</link>
+					<comments>https://corbettreport.com/james-the-fact-checker/#comments</comments>
+		
+		<dc:creator><![CDATA[Corbett]]></dc:creator>
+		<pubDate>Sun, 09 Aug 2026 10:35:00 +0000</pubDate>
+				<category><![CDATA[Articles]]></category>
+		<guid isPermaLink="false">https://corbettreport.com/?p=277549</guid>
+
+					<description><![CDATA[In this month's Subscriber Exclusive video, I reflect on my brief, three-month stint as a fact checker at a textbook publisher in Calgary over two decades ago. ]]></description>
+		
+					<wfw:commentRss>https://corbettreport.com/james-the-fact-checker/feed/</wfw:commentRss>
+			<slash:comments>31</slash:comments>
+		
+		
+			</item>
+		<item>
+		<title>Interview 2031 &#8211; The Ceuta Psyop Was A Bust! (NWNW #639)</title>
+		<link>https://corbettreport.com/nwnw639/</link>
+					<comments>https://corbettreport.com/nwnw639/#comments</comments>
+		
+		<dc:creator><![CDATA[Corbett]]></dc:creator>
+		<pubDate>Thu, 06 Aug 2026 22:59:30 +0000</pubDate>
+				<category><![CDATA[Interviews]]></category>
+		<category><![CDATA[NWNW]]></category>
+		<category><![CDATA[Videos]]></category>
+		<category><![CDATA[icc]]></category>
+		<category><![CDATA[israel]]></category>
+		<guid isPermaLink="false">https://corbettreport.com/?p=277530</guid>
+
+					<description><![CDATA[This week on New World Next Week: the Ceuta psyop backfires spectacularly; USrael scalps the ICC's chief prosecutor; and activist arrested for wiping phone at border.]]></description>
+		
+					<wfw:commentRss>https://corbettreport.com/nwnw639/feed/</wfw:commentRss>
+			<slash:comments>18</slash:comments>
+		
+				<enclosure url="https://www.corbettreport.com/mp3/2026-08-06_James_Evan_Pilato.mp3" length="23247406" type="audio/mpeg" />
+
+				<itunes:episodeType>full</itunes:episodeType>
+		<itunes:duration>26:13</itunes:duration>
+	</item>
+		<item>
+		<title>Umberto Eco&#8217;s Foucault&#8217;s Pendulum &#8211; Film, Literature and the New World Order</title>
+		<link>https://corbettreport.com/umberto-ecos-foucaults-pendulum/</link>
+					<comments>https://corbettreport.com/umberto-ecos-foucaults-pendulum/#comments</comments>
+		
+		<dc:creator><![CDATA[Corbett]]></dc:creator>
+		<pubDate>Mon, 03 Aug 2026 23:18:27 +0000</pubDate>
+				<category><![CDATA[Film, Literature & The New World Order]]></category>
+		<category><![CDATA[Videos]]></category>
+		<category><![CDATA[books]]></category>
+		<guid isPermaLink="false">https://corbettreport.com/?p=277415</guid>
+
+					<description><![CDATA[Explore Umberto Eco's elaborate, meticulously researched, clockwork conspiracy yarn in this month's edition of Film, Literature and the New World Order with special guest Tom-Oliver Regenauer of Regenauer.press.]]></description>
+		
+					<wfw:commentRss>https://corbettreport.com/umberto-ecos-foucaults-pendulum/feed/</wfw:commentRss>
+			<slash:comments>45</slash:comments>
+		
+				<enclosure url="https://www.corbettreport.com/mp3/flnwo-foucaultspendulum.mp3" length="68525024" type="audio/mpeg" />
+
+				<itunes:episodeType>full</itunes:episodeType>
+		<itunes:duration>1:15:39</itunes:duration>
+	</item>
+		<item>
+		<title>August Open Thread 2026</title>
+		<link>https://corbettreport.com/august-open-thread-2026/</link>
+					<comments>https://corbettreport.com/august-open-thread-2026/#comments</comments>
+		
+		<dc:creator><![CDATA[Corbett]]></dc:creator>
+		<pubDate>Sat, 01 Aug 2026 23:28:37 +0000</pubDate>
+				<category><![CDATA[Articles]]></category>
+		<category><![CDATA[open thread]]></category>
+		<guid isPermaLink="false">https://corbettreport.com/?p=277496</guid>
+
+					<description><![CDATA[Got something on your mind? Offload it in the August Open Thread!]]></description>
+		
+					<wfw:commentRss>https://corbettreport.com/august-open-thread-2026/feed/</wfw:commentRss>
+			<slash:comments>231</slash:comments>
+		
+		
+			</item>
+		<item>
+		<title>Books That Inspire &#8211; #SolutionsWatch</title>
+		<link>https://corbettreport.com/books-that-inspire/</link>
+					<comments>https://corbettreport.com/books-that-inspire/#comments</comments>
+		
+		<dc:creator><![CDATA[Corbett]]></dc:creator>
+		<pubDate>Fri, 31 Jul 2026 06:45:22 +0000</pubDate>
+				<category><![CDATA[Solutions Watch]]></category>
+		<category><![CDATA[Videos]]></category>
+		<category><![CDATA[books]]></category>
+		<guid isPermaLink="false">https://corbettreport.com/?p=277488</guid>
+
+					<description><![CDATA[The IMA panel (along with special guest Tim Lacy) recommend a slew of books to keep even the most inveterate reader busy for the foreseeable future. Happy reading!]]></description>
+		
+					<wfw:commentRss>https://corbettreport.com/books-that-inspire/feed/</wfw:commentRss>
+			<slash:comments>40</slash:comments>
+		
+				<enclosure url="https://www.corbettreport.com/mp3/solutionswatch-ima-books.mp3" length="81532370" type="audio/mpeg" />
+
+				<itunes:episodeType>full</itunes:episodeType>
+		<itunes:duration>1:32:55</itunes:duration>
+	</item>
+		<item>
+		<title>Episode 506 &#8211; They Don&#8217;t Want You To Read&#8230;</title>
+		<link>https://corbettreport.com/they-dont-want-you-to-read/</link>
+					<comments>https://corbettreport.com/they-dont-want-you-to-read/#comments</comments>
+		
+		<dc:creator><![CDATA[Corbett]]></dc:creator>
+		<pubDate>Mon, 27 Jul 2026 00:54:55 +0000</pubDate>
+				<category><![CDATA[Podcasts]]></category>
+		<category><![CDATA[Videos]]></category>
+		<category><![CDATA[books]]></category>
+		<guid isPermaLink="false">https://corbettreport.com/?p=277360</guid>
+
+					<description><![CDATA[We have reached the end of the Age of Reading and started our descent down the slippery slope of digital distraction toward a post-literate future. But what does this mean?...]]></description>
+		
+					<wfw:commentRss>https://corbettreport.com/they-dont-want-you-to-read/feed/</wfw:commentRss>
+			<slash:comments>83</slash:comments>
+		
+				<enclosure url="https://www.corbettreport.com/mp3/episode506_reading.mp3" length="35735095" type="audio/mpeg" />
+
+				<itunes:episodeType>full</itunes:episodeType>
+		<itunes:duration>41:13</itunes:duration>
+	</item>
+		<item>
+		<title>The Library of Alexandria is NOT on Fire</title>
+		<link>https://corbettreport.com/the-library-of-alexandria-is-not-on-fire/</link>
+					<comments>https://corbettreport.com/the-library-of-alexandria-is-not-on-fire/#comments</comments>
+		
+		<dc:creator><![CDATA[Corbett]]></dc:creator>
+		<pubDate>Sat, 25 Jul 2026 23:57:13 +0000</pubDate>
+				<category><![CDATA[Newsletter]]></category>
+		<category><![CDATA[books]]></category>
+		<guid isPermaLink="false">https://corbettreport.com/?p=277372</guid>
+
+					<description><![CDATA[You know about the Library of Alexandria, right? You know, the famed repository of all the wisdom and learning of the ancient world. And you know how the library was destroyed, right? It was set on fire and all of those scrolls went up in smoke&#8230; &#8230;or did they? Like most famous stories from ancient [&#8230;]]]></description>
+		
+					<wfw:commentRss>https://corbettreport.com/the-library-of-alexandria-is-not-on-fire/feed/</wfw:commentRss>
+			<slash:comments>29</slash:comments>
+		
+		
+			</item>
+		<item>
+		<title>Interview 2030 &#8211; Albiston Shadow is Coming for Your Beeb! (NWNW #638)</title>
+		<link>https://corbettreport.com/nwnw638/</link>
+					<comments>https://corbettreport.com/nwnw638/#comments</comments>
+		
+		<dc:creator><![CDATA[Corbett]]></dc:creator>
+		<pubDate>Thu, 23 Jul 2026 22:58:25 +0000</pubDate>
+				<category><![CDATA[Interviews]]></category>
+		<category><![CDATA[NWNW]]></category>
+		<category><![CDATA[Videos]]></category>
+		<category><![CDATA[drills]]></category>
+		<category><![CDATA[protests]]></category>
+		<guid isPermaLink="false">https://corbettreport.com/?p=277466</guid>
+
+					<description><![CDATA[This week on New World Next Week: Flock vigilante summer is in full swing; Britain braces for Albiston Shadow; and the BBC loses licensees in record numbers.]]></description>
+		
+					<wfw:commentRss>https://corbettreport.com/nwnw638/feed/</wfw:commentRss>
+			<slash:comments>23</slash:comments>
+		
+				<enclosure url="https://www.corbettreport.com/mp3/2026-07-23_James_Evan_Pilato.mp3" length="24381619" type="audio/mpeg" />
+
+				<itunes:episodeType>full</itunes:episodeType>
+		<itunes:duration>27:46</itunes:duration>
+	</item>
+		<item>
+		<title>10/7: A Conspiracy Theory</title>
+		<link>https://corbettreport.com/10-7-a-conspiracy-theory/</link>
+					<comments>https://corbettreport.com/10-7-a-conspiracy-theory/#comments</comments>
+		
+		<dc:creator><![CDATA[Corbett]]></dc:creator>
+		<pubDate>Wed, 22 Jul 2026 11:13:54 +0000</pubDate>
+				<category><![CDATA[Videos]]></category>
+		<category><![CDATA[satire]]></category>
+		<guid isPermaLink="false">https://corbettreport.com/?p=277450</guid>
+
+					<description><![CDATA[Everything you ever wanted to know about the conspiracy theory surrounding the events of October 7 but were afraid to ask.]]></description>
+		
+					<wfw:commentRss>https://corbettreport.com/10-7-a-conspiracy-theory/feed/</wfw:commentRss>
+			<slash:comments>22</slash:comments>
+		
+				<enclosure url="https://www.corbettreport.com/mp4/107conspiracytheory.mp4" length="14100163" type="video/mp4" />
+
+				<itunes:episodeType>full</itunes:episodeType>
+	</item>
+		<item>
+		<title>Was 10/7 A False Flag? &#8211; Questions For Corbett</title>
+		<link>https://corbettreport.com/was-10-7-a-false-flag/</link>
+					<comments>https://corbettreport.com/was-10-7-a-false-flag/#comments</comments>
+		
+		<dc:creator><![CDATA[Corbett]]></dc:creator>
+		<pubDate>Mon, 20 Jul 2026 11:55:51 +0000</pubDate>
+				<category><![CDATA[Questions For Corbett]]></category>
+		<category><![CDATA[Videos]]></category>
+		<category><![CDATA[gaza]]></category>
+		<category><![CDATA[israel]]></category>
+		<guid isPermaLink="false">https://corbettreport.com/?p=277230</guid>
+
+					<description><![CDATA[Today James engages in a good old-fashioned Corbett Report deep dive to get to the bottom of the spectacular attack on Israel on October 7, 2023.]]></description>
+		
+					<wfw:commentRss>https://corbettreport.com/was-10-7-a-false-flag/feed/</wfw:commentRss>
+			<slash:comments>32</slash:comments>
+		
+				<enclosure url="https://www.corbettreport.com/mp3/qfc-october7.mp3" length="28935290" type="audio/mpeg" />
+
+				<itunes:episodeType>full</itunes:episodeType>
+		<itunes:duration>32:19</itunes:duration>
+	</item>
+	</channel>
+</rss>
