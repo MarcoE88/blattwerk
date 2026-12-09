@@ -631,6 +631,7 @@ function renderSources() {
       <span class="name">${esc(f.title || f.url)}</span>
       <span class="count${err ? ' err' : ''}" title="${esc(err || '')}">${err ? '!' : n || ''}</span>
       <button class="del" data-del="${esc(f.id)}">Entfernen</button>
+      <span class="handle" aria-label="Verschieben"><svg viewBox="0 0 24 24"><path d="M5 8h14M5 12h14M5 16h14"/></svg></span>
     </li>`;
   }).join('') || '<li class="empty" style="padding:24px">Noch keine Quellen.</li>';
   $('#source-list').classList.toggle('editing', editing);
@@ -1073,6 +1074,51 @@ $('#source-list').addEventListener('click', (e) => {
   if (li && !editing) selectFeed(li.dataset.feed);
 });
 $('#btn-edit-sources').addEventListener('click', () => { editing = !editing; renderSources(); });
+
+/* Quellen per Ziehen umsortieren (funktioniert mit Finger und Maus) */
+(() => {
+  const list = $('#source-list');
+  let drag = null;
+  list.addEventListener('pointerdown', (e) => {
+    const h = e.target.closest('.handle');
+    if (!h || !editing) return;
+    e.preventDefault();
+    const li = h.closest('.source-item');
+    const rows = $$('.source-item', list);
+    drag = { li, rows, startY: e.clientY, from: rows.indexOf(li), to: rows.indexOf(li), h: li.getBoundingClientRect().height };
+    li.classList.add('dragging');
+    h.setPointerCapture(e.pointerId);
+  });
+  list.addEventListener('pointermove', (e) => {
+    if (!drag) return;
+    e.preventDefault();
+    const dy = e.clientY - drag.startY;
+    drag.li.style.transform = `translateY(${dy}px)`;
+    const to = Math.max(0, Math.min(drag.rows.length - 1, drag.from + Math.round(dy / drag.h)));
+    drag.to = to;
+    drag.rows.forEach((r, i) => {
+      if (r === drag.li) return;
+      let shift = 0;
+      if (to > drag.from && i > drag.from && i <= to) shift = -drag.h;
+      if (to < drag.from && i < drag.from && i >= to) shift = drag.h;
+      r.style.transform = shift ? `translateY(${shift}px)` : '';
+    });
+  });
+  const end = () => {
+    if (!drag) return;
+    const { from, to } = drag;
+    drag.rows.forEach((r) => { r.style.transform = ''; r.classList.remove('dragging'); });
+    drag = null;
+    if (from !== to) {
+      const moved = feeds.splice(from, 1)[0];
+      feeds.splice(to, 0, moved);
+      saveFeeds();
+    }
+    renderSources();
+  };
+  list.addEventListener('pointerup', end);
+  list.addEventListener('pointercancel', end);
+})();
 $('#btn-add-feed').addEventListener('click', () => { renderSuggestions(); $('#add-status').textContent = ''; openSheet('sheet-add'); });
 $('#btn-settings').addEventListener('click', () => { syncTypeSheet(); openSheet('sheet-settings'); });
 $('#btn-type').addEventListener('click', () => { syncTypeSheet(); openSheet('sheet-type'); });
