@@ -6,7 +6,7 @@ on:
   workflow_dispatch:
   push:
     branches: [main]
-    paths: ['data/feeds.json', 'scripts/**', '.github/workflows/feeds.yml']
+    paths: ['data/feeds.json', 'data/push/subscriptions.json', 'scripts/**', '.github/workflows/feeds.yml']
 
 permissions:
   contents: write

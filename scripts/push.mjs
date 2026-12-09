@@ -63,13 +63,21 @@ console.log(`Neue Artikel: ${total}`, Object.fromEntries(Object.entries(fresh).m
 
 const priv = process.env.VAPID_PRIVATE_KEY;
 if (!priv) { console.log('Kein VAPID_PRIVATE_KEY gesetzt – keine Benachrichtigungen verschickt.'); process.exit(0); }
-if (!total || !subs.length) process.exit(0);
+if (!subs.length) process.exit(0);
 
 const keep = [];
 for (const sub of subs) {
   const wanted = sub.feeds && sub.feeds.length ? sub.feeds : feedUrls;
   const mine = wanted.map((u) => fresh[u]).filter(Boolean);
   const n = mine.reduce((a, f) => a + f.items.length, 0);
+  const vapid = { subject: config.subject || 'https://marcoe88.github.io/blattwerk/', publicKey: sub.publicKey || config.publicKey, privateKey: priv };
+  if (!sub.welcomed) {
+    try {
+      await webpush.sendNotification(sub.subscription, JSON.stringify({ title: 'Blattwerk', body: 'Benachrichtigungen sind eingerichtet. Ab jetzt meldet sich Blattwerk bei neuen Artikeln.', count: 0, url: './' }), { TTL: 3600, vapidDetails: vapid });
+      sub.welcomed = true;
+      console.log('Begrüßung gesendet an', sub.name || '');
+    } catch (e) { console.log('Begrüßung fehlgeschlagen', e.statusCode, e.body); }
+  }
   if (!n) { keep.push(sub); continue; }
   const lines = mine.flatMap((f) => f.items.map((i) => `${f.title}: ${i.title}`));
   const payload = JSON.stringify({
@@ -81,7 +89,7 @@ for (const sub of subs) {
   try {
     await webpush.sendNotification(sub.subscription, payload, {
       TTL: 6 * 3600, urgency: 'normal',
-      vapidDetails: { subject: config.subject || 'https://marcoe88.github.io/blattwerk/', publicKey: sub.publicKey || config.publicKey, privateKey: priv },
+      vapidDetails: vapid,
     });
     keep.push(sub);
     console.log('Gesendet an', sub.name || sub.subscription.endpoint.slice(0, 40));
