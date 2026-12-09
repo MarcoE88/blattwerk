@@ -18,10 +18,11 @@ const KEEP_DAYS = 400;
 const MAX_FULL_PER_RUN = 150;
 const STARTED = Date.now();
 const FEED_BUDGET_MS = 10 * 60e3;   // Feeds inkl. ältere Seiten
-const TOTAL_BUDGET_MS = 16 * 60e3;  // danach Volltexte abbrechen
+const TOTAL_BUDGET_MS = 11 * 60e3;  // danach Volltexte abbrechen
 const UA = 'Mozilla/5.0 (Macintosh; Intel Mac OS X 14_0) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.0 Safari/605.1.15';
 
 const quiet = new VirtualConsole();
+const withTimeout = (p, ms) => Promise.race([p, new Promise((_, rej) => setTimeout(() => rej(new Error('Zeitlimit')), ms))]);
 const name = (u) => crypto.createHash('sha1').update(u).digest('hex').slice(0, 16);
 const readJson = (f, d) => { try { return JSON.parse(fs.readFileSync(f, 'utf8')); } catch { return d; } };
 const canPage = (url) => /\/feed\/?(atom\/?|rss2?\/?)?$|[?&]feed=/.test(url);
@@ -142,6 +143,7 @@ async function doFull(link) {
   const abs = path.join(DATA, file);
   if (prev.full[link] && fs.existsSync(abs)) { index.full[link] = file; return 'cached'; }
   const { buf, type } = await get(link);
+  if (buf.length > 3e6) throw new Error('Seite zu groß');
   const html = decode(buf, type);
   const dom = new JSDOM(html, { url: link, virtualConsole: quiet });
   let art;
@@ -172,15 +174,18 @@ let j = 0, fresh = 0;
 const fullErr = {};
 const hostFails = {};
 const links = [...new Set(fullCandidates)];
-await Promise.all(Array.from({ length: 4 }, async () => {
-  while (j < links.length) {
+const fullPhase = Promise.all(Array.from({ length: 4 }, async () => {
+  while (j < links.length && Date.now() - STARTED < TOTAL_BUDGET_MS + 60e3) {
     const link = links[j++];
     const host = new URL(link).hostname;
     if (!prev.full[link] && (fresh >= MAX_FULL_PER_RUN || Date.now() - STARTED > TOTAL_BUDGET_MS || (hostFails[host] || 0) >= 5)) { if (prev.full[link]) index.full[link] = prev.full[link]; continue; }
-    try { if ((await doFull(link)) === 'new') fresh++; }
+    try { if ((await withTimeout(doFull(link), 45000)) === 'new') fresh++; }
     catch (e) { const k = host + ': ' + e.message; fullErr[k] = (fullErr[k] || 0) + 1; hostFails[host] = (hostFails[host] || 0) + 1; }
   }
 }));
+await Promise.race([fullPhase, new Promise((r) => setTimeout(r, Math.max(30e3, TOTAL_BUDGET_MS + 90e3 - (Date.now() - STARTED))))]);
+// noch nicht bearbeitete, bereits vorhandene Volltexte behalten
+for (const link of links) if (!index.full[link] && prev.full[link] && fs.existsSync(path.join(DATA, prev.full[link]))) index.full[link] = prev.full[link];
 // Volltexte, die gerade nicht mehr im Feed stehen, noch eine Weile behalten
 const cutoff = Date.now() - KEEP_DAYS * 864e5;
 for (const [link, file] of Object.entries(prev.full)) {
@@ -197,3 +202,4 @@ for (const dir of ['f', 't']) {
 console.log('Volltext-Fehler:', JSON.stringify(fullErr, null, 1));
 fs.writeFileSync(path.join(DATA, 'index.json'), JSON.stringify(index, null, 1));
 console.log(`Fertig: ${Object.keys(index.files).length} Feed-Dateien, ${Object.keys(index.full).length} Volltexte (${fresh} neu), ${Object.keys(index.errors).length} Fehler`);
+process.exit(0);
