@@ -18,7 +18,20 @@ xmlns:content="http://purl.org/rss/1.0/modules/content/">
 	<atom:link href="https://www.corbettreport.com/videorss.xml" rel="self" type="application/rss+xml" />
 
 <item>
-		<title> The Prisoner (1967) – Film, Literature and the New World Order</title>
+		<title>Did a Railroad Cause WWI (and will it cause WWIII)? - Questions For Corbett</title>
+		<itunes:author>The Corbett Report</itunes:author>
+		<description>How can a railroad help pave the way to a global war? And what does the Berlin-Baghdad Railway have to teach us about the engineered WWIII conflict that's coming into view between the US and China? Find out in this intriguing edition of the Questions For Corbett podcast.</description>
+		<enclosure
+			url="https://www.corbettreport.com/mp4/qfc-railroad.mp4"
+ 			length="52978704"
+			type="video/mpeg"/>
+		<guid>https://www.corbettreport.com/mp4/qfc-railroad.mp4</guid>
+		<pubDate>Fri, 11 Dec 2026 06:42:00 +0900</pubDate>
+		<itunes:duration>18:51</itunes:duration>
+	</item>
+
+<item>
+		<title>The Prisoner (1967) – Film, Literature and the New World Order</title>
 		<itunes:author>The Corbett Report</itunes:author>
 		<description>What do you want? Whose side are you on? And who is Number 1? That would be telling! Join James Corbett and Hrvoje Moric for this deep dive exploration of the classic 1960s television series, The Prisoner. What makes this series so unique? And what does it all mean, anyway? Find out in this lengthy edition of Film, Literature and the New World Order!</description>
 		<enclosure

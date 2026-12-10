@@ -15,7 +15,7 @@ xmlns:rawvoice="https://blubrry.com/developer/rawvoice-rss/"
 	<atom:link href="https://corbettreport.com/feed/" rel="self" type="application/rss+xml" />
 	<link>https://corbettreport.com</link>
 	<description>Open Source Intelligence News</description>
-	<lastBuildDate>Wed, 09 Dec 2026 08:37:30 +0000</lastBuildDate>
+	<lastBuildDate>Thu, 10 Dec 2026 21:49:38 +0000</lastBuildDate>
 	<language>en-US</language>
 	<sy:updatePeriod>
 	hourly	</sy:updatePeriod>
@@ -48,6 +48,32 @@ xmlns:rawvoice="https://blubrry.com/developer/rawvoice-rss/"
 	</image>
 	<podcast:podping usesPodping="true" />
 	<item>
+		<title>Did a Railroad Cause WWI (and will it cause WWIII)? &#8211; Questions For Corbett</title>
+		<link>https://corbettreport.com/did-a-railroad-cause-wwi/</link>
+					<comments>https://corbettreport.com/did-a-railroad-cause-wwi/#respond</comments>
+		
+		<dc:creator><![CDATA[Corbett]]></dc:creator>
+		<pubDate>Thu, 10 Dec 2026 21:44:44 +0000</pubDate>
+				<category><![CDATA[Questions For Corbett]]></category>
+		<category><![CDATA[Videos]]></category>
+		<category><![CDATA[china]]></category>
+		<category><![CDATA[iran]]></category>
+		<category><![CDATA[war]]></category>
+		<category><![CDATA[wwi]]></category>
+		<category><![CDATA[wwiii]]></category>
+		<guid isPermaLink="false">https://corbettreport.com/?p=278297</guid>
+
+					<description><![CDATA[How can a railroad help pave the way to a global war? And what does the Berlin-Baghdad Railway have to teach us about the engineered WWIII conflict that's coming into view?]]></description>
+		
+					<wfw:commentRss>https://corbettreport.com/did-a-railroad-cause-wwi/feed/</wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+				<enclosure url="https://www.corbettreport.com/mp3/qfc-railroad.mp3" length="17388884" type="audio/mpeg" />
+
+				<itunes:episodeType>full</itunes:episodeType>
+		<itunes:duration>18:51</itunes:duration>
+	</item>
+		<item>
 		<title>The Prisoner (1967) &#8211; Film, Literature and the New World Order</title>
 		<link>https://corbettreport.com/the-prisoner-1967-film-literature-and-the-new-world-order/</link>
 					<comments>https://corbettreport.com/the-prisoner-1967-film-literature-and-the-new-world-order/#comments</comments>
@@ -83,7 +109,7 @@ xmlns:rawvoice="https://blubrry.com/developer/rawvoice-rss/"
 					<description><![CDATA[Guys, I'm in a pickle. I need a kick-ass eggnog recipe!]]></description>
 		
 					<wfw:commentRss>https://corbettreport.com/a-kick-ass-eggnog-recipe-and-december-open-thread/feed/</wfw:commentRss>
-			<slash:comments>73</slash:comments>
+			<slash:comments>75</slash:comments>
 		
 		
 			</item>
@@ -242,29 +268,6 @@ xmlns:rawvoice="https://blubrry.com/developer/rawvoice-rss/"
 
 				<itunes:episodeType>full</itunes:episodeType>
 		<itunes:duration>22:07</itunes:duration>
-	</item>
-		<item>
-		<title>Episode 511 &#8211; From Jensen Huang to WWIII (in 3 Easy Steps!)</title>
-		<link>https://corbettreport.com/from-jensen-huang-to-wwiii/</link>
-					<comments>https://corbettreport.com/from-jensen-huang-to-wwiii/#comments</comments>
-		
-		<dc:creator><![CDATA[Corbett]]></dc:creator>
-		<pubDate>Tue, 17 Nov 2026 06:59:30 +0000</pubDate>
-				<category><![CDATA[Podcasts]]></category>
-		<category><![CDATA[Videos]]></category>
-		<category><![CDATA[china]]></category>
-		<category><![CDATA[wwiii]]></category>
-		<guid isPermaLink="false">https://corbettreport.com/?p=278341</guid>
-
-					<description><![CDATA[How is the Jensen Huang affair leading us toward a stage-managed conflict between the US and China?]]></description>
-		
-					<wfw:commentRss>https://corbettreport.com/from-jensen-huang-to-wwiii/feed/</wfw:commentRss>
-			<slash:comments>47</slash:comments>
-		
-				<enclosure url="https://www.corbettreport.com/mp3/episode511_jensen.mp3" length="42938044" type="audio/mpeg" />
-
-				<itunes:episodeType>full</itunes:episodeType>
-		<itunes:duration>47:40</itunes:duration>
 	</item>
 	</channel>
 </rss>

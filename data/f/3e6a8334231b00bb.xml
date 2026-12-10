@@ -12,7 +12,7 @@
 	<atom:link href="https://news.antiwar.com/feed/" rel="self" type="application/rss+xml" />
 	<link>https://news.antiwar.com</link>
 	<description>Original and up-to-date news</description>
-	<lastBuildDate>Thu, 10 Dec 2026 19:16:46 +0000</lastBuildDate>
+	<lastBuildDate>Thu, 10 Dec 2026 21:07:17 +0000</lastBuildDate>
 	<language>en-US</language>
 	<sy:updatePeriod>
 	hourly	</sy:updatePeriod>
@@ -20,6 +20,26 @@
 	1	</sy:updateFrequency>
 	<generator>https://wordpress.org/?v=7.2</generator>
 <site xmlns="com-wordpress:feed-additions:1">63342337</site>	<item>
+		<title>Palestinian Christian Finds Bomb Decorated as Christmas Tree in Office of US Sen. Lankford</title>
+		<link>https://news.antiwar.com/2026/12/10/palestinian-christian-finds-bomb-decorated-as-christmas-tree-in-office-of-us-sen-lankford/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=palestinian-christian-finds-bomb-decorated-as-christmas-tree-in-office-of-us-sen-lankford</link>
+					<comments>https://news.antiwar.com/2026/12/10/palestinian-christian-finds-bomb-decorated-as-christmas-tree-in-office-of-us-sen-lankford/#respond</comments>
+		
+		<dc:creator><![CDATA[Dave DeCamp]]></dc:creator>
+		<pubDate>Thu, 10 Dec 2026 21:07:09 +0000</pubDate>
+				<category><![CDATA[News]]></category>
+		<category><![CDATA[Israel]]></category>
+		<category><![CDATA[Palestine]]></category>
+		<category><![CDATA[West Bank]]></category>
+		<guid isPermaLink="false">https://news.antiwar.com/?p=177838</guid>
+
+					<description><![CDATA[A Palestinian American woman from the Christian village of Taybeh in the Israeli-occupied West Bank visited Senate offices on Wednesday and discovered a bomb in the office of Sen. James Lankford (R-OK) that was decorated as a Christmas tree, according to Drop Site News reporter Ryan Grim. The visit came after a coordinated attack carried [&#8230;]]]></description>
+		
+					<wfw:commentRss>https://news.antiwar.com/2026/12/10/palestinian-christian-finds-bomb-decorated-as-christmas-tree-in-office-of-us-sen-lankford/feed/</wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">177838</post-id>	</item>
+		<item>
 		<title>Lebanese Cabinet Meeting Postponed as Protests Continue to Rage</title>
 		<link>https://news.antiwar.com/2026/12/10/lebanese-cabinet-meeting-postponed-as-protests-continue-to-rage/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=lebanese-cabinet-meeting-postponed-as-protests-continue-to-rage</link>
 					<comments>https://news.antiwar.com/2026/12/10/lebanese-cabinet-meeting-postponed-as-protests-continue-to-rage/#respond</comments>
@@ -144,7 +164,7 @@
 					<description><![CDATA[The House on Wednesday passed a continuing resolution to fund the government into late March that doesn&#8217;t include any restrictions on President Trump&#8217;s war with Iran despite the overwhelming public opposition to the conflict. It&#8217;s unclear if the bill will make it through the Senate, as GOP senators are looking for a larger funding package [&#8230;]]]></description>
 		
 					<wfw:commentRss>https://news.antiwar.com/2026/12/09/house-passes-government-funding-bill-that-doesnt-restrict-iran-war/feed/</wfw:commentRss>
-			<slash:comments>26</slash:comments>
+			<slash:comments>27</slash:comments>
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">177802</post-id>	</item>
@@ -187,24 +207,5 @@
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">177790</post-id>	</item>
-		<item>
-		<title>Israeli Drone Attack Kills Six-Year-Old Girl in Gaza</title>
-		<link>https://news.antiwar.com/2026/12/09/israeli-drone-attack-kills-six-year-old-girl-in-gaza/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=israeli-drone-attack-kills-six-year-old-girl-in-gaza</link>
-					<comments>https://news.antiwar.com/2026/12/09/israeli-drone-attack-kills-six-year-old-girl-in-gaza/#comments</comments>
-		
-		<dc:creator><![CDATA[Dave DeCamp]]></dc:creator>
-		<pubDate>Wed, 09 Dec 2026 18:04:18 +0000</pubDate>
-				<category><![CDATA[News]]></category>
-		<category><![CDATA[Gaza]]></category>
-		<category><![CDATA[Israel]]></category>
-		<guid isPermaLink="false">https://news.antiwar.com/?p=177787</guid>
-
-					<description><![CDATA[An Israeli drone attack in Gaza on Wednesday killed two Palestinians, including a six-year-old girl, as the Israeli military continues its constant violations of the US-backed ceasefire deal. The Palestinian news agency WAFA reported that Israeli drones dropped bombs on the Halawa camp in Jabalia, northern Gaza, killing six-year-old Sana Mohammad al-Najjar and 35-year-old Mohammad [&#8230;]]]></description>
-		
-					<wfw:commentRss>https://news.antiwar.com/2026/12/09/israeli-drone-attack-kills-six-year-old-girl-in-gaza/feed/</wfw:commentRss>
-			<slash:comments>8</slash:comments>
-		
-		
-		<post-id xmlns="com-wordpress:feed-additions:1">177787</post-id>	</item>
 	</channel>
 </rss>

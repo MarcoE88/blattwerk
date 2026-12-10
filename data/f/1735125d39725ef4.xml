@@ -12,7 +12,7 @@
 	<atom:link href="https://news.antiwar.com/feed/?paged=3" rel="self" type="application/rss+xml" />
 	<link>https://news.antiwar.com</link>
 	<description>Original and up-to-date news</description>
-	<lastBuildDate>Tue, 08 Dec 2026 01:36:23 +0000</lastBuildDate>
+	<lastBuildDate>Tue, 08 Dec 2026 01:48:09 +0000</lastBuildDate>
 	<language>en-US</language>
 	<sy:updatePeriod>
 	hourly	</sy:updatePeriod>
@@ -20,6 +20,25 @@
 	1	</sy:updateFrequency>
 	<generator>https://wordpress.org/?v=7.2</generator>
 <site xmlns="com-wordpress:feed-additions:1">63342337</site>	<item>
+		<title>CIA Director John Ratcliffe Says He Threatened Cuban Officials With Venezuela-Style Attack</title>
+		<link>https://news.antiwar.com/2026/12/07/cia-director-john-ratcliffe-says-he-threatened-cuban-officials-with-venezuela-style-attack/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=cia-director-john-ratcliffe-says-he-threatened-cuban-officials-with-venezuela-style-attack</link>
+					<comments>https://news.antiwar.com/2026/12/07/cia-director-john-ratcliffe-says-he-threatened-cuban-officials-with-venezuela-style-attack/#comments</comments>
+		
+		<dc:creator><![CDATA[John Weeks]]></dc:creator>
+		<pubDate>Tue, 08 Dec 2026 01:48:01 +0000</pubDate>
+				<category><![CDATA[News]]></category>
+		<category><![CDATA[Cuba]]></category>
+		<category><![CDATA[Venezuela]]></category>
+		<guid isPermaLink="false">https://news.antiwar.com/?p=177748</guid>
+
+					<description><![CDATA[During an appearance at the 2026 Reagan National Defense Forum on Saturday, CIA Director John Ratcliffe revealed he warned Cuban officials they could end up like former Venezuelan President Nicolás Maduro during a May visit to the island nation. In January, the US Military bombed the Venezuelan capital Caracas and abducted Maduro along with his [&#8230;]]]></description>
+		
+					<wfw:commentRss>https://news.antiwar.com/2026/12/07/cia-director-john-ratcliffe-says-he-threatened-cuban-officials-with-venezuela-style-attack/feed/</wfw:commentRss>
+			<slash:comments>16</slash:comments>
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">177748</post-id>	</item>
+		<item>
 		<title>Trump Says He&#8217;ll Pull Troops From Europe, Asia, Africa, and End All Foreign Aid If Democrats &#8216;Force a Shutdown&#8217;</title>
 		<link>https://news.antiwar.com/2026/12/07/trump-says-hell-pull-troops-from-europe-asia-africa-and-end-all-foreign-aid-if-democrats-force-a-shutdown/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=trump-says-hell-pull-troops-from-europe-asia-africa-and-end-all-foreign-aid-if-democrats-force-a-shutdown</link>
 					<comments>https://news.antiwar.com/2026/12/07/trump-says-hell-pull-troops-from-europe-asia-africa-and-end-all-foreign-aid-if-democrats-force-a-shutdown/#comments</comments>
@@ -192,24 +211,5 @@
 		<enclosure url="https://news.antiwar.com/wp-content/uploads/2026/12/ssstwitter.com_1796596506017.mp4" length="543095" type="video/mp4" />
 
 		<post-id xmlns="com-wordpress:feed-additions:1">177705</post-id>	</item>
-		<item>
-		<title>US Bombs Tanker It Claims Was Attempting To &#8216;Violate the Blockade Against Iran&#8217;</title>
-		<link>https://news.antiwar.com/2026/12/06/us-bombs-tanker-it-claims-was-attempting-to-violate-the-blockade-against-iran/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=us-bombs-tanker-it-claims-was-attempting-to-violate-the-blockade-against-iran</link>
-					<comments>https://news.antiwar.com/2026/12/06/us-bombs-tanker-it-claims-was-attempting-to-violate-the-blockade-against-iran/#comments</comments>
-		
-		<dc:creator><![CDATA[Dave DeCamp]]></dc:creator>
-		<pubDate>Sun, 06 Dec 2026 21:14:54 +0000</pubDate>
-				<category><![CDATA[News]]></category>
-		<category><![CDATA[Iran]]></category>
-		<guid isPermaLink="false">https://news.antiwar.com/?p=177700</guid>
-
-					<description><![CDATA[The US has bombed another commercial ship near Iran, US Central Command announced on Sunday, as the US continues to enforce a blockade of Iranian ports. US Central Command said that its forces targeted the Angola-flagged M/T Fogas, an LPG tanker, and accused the ship of attempting to run the US blockade. &#8220;CENTCOM disabled a [&#8230;]]]></description>
-		
-					<wfw:commentRss>https://news.antiwar.com/2026/12/06/us-bombs-tanker-it-claims-was-attempting-to-violate-the-blockade-against-iran/feed/</wfw:commentRss>
-			<slash:comments>13</slash:comments>
-		
-		<enclosure url="https://news.antiwar.com/wp-content/uploads/2026/12/ssstwitter.com_1796591471683.mp4" length="689172" type="video/mp4" />
-
-		<post-id xmlns="com-wordpress:feed-additions:1">177700</post-id>	</item>
 	</channel>
 </rss>

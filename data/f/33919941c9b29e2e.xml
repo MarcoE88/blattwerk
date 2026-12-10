@@ -15,7 +15,7 @@ xmlns:rawvoice="https://blubrry.com/developer/rawvoice-rss/"
 	<atom:link href="https://corbettreport.com/feed/?paged=2" rel="self" type="application/rss+xml" />
 	<link>https://corbettreport.com</link>
 	<description>Open Source Intelligence News</description>
-	<lastBuildDate>Tue, 17 Nov 2026 06:44:36 +0000</lastBuildDate>
+	<lastBuildDate>Thu, 19 Nov 2026 23:32:58 +0000</lastBuildDate>
 	<language>en-US</language>
 	<sy:updatePeriod>
 	hourly	</sy:updatePeriod>
@@ -48,6 +48,29 @@ xmlns:rawvoice="https://blubrry.com/developer/rawvoice-rss/"
 	</image>
 	<podcast:podping usesPodping="true" />
 	<item>
+		<title>Episode 511 &#8211; From Jensen Huang to WWIII (in 3 Easy Steps!)</title>
+		<link>https://corbettreport.com/from-jensen-huang-to-wwiii/</link>
+					<comments>https://corbettreport.com/from-jensen-huang-to-wwiii/#comments</comments>
+		
+		<dc:creator><![CDATA[Corbett]]></dc:creator>
+		<pubDate>Tue, 17 Nov 2026 06:59:30 +0000</pubDate>
+				<category><![CDATA[Podcasts]]></category>
+		<category><![CDATA[Videos]]></category>
+		<category><![CDATA[china]]></category>
+		<category><![CDATA[wwiii]]></category>
+		<guid isPermaLink="false">https://corbettreport.com/?p=278341</guid>
+
+					<description><![CDATA[How is the Jensen Huang affair leading us toward a stage-managed conflict between the US and China?]]></description>
+		
+					<wfw:commentRss>https://corbettreport.com/from-jensen-huang-to-wwiii/feed/</wfw:commentRss>
+			<slash:comments>47</slash:comments>
+		
+				<enclosure url="https://www.corbettreport.com/mp3/episode511_jensen.mp3" length="42938044" type="audio/mpeg" />
+
+				<itunes:episodeType>full</itunes:episodeType>
+		<itunes:duration>47:40</itunes:duration>
+	</item>
+		<item>
 		<title>BAD NEWS: The World Ended Last Friday (RIP Humanity)</title>
 		<link>https://corbettreport.com/bad-news-the-world-ended-last-friday-rip-humanity/</link>
 					<comments>https://corbettreport.com/bad-news-the-world-ended-last-friday-rip-humanity/#comments</comments>
@@ -239,29 +262,6 @@ xmlns:rawvoice="https://blubrry.com/developer/rawvoice-rss/"
 
 				<itunes:episodeType>full</itunes:episodeType>
 		<itunes:duration>9:50</itunes:duration>
-	</item>
-		<item>
-		<title>Episode 510 &#8211; No, War is NOT Good For the Economy</title>
-		<link>https://corbettreport.com/no-war-is-not-good-for-the-economy/</link>
-					<comments>https://corbettreport.com/no-war-is-not-good-for-the-economy/#comments</comments>
-		
-		<dc:creator><![CDATA[Corbett]]></dc:creator>
-		<pubDate>Tue, 27 Oct 2026 09:15:25 +0000</pubDate>
-				<category><![CDATA[Podcasts]]></category>
-		<category><![CDATA[Videos]]></category>
-		<category><![CDATA[economics]]></category>
-		<category><![CDATA[war]]></category>
-		<guid isPermaLink="false">https://corbettreport.com/?p=278056</guid>
-
-					<description><![CDATA[Today on The Corbett Report podcast, let's put the old, debunked "war is good for the economy" economic argument to bed for good!]]></description>
-		
-					<wfw:commentRss>https://corbettreport.com/no-war-is-not-good-for-the-economy/feed/</wfw:commentRss>
-			<slash:comments>47</slash:comments>
-		
-				<enclosure url="https://www.corbettreport.com/mp3/episode510_war_economy.mp3" length="41723577" type="audio/mpeg" />
-
-				<itunes:episodeType>full</itunes:episodeType>
-		<itunes:duration>49:38</itunes:duration>
 	</item>
 	</channel>
 </rss>

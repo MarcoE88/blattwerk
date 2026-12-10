@@ -19,8 +19,25 @@ xmlns:content="http://purl.org/rss/1.0/modules/content/">
 	<atom:link href="https://www.corbettreport.com/qfcrss.xml" rel="self" type="application/rss+xml" />
 
 	<item>
+		<title>Did a Railroad Cause WWI (and will it cause WWIII)? - Questions For Corbett</title>
+		<podcast:transcript url="https://www.corbettreport.com/vtt/qfc-railroad.vtt" type="text/vtt" />
+		<description>How can a railroad help pave the way to a global war? And what does the Berlin-Baghdad Railway have to teach us about the engineered WWIII conflict that's coming into view between the US and China? Find out in this intriguing edition of the Questions For Corbett podcast.</description>
+		<link>https://corbettreport.com/did-a-railroad-cause-wwi/</link>
+		<enclosure
+			length="17388884"		
+			type="audio/mpeg"
+ 			url="https://www.corbettreport.com/mp3/qfc-railroad.mp3"  
+		/>
+		<guid>https://www.corbettreport.com/mp3/qfc-railroad.mp3</guid>
+		<pubDate>Fri, 11 Dec 2026 06:44:00 +0900</pubDate>
+		<itunes:duration>18:51</itunes:duration>
+		<itunes:image href="https://corbettreport.com/images/qfc-railroad.jpg" />
+		<itunes:explicit>false</itunes:explicit>
+	</item>
+
+	<item>
 		<title>A Digital Bill of Rights? - Questions For Corbett</title>
-		<podcast:transcript url="https://www.corbettreport.com/images/qfc-digitalbor.vtt" type="text/vtt" />
+		<podcast:transcript url="https://www.corbettreport.com/vtt/qfc-digitalbor.vtt" type="text/vtt" />
 		<description>Today on Questions For Corbett, James answers your questions on Japanese residence cards, online research tips, a digital bill of rights, trash reading and what happened to NWNW.</description>
 		<link>https://corbettreport.com/a-digital-bill-of-rights-questions-for-corbett/</link>
 		<enclosure
@@ -54,7 +71,7 @@ xmlns:content="http://purl.org/rss/1.0/modules/content/">
 
 	<item>
 		<title>Was 10/7 A False Flag? - Questions For Corbett</title>
-		<podcast:transcript url="https://www.corbettreport.com/images/qfc-october7.vtt" type="text/vtt" />
+		<podcast:transcript url="https://www.corbettreport.com/vtt/qfc-october7.vtt" type="text/vtt" />
 		<description>Was 10/7 a false flag event? And, more importantly, what evidence can be presented to reliably inform such an assessment? Strap in and get ready, folks. Today James engages in a good old-fashioned Corbett Report deep dive to get to the bottom of the spectacular attack on Israel on October 7, 2023.</description>
 		<link>https://corbettreport.com/was-10-7-a-false-flag/</link>
 		<enclosure
@@ -71,7 +88,7 @@ xmlns:content="http://purl.org/rss/1.0/modules/content/">
 
 	<item>
 		<title>Why Is NATO Being Demolished? - Questions For Corbett</title>
-		<podcast:transcript url="https://www.corbettreport.com/images/qfc-euarmy.vtt" type="text/vtt" />
+		<podcast:transcript url="https://www.corbettreport.com/vtt/qfc-euarmy.vtt" type="text/vtt" />
 		<description>For the past decade, we've been programmed with the idea that NATO is obsolete. Now, US forces are withdrawing from Europe and the EUreaucrats have the perfect excuse for their 70-year-old dream: the creation of an EU army. Join James for today's edition of Questions For Corbett where he connects the dots from Bilderberg to Trump to the rise of the EU superstate.</description>
 		<link>https://corbettreport.com/why-is-nato-being-demolished/</link>
 		<enclosure
@@ -105,7 +122,7 @@ xmlns:content="http://purl.org/rss/1.0/modules/content/">
 
 	<item>
 		<title>What is The Great Replacement? - Questions For Corbett</title>
-		<podcast:transcript url="https://www.corbettreport.com/images/qfc-greatreplacement.vtt" type="text/vtt" />
+		<podcast:transcript url="https://www.corbettreport.com/vtt/qfc-greatreplacement.vtt" type="text/vtt" />
 		<description>I'm not sure if you've heard, but everyone's talking about The Great Replacement these days. So, what is the theory? Who's Richard von Coudenhove-Kalergi and what was his plan? And if there is a replacement going on, where does it go from here? Join James for this surprising deep dive into the future of humanity.</description>
 		<link>https://corbettreport.com/what-is-the-great-replacement-questions-for-corbett//</link>
 		<enclosure
@@ -116,13 +133,13 @@ xmlns:content="http://purl.org/rss/1.0/modules/content/">
 		<guid>https://www.corbettreport.com/mp3/qfc-greatreplacement.mp3</guid>
 		<pubDate>Thu, 14 May 2026 06:37:00 +0900</pubDate>
 		<itunes:duration>33:58</itunes:duration>
-		<itunes:image href="https://corbettreport.com/images/qfc-greatreplacement.jpg" />
+		<itunes:image href="https://corbettreport.com/vtt/qfc-greatreplacement.jpg" />
 		<itunes:explicit>false</itunes:explicit>
 	</item>
 
 	<item>
 		<title>Who was Nicholas Rockefeller: ANSWERED!!! - Questions For Corbett</title>
-		<podcast:transcript url="https://www.corbettreport.com/images/qfc-rockefeller.vtt" type="text/vtt" />
+		<podcast:transcript url="https://www.corbettreport.com/vtt/qfc-rockefeller.vtt" type="text/vtt" />
 		<description>We all remember Aaron Russo's story about the inside information that Nicholas Rockefeller shared with him decades ago, including advance warning of 9/11 and the homeland security state. But who was Nicholas Rockefeller? I answered this question to the best of my ability nine years ago, but new information has emerged to confirm what I suspected. You won't believe what's been uncovered...</description>
 		<link>https://corbettreport.com/who-was-nicholas-rockefeller-answered-questions-for-corbett/</link>
 		<enclosure
@@ -139,7 +156,7 @@ xmlns:content="http://purl.org/rss/1.0/modules/content/">
 
 	<item>
 		<title>What is the Deep State? - Questions For Corbett</title>
-		<podcast:transcript url="https://www.corbettreport.com/images/qfc-deepstate.vtt" type="text/vtt" />
+		<podcast:transcript url="https://www.corbettreport.com/vtt/qfc-deepstate.vtt" type="text/vtt" />
 		<description>Gilbert asks about James' conception of the deep state. James responds with close to 20 years of research built on top of the shoulders of giants like Peter Dale Scott. Do you want to know what the deep state really is? Then you won't want to miss this jam-packed edition of Questions For Corbett!</description>
 		<link>https://corbettreport.com/what-is-the-deep-state/</link>
 		<enclosure
@@ -156,7 +173,7 @@ xmlns:content="http://purl.org/rss/1.0/modules/content/">
 
 	<item>
 		<title>What Happened in Tiananmen Square? - Questions For Corbett</title>
-		<podcast:transcript url="https://www.corbettreport.com/images/qfc-tsquare.vtt" type="text/vtt" />
+		<podcast:transcript url="https://www.corbettreport.com/vtt/qfc-tsquare.vtt" type="text/vtt" />
 		<description>Did the US Marine Corps pull a dirty trick on Smedley Butler? Why did the Rockefellers donate so much land and money to the national parks service? And what really happened at Tiananmen Sqaure, anyway? This week on Questions For Corbett, James does a good ol'-fashioned questions round-up and fields a number of queries on a number of topics.</description>
 		<link>https://corbettreport.com/what-happened-in-tiananmen-square/</link>
 		<enclosure
@@ -173,7 +190,7 @@ xmlns:content="http://purl.org/rss/1.0/modules/content/">
 
 	<item>
 		<title>Is the US Government Fascist? – Questions For Corbett</title>
-		<podcast:transcript url="https://www.corbettreport.com/images/qfc-fasces.vtt" type="text/vtt" />
+		<podcast:transcript url="https://www.corbettreport.com/vtt/qfc-fasces.vtt" type="text/vtt" />
 		<description>Robert writes in to ask James about the bundles of sticks behind the speaker’s chair in the US congress chamber. James responds with a history lesson about the fasces, its use throughout history, how it arrived on the shores of America, and what it really represents.</description>
 		<link>https://corbettreport.com/is-the-us-government-fascist/</link>
 		<enclosure
@@ -190,7 +207,7 @@ xmlns:content="http://purl.org/rss/1.0/modules/content/">
 
 	<item>
 		<title>Was Saddam a Deep State Puppet? – Questions For Corbett</title>
-		<podcast:transcript url="https://www.corbettreport.com/images/qfc-saddam.vtt" type="text/vtt" />
+		<podcast:transcript url="https://www.corbettreport.com/vtt/qfc-saddam.vtt" type="text/vtt" />
 		<description>A listener writes in to ask about Saddam Hussein’s connections to intelligence agencies. James answers with a deep dive on Saddam’s CIA-backed rise to power and his intelligence agency-engineered double cross and downfall. Don’t miss this in-depth exploration of deep state puppets and the role they play on the geopolitical stage in this important edition of Questions For Corbett.</description>
 		<link>https://corbettreport.com/was-saddam-a-deep-state-puppet/</link>
 		<enclosure

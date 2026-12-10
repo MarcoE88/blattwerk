@@ -15,7 +15,7 @@ xmlns:rawvoice="https://blubrry.com/developer/rawvoice-rss/"
 	<atom:link href="https://corbettreport.com/feed/?paged=3" rel="self" type="application/rss+xml" />
 	<link>https://corbettreport.com</link>
 	<description>Open Source Intelligence News</description>
-	<lastBuildDate>Mon, 26 Oct 2026 05:10:49 +0000</lastBuildDate>
+	<lastBuildDate>Fri, 30 Oct 2026 10:07:08 +0000</lastBuildDate>
 	<language>en-US</language>
 	<sy:updatePeriod>
 	hourly	</sy:updatePeriod>
@@ -48,6 +48,29 @@ xmlns:rawvoice="https://blubrry.com/developer/rawvoice-rss/"
 	</image>
 	<podcast:podping usesPodping="true" />
 	<item>
+		<title>Episode 510 &#8211; No, War is NOT Good For the Economy</title>
+		<link>https://corbettreport.com/no-war-is-not-good-for-the-economy/</link>
+					<comments>https://corbettreport.com/no-war-is-not-good-for-the-economy/#comments</comments>
+		
+		<dc:creator><![CDATA[Corbett]]></dc:creator>
+		<pubDate>Tue, 27 Oct 2026 09:15:25 +0000</pubDate>
+				<category><![CDATA[Podcasts]]></category>
+		<category><![CDATA[Videos]]></category>
+		<category><![CDATA[economics]]></category>
+		<category><![CDATA[war]]></category>
+		<guid isPermaLink="false">https://corbettreport.com/?p=278056</guid>
+
+					<description><![CDATA[Today on The Corbett Report podcast, let's put the old, debunked "war is good for the economy" economic argument to bed for good!]]></description>
+		
+					<wfw:commentRss>https://corbettreport.com/no-war-is-not-good-for-the-economy/feed/</wfw:commentRss>
+			<slash:comments>47</slash:comments>
+		
+				<enclosure url="https://www.corbettreport.com/mp3/episode510_war_economy.mp3" length="41723577" type="audio/mpeg" />
+
+				<itunes:episodeType>full</itunes:episodeType>
+		<itunes:duration>49:38</itunes:duration>
+	</item>
+		<item>
 		<title>MAHA: A Post-Mortem</title>
 		<link>https://corbettreport.com/maha-a-post-mortem/</link>
 					<comments>https://corbettreport.com/maha-a-post-mortem/#comments</comments>
@@ -244,23 +267,5 @@ xmlns:rawvoice="https://blubrry.com/developer/rawvoice-rss/"
 				<itunes:episodeType>full</itunes:episodeType>
 		<itunes:duration>1:04:25</itunes:duration>
 	</item>
-		<item>
-		<title>October Open Thread and Subscriber Video (2026)</title>
-		<link>https://corbettreport.com/october-open-thread-and-subscriber-video-2026/</link>
-					<comments>https://corbettreport.com/october-open-thread-and-subscriber-video-2026/#comments</comments>
-		
-		<dc:creator><![CDATA[Corbett]]></dc:creator>
-		<pubDate>Sun, 04 Oct 2026 06:47:58 +0000</pubDate>
-				<category><![CDATA[Articles]]></category>
-		<category><![CDATA[open thread]]></category>
-		<guid isPermaLink="false">https://corbettreport.com/?p=277913</guid>
-
-					<description><![CDATA[It's the first weekend of October, so it's time to open up the October Open Thread. What's on your mind this month?]]></description>
-		
-					<wfw:commentRss>https://corbettreport.com/october-open-thread-and-subscriber-video-2026/feed/</wfw:commentRss>
-			<slash:comments>138</slash:comments>
-		
-		
-			</item>
 	</channel>
 </rss>
