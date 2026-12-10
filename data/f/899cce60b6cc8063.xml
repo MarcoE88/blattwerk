@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>urn:uuid:5b5c8d6d-a32f-4621-8f96-5caa114f82f7</id>
     <title/>
-    <updated>2026-12-10T12:14:00.000Z</updated>
+    <updated>2026-12-10T13:48:00.000Z</updated>
     <generator>Heise - Content</generator>
     <author>
         <name>Telepolis</name>
@@ -10,6 +10,24 @@
     </author>
     <link rel="alternate" href="https://www.telepolis.de/feed.xml"/>
     <rights>Copyright (c) Heise Medien</rights>
+    <entry>
+        <title type="html"><![CDATA[Sachsen-Anhalt: Der MDR kommt unter Druck]]></title>
+        <id>urn:bid:5217341</id>
+        <link href="https://www.telepolis.de/article/Sachsen-Anhalt-Der-MDR-kommt-unter-Druck-11556204.html"/>
+        <updated>2026-12-10T13:48:00.000Z</updated>
+        <summary type="html"><![CDATA[Siegmund will die Rundfunkstaatsverträge kündigen. Die CDU bietet dem BSW Reformgespräche an. Was will das BSW beim MDR ändern?]]></summary>
+        <content type="html"><![CDATA[<section><a href="https://www.telepolis.de/article/Sachsen-Anhalt-Der-MDR-kommt-unter-Druck-11556204.html"><img src="https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/1/7/3/4/1/Master_MDR-c5bf741f2d3e5232.jpeg?height=300&amp;org_if_sml=1&amp;q=75" alt="MDR-Logo auf einem Kleinbus"/></a><p>Siegmund will die Rundfunkstaatsverträge kündigen. Die CDU bietet dem BSW Reformgespräche an. Was will das BSW beim MDR ändern?</p></section>]]></content>
+        <published>2026-12-10T13:48:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Was gegen die AfD helfen würde]]></title>
+        <id>urn:bid:5217079</id>
+        <link href="https://www.telepolis.de/article/Was-gegen-die-AfD-helfen-wuerde-11555688.html"/>
+        <updated>2026-12-10T13:00:00.000Z</updated>
+        <summary type="html"><![CDATA[Die Wahlerfolge der AfD gelten vielen als Rätsel. Doch Analysen und Gegenstrategien gehen oft am Kern vorbei. Was hilft wirklich? Ein Kommentar.]]></summary>
+        <content type="html"><![CDATA[<section><a href="https://www.telepolis.de/article/Was-gegen-die-AfD-helfen-wuerde-11555688.html"><img src="https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/1/7/0/7/9/afdwaage2-48a053fbe4bc9089.jpeg?height=300&amp;org_if_sml=1&amp;q=75" alt="Waagschale mit Menschengruppe drückt roten Pfeil dea AfD-Logo nach unten"/></a><p>Die Wahlerfolge der AfD gelten vielen als Rätsel. Doch Analysen und Gegenstrategien gehen oft am Kern vorbei. Was hilft wirklich? Ein Kommentar.</p></section>]]></content>
+        <published>2026-12-10T13:00:00.000Z</published>
+    </entry>
     <entry>
         <title type="html"><![CDATA[Seekrieg: Wenn jeder Frachter verdächtig wird]]></title>
         <id>urn:bid:5217018</id>
@@ -891,23 +909,5 @@
         <summary type="html"><![CDATA[Ein Polizeipräsident in Paris, Netzwerke in Deutschland: Zufall, Einzelfälle? Was, wenn Extremismus nicht am Rand der Polizei lauert, sondern in ihrer Mitte?]]></summary>
         <content type="html"><![CDATA[<section><a href="https://www.telepolis.de/article/Haben-Deutschland-und-Frankreich-ein-Polizeiproblem-11540744.html"><img src="https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/0/9/4/9/5/Jarama_cropped-261a6dd48668358b.jpeg?height=300&amp;org_if_sml=1&amp;q=75" alt="Polizeibeamte von bei der Demo von hinten fotografiert"/></a><p>Ein Polizeipräsident in Paris, Netzwerke in Deutschland: Zufall, Einzelfälle? Was, wenn Extremismus nicht am Rand der Polizei lauert, sondern in ihrer Mitte?</p></section>]]></content>
         <published>2026-11-27T13:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Kushner bei Döpfner: Putin „definitiv ein Großmeister der Politik“]]></title>
-        <id>urn:bid:5209214</id>
-        <link href="https://www.telepolis.de/article/Kushner-bei-Doepfner-Putin-definitiv-ein-Grossmeister-der-Politik-11540185.html"/>
-        <updated>2026-11-27T10:30:00.000Z</updated>
-        <summary type="html"><![CDATA[Trumps Ukraine-Unterhändler lobt Putin im Springer-Podcast und erzählt von einem Angriff auf Putins Haus, den Trump selbst bestritt.]]></summary>
-        <content type="html"><![CDATA[<section><a href="https://www.telepolis.de/article/Kushner-bei-Doepfner-Putin-definitiv-ein-Grossmeister-der-Politik-11540185.html"><img src="https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/0/9/2/1/4/Screenshot-Doepfner-Kushner-333c507df413e66e.png?height=300&amp;org_if_sml=1&amp;q=75" alt="Ein geteilter Bildschirm zeigt Mathias Döpfner und Jared Kushner bei einem Videoanruf."/></a><p>Trumps Ukraine-Unterhändler lobt Putin im Springer-Podcast und erzählt von einem Angriff auf Putins Haus, den Trump selbst bestritt.</p></section>]]></content>
-        <published>2026-11-27T10:30:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Chinesisches Raumfahrtunternehmen setzt auf Holz]]></title>
-        <id>urn:bid:5208694</id>
-        <link href="https://www.telepolis.de/article/Chinesisches-Raumfahrtunternehmen-setzt-auf-Holz-11539151.html"/>
-        <updated>2026-11-27T09:00:00.000Z</updated>
-        <summary type="html"><![CDATA[Ein chinesisches Unternehmen will Raketenstarts preiswerter machen – mit Sperrholz. Das klingt abenteuerlich, doch dahinter stecken ernstliche Überlegungen.]]></summary>
-        <content type="html"><![CDATA[<section><a href="https://www.telepolis.de/article/Chinesisches-Raumfahrtunternehmen-setzt-auf-Holz-11539151.html"><img src="https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/0/8/6/9/4/testing_cropped-fad2ac2922208db3.jpeg?height=300&amp;org_if_sml=1&amp;q=75" alt="Modelle chinessischer Raketen"/></a><p>Ein chinesisches Unternehmen will Raketenstarts preiswerter machen – mit Sperrholz. Das klingt abenteuerlich, doch dahinter stecken ernstliche Überlegungen.</p></section>]]></content>
-        <published>2026-11-27T09:00:00.000Z</published>
     </entry>
 </feed>
