@@ -30,7 +30,7 @@
 <site xmlns="com-wordpress:feed-additions:1">161910464</site>	<item>
 		<title>The Writing On the Wall</title>
 		<link>https://off-guardian.org/2026/12/10/the-writing-on-the-wall/</link>
-					<comments>https://off-guardian.org/2026/12/10/the-writing-on-the-wall/#respond</comments>
+					<comments>https://off-guardian.org/2026/12/10/the-writing-on-the-wall/#comments</comments>
 		
 		<dc:creator><![CDATA[ADMIN TEAM]]></dc:creator>
 		<pubDate>Thu, 10 Dec 2026 18:30:09 +0000</pubDate>
@@ -46,7 +46,7 @@
 					<description><![CDATA[Have you been wondering why we’re so utterly fucked? A lot of people have been wondering this recently. I know this because some of them have written to me to ask why we’re so utterly fucked. Their emails typically begin this way. Dear C. J., I read your recent Substack column [or watched your recent &#8230;]]></description>
 		
 					<wfw:commentRss>https://off-guardian.org/2026/12/10/the-writing-on-the-wall/feed/</wfw:commentRss>
-			<slash:comments>0</slash:comments>
+			<slash:comments>1</slash:comments>
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">104109</post-id>	</item>
@@ -69,7 +69,7 @@
 					<description><![CDATA[Yesterday the UK&#8217;s Parliament published the regulations governing the &#8220;social media ban&#8221;, which will come into force on the 26th May of next year. From that date Meta, X, TikTok, BlueSky, Discord and perhaps as many as two hundred further platforms will be required to apply &#8220;vigorous&#8221; age verification checks to ensure nobody under 16 &#8230;]]></description>
 		
 					<wfw:commentRss>https://off-guardian.org/2026/12/09/uk-publishes-social-media-ban-regulations-digital-id-looms/feed/</wfw:commentRss>
-			<slash:comments>20</slash:comments>
+			<slash:comments>21</slash:comments>
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">104107</post-id>	</item>
@@ -251,5 +251,5 @@ Performance optimized by W3 Total Cache. Learn more: https://www.boldgrid.com/w3
 
 Page Caching using Disk: Enhanced (Response sets a cookie or cart token) 
 
-Served from: off-guardian.org @ 2026-12-10 18:53:32 by W3 Total Cache
+Served from: off-guardian.org @ 2026-12-10 20:28:48 by W3 Total Cache
 -->

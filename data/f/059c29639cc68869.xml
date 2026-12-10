@@ -56,6 +56,39 @@ xmlns:rawvoice="https://blubrry.com/developer/rawvoice-rss/"
 	<podcast:funding url="https://www.mediamonarchy.com/join">Join the Media Monarchy Community!</podcast:funding>
 	<podcast:podping usesPodping="true" />
 <site xmlns="com-wordpress:feed-additions:1">152532594</site>	<item>
+		<title>#MorningMonarchy: July 16, 2026</title>
+		<link>https://mediamonarchy.com/20260716morningmonarchy/</link>
+		
+		<dc:creator><![CDATA[James Evan Pilato]]></dc:creator>
+		<pubDate>Thu, 16 Jul 2026 17:38:18 +0000</pubDate>
+				<category><![CDATA[@MediaMonarchy]]></category>
+		<category><![CDATA[#HolyHexes]]></category>
+		<category><![CDATA[#MorningMonarchy]]></category>
+		<category><![CDATA[Alternative News]]></category>
+		<category><![CDATA[Electrasy]]></category>
+		<category><![CDATA[Holy Hexes]]></category>
+		<category><![CDATA[Jimmy Hughes]]></category>
+		<category><![CDATA[Media Monarchy]]></category>
+		<category><![CDATA[Morning Monarchy]]></category>
+		<category><![CDATA[MP3]]></category>
+		<category><![CDATA[Podcast]]></category>
+		<category><![CDATA[Song Of The Day]]></category>
+		<category><![CDATA[The Womack Sisters]]></category>
+		<category><![CDATA[This Day In History]]></category>
+		<category><![CDATA[Willie Williams]]></category>
+		<category><![CDATA[Zodiacal Zeitgeist]]></category>
+		<guid isPermaLink="false">https://mediamonarchy.com/?p=114919</guid>
+
+					<description><![CDATA[Salvation lies in vaccinations, cosmic collection agency and a sense of betrayal + this day in history w/Polanski set free and our song of the day by Willie Williams on your #MorningMonarchy for July 16, 2026.]]></description>
+		
+		
+				<enclosure url="https://mediamonarchy.com/wp-content/uploads/2026/07/20260716_MorningMonarchy.mp3" length="47689092" type="audio/mpeg" />
+
+				<itunes:episodeType>full</itunes:episodeType>
+		<itunes:explicit>false</itunes:explicit>
+		<itunes:duration>1:06:02</itunes:duration>
+<post-id xmlns="com-wordpress:feed-additions:1">114919</post-id>	</item>
+		<item>
 		<title>#MorningMonarchy: July 15, 2026</title>
 		<link>https://mediamonarchy.com/20260715morningmonarchy/</link>
 		
@@ -1520,30 +1553,5 @@ xmlns:rawvoice="https://blubrry.com/developer/rawvoice-rss/"
 				<itunes:episodeType>full</itunes:episodeType>
 		<itunes:explicit>false</itunes:explicit>
 <post-id xmlns="com-wordpress:feed-additions:1">113914</post-id>	</item>
-		<item>
-		<title>#NewWorldNextWeek: Hantavirus Scares, Federal Deck Chairs, AI Safety Institutes (Audio)</title>
-		<link>https://mediamonarchy.com/nwnw630-audio/</link>
-		
-		<dc:creator><![CDATA[James Evan Pilato]]></dc:creator>
-		<pubDate>Fri, 15 May 2026 00:17:00 +0000</pubDate>
-				<category><![CDATA[@MediaMonarchy]]></category>
-		<category><![CDATA[#NewWorldNextWeek]]></category>
-		<category><![CDATA[Alternative News]]></category>
-		<category><![CDATA[Corbett Report]]></category>
-		<category><![CDATA[Media Monarchy]]></category>
-		<category><![CDATA[MP3]]></category>
-		<category><![CDATA[New World Next Week]]></category>
-		<category><![CDATA[Podcast]]></category>
-		<guid isPermaLink="false">https://mediamonarchy.com/?p=113916</guid>
-
-					<description><![CDATA[The hantavirus psyop rolls on; the UK changes the Starmer birdcage liner; and AI enshittification is here!]]></description>
-		
-		
-				<enclosure url="https://mediamonarchy.com/wp-content/uploads/2026/05/20260514_NewWorldNextWeek630.mp3" length="21645369" type="audio/mpeg" />
-
-				<itunes:episodeType>full</itunes:episodeType>
-		<itunes:explicit>false</itunes:explicit>
-		<itunes:duration>24:36</itunes:duration>
-<post-id xmlns="com-wordpress:feed-additions:1">113916</post-id>	</item>
 	</channel>
 </rss>

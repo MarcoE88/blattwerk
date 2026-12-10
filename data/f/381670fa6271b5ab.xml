@@ -15,7 +15,7 @@ xmlns:rawvoice="https://blubrry.com/developer/rawvoice-rss/"
 	<atom:link href="https://mediamonarchy.com/feed/" rel="self" type="application/rss+xml" />
 	<link>https://mediamonarchy.com</link>
 	<description>Since 2005</description>
-	<lastBuildDate>Wed, 09 Dec 2026 18:46:43 +0000</lastBuildDate>
+	<lastBuildDate>Thu, 10 Dec 2026 19:04:44 +0000</lastBuildDate>
 	<language>en-US</language>
 	<sy:updatePeriod>
 	hourly	</sy:updatePeriod>
@@ -56,6 +56,84 @@ xmlns:rawvoice="https://blubrry.com/developer/rawvoice-rss/"
 	<podcast:funding url="https://www.mediamonarchy.com/join">Join the Media Monarchy Community!</podcast:funding>
 	<podcast:podping usesPodping="true" />
 <site xmlns="com-wordpress:feed-additions:1">152532594</site>	<item>
+		<title>#MorningMonarchy: December 10, 2026</title>
+		<link>https://mediamonarchy.com/20261210morningmonarchy/</link>
+		
+		<dc:creator><![CDATA[James Evan Pilato]]></dc:creator>
+		<pubDate>Thu, 10 Dec 2026 18:59:04 +0000</pubDate>
+				<category><![CDATA[@MediaMonarchy]]></category>
+		<category><![CDATA[#HolyHexes]]></category>
+		<category><![CDATA[#MorningMonarchy]]></category>
+		<category><![CDATA[Allesha Young]]></category>
+		<category><![CDATA[Alternative News]]></category>
+		<category><![CDATA[Andrew Tate]]></category>
+		<category><![CDATA[banned]]></category>
+		<category><![CDATA[Benjamin Day]]></category>
+		<category><![CDATA[bill gates]]></category>
+		<category><![CDATA[Björk]]></category>
+		<category><![CDATA[Chicago Med]]></category>
+		<category><![CDATA[Christopher Rodriguez]]></category>
+		<category><![CDATA[cigarettes]]></category>
+		<category><![CDATA[Cindy Crawford]]></category>
+		<category><![CDATA[copycat effect]]></category>
+		<category><![CDATA[David Gelernter]]></category>
+		<category><![CDATA[dea]]></category>
+		<category><![CDATA[Dexter]]></category>
+		<category><![CDATA[Donald Trump]]></category>
+		<category><![CDATA[elon musk]]></category>
+		<category><![CDATA[Fentanyl]]></category>
+		<category><![CDATA[grammys]]></category>
+		<category><![CDATA[Holy Hexes]]></category>
+		<category><![CDATA[Jacky Liang]]></category>
+		<category><![CDATA[Jeffrey Epstein]]></category>
+		<category><![CDATA[Kevin Connor]]></category>
+		<category><![CDATA[La Monte Young]]></category>
+		<category><![CDATA[Marlyne Barrett]]></category>
+		<category><![CDATA[measles]]></category>
+		<category><![CDATA[Media Monarchy]]></category>
+		<category><![CDATA[mmr]]></category>
+		<category><![CDATA[Moon River]]></category>
+		<category><![CDATA[Morning Monarchy]]></category>
+		<category><![CDATA[Motel Hell]]></category>
+		<category><![CDATA[MP3]]></category>
+		<category><![CDATA[Naizaya Gaddist]]></category>
+		<category><![CDATA[Nnenna Freelon]]></category>
+		<category><![CDATA[Noël Godin]]></category>
+		<category><![CDATA[obituary]]></category>
+		<category><![CDATA[ohio]]></category>
+		<category><![CDATA[paris]]></category>
+		<category><![CDATA[Podcast]]></category>
+		<category><![CDATA[Presley Gerber]]></category>
+		<category><![CDATA[riots]]></category>
+		<category><![CDATA[Roberto Delgado & Orquesta]]></category>
+		<category><![CDATA[Rosalía]]></category>
+		<category><![CDATA[Rubén Blades]]></category>
+		<category><![CDATA[Seb Lowe]]></category>
+		<category><![CDATA[shooter]]></category>
+		<category><![CDATA[Song Of The Day]]></category>
+		<category><![CDATA[Studio Intensive Orchestra]]></category>
+		<category><![CDATA[This Day In History]]></category>
+		<category><![CDATA[Travis Ward]]></category>
+		<category><![CDATA[Tristan Tate]]></category>
+		<category><![CDATA[uk]]></category>
+		<category><![CDATA[usaid]]></category>
+		<category><![CDATA[vaccines]]></category>
+		<category><![CDATA[Vancouver Mall]]></category>
+		<category><![CDATA[yale]]></category>
+		<category><![CDATA[Yana Jackson]]></category>
+		<category><![CDATA[Yves Tumor]]></category>
+		<guid isPermaLink="false">https://mediamonarchy.com/?p=117586</guid>
+
+					<description><![CDATA[Horrendous lies, subway stompers and charged with sexual offenses + this day in history w/Paris braces and our song of the day by Seb Lowe on your #MorningMonarchy for December 10, 2026.]]></description>
+		
+		
+				<enclosure url="https://mediamonarchy.com/wp-content/uploads/2026/12/20261210_MorningMonarchy.mp3" length="45950963" type="audio/mpeg" />
+
+				<itunes:episodeType>full</itunes:episodeType>
+		<itunes:explicit>false</itunes:explicit>
+		<itunes:duration>1:03:43</itunes:duration>
+<post-id xmlns="com-wordpress:feed-additions:1">117586</post-id>	</item>
+		<item>
 		<title>#MorningMonarchy: December 9, 2026</title>
 		<link>https://mediamonarchy.com/20261209morningmonarchy/</link>
 		
@@ -3053,36 +3131,5 @@ xmlns:rawvoice="https://blubrry.com/developer/rawvoice-rss/"
 		<itunes:explicit>false</itunes:explicit>
 		<itunes:duration>1:04:13</itunes:duration>
 <post-id xmlns="com-wordpress:feed-additions:1">116011</post-id>	</item>
-		<item>
-		<title>#MorningMonarchy: September 25, 2026</title>
-		<link>https://mediamonarchy.com/20260925morningmonarchy/</link>
-		
-		<dc:creator><![CDATA[James Evan Pilato]]></dc:creator>
-		<pubDate>Fri, 25 Sep 2026 17:19:20 +0000</pubDate>
-				<category><![CDATA[@MediaMonarchy]]></category>
-		<category><![CDATA[#MediaMemes]]></category>
-		<category><![CDATA[#MorningMonarchy]]></category>
-		<category><![CDATA[Alternative News]]></category>
-		<category><![CDATA[media memes]]></category>
-		<category><![CDATA[Media Monarchy]]></category>
-		<category><![CDATA[Morning Monarchy]]></category>
-		<category><![CDATA[MP3]]></category>
-		<category><![CDATA[newspapers]]></category>
-		<category><![CDATA[Podcast]]></category>
-		<category><![CDATA[Slaughter]]></category>
-		<category><![CDATA[Song Of The Day]]></category>
-		<category><![CDATA[This Day In History]]></category>
-		<category><![CDATA[west virginia]]></category>
-		<guid isPermaLink="false">https://mediamonarchy.com/?p=116005</guid>
-
-					<description><![CDATA[Halloween attraction announced and our song of the day by Slaughter on your #MorningMonarchy for September 25, 2026.]]></description>
-		
-		
-				<enclosure url="https://mediamonarchy.com/wp-content/uploads/2026/09/20260925_MorningMonarchy.mp3" length="11560140" type="audio/mpeg" />
-
-				<itunes:episodeType>full</itunes:episodeType>
-		<itunes:explicit>false</itunes:explicit>
-		<itunes:duration>15:38</itunes:duration>
-<post-id xmlns="com-wordpress:feed-additions:1">116005</post-id>	</item>
 	</channel>
 </rss>
