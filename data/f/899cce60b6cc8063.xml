@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>urn:uuid:5b5c8d6d-a32f-4621-8f96-5caa114f82f7</id>
     <title/>
-    <updated>2026-12-10T10:00:00.000Z</updated>
+    <updated>2026-12-10T12:14:00.000Z</updated>
     <generator>Heise - Content</generator>
     <author>
         <name>Telepolis</name>
@@ -10,6 +10,15 @@
     </author>
     <link rel="alternate" href="https://www.telepolis.de/feed.xml"/>
     <rights>Copyright (c) Heise Medien</rights>
+    <entry>
+        <title type="html"><![CDATA[Seekrieg: Wenn jeder Frachter verdächtig wird]]></title>
+        <id>urn:bid:5217018</id>
+        <link href="https://www.telepolis.de/article/Seekrieg-Wenn-jeder-Frachter-verdaechtig-wird-11555566.html"/>
+        <updated>2026-12-10T12:14:00.000Z</updated>
+        <summary type="html"><![CDATA[China erprobt Schiffe mit Waffencontainern. Vor Bengasi griffen ukrainische Seedrohnen ein russisches Kriegsschiff an. Ihr Mutterschiff bleibt unbekannt.]]></summary>
+        <content type="html"><![CDATA[<section><a href="https://www.telepolis.de/article/Seekrieg-Wenn-jeder-Frachter-verdaechtig-wird-11555566.html"><img src="https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/1/7/0/1/8/Master_Lange-46b742190d4b9574.jpeg?height=300&amp;org_if_sml=1&amp;q=75" alt="Ein Frachter mit hoch gestapelten gelben und orangefarbenen Containern pflügt durch smaragdgrüne See."/></a><p>China erprobt Schiffe mit Waffencontainern. Vor Bengasi griffen ukrainische Seedrohnen ein russisches Kriegsschiff an. Ihr Mutterschiff bleibt unbekannt.</p></section>]]></content>
+        <published>2026-12-10T12:14:00.000Z</published>
+    </entry>
     <entry>
         <title type="html"><![CDATA[Russland will Ruhe zwischen Pakistan und Afghanistan]]></title>
         <id>urn:bid:5216565</id>
@@ -27,15 +36,6 @@
         <summary type="html"><![CDATA[Europa entwickelt Rahmen für Friedensverhandlungen mit Russland und stellt Sanktionenslockerungen in Aussicht. Moskaus Bereitschaft bleibt noch ungewiss.]]></summary>
         <content type="html"><![CDATA[<section><a href="https://www.telepolis.de/article/Europas-Friedensplan-Zwischen-Sanktionen-und-Sicherheitsgarantien-11555600.html"><img src="https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/1/7/0/3/5/panzer-karte_ho-0f3b77e2e6c30507.png?height=300&amp;org_if_sml=1&amp;q=75" alt="Panzer vor Karte"/></a><p>Europa entwickelt Rahmen für Friedensverhandlungen mit Russland und stellt Sanktionenslockerungen in Aussicht. Moskaus Bereitschaft bleibt noch ungewiss.</p></section>]]></content>
         <published>2026-12-10T09:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Seekrieg: Wenn jeder Frachter verdächtig wird]]></title>
-        <id>urn:bid:5217018</id>
-        <link href="https://www.telepolis.de/article/Seekrieg-Wenn-jeder-Frachter-verdaechtig-wird-11555566.html"/>
-        <updated>2026-12-10T08:00:00.000Z</updated>
-        <summary type="html"><![CDATA[China erprobt Schiffe mit Waffencontainern. Vor Bengasi griffen ukrainische Seedrohnen ein russisches Kriegsschiff an. Ihr Mutterschiff bleibt unbekannt.]]></summary>
-        <content type="html"><![CDATA[<section><a href="https://www.telepolis.de/article/Seekrieg-Wenn-jeder-Frachter-verdaechtig-wird-11555566.html"><img src="https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/1/7/0/1/8/Master_Lange-46b742190d4b9574.jpeg?height=300&amp;org_if_sml=1&amp;q=75" alt="Ein Frachter mit hoch gestapelten gelben und orangefarbenen Containern pflügt durch smaragdgrüne See."/></a><p>China erprobt Schiffe mit Waffencontainern. Vor Bengasi griffen ukrainische Seedrohnen ein russisches Kriegsschiff an. Ihr Mutterschiff bleibt unbekannt.</p></section>]]></content>
-        <published>2026-12-10T08:00:00.000Z</published>
     </entry>
     <entry>
         <title type="html"><![CDATA[67 Milliarden Euro: Die Bilanz der EU-Staatsanwaltschaft]]></title>
