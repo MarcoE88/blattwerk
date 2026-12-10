@@ -12,7 +12,7 @@
 	<atom:link href="https://news.antiwar.com/feed/?paged=3" rel="self" type="application/rss+xml" />
 	<link>https://news.antiwar.com</link>
 	<description>Original and up-to-date news</description>
-	<lastBuildDate>Mon, 07 Dec 2026 18:48:25 +0000</lastBuildDate>
+	<lastBuildDate>Mon, 07 Dec 2026 20:01:58 +0000</lastBuildDate>
 	<language>en-US</language>
 	<sy:updatePeriod>
 	hourly	</sy:updatePeriod>
@@ -20,6 +20,25 @@
 	1	</sy:updateFrequency>
 	<generator>https://wordpress.org/?v=7.2</generator>
 <site xmlns="com-wordpress:feed-additions:1">63342337</site>	<item>
+		<title>Israeli Airstrike in Gaza Kills Two Palestinians, Including 16-Year-Old Girl</title>
+		<link>https://news.antiwar.com/2026/12/07/israeli-airstrike-in-gaza-kills-two-palestinians-including-16-year-old-girl/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=israeli-airstrike-in-gaza-kills-two-palestinians-including-16-year-old-girl</link>
+					<comments>https://news.antiwar.com/2026/12/07/israeli-airstrike-in-gaza-kills-two-palestinians-including-16-year-old-girl/#comments</comments>
+		
+		<dc:creator><![CDATA[Dave DeCamp]]></dc:creator>
+		<pubDate>Mon, 07 Dec 2026 20:01:50 +0000</pubDate>
+				<category><![CDATA[News]]></category>
+		<category><![CDATA[Gaza]]></category>
+		<category><![CDATA[Israel]]></category>
+		<guid isPermaLink="false">https://news.antiwar.com/?p=177723</guid>
+
+					<description><![CDATA[An Israeli airstrike on a home in Gaza City&#8217;s Sheikh Radwan neighborhood killed at least two Palestinians on Monday, as the Israeli military continues to violate the US-backed ceasefire deal amid heavy rains and flooding in the besieged territory. The Palestinian news agency WAFA reported that among the two killed were a 16-year-old girl, identified [&#8230;]]]></description>
+		
+					<wfw:commentRss>https://news.antiwar.com/2026/12/07/israeli-airstrike-in-gaza-kills-two-palestinians-including-16-year-old-girl/feed/</wfw:commentRss>
+			<slash:comments>3</slash:comments>
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">177723</post-id>	</item>
+		<item>
 		<title>Eisenkot&#8217;s Yashar Party Says He Supports Another US-Israeli Attack on Iran</title>
 		<link>https://news.antiwar.com/2026/12/07/eisenkots-yashar-party-says-he-supports-another-us-israeli-attack-on-iran/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=eisenkots-yashar-party-says-he-supports-another-us-israeli-attack-on-iran</link>
 					<comments>https://news.antiwar.com/2026/12/07/eisenkots-yashar-party-says-he-supports-another-us-israeli-attack-on-iran/#comments</comments>
@@ -34,7 +53,7 @@
 					<description><![CDATA[Israeli prospective prime minister and opposition leader Gadi Eisenkot would support another round of joint US-Israeli strikes against Iran, his Yashar party said in a statement on Monday. Yashar released the statement in response to Israeli Defense Minister Israel Katz accusing Eisenkot of &#8220;rushing&#8221; to announce that he formed a government &#8220;solely&#8221; to prevent another [&#8230;]]]></description>
 		
 					<wfw:commentRss>https://news.antiwar.com/2026/12/07/eisenkots-yashar-party-says-he-supports-another-us-israeli-attack-on-iran/feed/</wfw:commentRss>
-			<slash:comments>27</slash:comments>
+			<slash:comments>28</slash:comments>
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">177719</post-id>	</item>
@@ -192,23 +211,5 @@
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">177681</post-id>	</item>
-		<item>
-		<title>US F-16 That Crashed Near Iran Taken Down by Friendly Fire</title>
-		<link>https://news.antiwar.com/2026/12/06/us-f-16-that-crashed-near-iran-likely-taken-down-by-friendly-fire/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=us-f-16-that-crashed-near-iran-likely-taken-down-by-friendly-fire</link>
-					<comments>https://news.antiwar.com/2026/12/06/us-f-16-that-crashed-near-iran-likely-taken-down-by-friendly-fire/#comments</comments>
-		
-		<dc:creator><![CDATA[Dave DeCamp]]></dc:creator>
-		<pubDate>Sun, 06 Dec 2026 17:41:42 +0000</pubDate>
-				<category><![CDATA[News]]></category>
-		<category><![CDATA[Iran]]></category>
-		<guid isPermaLink="false">https://news.antiwar.com/?p=177673</guid>
-
-					<description><![CDATA[Updated on December 6, 2026 at 7:46 pm EST A US F-16 fighter jet that crashed in the Strait of Hormuz on Friday was likely taken down by another US aircraft, according to US Central Command (CENTCOM). &#8220;CENTCOM’s preliminary assessment indicates that a U.S. Air Force F-16 pilot conducted an emergency ejection on December 4 [&#8230;]]]></description>
-		
-					<wfw:commentRss>https://news.antiwar.com/2026/12/06/us-f-16-that-crashed-near-iran-likely-taken-down-by-friendly-fire/feed/</wfw:commentRss>
-			<slash:comments>14</slash:comments>
-		
-		
-		<post-id xmlns="com-wordpress:feed-additions:1">177673</post-id>	</item>
 	</channel>
 </rss>
