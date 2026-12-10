@@ -12,7 +12,7 @@
 	<atom:link href="https://news.antiwar.com/feed/?paged=2" rel="self" type="application/rss+xml" />
 	<link>https://news.antiwar.com</link>
 	<description>Original and up-to-date news</description>
-	<lastBuildDate>Tue, 08 Dec 2026 18:10:58 +0000</lastBuildDate>
+	<lastBuildDate>Tue, 08 Dec 2026 18:27:41 +0000</lastBuildDate>
 	<language>en-US</language>
 	<sy:updatePeriod>
 	hourly	</sy:updatePeriod>
@@ -20,6 +20,24 @@
 	1	</sy:updateFrequency>
 	<generator>https://wordpress.org/?v=7.2</generator>
 <site xmlns="com-wordpress:feed-additions:1">63342337</site>	<item>
+		<title>US Imposes More Iran Sanctions as Bessent Vows Further Economic Pain</title>
+		<link>https://news.antiwar.com/2026/12/08/us-imposes-more-iran-sanctions-as-bessent-vows-further-economic-pain/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=us-imposes-more-iran-sanctions-as-bessent-vows-further-economic-pain</link>
+					<comments>https://news.antiwar.com/2026/12/08/us-imposes-more-iran-sanctions-as-bessent-vows-further-economic-pain/#comments</comments>
+		
+		<dc:creator><![CDATA[Dave DeCamp]]></dc:creator>
+		<pubDate>Tue, 08 Dec 2026 18:27:33 +0000</pubDate>
+				<category><![CDATA[News]]></category>
+		<category><![CDATA[Iran]]></category>
+		<guid isPermaLink="false">https://news.antiwar.com/?p=177760</guid>
+
+					<description><![CDATA[The US Treasury Department announced on Tuesday more Iran-related sanctions, which it said target an international network of individuals and shipping companies it has accused of facilitating the export of Iranian oil. In his comments on the sanctions, US Treasury Secretary Scott Bessent boasted of the economic damage that&#8217;s been done to Iran, a campaign [&#8230;]]]></description>
+		
+					<wfw:commentRss>https://news.antiwar.com/2026/12/08/us-imposes-more-iran-sanctions-as-bessent-vows-further-economic-pain/feed/</wfw:commentRss>
+			<slash:comments>12</slash:comments>
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">177760</post-id>	</item>
+		<item>
 		<title>Despite Protests, Lebanese President Orders Courts to Continue Explosives Trial</title>
 		<link>https://news.antiwar.com/2026/12/08/despite-protests-lebanese-president-orders-courts-to-continue-explosives-trial/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=despite-protests-lebanese-president-orders-courts-to-continue-explosives-trial</link>
 					<comments>https://news.antiwar.com/2026/12/08/despite-protests-lebanese-president-orders-courts-to-continue-explosives-trial/#respond</comments>
@@ -70,7 +88,7 @@
 					<description><![CDATA[President Trump said on Monday that he &#8220;doesn&#8217;t need to deal with Iran anymore,&#8221; comments that come as the US-Iran war in the Strait of Hormuz is escalating. Trump made the comments while claiming to reporters at the Kennedy Center that a government shutdown wouldn&#8217;t impact the Iran war. &#8220;Well, if the government shuts down, [&#8230;]]]></description>
 		
 					<wfw:commentRss>https://news.antiwar.com/2026/12/08/trump-says-he-doesnt-need-to-deal-with-iran-anymore/feed/</wfw:commentRss>
-			<slash:comments>9</slash:comments>
+			<slash:comments>12</slash:comments>
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">177751</post-id>	</item>
@@ -109,7 +127,7 @@
 					<description><![CDATA[President Trump said in a post on Truth Social on Monday that he would withdraw US troops from around the world and end military aid to Ukraine and other countries if the Democrats &#8220;force a shutdown&#8221; of the federal government. His comments come as Congress negotiates a continuing resolution to keep the government funded beyond [&#8230;]]]></description>
 		
 					<wfw:commentRss>https://news.antiwar.com/2026/12/07/trump-says-hell-pull-troops-from-europe-asia-africa-and-end-all-foreign-aid-if-democrats-force-a-shutdown/feed/</wfw:commentRss>
-			<slash:comments>95</slash:comments>
+			<slash:comments>98</slash:comments>
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">177742</post-id>	</item>
@@ -187,24 +205,5 @@
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">177723</post-id>	</item>
-		<item>
-		<title>Eisenkot&#8217;s Yashar Party Says He Supports Another US-Israeli Attack on Iran</title>
-		<link>https://news.antiwar.com/2026/12/07/eisenkots-yashar-party-says-he-supports-another-us-israeli-attack-on-iran/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=eisenkots-yashar-party-says-he-supports-another-us-israeli-attack-on-iran</link>
-					<comments>https://news.antiwar.com/2026/12/07/eisenkots-yashar-party-says-he-supports-another-us-israeli-attack-on-iran/#comments</comments>
-		
-		<dc:creator><![CDATA[Dave DeCamp]]></dc:creator>
-		<pubDate>Mon, 07 Dec 2026 18:48:17 +0000</pubDate>
-				<category><![CDATA[News]]></category>
-		<category><![CDATA[Iran]]></category>
-		<category><![CDATA[Israel]]></category>
-		<guid isPermaLink="false">https://news.antiwar.com/?p=177719</guid>
-
-					<description><![CDATA[Israeli prospective prime minister and opposition leader Gadi Eisenkot would support another round of joint US-Israeli strikes against Iran, his Yashar party said in a statement on Monday. Yashar released the statement in response to Israeli Defense Minister Israel Katz accusing Eisenkot of &#8220;rushing&#8221; to announce that he formed a government &#8220;solely&#8221; to prevent another [&#8230;]]]></description>
-		
-					<wfw:commentRss>https://news.antiwar.com/2026/12/07/eisenkots-yashar-party-says-he-supports-another-us-israeli-attack-on-iran/feed/</wfw:commentRss>
-			<slash:comments>27</slash:comments>
-		
-		
-		<post-id xmlns="com-wordpress:feed-additions:1">177719</post-id>	</item>
 	</channel>
 </rss>
