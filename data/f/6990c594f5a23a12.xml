@@ -12,7 +12,7 @@
 	<atom:link href="https://off-guardian.org/feed/" rel="self" type="application/rss+xml" />
 	<link>https://off-guardian.org</link>
 	<description>because facts really should be sacred</description>
-	<lastBuildDate>Wed, 09 Dec 2026 19:45:05 +0000</lastBuildDate>
+	<lastBuildDate>Thu, 10 Dec 2026 18:15:11 +0000</lastBuildDate>
 	<language>en-US</language>
 	<sy:updatePeriod>
 	hourly	</sy:updatePeriod>
@@ -28,6 +28,29 @@
 	<height>32</height>
 </image> 
 <site xmlns="com-wordpress:feed-additions:1">161910464</site>	<item>
+		<title>The Writing On the Wall</title>
+		<link>https://off-guardian.org/2026/12/10/the-writing-on-the-wall/</link>
+					<comments>https://off-guardian.org/2026/12/10/the-writing-on-the-wall/#respond</comments>
+		
+		<dc:creator><![CDATA[ADMIN TEAM]]></dc:creator>
+		<pubDate>Thu, 10 Dec 2026 18:30:09 +0000</pubDate>
+				<category><![CDATA[CJ Hopkins]]></category>
+		<category><![CDATA[FP Top 2]]></category>
+		<category><![CDATA[Germany]]></category>
+		<category><![CDATA[latest]]></category>
+		<category><![CDATA[AfD]]></category>
+		<category><![CDATA[MAGA]]></category>
+		<category><![CDATA[opinion]]></category>
+		<guid isPermaLink="false">https://off-guardian.org/?p=104109</guid>
+
+					<description><![CDATA[Have you been wondering why we’re so utterly fucked? A lot of people have been wondering this recently. I know this because some of them have written to me to ask why we’re so utterly fucked. Their emails typically begin this way. Dear C. J., I read your recent Substack column [or watched your recent &#8230;]]></description>
+		
+					<wfw:commentRss>https://off-guardian.org/2026/12/10/the-writing-on-the-wall/feed/</wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">104109</post-id>	</item>
+		<item>
 		<title>UK Publishes &#8220;Social Media Ban&#8221; Regulations&#8230;Digital ID Looms</title>
 		<link>https://off-guardian.org/2026/12/09/uk-publishes-social-media-ban-regulations-digital-id-looms/</link>
 					<comments>https://off-guardian.org/2026/12/09/uk-publishes-social-media-ban-regulations-digital-id-looms/#comments</comments>
@@ -46,7 +69,7 @@
 					<description><![CDATA[Yesterday the UK&#8217;s Parliament published the regulations governing the &#8220;social media ban&#8221;, which will come into force on the 26th May of next year. From that date Meta, X, TikTok, BlueSky, Discord and perhaps as many as two hundred further platforms will be required to apply &#8220;vigorous&#8221; age verification checks to ensure nobody under 16 &#8230;]]></description>
 		
 					<wfw:commentRss>https://off-guardian.org/2026/12/09/uk-publishes-social-media-ban-regulations-digital-id-looms/feed/</wfw:commentRss>
-			<slash:comments>17</slash:comments>
+			<slash:comments>20</slash:comments>
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">104107</post-id>	</item>
@@ -93,7 +116,7 @@
 					<description><![CDATA[In Part 1, we noted that there is currently nothing we can identify as a real Truth Movement (TM). There is no corresponding sociopolitical movement that is engaged in any sustained campaigns based upon its members’—T-Mers’—shared appreciation of the “truth.” Indeed, the T-Mers’ unifying “truth” has yet to be agreed. In Part 2, we defined &#8230;]]></description>
 		
 					<wfw:commentRss>https://off-guardian.org/2026/12/08/forming-a-universal-truth-movement-part-3/feed/</wfw:commentRss>
-			<slash:comments>61</slash:comments>
+			<slash:comments>64</slash:comments>
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">104067</post-id>	</item>
@@ -220,25 +243,6 @@
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">104052</post-id>	</item>
-		<item>
-		<title>Your Questions about OffG&#8217;s Future</title>
-		<link>https://off-guardian.org/2026/12/04/fundraiser-2/</link>
-					<comments>https://off-guardian.org/2026/12/04/fundraiser-2/#comments</comments>
-		
-		<dc:creator><![CDATA[Elvira - Admin]]></dc:creator>
-		<pubDate>Fri, 04 Dec 2026 16:00:41 +0000</pubDate>
-				<category><![CDATA[FP Top 2]]></category>
-		<category><![CDATA[latest]]></category>
-		<category><![CDATA[OffG]]></category>
-		<guid isPermaLink="false">https://off-guardian.org/?p=103932</guid>
-
-					<description><![CDATA[Hi all &#8211; and thanks for a great response to our post about our (precarious) future. It has certainly helped us in the short term. There were a couple of very relevant questions and suggestions in the comments and in email, so I thought I&#8217;d answer them in a follow up. So here they are: &#8230;]]></description>
-		
-					<wfw:commentRss>https://off-guardian.org/2026/12/04/fundraiser-2/feed/</wfw:commentRss>
-			<slash:comments>25</slash:comments>
-		
-		
-		<post-id xmlns="com-wordpress:feed-additions:1">103932</post-id>	</item>
 	</channel>
 </rss>
 
@@ -247,5 +251,5 @@ Performance optimized by W3 Total Cache. Learn more: https://www.boldgrid.com/w3
 
 Page Caching using Disk: Enhanced (Response sets a cookie or cart token) 
 
-Served from: off-guardian.org @ 2026-12-10 17:08:31 by W3 Total Cache
+Served from: off-guardian.org @ 2026-12-10 18:53:32 by W3 Total Cache
 -->

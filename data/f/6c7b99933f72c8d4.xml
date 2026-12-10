@@ -12,7 +12,7 @@
 	<atom:link href="https://thegrayzone.com/feed/" rel="self" type="application/rss+xml" />
 	<link>https://thegrayzone.com</link>
 	<description>News and investigative journalism on empire</description>
-	<lastBuildDate>Tue, 01 Dec 2026 16:59:25 +0000</lastBuildDate>
+	<lastBuildDate>Thu, 10 Dec 2026 18:48:45 +0000</lastBuildDate>
 	<language>en-US</language>
 	<sy:updatePeriod>
 	hourly	</sy:updatePeriod>
@@ -28,6 +28,34 @@
 	<height>32</height>
 </image> 
 <site xmlns="com-wordpress:feed-additions:1">144556534</site>	<item>
+		<title>EU sanctions Palestinian journalist on trial for &#8216;financing terror&#8217; with aid to Gaza</title>
+		<link>https://thegrayzone.com/2026/12/10/eu-sanctions-palestinian-journalist-aid-gaza/</link>
+		
+		<dc:creator><![CDATA[Igor Böhm]]></dc:creator>
+		<pubDate>Thu, 10 Dec 2026 18:48:45 +0000</pubDate>
+				<category><![CDATA[Europe]]></category>
+		<category><![CDATA[Israel-Palestine]]></category>
+		<category><![CDATA[Al-Aqsa Martyrs Brigade]]></category>
+		<category><![CDATA[Austria]]></category>
+		<category><![CDATA[Gaza Now]]></category>
+		<category><![CDATA[Hamas]]></category>
+		<category><![CDATA[Hezbollah]]></category>
+		<category><![CDATA[Kronen Zeitung]]></category>
+		<category><![CDATA[Mustafa Moin Ayyash]]></category>
+		<category><![CDATA[Operation Luxor]]></category>
+		<category><![CDATA[Palestinian Islamic Jihad]]></category>
+		<category><![CDATA[PFLP]]></category>
+		<category><![CDATA[sanctions]]></category>
+		<category><![CDATA[Schiphol airport]]></category>
+		<guid isPermaLink="false">https://thegrayzone.com/?p=144427</guid>
+
+					<description><![CDATA[<p>A journalist who fled Hamas and lost dozens of relatives to Israeli bombs is held in isolation on secret evidence, partly supplied by Israel. His terrorism trial begins on December 11 in Austria. Prosecutors claiming that over $140,000 he helped raise for Israel&#8217;s victims in Gaza was used to fund Hamas and Hezbollah. This article was originally published by 9Lab. On 16 November 2026, the Council of the European Union added the Gaza-based social media outlet Gaza Now and its [&#8230;]</p>
+<p>The post <a href="https://thegrayzone.com/2026/12/10/eu-sanctions-palestinian-journalist-aid-gaza/">EU sanctions Palestinian journalist on trial for ‘financing terror’ with aid to Gaza</a> first appeared on <a href="https://thegrayzone.com">The Grayzone</a>.</p>]]></description>
+		
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">144427</post-id>	</item>
+		<item>
 		<title>British intel uses influencers to spread ‘unattributable’ propaganda, leaks reveal</title>
 		<link>https://thegrayzone.com/2026/11/30/british-influencers-propaganda-leaks/</link>
 		
@@ -317,27 +345,5 @@
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">143717</post-id>	</item>
-		<item>
-		<title>Exclusive: British state targets Palestine Action with yet another crooked trial</title>
-		<link>https://thegrayzone.com/2026/10/01/british-palestine-action-crooked-trial/</link>
-		
-		<dc:creator><![CDATA[The Grayzone]]></dc:creator>
-		<pubDate>Thu, 01 Oct 2026 19:12:30 +0000</pubDate>
-				<category><![CDATA[Israel-Palestine]]></category>
-		<category><![CDATA[UK]]></category>
-		<category><![CDATA[Elbit Systems]]></category>
-		<category><![CDATA[Gaza]]></category>
-		<category><![CDATA[Instro 10]]></category>
-		<category><![CDATA[Israel]]></category>
-		<category><![CDATA[Palestine]]></category>
-		<category><![CDATA[Palestine Action]]></category>
-		<guid isPermaLink="false">https://thegrayzone.com/?p=143736</guid>
-
-					<description><![CDATA[<p>Once again, the British state is exploiting anti-democratic terrorism measures to secure convictions of Palestine Action defendants who targeted an Israeli weapons plant. UK media is currently forbidden from reporting on the trial. From October 5th, an eight-week-long trial of nine Palestine Action activists known as the Instro 10 will begin at London’s Old Bailey. The defendants are accused of criminal damage, burglary &#8211; trespass including criminal damage &#8211; and violent disorder.  In keeping with several recent cases brought against [&#8230;]</p>
-<p>The post <a href="https://thegrayzone.com/2026/10/01/british-palestine-action-crooked-trial/">Exclusive: British state targets Palestine Action with yet another crooked trial</a> first appeared on <a href="https://thegrayzone.com">The Grayzone</a>.</p>]]></description>
-		
-		
-		
-		<post-id xmlns="com-wordpress:feed-additions:1">143736</post-id>	</item>
 	</channel>
 </rss>

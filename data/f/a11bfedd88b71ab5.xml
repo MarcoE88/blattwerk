@@ -12,7 +12,7 @@
 	<atom:link href="https://thegrayzone.com/feed/?paged=3" rel="self" type="application/rss+xml" />
 	<link>https://thegrayzone.com</link>
 	<description>News and investigative journalism on empire</description>
-	<lastBuildDate>Sat, 01 Aug 2026 16:43:13 +0000</lastBuildDate>
+	<lastBuildDate>Mon, 03 Aug 2026 03:10:12 +0000</lastBuildDate>
 	<language>en-US</language>
 	<sy:updatePeriod>
 	hourly	</sy:updatePeriod>
@@ -28,6 +28,31 @@
 	<height>32</height>
 </image> 
 <site xmlns="com-wordpress:feed-additions:1">144556534</site>	<item>
+		<title>Israel protects Mexican official wanted for mass kidnap-murder, along with accused sex criminals and fraudsters</title>
+		<link>https://thegrayzone.com/2026/08/02/israel-mexican-official-wanted-for-mass-kidnap-murder-criminals-fraudsters/</link>
+		
+		<dc:creator><![CDATA[¡Do Not Panic!]]></dc:creator>
+		<pubDate>Mon, 03 Aug 2026 01:49:42 +0000</pubDate>
+				<category><![CDATA[Israel-Palestine]]></category>
+		<category><![CDATA[Benjamin Netanyahu]]></category>
+		<category><![CDATA[Brett Ratner]]></category>
+		<category><![CDATA[Bryan Singer]]></category>
+		<category><![CDATA[Israel]]></category>
+		<category><![CDATA[Lee Elbaz]]></category>
+		<category><![CDATA[Moti Ferder]]></category>
+		<category><![CDATA[Pini Peter]]></category>
+		<category><![CDATA[Timur Mindich]]></category>
+		<category><![CDATA[Tomas Zeron]]></category>
+		<category><![CDATA[Yossi Cohen]]></category>
+		<guid isPermaLink="false">https://thegrayzone.com/?p=142974</guid>
+
+					<description><![CDATA[<p>Israel is home to droves of international criminals accused or found guilty in a second country of various crimes. Among them is Tomás Zerón, accused mastermind of the kidnapping and murder of 43 Mexican students in Ayotzinapa. This article was originally published by ¡DoNotPanic! and features additional editing by The Grayzone. Israel has become a haven for international criminals. Many are dual-nationals who have taken advantage of their ability to move seamlessly between Israel and their second country of citizenship [&#8230;]</p>
+<p>The post <a href="https://thegrayzone.com/2026/08/02/israel-mexican-official-wanted-for-mass-kidnap-murder-criminals-fraudsters/">Israel protects Mexican official wanted for mass kidnap-murder, along with accused sex criminals and fraudsters</a> first appeared on <a href="https://thegrayzone.com">The Grayzone</a>.</p>]]></description>
+		
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">142974</post-id>	</item>
+		<item>
 		<title>MI5 directors who plotted IRGC &#8216;terror&#8217; ban exposed in leaked emails</title>
 		<link>https://thegrayzone.com/2026/07/31/mi5-plotters-irgc-ban-exposed/</link>
 		
@@ -309,25 +334,5 @@
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">142071</post-id>	</item>
-		<item>
-		<title>Israeli authorities refuse to return massive trove of Oct 7 video. What are they hiding?</title>
-		<link>https://thegrayzone.com/2026/05/31/israeli-trove-oct-7-video-kibbutz/</link>
-		
-		<dc:creator><![CDATA[Michelle Witte]]></dc:creator>
-		<pubDate>Sun, 31 May 2026 19:54:56 +0000</pubDate>
-				<category><![CDATA[Israel-Palestine]]></category>
-		<category><![CDATA[Gaza]]></category>
-		<category><![CDATA[Hannibal Directive]]></category>
-		<category><![CDATA[Israel]]></category>
-		<category><![CDATA[Kibbutz Beeri]]></category>
-		<category><![CDATA[October 7]]></category>
-		<guid isPermaLink="false">https://thegrayzone.com/?p=141977</guid>
-
-					<description><![CDATA[<p>Israeli citizens wonder why the state won’t return October 7 footage it confiscated from them. The mother of an Israeli victim says authorities deleted video of her son’s death. Others complain “someone is hiding” the videos. The Israeli government is still holding a massive trove of video documentation of the Oct. 7 attack captured by individuals and communities caught up in the fighting. One bereaved parent even accuses Israeli authorities of deleting a video of her son’s last moments before [&#8230;]</p>
-<p>The post <a href="https://thegrayzone.com/2026/05/31/israeli-trove-oct-7-video-kibbutz/">Israeli authorities refuse to return massive trove of Oct 7 video. What are they hiding?</a> first appeared on <a href="https://thegrayzone.com">The Grayzone</a>.</p>]]></description>
-		
-		
-		
-		<post-id xmlns="com-wordpress:feed-additions:1">141977</post-id>	</item>
 	</channel>
 </rss>

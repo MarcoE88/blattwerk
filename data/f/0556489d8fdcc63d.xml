@@ -12,7 +12,7 @@
 	<atom:link href="https://off-guardian.org/feed/?paged=3" rel="self" type="application/rss+xml" />
 	<link>https://off-guardian.org</link>
 	<description>because facts really should be sacred</description>
-	<lastBuildDate>Thu, 26 Nov 2026 17:47:16 +0000</lastBuildDate>
+	<lastBuildDate>Sun, 29 Nov 2026 12:23:59 +0000</lastBuildDate>
 	<language>en-US</language>
 	<sy:updatePeriod>
 	hourly	</sy:updatePeriod>
@@ -28,6 +28,32 @@
 	<height>32</height>
 </image> 
 <site xmlns="com-wordpress:feed-additions:1">161910464</site>	<item>
+		<title>UPDATE: The Latest Batch of &#8220;Cyber-Attacks&#8221;</title>
+		<link>https://off-guardian.org/2026/11/28/update-the-latest-batch-of-cyber-attacks/</link>
+					<comments>https://off-guardian.org/2026/11/28/update-the-latest-batch-of-cyber-attacks/#comments</comments>
+		
+		<dc:creator><![CDATA[Kit Knightly]]></dc:creator>
+		<pubDate>Sat, 28 Nov 2026 04:00:42 +0000</pubDate>
+				<category><![CDATA[AI]]></category>
+		<category><![CDATA[latest]]></category>
+		<category><![CDATA[AFP]]></category>
+		<category><![CDATA[bbc]]></category>
+		<category><![CDATA[cyberattacks]]></category>
+		<category><![CDATA[DWP]]></category>
+		<category><![CDATA[FIFA]]></category>
+		<category><![CDATA[hackers]]></category>
+		<category><![CDATA[Switzerland]]></category>
+		<category><![CDATA[USAF]]></category>
+		<guid isPermaLink="false">https://off-guardian.org/?p=103905</guid>
+
+					<description><![CDATA[A quick follow-up to our Wednesday piece cataloguing the pandemic of cyber-attacks, updating the list with the latest batch hacks, breaches and &#8220;cyber incidents&#8221; from the last twenty-four hours. There have been a lot, and they just keep on going. They did say cyber attacks would be the new normal, and it looks like they &#8230;]]></description>
+		
+					<wfw:commentRss>https://off-guardian.org/2026/11/28/update-the-latest-batch-of-cyber-attacks/feed/</wfw:commentRss>
+			<slash:comments>17</slash:comments>
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">103905</post-id>	</item>
+		<item>
 		<title>The End of Man: The Real Danger Isn’t Artificial Intelligence</title>
 		<link>https://off-guardian.org/2026/11/27/the-end-of-man-the-real-danger-isnt-artificial-intelligence/</link>
 					<comments>https://off-guardian.org/2026/11/27/the-end-of-man-the-real-danger-isnt-artificial-intelligence/#comments</comments>
@@ -236,29 +262,6 @@
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">103810</post-id>	</item>
-		<item>
-		<title>WATCH: Staying Human In a Soul-Shredding Age</title>
-		<link>https://off-guardian.org/2026/11/20/watch-staying-human-in-a-soul-shredding-age/</link>
-					<comments>https://off-guardian.org/2026/11/20/watch-staying-human-in-a-soul-shredding-age/#comments</comments>
-		
-		<dc:creator><![CDATA[ADMIN TEAM]]></dc:creator>
-		<pubDate>Fri, 20 Nov 2026 20:00:33 +0000</pubDate>
-				<category><![CDATA[latest]]></category>
-		<category><![CDATA[video]]></category>
-		<category><![CDATA[books]]></category>
-		<category><![CDATA[Geopolitics and Empire]]></category>
-		<category><![CDATA[Hrvoje Moric]]></category>
-		<category><![CDATA[podcasts]]></category>
-		<category><![CDATA[Thomas Harrington]]></category>
-		<guid isPermaLink="false">https://off-guardian.org/?p=103808</guid>
-
-					<description><![CDATA[Thomas Harrington joins Hrvoje Moric to discuss his book “Staying Human: In a Soul-Shredding Age”, examining the erosion of individual agency in a modern society increasingly being collectivized by elites utilizing technocracy, mass media, and corporate culture to enforce compliance and suppress critical thinking. The conversation looks at the systematic dismantling of traditional masculinity and &#8230;]]></description>
-		
-					<wfw:commentRss>https://off-guardian.org/2026/11/20/watch-staying-human-in-a-soul-shredding-age/feed/</wfw:commentRss>
-			<slash:comments>37</slash:comments>
-		
-		
-		<post-id xmlns="com-wordpress:feed-additions:1">103808</post-id>	</item>
 	</channel>
 </rss>
 
@@ -267,5 +270,5 @@ Performance optimized by W3 Total Cache. Learn more: https://www.boldgrid.com/w3
 
 Page Caching using Disk: Enhanced (Requested URI contains query) 
 
-Served from: off-guardian.org @ 2026-12-10 17:08:35 by W3 Total Cache
+Served from: off-guardian.org @ 2026-12-10 18:53:38 by W3 Total Cache
 -->

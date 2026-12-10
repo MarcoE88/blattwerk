@@ -12,7 +12,7 @@
 	<atom:link href="https://thegrayzone.com/feed/?paged=2" rel="self" type="application/rss+xml" />
 	<link>https://thegrayzone.com</link>
 	<description>News and investigative journalism on empire</description>
-	<lastBuildDate>Thu, 24 Sep 2026 01:48:24 +0000</lastBuildDate>
+	<lastBuildDate>Thu, 01 Oct 2026 20:17:14 +0000</lastBuildDate>
 	<language>en-US</language>
 	<sy:updatePeriod>
 	hourly	</sy:updatePeriod>
@@ -28,6 +28,28 @@
 	<height>32</height>
 </image> 
 <site xmlns="com-wordpress:feed-additions:1">144556534</site>	<item>
+		<title>Exclusive: British state targets Palestine Action with yet another crooked trial</title>
+		<link>https://thegrayzone.com/2026/10/01/british-palestine-action-crooked-trial/</link>
+		
+		<dc:creator><![CDATA[The Grayzone]]></dc:creator>
+		<pubDate>Thu, 01 Oct 2026 19:12:30 +0000</pubDate>
+				<category><![CDATA[Israel-Palestine]]></category>
+		<category><![CDATA[UK]]></category>
+		<category><![CDATA[Elbit Systems]]></category>
+		<category><![CDATA[Gaza]]></category>
+		<category><![CDATA[Instro 10]]></category>
+		<category><![CDATA[Israel]]></category>
+		<category><![CDATA[Palestine]]></category>
+		<category><![CDATA[Palestine Action]]></category>
+		<guid isPermaLink="false">https://thegrayzone.com/?p=143736</guid>
+
+					<description><![CDATA[<p>Once again, the British state is exploiting anti-democratic terrorism measures to secure convictions of Palestine Action defendants who targeted an Israeli weapons plant. UK media is currently forbidden from reporting on the trial. From October 5th, an eight-week-long trial of nine Palestine Action activists known as the Instro 10 will begin at London’s Old Bailey. The defendants are accused of criminal damage, burglary &#8211; trespass including criminal damage &#8211; and violent disorder.  In keeping with several recent cases brought against [&#8230;]</p>
+<p>The post <a href="https://thegrayzone.com/2026/10/01/british-palestine-action-crooked-trial/">Exclusive: British state targets Palestine Action with yet another crooked trial</a> first appeared on <a href="https://thegrayzone.com">The Grayzone</a>.</p>]]></description>
+		
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">143736</post-id>	</item>
+		<item>
 		<title>Top Nepal court demands answers after gov’t arrests analyst for sharing Grayzone exposé</title>
 		<link>https://thegrayzone.com/2026/09/23/nepal-arrests-analyst-grayzone-expose/</link>
 		
@@ -328,30 +350,5 @@
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">142929</post-id>		<dc:creator><![CDATA[Michelle Witte]]></dc:creator>
 	</item>
-		<item>
-		<title>Israel protects Mexican official wanted for mass kidnap-murder, along with accused sex criminals and fraudsters</title>
-		<link>https://thegrayzone.com/2026/08/02/israel-mexican-official-wanted-for-mass-kidnap-murder-criminals-fraudsters/</link>
-		
-		<dc:creator><![CDATA[¡Do Not Panic!]]></dc:creator>
-		<pubDate>Mon, 03 Aug 2026 01:49:42 +0000</pubDate>
-				<category><![CDATA[Israel-Palestine]]></category>
-		<category><![CDATA[Benjamin Netanyahu]]></category>
-		<category><![CDATA[Brett Ratner]]></category>
-		<category><![CDATA[Bryan Singer]]></category>
-		<category><![CDATA[Israel]]></category>
-		<category><![CDATA[Lee Elbaz]]></category>
-		<category><![CDATA[Moti Ferder]]></category>
-		<category><![CDATA[Pini Peter]]></category>
-		<category><![CDATA[Timur Mindich]]></category>
-		<category><![CDATA[Tomas Zeron]]></category>
-		<category><![CDATA[Yossi Cohen]]></category>
-		<guid isPermaLink="false">https://thegrayzone.com/?p=142974</guid>
-
-					<description><![CDATA[<p>Israel is home to droves of international criminals accused or found guilty in a second country of various crimes. Among them is Tomás Zerón, accused mastermind of the kidnapping and murder of 43 Mexican students in Ayotzinapa. This article was originally published by ¡DoNotPanic! and features additional editing by The Grayzone. Israel has become a haven for international criminals. Many are dual-nationals who have taken advantage of their ability to move seamlessly between Israel and their second country of citizenship [&#8230;]</p>
-<p>The post <a href="https://thegrayzone.com/2026/08/02/israel-mexican-official-wanted-for-mass-kidnap-murder-criminals-fraudsters/">Israel protects Mexican official wanted for mass kidnap-murder, along with accused sex criminals and fraudsters</a> first appeared on <a href="https://thegrayzone.com">The Grayzone</a>.</p>]]></description>
-		
-		
-		
-		<post-id xmlns="com-wordpress:feed-additions:1">142974</post-id>	</item>
 	</channel>
 </rss>

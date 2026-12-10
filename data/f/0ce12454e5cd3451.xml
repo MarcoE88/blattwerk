@@ -28,6 +28,25 @@
 	<height>32</height>
 </image> 
 <site xmlns="com-wordpress:feed-additions:1">161910464</site>	<item>
+		<title>Your Questions about OffG&#8217;s Future</title>
+		<link>https://off-guardian.org/2026/12/04/fundraiser-2/</link>
+					<comments>https://off-guardian.org/2026/12/04/fundraiser-2/#comments</comments>
+		
+		<dc:creator><![CDATA[Elvira - Admin]]></dc:creator>
+		<pubDate>Fri, 04 Dec 2026 16:00:41 +0000</pubDate>
+				<category><![CDATA[FP Top 2]]></category>
+		<category><![CDATA[latest]]></category>
+		<category><![CDATA[OffG]]></category>
+		<guid isPermaLink="false">https://off-guardian.org/?p=103932</guid>
+
+					<description><![CDATA[Hi all &#8211; and thanks for a great response to our post about our (precarious) future. It has certainly helped us in the short term. There were a couple of very relevant questions and suggestions in the comments and in email, so I thought I&#8217;d answer them in a follow up. So here they are: &#8230;]]></description>
+		
+					<wfw:commentRss>https://off-guardian.org/2026/12/04/fundraiser-2/feed/</wfw:commentRss>
+			<slash:comments>25</slash:comments>
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">103932</post-id>	</item>
+		<item>
 		<title>&#8220;Do Not Ignore This!&#8221; &#8211; Encryption under attack in latest AI development</title>
 		<link>https://off-guardian.org/2026/12/03/do-not-ignore-this-encryption-under-attack-in-latest-ai-development/</link>
 					<comments>https://off-guardian.org/2026/12/03/do-not-ignore-this-encryption-under-attack-in-latest-ai-development/#comments</comments>
@@ -229,32 +248,6 @@
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">103870</post-id>	</item>
-		<item>
-		<title>UPDATE: The Latest Batch of &#8220;Cyber-Attacks&#8221;</title>
-		<link>https://off-guardian.org/2026/11/28/update-the-latest-batch-of-cyber-attacks/</link>
-					<comments>https://off-guardian.org/2026/11/28/update-the-latest-batch-of-cyber-attacks/#comments</comments>
-		
-		<dc:creator><![CDATA[Kit Knightly]]></dc:creator>
-		<pubDate>Sat, 28 Nov 2026 04:00:42 +0000</pubDate>
-				<category><![CDATA[AI]]></category>
-		<category><![CDATA[latest]]></category>
-		<category><![CDATA[AFP]]></category>
-		<category><![CDATA[bbc]]></category>
-		<category><![CDATA[cyberattacks]]></category>
-		<category><![CDATA[DWP]]></category>
-		<category><![CDATA[FIFA]]></category>
-		<category><![CDATA[hackers]]></category>
-		<category><![CDATA[Switzerland]]></category>
-		<category><![CDATA[USAF]]></category>
-		<guid isPermaLink="false">https://off-guardian.org/?p=103905</guid>
-
-					<description><![CDATA[A quick follow-up to our Wednesday piece cataloguing the pandemic of cyber-attacks, updating the list with the latest batch hacks, breaches and &#8220;cyber incidents&#8221; from the last twenty-four hours. There have been a lot, and they just keep on going. They did say cyber attacks would be the new normal, and it looks like they &#8230;]]></description>
-		
-					<wfw:commentRss>https://off-guardian.org/2026/11/28/update-the-latest-batch-of-cyber-attacks/feed/</wfw:commentRss>
-			<slash:comments>17</slash:comments>
-		
-		
-		<post-id xmlns="com-wordpress:feed-additions:1">103905</post-id>	</item>
 	</channel>
 </rss>
 
@@ -263,5 +256,5 @@ Performance optimized by W3 Total Cache. Learn more: https://www.boldgrid.com/w3
 
 Page Caching using Disk: Enhanced (Requested URI contains query) 
 
-Served from: off-guardian.org @ 2026-12-10 17:08:34 by W3 Total Cache
+Served from: off-guardian.org @ 2026-12-10 18:53:37 by W3 Total Cache
 -->
