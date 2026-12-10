@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>urn:uuid:5b5c8d6d-a32f-4621-8f96-5caa114f82f7</id>
     <title/>
-    <updated>2026-12-10T13:48:00.000Z</updated>
+    <updated>2026-12-10T23:00:00.000Z</updated>
     <generator>Heise - Content</generator>
     <author>
         <name>Telepolis</name>
@@ -10,6 +10,15 @@
     </author>
     <link rel="alternate" href="https://www.telepolis.de/feed.xml"/>
     <rights>Copyright (c) Heise Medien</rights>
+    <entry>
+        <title type="html"><![CDATA[„Echtes Sicherheitsproblem“: Passdaten von Spitzenpolitikern geleaked]]></title>
+        <id>urn:bid:5217059</id>
+        <link href="https://www.telepolis.de/article/Echtes-Sicherheitsproblem-Passdaten-von-Spitzenpolitikern-geleaked-11555648.html"/>
+        <updated>2026-12-10T23:00:00.000Z</updated>
+        <summary type="html"><![CDATA[Sicherheitslücken in Visasystemen mehrerer Länder legten Daten von Millionen Reisenden offen, darunter Bundespräsident Steinmeier und Außenminister Wadephul.]]></summary>
+        <content type="html"><![CDATA[<section><a href="https://www.telepolis.de/article/Echtes-Sicherheitsproblem-Passdaten-von-Spitzenpolitikern-geleaked-11555648.html"><img src="https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/1/7/0/5/9/shutterstock_2637053657-14d8b9fbd4a473de.jpeg?height=300&amp;org_if_sml=1&amp;q=75" alt="Johann Wadephul"/></a><p>Sicherheitslücken in Visasystemen mehrerer Länder legten Daten von Millionen Reisenden offen, darunter Bundespräsident Steinmeier und Außenminister Wadephul.</p></section>]]></content>
+        <published>2026-12-10T23:00:00.000Z</published>
+    </entry>
     <entry>
         <title type="html"><![CDATA[Sachsen-Anhalt: Der MDR kommt unter Druck]]></title>
         <id>urn:bid:5217341</id>
@@ -900,14 +909,5 @@
         <summary type="html"><![CDATA[Jeden Ort der Welt in 60 Minuten: So beschreibt der Atmos-Chef die Idee. Doch ein Taurus wäre dafür zu schwer, bisher gibt es nur Machbarkeitsstudien.]]></summary>
         <content type="html"><![CDATA[<section><a href="https://www.telepolis.de/article/MBDA-Deutschland-will-mit-Start-up-Waffen-im-Orbit-stationieren-11541016.html"><img src="https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/0/9/6/3/3/ATMOS_Kickstage02-cb219a84ed56e4ae.jpeg?height=300&amp;org_if_sml=1&amp;q=75" alt="Ein Raumfahrzeug mit einem Atmos-Schriftzug im Orbit über der Erde"/></a><p>Jeden Ort der Welt in 60 Minuten: So beschreibt der Atmos-Chef die Idee. Doch ein Taurus wäre dafür zu schwer, bisher gibt es nur Machbarkeitsstudien.</p></section>]]></content>
         <published>2026-11-27T14:17:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Haben Deutschland und Frankreich ein Polizeiproblem?]]></title>
-        <id>urn:bid:5209495</id>
-        <link href="https://www.telepolis.de/article/Haben-Deutschland-und-Frankreich-ein-Polizeiproblem-11540744.html"/>
-        <updated>2026-11-27T13:00:00.000Z</updated>
-        <summary type="html"><![CDATA[Ein Polizeipräsident in Paris, Netzwerke in Deutschland: Zufall, Einzelfälle? Was, wenn Extremismus nicht am Rand der Polizei lauert, sondern in ihrer Mitte?]]></summary>
-        <content type="html"><![CDATA[<section><a href="https://www.telepolis.de/article/Haben-Deutschland-und-Frankreich-ein-Polizeiproblem-11540744.html"><img src="https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/0/9/4/9/5/Jarama_cropped-261a6dd48668358b.jpeg?height=300&amp;org_if_sml=1&amp;q=75" alt="Polizeibeamte von bei der Demo von hinten fotografiert"/></a><p>Ein Polizeipräsident in Paris, Netzwerke in Deutschland: Zufall, Einzelfälle? Was, wenn Extremismus nicht am Rand der Polizei lauert, sondern in ihrer Mitte?</p></section>]]></content>
-        <published>2026-11-27T13:00:00.000Z</published>
     </entry>
 </feed>

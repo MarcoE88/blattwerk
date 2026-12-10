@@ -15,7 +15,7 @@ xmlns:rawvoice="https://blubrry.com/developer/rawvoice-rss/"
 	<atom:link href="https://www.thelastamericanvagabond.com/feed/?paged=3" rel="self" type="application/rss+xml" />
 	<link>https://www.thelastamericanvagabond.com</link>
 	<description>TRAVELING THE WORLD, WRITING WHAT THE PEOPLE NEED TO KNOW.</description>
-	<lastBuildDate>Tue, 01 Sep 2026 17:39:31 +0000</lastBuildDate>
+	<lastBuildDate>Tue, 01 Sep 2026 18:38:10 +0000</lastBuildDate>
 	<language>en-US</language>
 	<sy:updatePeriod>
 	hourly	</sy:updatePeriod>
@@ -54,6 +54,39 @@ xmlns:rawvoice="https://blubrry.com/developer/rawvoice-rss/"
 	<podcast:podping usesPodping="true" />
 	<rawvoice:subscribe feed="https://www.thelastamericanvagabond.com/feed/?paged=3" itunes="https://itunes.apple.com/us/podcast/the-last-american-vagabond/id1121126451?mt=2"></rawvoice:subscribe>
 <site xmlns="com-wordpress:feed-additions:1">107069710</site>	<item>
+		<title>New Study: Children Exposed to Fluoride in the Womb Score Lower on Problem-Solving Tests</title>
+		<link>https://www.thelastamericanvagabond.com/columbia-fluoride-study/</link>
+					<comments>https://www.thelastamericanvagabond.com/columbia-fluoride-study/#respond</comments>
+		
+		<dc:creator><![CDATA[Derrick Broze]]></dc:creator>
+		<pubDate>Tue, 01 Sep 2026 18:38:10 +0000</pubDate>
+				<category><![CDATA[Activism]]></category>
+		<category><![CDATA[Conspiracy]]></category>
+		<category><![CDATA[Derrick Broze]]></category>
+		<category><![CDATA[Domestic Policy]]></category>
+		<category><![CDATA[Environment]]></category>
+		<category><![CDATA[Fluoride Trial]]></category>
+		<category><![CDATA[Government]]></category>
+		<category><![CDATA[Health]]></category>
+		<category><![CDATA[Politics]]></category>
+		<category><![CDATA[Science]]></category>
+		<category><![CDATA[Top News]]></category>
+		<category><![CDATA[ECHO]]></category>
+		<category><![CDATA[EPA]]></category>
+		<category><![CDATA[Fluoride]]></category>
+		<category><![CDATA[MAHA]]></category>
+		<guid isPermaLink="false">https://www.thelastamericanvagabond.com/?p=74627</guid>
+
+					<description><![CDATA[<p>A new Columbia University–led study found that pregnant women who lived in areas with fluoride levels near or above the current levels recommended by the US CDC were more likely to have children who scored lower on problem-solving tests. Columbia University researchers have published a study detailing how the children of mothers exposed to fluoridated<a class="read-more-link" href="https://www.thelastamericanvagabond.com/columbia-fluoride-study/">  Read More...</a></p>
+<p>The post <a rel="nofollow" href="https://www.thelastamericanvagabond.com/columbia-fluoride-study/">New Study: Children Exposed to Fluoride in the Womb Score Lower on Problem-Solving Tests</a> appeared first on <a rel="nofollow" href="https://www.thelastamericanvagabond.com">The Last American Vagabond</a>.</p>
+]]></description>
+		
+					<wfw:commentRss>https://www.thelastamericanvagabond.com/columbia-fluoride-study/feed/</wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">74627</post-id>	</item>
+		<item>
 		<title>Trump Has Allowed Invasive Israeli Spyware Tech To Infiltrate The US and Surveil Americans</title>
 		<link>https://www.thelastamericanvagabond.com/trump-israel-spyware-surveil-americans/</link>
 					<comments>https://www.thelastamericanvagabond.com/trump-israel-spyware-surveil-americans/#respond</comments>
@@ -900,44 +933,5 @@ xmlns:rawvoice="https://blubrry.com/developer/rawvoice-rss/"
 
 				<itunes:episodeType>full</itunes:episodeType>
 <post-id xmlns="com-wordpress:feed-additions:1">74177</post-id>	</item>
-		<item>
-		<title>The US Exposed For Covering Up Soldier Casualties In Iran War</title>
-		<link>https://www.thelastamericanvagabond.com/us-covering-up-iran-casualties/</link>
-					<comments>https://www.thelastamericanvagabond.com/us-covering-up-iran-casualties/#respond</comments>
-		
-		<dc:creator><![CDATA[Robert Inlakesh]]></dc:creator>
-		<pubDate>Tue, 28 Jul 2026 18:00:42 +0000</pubDate>
-				<category><![CDATA[Conspiracy]]></category>
-		<category><![CDATA[Foreign Policy]]></category>
-		<category><![CDATA[Foreign Policy with Robert Inlakesh]]></category>
-		<category><![CDATA[Geopolitics]]></category>
-		<category><![CDATA[Government]]></category>
-		<category><![CDATA[Military]]></category>
-		<category><![CDATA[Podcast]]></category>
-		<category><![CDATA[Politics]]></category>
-		<category><![CDATA[Propaganda]]></category>
-		<category><![CDATA[Psychological Operations]]></category>
-		<category><![CDATA[Robert Inlakesh]]></category>
-		<category><![CDATA[Social Engineering]]></category>
-		<category><![CDATA[Top News]]></category>
-		<category><![CDATA[casualties]]></category>
-		<category><![CDATA[FPRI]]></category>
-		<category><![CDATA[Iran]]></category>
-		<category><![CDATA[Israel]]></category>
-		<category><![CDATA[United States]]></category>
-		<category><![CDATA[US foreign policy]]></category>
-		<guid isPermaLink="false">https://www.thelastamericanvagabond.com/?p=74155</guid>
-
-					<description><![CDATA[<p>In this edition of Foreign Policy with Robert Inlakesh, definitive evidence emerges demonstrating that the US government is covering up and lying about soldier casualties in the Iran war. Yet the reason they are lying about this is an even bigger story in and of itself. &#160; &#160; Bitcoin Donations Are Appreciated: www.thelastamericanvagabond.com/bitcoin-donation (3FSozj9gQ1UniHvEiRmkPnXzHSVMc68U9f)</p>
-<p>The post <a rel="nofollow" href="https://www.thelastamericanvagabond.com/us-covering-up-iran-casualties/">The US Exposed For Covering Up Soldier Casualties In Iran War</a> appeared first on <a rel="nofollow" href="https://www.thelastamericanvagabond.com">The Last American Vagabond</a>.</p>
-]]></description>
-		
-					<wfw:commentRss>https://www.thelastamericanvagabond.com/us-covering-up-iran-casualties/feed/</wfw:commentRss>
-			<slash:comments>0</slash:comments>
-		
-				<enclosure url="https://media.blubrry.com/last_american_vagabond/ins.blubrry.com/last_american_vagabond/FPRI-7-28-26.m4a" length="18833761" type="audio/x-m4a" />
-
-				<itunes:episodeType>full</itunes:episodeType>
-<post-id xmlns="com-wordpress:feed-additions:1">74155</post-id>	</item>
 	</channel>
 </rss>
