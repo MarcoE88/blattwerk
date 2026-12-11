@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>urn:uuid:5b5c8d6d-a32f-4621-8f96-5caa114f82f7</id>
     <title/>
-    <updated>2026-12-11T08:15:00.000Z</updated>
+    <updated>2026-12-11T10:00:00.000Z</updated>
     <generator>Heise - Content</generator>
     <author>
         <name>Telepolis</name>
@@ -10,6 +10,24 @@
     </author>
     <link rel="alternate" href="https://www.telepolis.de/feed.xml"/>
     <rights>Copyright (c) Heise Medien</rights>
+    <entry>
+        <title type="html"><![CDATA[Widerspruchsregelung: Warum zielt die Reform auf die Angehörigen?]]></title>
+        <id>urn:bid:5217385</id>
+        <link href="https://www.telepolis.de/article/Widerspruchsregelung-Warum-zielt-die-Reform-auf-die-Angehoerigen-11556291.html"/>
+        <updated>2026-12-11T10:00:00.000Z</updated>
+        <summary type="html"><![CDATA[Der Bundestag hat die Widerspruchsregelung bei der Organspende beschlossen. Doch wird die Politik mit dem Systemwechsel erreichen, was sie versprochen hat?]]></summary>
+        <content type="html"><![CDATA[<section><a href="https://www.telepolis.de/article/Widerspruchsregelung-Warum-zielt-die-Reform-auf-die-Angehoerigen-11556291.html"><img src="https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/1/7/3/8/5/MarcKunze-6c883598b665c76f.jpeg?height=300&amp;org_if_sml=1&amp;q=75" alt="amtliche Organspendeausweise"/></a><p>Der Bundestag hat die Widerspruchsregelung bei der Organspende beschlossen. Doch wird die Politik mit dem Systemwechsel erreichen, was sie versprochen hat?</p></section>]]></content>
+        <published>2026-12-11T10:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Der „erste rechtsradikale Ministerpräsident der BRD“ und die Union]]></title>
+        <id>urn:bid:5217903</id>
+        <link href="https://www.telepolis.de/article/Der-erste-rechtsradikale-Ministerpraesident-der-BRD-und-die-Union-11557313.html"/>
+        <updated>2026-12-11T09:00:00.000Z</updated>
+        <summary type="html"><![CDATA[Siegmunds Wahl gilt als Zäsur, doch Nazi-Karrieren in der CDU kennt die Republik seit Jahrzehnten. Wie lang hält Merz seinen Kurs noch durch? Ein Kommentar.]]></summary>
+        <content type="html"><![CDATA[<section><a href="https://www.telepolis.de/article/Der-erste-rechtsradikale-Ministerpraesident-der-BRD-und-die-Union-11557313.html"><img src="https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/1/7/9/0/3/Ministerpraesident_von_Baden-Wuerttemberg_und_CDU-Bundesvorsitzender_Hans_Filbinger_auf_der_Wahlkundgebung_der_CDU_zum_Bundestagswahlkampf_1976__Kiel_68.178_-3bbd6d25b7751f86.jpeg?height=300&amp;org_if_sml=1&amp;q=75" alt="Ein Mann winkt vor einem Bus"/></a><p>Siegmunds Wahl gilt als Zäsur, doch Nazi-Karrieren in der CDU kennt die Republik seit Jahrzehnten. Wie lang hält Merz seinen Kurs noch durch? Ein Kommentar.</p></section>]]></content>
+        <published>2026-12-11T09:00:00.000Z</published>
+    </entry>
     <entry>
         <title type="html"><![CDATA[Warum wird beim Deutschlandfunk nicht endlich gestreikt?]]></title>
         <id>urn:bid:5217836</id>
@@ -891,23 +909,5 @@
         <summary type="html"><![CDATA[Deutschland finanziert die ersten Lynx für die Ukraine. Die Schützenpanzer sollen auch russische Geran-Drohnen abwehren. Wie gut das gelingt, ist offen.]]></summary>
         <content type="html"><![CDATA[<section><a href="https://www.telepolis.de/article/Ukraine-erhaelt-erste-Rheinmetall-Panzer-zur-Drohnenabwehr-11541554.html"><img src="https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/0/9/9/1/0/Master_Lars_Lange-59f0360a6459dac8.png?height=300&amp;org_if_sml=1&amp;q=75" alt="Ein stilisierter Lynx-Schützenpanzer steht in einer hellen, ockerfarbenen Landschaft, über der sich die dunkle Silhouette einer Drohne abzeichnet."/></a><p>Deutschland finanziert die ersten Lynx für die Ukraine. Die Schützenpanzer sollen auch russische Geran-Drohnen abwehren. Wie gut das gelingt, ist offen.</p></section>]]></content>
         <published>2026-11-28T11:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Kampf gegen Rom: Als die Numider Jugurtha und Tacfarinas gegen Rom aufbegehrten]]></title>
-        <id>urn:bid:5209900</id>
-        <link href="https://www.telepolis.de/article/Kampf-gegen-Rom-Als-die-Numider-Jugurtha-und-Tacfarinas-gegen-Rom-aufbegehrten-11541534.html"/>
-        <updated>2026-11-28T09:30:00.000Z</updated>
-        <summary type="html"><![CDATA[Aufstände und Widerstand gegen die römische Expansion in Nordafrika: Die Numider Jugurtha und Tacfarinas lehnten sich gegen Rom auf (Teil 4/6).]]></summary>
-        <content type="html"><![CDATA[<section><a href="https://www.telepolis.de/article/Kampf-gegen-Rom-Als-die-Numider-Jugurtha-und-Tacfarinas-gegen-Rom-aufbegehrten-11541534.html"><img src="https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/0/9/9/0/0/View_of_the_arches_of_the_consuls_Dolabella_and_Silanus_enclosed_within_the_Neronian_arches_of_the_Acqua_Claudia__from_the_series__Roman_Antiquities___Le_Antichit___Romane__MET_DP832626-e353a8b057e1104e.jpeg?height=300&amp;org_if_sml=1&amp;q=75" alt="Radierung antiker römischer Ruinen mit gemauerten Bögen und Inschriften"/></a><p>Aufstände und Widerstand gegen die römische Expansion in Nordafrika: Die Numider Jugurtha und Tacfarinas lehnten sich gegen Rom auf (Teil 4/6).</p></section>]]></content>
-        <published>2026-11-28T09:30:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Athen und Rom fürchten die ukrainische Drohnenarmee im Mittelmeer]]></title>
-        <id>urn:bid:5209421</id>
-        <link href="https://www.telepolis.de/article/Athen-und-Rom-fuerchten-die-ukrainische-Drohnenarmee-im-Mittelmeer-11540596.html"/>
-        <updated>2026-11-28T08:30:00.000Z</updated>
-        <summary type="html"><![CDATA[Italien nennt den Angriff auf russische Schiffe in Libyen „einen Fehler“. Griechenland hält bereits Kriegsschiffe im Ionischen Meer dauerhaft bereit.]]></summary>
-        <content type="html"><![CDATA[<section><a href="https://www.telepolis.de/article/Athen-und-Rom-fuerchten-die-ukrainische-Drohnenarmee-im-Mittelmeer-11540596.html"><img src="https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/0/9/4/2/1/mittelmeer-02b-7d3a984e2f8981f5.gif?height=300&amp;org_if_sml=1&amp;q=75" alt="Landkarte Mittelmeer mit ukrainischem USV"/></a><p>Italien nennt den Angriff auf russische Schiffe in Libyen „einen Fehler“. Griechenland hält bereits Kriegsschiffe im Ionischen Meer dauerhaft bereit.</p></section>]]></content>
-        <published>2026-11-28T08:30:00.000Z</published>
     </entry>
 </feed>
