@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>urn:uuid:5b5c8d6d-a32f-4621-8f96-5caa114f82f7</id>
     <title/>
-    <updated>2026-12-10T23:00:00.000Z</updated>
+    <updated>2026-12-11T08:15:00.000Z</updated>
     <generator>Heise - Content</generator>
     <author>
         <name>Telepolis</name>
@@ -10,6 +10,24 @@
     </author>
     <link rel="alternate" href="https://www.telepolis.de/feed.xml"/>
     <rights>Copyright (c) Heise Medien</rights>
+    <entry>
+        <title type="html"><![CDATA[Warum wird beim Deutschlandfunk nicht endlich gestreikt?]]></title>
+        <id>urn:bid:5217836</id>
+        <link href="https://www.telepolis.de/article/Warum-wird-beim-Deutschlandfunk-nicht-endlich-gestreikt-11557180.html"/>
+        <updated>2026-12-11T08:15:00.000Z</updated>
+        <summary type="html"><![CDATA[Aufstand der Redaktionen, gescheiterte Intendantenwahl. Fast 400 Mitarbeiter des DLF rebellieren gegen die Programmreform. Ein Kommentar.]]></summary>
+        <content type="html"><![CDATA[<section><a href="https://www.telepolis.de/article/Warum-wird-beim-Deutschlandfunk-nicht-endlich-gestreikt-11557180.html"><img src="https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/1/7/8/3/6/Master_Suchsland-f2f2f6ab3b6b5f7e.jpeg?height=300&amp;org_if_sml=1&amp;q=75" alt="Das Hochhaus des DLF"/></a><p>Aufstand der Redaktionen, gescheiterte Intendantenwahl. Fast 400 Mitarbeiter des DLF rebellieren gegen die Programmreform. Ein Kommentar.</p></section>]]></content>
+        <published>2026-12-11T08:15:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Gasbefeuerte Backup-Kraftwerke ohne Gas?]]></title>
+        <id>urn:bid:5215516</id>
+        <link href="https://www.telepolis.de/article/Gasbefeuerte-Backup-Kraftwerke-ohne-Gas-11552626.html"/>
+        <updated>2026-12-11T07:00:00.000Z</updated>
+        <summary type="html"><![CDATA[Die Leag will Kohleblöcke auf Gas umrüsten, doch in Jänschwalde und Boxberg fehlt die passende Leitung. Zugleich drohen Engpässe bei den LNG-Terminals.]]></summary>
+        <content type="html"><![CDATA[<section><a href="https://www.telepolis.de/article/Gasbefeuerte-Backup-Kraftwerke-ohne-Gas-11552626.html"><img src="https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/1/5/5/1/6/dampfkraftwerk-01-74e8ca2574d95d4a.jpeg?height=300&amp;org_if_sml=1&amp;q=75" alt="Schema Gas-Dampfkraftwerk"/></a><p>Die Leag will Kohleblöcke auf Gas umrüsten, doch in Jänschwalde und Boxberg fehlt die passende Leitung. Zugleich drohen Engpässe bei den LNG-Terminals.</p></section>]]></content>
+        <published>2026-12-11T07:00:00.000Z</published>
+    </entry>
     <entry>
         <title type="html"><![CDATA[„Echtes Sicherheitsproblem“: Passdaten von Spitzenpolitikern geleaked]]></title>
         <id>urn:bid:5217059</id>
@@ -891,23 +909,5 @@
         <summary type="html"><![CDATA[Italien nennt den Angriff auf russische Schiffe in Libyen „einen Fehler“. Griechenland hält bereits Kriegsschiffe im Ionischen Meer dauerhaft bereit.]]></summary>
         <content type="html"><![CDATA[<section><a href="https://www.telepolis.de/article/Athen-und-Rom-fuerchten-die-ukrainische-Drohnenarmee-im-Mittelmeer-11540596.html"><img src="https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/0/9/4/2/1/mittelmeer-02b-7d3a984e2f8981f5.gif?height=300&amp;org_if_sml=1&amp;q=75" alt="Landkarte Mittelmeer mit ukrainischem USV"/></a><p>Italien nennt den Angriff auf russische Schiffe in Libyen „einen Fehler“. Griechenland hält bereits Kriegsschiffe im Ionischen Meer dauerhaft bereit.</p></section>]]></content>
         <published>2026-11-28T08:30:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Kann eine Frau der beste Arzt sein?]]></title>
-        <id>urn:bid:5209720</id>
-        <link href="https://www.telepolis.de/article/Kann-eine-Frau-der-beste-Arzt-sein-11541188.html"/>
-        <updated>2026-11-27T15:01:00.000Z</updated>
-        <summary type="html"><![CDATA[Das Goethe-Institut streicht den Genderstern. Ein Leserbrief über eine Ärztin zeigt, was an einer einfachen Frage hängt: Wer zählt beim Vergleich mit?]]></summary>
-        <content type="html"><![CDATA[<section><a href="https://www.telepolis.de/article/Kann-eine-Frau-der-beste-Arzt-sein-11541188.html"><img src="https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/0/9/7/2/0/Master_Goethe-571202f30b0ebf45.jpeg?height=300&amp;org_if_sml=1&amp;q=75" alt="Goethe-Denkmal"/></a><p>Das Goethe-Institut streicht den Genderstern. Ein Leserbrief über eine Ärztin zeigt, was an einer einfachen Frage hängt: Wer zählt beim Vergleich mit?</p></section>]]></content>
-        <published>2026-11-27T15:01:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[MBDA Deutschland will mit Start-up Waffen im Orbit stationieren]]></title>
-        <id>urn:bid:5209633</id>
-        <link href="https://www.telepolis.de/article/MBDA-Deutschland-will-mit-Start-up-Waffen-im-Orbit-stationieren-11541016.html"/>
-        <updated>2026-11-27T14:17:00.000Z</updated>
-        <summary type="html"><![CDATA[Jeden Ort der Welt in 60 Minuten: So beschreibt der Atmos-Chef die Idee. Doch ein Taurus wäre dafür zu schwer, bisher gibt es nur Machbarkeitsstudien.]]></summary>
-        <content type="html"><![CDATA[<section><a href="https://www.telepolis.de/article/MBDA-Deutschland-will-mit-Start-up-Waffen-im-Orbit-stationieren-11541016.html"><img src="https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/0/9/6/3/3/ATMOS_Kickstage02-cb219a84ed56e4ae.jpeg?height=300&amp;org_if_sml=1&amp;q=75" alt="Ein Raumfahrzeug mit einem Atmos-Schriftzug im Orbit über der Erde"/></a><p>Jeden Ort der Welt in 60 Minuten: So beschreibt der Atmos-Chef die Idee. Doch ein Taurus wäre dafür zu schwer, bisher gibt es nur Machbarkeitsstudien.</p></section>]]></content>
-        <published>2026-11-27T14:17:00.000Z</published>
     </entry>
 </feed>
