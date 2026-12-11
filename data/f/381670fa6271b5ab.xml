@@ -15,7 +15,7 @@ xmlns:rawvoice="https://blubrry.com/developer/rawvoice-rss/"
 	<atom:link href="https://mediamonarchy.com/feed/" rel="self" type="application/rss+xml" />
 	<link>https://mediamonarchy.com</link>
 	<description>Since 2005</description>
-	<lastBuildDate>Thu, 10 Dec 2026 19:04:44 +0000</lastBuildDate>
+	<lastBuildDate>Fri, 11 Dec 2026 19:02:11 +0000</lastBuildDate>
 	<language>en-US</language>
 	<sy:updatePeriod>
 	hourly	</sy:updatePeriod>
@@ -56,6 +56,68 @@ xmlns:rawvoice="https://blubrry.com/developer/rawvoice-rss/"
 	<podcast:funding url="https://www.mediamonarchy.com/join">Join the Media Monarchy Community!</podcast:funding>
 	<podcast:podping usesPodping="true" />
 <site xmlns="com-wordpress:feed-additions:1">152532594</site>	<item>
+		<title>#MorningMonarchy: December 11, 2026</title>
+		<link>https://mediamonarchy.com/20261211morningmonarchy/</link>
+		
+		<dc:creator><![CDATA[James Evan Pilato]]></dc:creator>
+		<pubDate>Fri, 11 Dec 2026 19:02:09 +0000</pubDate>
+				<category><![CDATA[@MediaMonarchy]]></category>
+		<category><![CDATA[#DeepFocus]]></category>
+		<category><![CDATA[#MediaMemes]]></category>
+		<category><![CDATA[#MorningMonarchy]]></category>
+		<category><![CDATA[Alternative News]]></category>
+		<category><![CDATA[Andrew Tate]]></category>
+		<category><![CDATA[Billboard]]></category>
+		<category><![CDATA[Bryan Adams]]></category>
+		<category><![CDATA[Charles Barkley]]></category>
+		<category><![CDATA[Deep Focus]]></category>
+		<category><![CDATA[Don McLean]]></category>
+		<category><![CDATA[Emmanuel Clase]]></category>
+		<category><![CDATA[emp]]></category>
+		<category><![CDATA[Frank Miller]]></category>
+		<category><![CDATA[gambling]]></category>
+		<category><![CDATA[grammys]]></category>
+		<category><![CDATA[GTA6]]></category>
+		<category><![CDATA[Have Gun Will Travel]]></category>
+		<category><![CDATA[Justice]]></category>
+		<category><![CDATA[Lake Ontario]]></category>
+		<category><![CDATA[Luigi Mangione]]></category>
+		<category><![CDATA[Luis L. Ortiz]]></category>
+		<category><![CDATA[media memes]]></category>
+		<category><![CDATA[Media Monarchy]]></category>
+		<category><![CDATA[MediaMemes]]></category>
+		<category><![CDATA[Michael McDonald]]></category>
+		<category><![CDATA[MLB]]></category>
+		<category><![CDATA[Morning Monarchy]]></category>
+		<category><![CDATA[MP3]]></category>
+		<category><![CDATA[new york]]></category>
+		<category><![CDATA[obituary]]></category>
+		<category><![CDATA[Olivia Rodrigo]]></category>
+		<category><![CDATA[Podcast]]></category>
+		<category><![CDATA[Raye]]></category>
+		<category><![CDATA[robert smith]]></category>
+		<category><![CDATA[shutdown]]></category>
+		<category><![CDATA[Song Of The Day]]></category>
+		<category><![CDATA[Spaceballs: The New One]]></category>
+		<category><![CDATA[taylor swift]]></category>
+		<category><![CDATA[The View]]></category>
+		<category><![CDATA[This Day In History]]></category>
+		<category><![CDATA[Tom Morello]]></category>
+		<category><![CDATA[Tom Petty]]></category>
+		<category><![CDATA[Tristan Tate]]></category>
+		<category><![CDATA[Vevo]]></category>
+		<guid isPermaLink="false">https://mediamonarchy.com/?p=117587</guid>
+
+					<description><![CDATA[Comic book titans, pitch-rigging cases and the ballad of Paladin + this day in history w/EMP cruise missiles and our song of the day by Bryan Adams on your #MorningMonarchy for December 11, 2026.]]></description>
+		
+		
+				<enclosure url="https://mediamonarchy.com/wp-content/uploads/2026/12/20261211_MorningMonarchy.mp3" length="51492292" type="audio/mpeg" />
+
+				<itunes:episodeType>full</itunes:episodeType>
+		<itunes:explicit>false</itunes:explicit>
+		<itunes:duration>1:11:17</itunes:duration>
+<post-id xmlns="com-wordpress:feed-additions:1">117587</post-id>	</item>
+		<item>
 		<title>#MorningMonarchy: December 10, 2026</title>
 		<link>https://mediamonarchy.com/20261210morningmonarchy/</link>
 		
@@ -3082,54 +3144,5 @@ xmlns:rawvoice="https://blubrry.com/developer/rawvoice-rss/"
 		<itunes:explicit>false</itunes:explicit>
 		<itunes:duration>1:02:18</itunes:duration>
 <post-id xmlns="com-wordpress:feed-additions:1">116012</post-id>	</item>
-		<item>
-		<title>#MorningMonarchy: September 29, 2026</title>
-		<link>https://mediamonarchy.com/20260929morningmonarchy/</link>
-		
-		<dc:creator><![CDATA[James Evan Pilato]]></dc:creator>
-		<pubDate>Tue, 29 Sep 2026 17:47:28 +0000</pubDate>
-				<category><![CDATA[@MediaMonarchy]]></category>
-		<category><![CDATA[#CyberSpaceWar]]></category>
-		<category><![CDATA[#MorningMonarchy]]></category>
-		<category><![CDATA[Alternative News]]></category>
-		<category><![CDATA[anniversary]]></category>
-		<category><![CDATA[banned]]></category>
-		<category><![CDATA[Bloodhound Gang]]></category>
-		<category><![CDATA[breach]]></category>
-		<category><![CDATA[Castlevania]]></category>
-		<category><![CDATA[Catherine Herridge]]></category>
-		<category><![CDATA[clowns]]></category>
-		<category><![CDATA[CMJ]]></category>
-		<category><![CDATA[cyber space war]]></category>
-		<category><![CDATA[dew]]></category>
-		<category><![CDATA[Dub Narcotic Sound System]]></category>
-		<category><![CDATA[Dungeons & Dragons]]></category>
-		<category><![CDATA[Force majeure]]></category>
-		<category><![CDATA[Lois Maffeo]]></category>
-		<category><![CDATA[lukas lion]]></category>
-		<category><![CDATA[Media Monarchy]]></category>
-		<category><![CDATA[Morning Monarchy]]></category>
-		<category><![CDATA[MP3]]></category>
-		<category><![CDATA[My Favorite]]></category>
-		<category><![CDATA[new mexico]]></category>
-		<category><![CDATA[oracle]]></category>
-		<category><![CDATA[pat robertson]]></category>
-		<category><![CDATA[pennsylvania]]></category>
-		<category><![CDATA[pentagon]]></category>
-		<category><![CDATA[Podcast]]></category>
-		<category><![CDATA[Song Of The Day]]></category>
-		<category><![CDATA[This Day In History]]></category>
-		<category><![CDATA[video games]]></category>
-		<guid isPermaLink="false">https://mediamonarchy.com/?p=116011</guid>
-
-					<description><![CDATA[Forced majeure, Castlevania at 40 and leaf blower wars + this day in history w/Dungeons &#038; Dragons captures its players and our song of the day by Lukas Lion on your #MorningMonarchy for September 29, 2026.]]></description>
-		
-		
-				<enclosure url="https://mediamonarchy.com/wp-content/uploads/2026/09/20260929_MorningMonarchy.mp3" length="46305359" type="audio/mpeg" />
-
-				<itunes:episodeType>full</itunes:episodeType>
-		<itunes:explicit>false</itunes:explicit>
-		<itunes:duration>1:04:13</itunes:duration>
-<post-id xmlns="com-wordpress:feed-additions:1">116011</post-id>	</item>
 	</channel>
 </rss>

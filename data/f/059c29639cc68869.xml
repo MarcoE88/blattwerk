@@ -56,6 +56,31 @@ xmlns:rawvoice="https://blubrry.com/developer/rawvoice-rss/"
 	<podcast:funding url="https://www.mediamonarchy.com/join">Join the Media Monarchy Community!</podcast:funding>
 	<podcast:podping usesPodping="true" />
 <site xmlns="com-wordpress:feed-additions:1">152532594</site>	<item>
+		<title>#NewWorldNextWeek: Died Suddenlys, Rate Hikes, Mossad Assets (Audio)</title>
+		<link>https://mediamonarchy.com/nwnw637-audio/</link>
+		
+		<dc:creator><![CDATA[James Evan Pilato]]></dc:creator>
+		<pubDate>Fri, 17 Jul 2026 00:17:00 +0000</pubDate>
+				<category><![CDATA[@MediaMonarchy]]></category>
+		<category><![CDATA[#NewWorldNextWeek]]></category>
+		<category><![CDATA[Alternative News]]></category>
+		<category><![CDATA[Corbett Report]]></category>
+		<category><![CDATA[Media Monarchy]]></category>
+		<category><![CDATA[MP3]]></category>
+		<category><![CDATA[New World Next Week]]></category>
+		<category><![CDATA[Podcast]]></category>
+		<guid isPermaLink="false">https://mediamonarchy.com/?p=115039</guid>
+
+					<description><![CDATA[Was Lindsay Graham assassinated?; Are Politicians Leading the data centre parade?; And Is Ahmadinejad working for Mossad?]]></description>
+		
+		
+				<enclosure url="https://mediamonarchy.com/wp-content/uploads/2026/07/20260716_NewWorldNextWeek637.mp3" length="22737124" type="audio/mpeg" />
+
+				<itunes:episodeType>full</itunes:episodeType>
+		<itunes:explicit>false</itunes:explicit>
+		<itunes:duration>25:25</itunes:duration>
+<post-id xmlns="com-wordpress:feed-additions:1">115039</post-id>	</item>
+		<item>
 		<title>#MorningMonarchy: July 16, 2026</title>
 		<link>https://mediamonarchy.com/20260716morningmonarchy/</link>
 		
@@ -1529,29 +1554,5 @@ xmlns:rawvoice="https://blubrry.com/developer/rawvoice-rss/"
 		<itunes:explicit>false</itunes:explicit>
 		<itunes:duration>1:00:00</itunes:duration>
 <post-id xmlns="com-wordpress:feed-additions:1">113924</post-id>	</item>
-		<item>
-		<title>#NewWorldNextWeek: It&#8217;s Time To Change The Birdcage Liner! (Video)</title>
-		<link>https://mediamonarchy.com/nwnw630-video/</link>
-		
-		<dc:creator><![CDATA[James Evan Pilato]]></dc:creator>
-		<pubDate>Fri, 15 May 2026 00:18:00 +0000</pubDate>
-				<category><![CDATA[@MediaMonarchy]]></category>
-		<category><![CDATA[#NewWorldNextWeek]]></category>
-		<category><![CDATA[Alternative News]]></category>
-		<category><![CDATA[Corbett Report]]></category>
-		<category><![CDATA[Media Monarchy]]></category>
-		<category><![CDATA[New World Next Week]]></category>
-		<category><![CDATA[Podcast]]></category>
-		<category><![CDATA[Video]]></category>
-		<guid isPermaLink="false">https://mediamonarchy.com/?p=113914</guid>
-
-					<description><![CDATA[The hantavirus psyop rolls on; the UK changes the Starmer birdcage liner; and AI enshittification is here!]]></description>
-		
-		
-				<enclosure url="https://mediamonarchy.com/wp-content/uploads/2026/05/20260514_NewWorldNextWeek630.mp4" length="69019588" type="video/mp4" />
-
-				<itunes:episodeType>full</itunes:episodeType>
-		<itunes:explicit>false</itunes:explicit>
-<post-id xmlns="com-wordpress:feed-additions:1">113914</post-id>	</item>
 	</channel>
 </rss>

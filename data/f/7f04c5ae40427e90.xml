@@ -15,7 +15,7 @@ xmlns:rawvoice="https://blubrry.com/developer/rawvoice-rss/"
 	<atom:link href="https://mediamonarchy.com/feed/?paged=2" rel="self" type="application/rss+xml" />
 	<link>https://mediamonarchy.com</link>
 	<description>Since 2005</description>
-	<lastBuildDate>Mon, 28 Sep 2026 19:07:14 +0000</lastBuildDate>
+	<lastBuildDate>Tue, 29 Sep 2026 18:43:03 +0000</lastBuildDate>
 	<language>en-US</language>
 	<sy:updatePeriod>
 	hourly	</sy:updatePeriod>
@@ -56,6 +56,55 @@ xmlns:rawvoice="https://blubrry.com/developer/rawvoice-rss/"
 	<podcast:funding url="https://www.mediamonarchy.com/join">Join the Media Monarchy Community!</podcast:funding>
 	<podcast:podping usesPodping="true" />
 <site xmlns="com-wordpress:feed-additions:1">152532594</site>	<item>
+		<title>#MorningMonarchy: September 29, 2026</title>
+		<link>https://mediamonarchy.com/20260929morningmonarchy/</link>
+		
+		<dc:creator><![CDATA[James Evan Pilato]]></dc:creator>
+		<pubDate>Tue, 29 Sep 2026 17:47:28 +0000</pubDate>
+				<category><![CDATA[@MediaMonarchy]]></category>
+		<category><![CDATA[#CyberSpaceWar]]></category>
+		<category><![CDATA[#MorningMonarchy]]></category>
+		<category><![CDATA[Alternative News]]></category>
+		<category><![CDATA[anniversary]]></category>
+		<category><![CDATA[banned]]></category>
+		<category><![CDATA[Bloodhound Gang]]></category>
+		<category><![CDATA[breach]]></category>
+		<category><![CDATA[Castlevania]]></category>
+		<category><![CDATA[Catherine Herridge]]></category>
+		<category><![CDATA[clowns]]></category>
+		<category><![CDATA[CMJ]]></category>
+		<category><![CDATA[cyber space war]]></category>
+		<category><![CDATA[dew]]></category>
+		<category><![CDATA[Dub Narcotic Sound System]]></category>
+		<category><![CDATA[Dungeons & Dragons]]></category>
+		<category><![CDATA[Force majeure]]></category>
+		<category><![CDATA[Lois Maffeo]]></category>
+		<category><![CDATA[lukas lion]]></category>
+		<category><![CDATA[Media Monarchy]]></category>
+		<category><![CDATA[Morning Monarchy]]></category>
+		<category><![CDATA[MP3]]></category>
+		<category><![CDATA[My Favorite]]></category>
+		<category><![CDATA[new mexico]]></category>
+		<category><![CDATA[oracle]]></category>
+		<category><![CDATA[pat robertson]]></category>
+		<category><![CDATA[pennsylvania]]></category>
+		<category><![CDATA[pentagon]]></category>
+		<category><![CDATA[Podcast]]></category>
+		<category><![CDATA[Song Of The Day]]></category>
+		<category><![CDATA[This Day In History]]></category>
+		<category><![CDATA[video games]]></category>
+		<guid isPermaLink="false">https://mediamonarchy.com/?p=116011</guid>
+
+					<description><![CDATA[Forced majeure, Castlevania at 40 and leaf blower wars + this day in history w/Dungeons &#038; Dragons captures its players and our song of the day by Lukas Lion on your #MorningMonarchy for September 29, 2026.]]></description>
+		
+		
+				<enclosure url="https://mediamonarchy.com/wp-content/uploads/2026/09/20260929_MorningMonarchy.mp3" length="46305359" type="audio/mpeg" />
+
+				<itunes:episodeType>full</itunes:episodeType>
+		<itunes:explicit>false</itunes:explicit>
+		<itunes:duration>1:04:13</itunes:duration>
+<post-id xmlns="com-wordpress:feed-additions:1">116011</post-id>	</item>
+		<item>
 		<title>#MorningMonarchy: September 25, 2026</title>
 		<link>https://mediamonarchy.com/20260925morningmonarchy/</link>
 		
@@ -2039,30 +2088,5 @@ xmlns:rawvoice="https://blubrry.com/developer/rawvoice-rss/"
 				<itunes:episodeType>full</itunes:episodeType>
 		<itunes:explicit>false</itunes:explicit>
 <post-id xmlns="com-wordpress:feed-additions:1">115002</post-id>	</item>
-		<item>
-		<title>#NewWorldNextWeek: Died Suddenlys, Rate Hikes, Mossad Assets (Audio)</title>
-		<link>https://mediamonarchy.com/nwnw637-audio/</link>
-		
-		<dc:creator><![CDATA[James Evan Pilato]]></dc:creator>
-		<pubDate>Fri, 17 Jul 2026 00:17:00 +0000</pubDate>
-				<category><![CDATA[@MediaMonarchy]]></category>
-		<category><![CDATA[#NewWorldNextWeek]]></category>
-		<category><![CDATA[Alternative News]]></category>
-		<category><![CDATA[Corbett Report]]></category>
-		<category><![CDATA[Media Monarchy]]></category>
-		<category><![CDATA[MP3]]></category>
-		<category><![CDATA[New World Next Week]]></category>
-		<category><![CDATA[Podcast]]></category>
-		<guid isPermaLink="false">https://mediamonarchy.com/?p=115039</guid>
-
-					<description><![CDATA[Was Lindsay Graham assassinated?; Are Politicians Leading the data centre parade?; And Is Ahmadinejad working for Mossad?]]></description>
-		
-		
-				<enclosure url="https://mediamonarchy.com/wp-content/uploads/2026/07/20260716_NewWorldNextWeek637.mp3" length="22737124" type="audio/mpeg" />
-
-				<itunes:episodeType>full</itunes:episodeType>
-		<itunes:explicit>false</itunes:explicit>
-		<itunes:duration>25:25</itunes:duration>
-<post-id xmlns="com-wordpress:feed-additions:1">115039</post-id>	</item>
 	</channel>
 </rss>
