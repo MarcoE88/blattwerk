@@ -12,7 +12,7 @@
 	<atom:link href="https://off-guardian.org/feed/" rel="self" type="application/rss+xml" />
 	<link>https://off-guardian.org</link>
 	<description>because facts really should be sacred</description>
-	<lastBuildDate>Thu, 10 Dec 2026 21:00:38 +0000</lastBuildDate>
+	<lastBuildDate>Fri, 11 Dec 2026 14:48:32 +0000</lastBuildDate>
 	<language>en-US</language>
 	<sy:updatePeriod>
 	hourly	</sy:updatePeriod>
@@ -28,6 +28,27 @@
 	<height>32</height>
 </image> 
 <site xmlns="com-wordpress:feed-additions:1">161910464</site>	<item>
+		<title>WATCH: Cybergeddon, Everything Bubble, AI Gods, War, &#038; Fascism</title>
+		<link>https://off-guardian.org/2026/12/11/watch-cybergeddon-everything-bubble-ai-gods-war-fascism/</link>
+					<comments>https://off-guardian.org/2026/12/11/watch-cybergeddon-everything-bubble-ai-gods-war-fascism/#comments</comments>
+		
+		<dc:creator><![CDATA[ADMIN TEAM]]></dc:creator>
+		<pubDate>Fri, 11 Dec 2026 16:00:05 +0000</pubDate>
+				<category><![CDATA[latest]]></category>
+		<category><![CDATA[video]]></category>
+		<category><![CDATA[David Haggith]]></category>
+		<category><![CDATA[Geopolitics & empire]]></category>
+		<category><![CDATA[Hrvoje Moric]]></category>
+		<guid isPermaLink="false">https://off-guardian.org/?p=104135</guid>
+
+					<description><![CDATA[David Haggith of The Daily Doom analyzes the escalating frequency of major technological disruptions, which he terms “cybergeddon.” He argues that these recurring digital failures, ranging from compromised government agencies to strained banking systems, are not mere routine maintenance issues. The discussion highlights how influential figures like Bill Gates and organizations like WEF leverage these &#8230;]]></description>
+		
+					<wfw:commentRss>https://off-guardian.org/2026/12/11/watch-cybergeddon-everything-bubble-ai-gods-war-fascism/feed/</wfw:commentRss>
+			<slash:comments>1</slash:comments>
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">104135</post-id>	</item>
+		<item>
 		<title>The Writing On the Wall</title>
 		<link>https://off-guardian.org/2026/12/10/the-writing-on-the-wall/</link>
 					<comments>https://off-guardian.org/2026/12/10/the-writing-on-the-wall/#comments</comments>
@@ -46,7 +67,7 @@
 					<description><![CDATA[Have you been wondering why we’re so utterly fucked? A lot of people have been wondering this recently. I know this because some of them have written to me to ask why we’re so utterly fucked. Their emails typically begin this way. Dear C. J., I read your recent Substack column [or watched your recent &#8230;]]></description>
 		
 					<wfw:commentRss>https://off-guardian.org/2026/12/10/the-writing-on-the-wall/feed/</wfw:commentRss>
-			<slash:comments>43</slash:comments>
+			<slash:comments>46</slash:comments>
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">104109</post-id>	</item>
@@ -69,7 +90,7 @@
 					<description><![CDATA[Yesterday the UK&#8217;s Parliament published the regulations governing the &#8220;social media ban&#8221;, which will come into force on the 26th May of next year. From that date Meta, X, TikTok, BlueSky, Discord and perhaps as many as two hundred further platforms will be required to apply &#8220;vigorous&#8221; age verification checks to ensure nobody under 16 &#8230;]]></description>
 		
 					<wfw:commentRss>https://off-guardian.org/2026/12/09/uk-publishes-social-media-ban-regulations-digital-id-looms/feed/</wfw:commentRss>
-			<slash:comments>31</slash:comments>
+			<slash:comments>32</slash:comments>
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">104107</post-id>	</item>
@@ -221,29 +242,6 @@
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">104042</post-id>	</item>
-		<item>
-		<title>The Plan that Works Every Time</title>
-		<link>https://off-guardian.org/2026/12/05/the-plan-that-works-every-time/</link>
-					<comments>https://off-guardian.org/2026/12/05/the-plan-that-works-every-time/#comments</comments>
-		
-		<dc:creator><![CDATA[ADMIN TEAM]]></dc:creator>
-		<pubDate>Sat, 05 Dec 2026 04:00:58 +0000</pubDate>
-				<category><![CDATA[latest]]></category>
-		<category><![CDATA[opinion]]></category>
-		<category><![CDATA[Todd Hayen]]></category>
-		<category><![CDATA[CJ Hopkins]]></category>
-		<category><![CDATA[justice]]></category>
-		<category><![CDATA[Reiner Fuellmich]]></category>
-		<category><![CDATA[Russell Brand]]></category>
-		<guid isPermaLink="false">https://off-guardian.org/?p=104052</guid>
-
-					<description><![CDATA[Ever notice that when things, even small things, seem to be going well, or at least seem to be on the right track, something odd happens that takes it down? This odd thing can look legitimate, and there would always be a question that it may be legitimate (there is a certain group who always &#8230;]]></description>
-		
-					<wfw:commentRss>https://off-guardian.org/2026/12/05/the-plan-that-works-every-time/feed/</wfw:commentRss>
-			<slash:comments>65</slash:comments>
-		
-		
-		<post-id xmlns="com-wordpress:feed-additions:1">104052</post-id>	</item>
 	</channel>
 </rss>
 
@@ -252,5 +250,5 @@ Performance optimized by W3 Total Cache. Learn more: https://www.boldgrid.com/w3
 
 Page Caching using Disk: Enhanced (Response sets a cookie or cart token) 
 
-Served from: off-guardian.org @ 2026-12-11 16:02:31 by W3 Total Cache
+Served from: off-guardian.org @ 2026-12-11 17:28:21 by W3 Total Cache
 -->

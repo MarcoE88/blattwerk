@@ -28,6 +28,37 @@
 	<height>32</height>
 </image> 
 <site xmlns="com-wordpress:feed-additions:1">161910464</site>	<item>
+		<title>The New Method of Propaganda</title>
+		<link>https://off-guardian.org/2026/11/28/the-new-method-of-propaganda/</link>
+					<comments>https://off-guardian.org/2026/11/28/the-new-method-of-propaganda/#comments</comments>
+		
+		<dc:creator><![CDATA[ADMIN TEAM]]></dc:creator>
+		<pubDate>Sat, 28 Nov 2026 16:00:35 +0000</pubDate>
+				<category><![CDATA[latest]]></category>
+		<category><![CDATA[VN Alexander]]></category>
+		<category><![CDATA[AI]]></category>
+		<category><![CDATA[complex contagion]]></category>
+		<category><![CDATA[Courtenay Turner]]></category>
+		<category><![CDATA[Covid+]]></category>
+		<category><![CDATA[Damon Centola]]></category>
+		<category><![CDATA[Epstein]]></category>
+		<category><![CDATA[Gaza]]></category>
+		<category><![CDATA[Murray Gell-Mann]]></category>
+		<category><![CDATA[propaganda]]></category>
+		<category><![CDATA[Santa Fe Institute]]></category>
+		<category><![CDATA[social programming]]></category>
+		<category><![CDATA[UBI]]></category>
+		<category><![CDATA[vaccines]]></category>
+		<guid isPermaLink="false">https://off-guardian.org/?p=103870</guid>
+
+					<description><![CDATA[In 2018 the Santa Fe Institute presented a guest lecture by Damon Centola, “How Contagions Spread, The Science of Complex Contagions” explaining how a public health department might get everyone to follow a new risky health intervention. Although Centola calls this kind of propagation “complex contagion,” what he is describing is simply the power of &#8230;]]></description>
+		
+					<wfw:commentRss>https://off-guardian.org/2026/11/28/the-new-method-of-propaganda/feed/</wfw:commentRss>
+			<slash:comments>61</slash:comments>
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">103870</post-id>	</item>
+		<item>
 		<title>UPDATE: The Latest Batch of &#8220;Cyber-Attacks&#8221;</title>
 		<link>https://off-guardian.org/2026/11/28/update-the-latest-batch-of-cyber-attacks/</link>
 					<comments>https://off-guardian.org/2026/11/28/update-the-latest-batch-of-cyber-attacks/#comments</comments>
@@ -239,29 +270,6 @@
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">103818</post-id>	</item>
-		<item>
-		<title>Carneyvilles in the Carnage</title>
-		<link>https://off-guardian.org/2026/11/21/carneyvilles-in-the-carnage/</link>
-					<comments>https://off-guardian.org/2026/11/21/carneyvilles-in-the-carnage/#comments</comments>
-		
-		<dc:creator><![CDATA[ADMIN TEAM]]></dc:creator>
-		<pubDate>Sat, 21 Nov 2026 16:00:21 +0000</pubDate>
-				<category><![CDATA[Canada]]></category>
-		<category><![CDATA[latest]]></category>
-		<category><![CDATA[Sylvia Shawcross]]></category>
-		<category><![CDATA[Arts and Entertainment]]></category>
-		<category><![CDATA[creative writing]]></category>
-		<category><![CDATA[Mark Carney]]></category>
-		<category><![CDATA[sylvia shawcross]]></category>
-		<guid isPermaLink="false">https://off-guardian.org/?p=103810</guid>
-
-					<description><![CDATA[Here in Canada, the Carneyvilles grow overnight on the edges of the cities like confused spring flowers inadvertently rising for winter—the scattered people endlessly fighting fear with the threat of cold and always desperate for hope. Hope was more important than heat, even at the level of survival. Without hope what would be the point &#8230;]]></description>
-		
-					<wfw:commentRss>https://off-guardian.org/2026/11/21/carneyvilles-in-the-carnage/feed/</wfw:commentRss>
-			<slash:comments>22</slash:comments>
-		
-		
-		<post-id xmlns="com-wordpress:feed-additions:1">103810</post-id>	</item>
 	</channel>
 </rss>
 
@@ -270,5 +278,5 @@ Performance optimized by W3 Total Cache. Learn more: https://www.boldgrid.com/w3
 
 Page Caching using Disk: Enhanced (Requested URI contains query) 
 
-Served from: off-guardian.org @ 2026-12-11 16:02:37 by W3 Total Cache
+Served from: off-guardian.org @ 2026-12-11 17:28:27 by W3 Total Cache
 -->
