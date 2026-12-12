@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>urn:uuid:5b5c8d6d-a32f-4621-8f96-5caa114f82f7</id>
     <title/>
-    <updated>2026-12-12T09:00:00.000Z</updated>
+    <updated>2026-12-12T13:00:00.000Z</updated>
     <generator>Heise - Content</generator>
     <author>
         <name>Telepolis</name>
@@ -10,6 +10,33 @@
     </author>
     <link rel="alternate" href="https://www.telepolis.de/feed.xml"/>
     <rights>Copyright (c) Heise Medien</rights>
+    <entry>
+        <title type="html"><![CDATA[Giftanschläge auf Ackerland: Wie Israel seine Nachbarländer unbewohnbar macht]]></title>
+        <id>urn:bid:5217293</id>
+        <link href="https://www.telepolis.de/article/Giftanschlaege-auf-Ackerland-Wie-Israel-seine-Nachbarlaender-unbewohnbar-macht-11556108.html"/>
+        <updated>2026-12-12T13:00:00.000Z</updated>
+        <summary type="html"><![CDATA[Bomben und Raketen vergiften Gaza. Im Libanon und in Syrien versprühen israelische Flugzeuge Chemikalien mit schlimmen Folgen für Menschen und Umwelt.]]></summary>
+        <content type="html"><![CDATA[<section><a href="https://www.telepolis.de/article/Giftanschlaege-auf-Ackerland-Wie-Israel-seine-Nachbarlaender-unbewohnbar-macht-11556108.html"><img src="https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/1/7/2/9/3/israel-landwirt_2-af4b12d20b0a949a.gif?height=300&amp;org_if_sml=1&amp;q=75" alt="Israel-Silhouette, drumrum Warnschilder "/></a><p>Bomben und Raketen vergiften Gaza. Im Libanon und in Syrien versprühen israelische Flugzeuge Chemikalien mit schlimmen Folgen für Menschen und Umwelt.</p></section>]]></content>
+        <published>2026-12-12T13:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Serbien: Schwere Explosionen in Sprengstofffabrik bei Belgrad]]></title>
+        <id>urn:bid:5218508</id>
+        <link href="https://www.telepolis.de/article/Serbien-Schwere-Explosionen-in-Sprengstofffabrik-bei-Belgrad-11558510.html"/>
+        <updated>2026-12-12T11:30:00.000Z</updated>
+        <summary type="html"><![CDATA[Mehrere Detonationen haben die Ortschaft Baric südwestlich von Belgrad erschüttert. Mehr als 700 Personen wurden verletzt, die Stadt ist im Ausnahmezustand.]]></summary>
+        <content type="html"><![CDATA[<section><a href="https://www.telepolis.de/article/Serbien-Schwere-Explosionen-in-Sprengstofffabrik-bei-Belgrad-11558510.html"><img src="https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/1/8/5/0/8/Sava_by_BariAe__IMG_0801-d56fd3588349734d.jpeg?height=300&amp;org_if_sml=1&amp;q=75" alt="Luftaufnahme eines Ortes an  einem Fluss"/></a><p>Mehrere Detonationen haben die Ortschaft Baric südwestlich von Belgrad erschüttert. Mehr als 700 Personen wurden verletzt, die Stadt ist im Ausnahmezustand.</p></section>]]></content>
+        <published>2026-12-12T11:30:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Kluge Bücher über Dummheit]]></title>
+        <id>urn:bid:5218449</id>
+        <link href="https://www.telepolis.de/article/Kluge-Buecher-ueber-Dummheit-11558392.html"/>
+        <updated>2026-12-12T11:00:00.000Z</updated>
+        <summary type="html"><![CDATA[Seit 500 Jahren schreiben Schlaue über Dummheit, und es werden nur mehr. Von Erasmus bis KI ist alles dabei. Manche Art von Dummheit kann tödlich sein.]]></summary>
+        <content type="html"><![CDATA[<section><a href="https://www.telepolis.de/article/Kluge-Buecher-ueber-Dummheit-11558392.html"><img src="https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/1/8/4/4/9/Master_Rathmann-3ab3874bc564c4ea.jpeg?height=300&amp;org_if_sml=1&amp;q=75" alt="Ein dunkelviolettes Buch steht vor einem ovalen Spiegel, in dem sein Spiegelbild eine goldene Krone trägt."/></a><p>Seit 500 Jahren schreiben Schlaue über Dummheit, und es werden nur mehr. Von Erasmus bis KI ist alles dabei. Manche Art von Dummheit kann tödlich sein.</p></section>]]></content>
+        <published>2026-12-12T11:00:00.000Z</published>
+    </entry>
     <entry>
         <title type="html"><![CDATA[Die Automobilindustrie in Europa beginnt Frieden mit China zu schließen]]></title>
         <id>urn:bid:5216626</id>
@@ -882,32 +909,5 @@
         <summary type="html"><![CDATA[Wenn private Labore Keime oder Rückstände finden, sollen die Behörden es nicht mehr direkt erfahren. Der Fall Wilke zeigt, warum das heikel ist.]]></summary>
         <content type="html"><![CDATA[<section><a href="https://www.telepolis.de/article/Lebensmittelkontrolle-Bund-will-Meldepflicht-fuer-Labore-streichen-11540339.html"><img src="https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/0/9/2/9/2/seperatorenfleisch-a9362b388a40b5e4.jpeg?height=300&amp;org_if_sml=1&amp;q=75" alt="Lupe vor Glas mit Seperatorenfleisch"/></a><p>Wenn private Labore Keime oder Rückstände finden, sollen die Behörden es nicht mehr direkt erfahren. Der Fall Wilke zeigt, warum das heikel ist.</p></section>]]></content>
         <published>2026-11-29T10:01:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Apeel auf Avocados: Wie unbedenklich ist die unsichtbare Obst-Hülle?]]></title>
-        <id>urn:bid:5209617</id>
-        <link href="https://www.telepolis.de/article/Apeel-auf-Avocados-Wie-unbedenklich-ist-die-unsichtbare-Obst-Huelle-11540984.html"/>
-        <updated>2026-11-29T07:00:00.000Z</updated>
-        <summary type="html"><![CDATA[Rewe und Edeka verkaufen Avocados mit Apeel-Coating. Die Schicht gilt als sicher – doch der Hinweis darauf fehlt oft.]]></summary>
-        <content type="html"><![CDATA[<section><a href="https://www.telepolis.de/article/Apeel-auf-Avocados-Wie-unbedenklich-ist-die-unsichtbare-Obst-Huelle-11540984.html"><img src="https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/0/9/6/1/7/Bild-20261127-133159-3f4bbe132849e9e0.png?height=300&amp;org_if_sml=1&amp;q=75" alt="KI-generiertes Symbolbild: Lebensmittelauslage mit Avocados und einem Schild &quot;Avocados, gewachst, 1,59 €&quot;"/></a><p>Rewe und Edeka verkaufen Avocados mit Apeel-Coating. Die Schicht gilt als sicher – doch der Hinweis darauf fehlt oft.</p></section>]]></content>
-        <published>2026-11-29T07:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Schweiz stimmt über Waffenexporte ab – Rheinmetall bangt um Milliarden]]></title>
-        <id>urn:bid:5209994</id>
-        <link href="https://www.telepolis.de/article/Schweiz-stimmt-ueber-Waffenexporte-ab-Rheinmetall-bangt-um-Milliarden-11541722.html"/>
-        <updated>2026-11-28T21:05:00.000Z</updated>
-        <summary type="html"><![CDATA[Berlin ist der größte Kunde, Rheinmetall der größte Lieferant. Der Ukraine hilft eine Lockerung trotzdem nicht – vorerst.]]></summary>
-        <content type="html"><![CDATA[<section><a href="https://www.telepolis.de/article/Schweiz-stimmt-ueber-Waffenexporte-ab-Rheinmetall-bangt-um-Milliarden-11541722.html"><img src="https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/0/9/9/9/4/rheinmetall-logo-3f18371dee4f53d3.jpeg?height=300&amp;org_if_sml=1&amp;q=75" alt="Rheinmetall Defence Schriftzug"/></a><p>Berlin ist der größte Kunde, Rheinmetall der größte Lieferant. Der Ukraine hilft eine Lockerung trotzdem nicht – vorerst.</p></section>]]></content>
-        <published>2026-11-28T21:05:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Ökonom Schularick: VW an China verkaufen, „solange wir noch was für die kriegen“]]></title>
-        <id>urn:bid:5209964</id>
-        <link href="https://www.telepolis.de/article/Oekonom-Schularick-VW-an-China-verkaufen-solange-wir-noch-was-fuer-die-kriegen-11541662.html"/>
-        <updated>2026-11-28T17:25:00.000Z</updated>
-        <summary type="html"><![CDATA[Der Präsident des IfW Kiel hält einen Verkauf von Volkswagen an China für „keine schlechte Idee“. Autoexperten widersprechen deutlich.]]></summary>
-        <content type="html"><![CDATA[<section><a href="https://www.telepolis.de/article/Oekonom-Schularick-VW-an-China-verkaufen-solange-wir-noch-was-fuer-die-kriegen-11541662.html"><img src="https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/0/9/9/6/4/vw-werk-06ede57fa74a42c3.jpeg?height=300&amp;org_if_sml=1&amp;q=75" alt="Volkswagen-Werk mit VW-Schriftzug"/></a><p>Der Präsident des IfW Kiel hält einen Verkauf von Volkswagen an China für „keine schlechte Idee“. Autoexperten widersprechen deutlich.</p></section>]]></content>
-        <published>2026-11-28T17:25:00.000Z</published>
     </entry>
 </feed>
