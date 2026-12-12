@@ -17,7 +17,7 @@ xmlns:georss="http://www.georss.org/georss" xmlns:geo="http://www.w3.org/2003/01
 	<atom:link href="https://www.globalresearch.ca/feed?paged=3" rel="self" type="application/rss+xml" />
 	<link>https://www.globalresearch.ca</link>
 	<description></description>
-	<lastBuildDate>Sat, 12 Dec 2026 14:54:50 +0000</lastBuildDate>
+	<lastBuildDate>Sat, 12 Dec 2026 16:47:54 +0000</lastBuildDate>
 	<language>en-US</language>
 	<sy:updatePeriod>hourly</sy:updatePeriod>
 	<sy:updateFrequency>1</sy:updateFrequency>
@@ -42,6 +42,28 @@ xmlns:georss="http://www.georss.org/georss" xmlns:geo="http://www.w3.org/2003/01
 		<link>https://www.globalresearch.ca</link>
 	</image>
 <site xmlns="com-wordpress:feed-additions:1">37090175</site>	<item>
+		<title>The Syria Scam</title>
+		<link>https://www.globalresearch.ca/syria-scam/5945254</link>
+		<comments>https://www.globalresearch.ca/syria-scam/5945254#respond</comments>
+		<pubDate>Tue, 08 Dec 2026 22:00:33 +0000</pubDate>
+		<dc:creator><![CDATA[Mark Taliano]]></dc:creator>
+				<category><![CDATA[English]]></category>
+		<category><![CDATA[Mobile]]></category>
+		<category><![CDATA[humanitarian intervention]]></category>
+		<category><![CDATA[OPCW]]></category>
+		<category><![CDATA[Syria]]></category>
+
+		<guid isPermaLink="false">https://www.globalresearch.ca/?p=5945254</guid>
+		<description><![CDATA[<p style="text-align: justify;"><span style="font-family: arial, helvetica, sans-serif;"><em>The War on Iraq was never about “Weapons of Mass Destruction”, </em></span></p>
+<p style="text-align: justify;"><span style="font-family: arial, helvetica, sans-serif;"><em>The war on Syria was never about “Chemical Weapons” or a “brutal dictator”.  </em></span></p>
+<p style="text-align: justify;"><span style="font-family: arial, helvetica, sans-serif;"><em>Similarly the war on Iran is not about enriched uranium.</em></span></p>
+<p style="text-align: justify;"><span style="font-family: arial, helvetica, sans-serif;">In each case (and many others), </span>&#8230;</p>
+<p>The post <a rel="nofollow" href="https://www.globalresearch.ca/syria-scam/5945254">The Syria Scam</a> appeared first on <a rel="nofollow" href="https://www.globalresearch.ca">Global Research</a>.</p>
+]]></description>
+		<wfw:commentRss>https://www.globalresearch.ca/syria-scam/5945254/feed</wfw:commentRss>
+		<slash:comments>0</slash:comments>
+	<post-id xmlns="com-wordpress:feed-additions:1">5945254</post-id>	</item>
+		<item>
 		<title>Selected Articles: Video: Threat to Democracy. The Criminalization of Everything</title>
 		<link>https://www.globalresearch.ca/selected-articles-video-threat-democracy-criminalization-everything/5947831</link>
 		<comments>https://www.globalresearch.ca/selected-articles-video-threat-democracy-criminalization-everything/5947831#respond</comments>
@@ -489,25 +511,5 @@ xmlns:georss="http://www.georss.org/georss" xmlns:geo="http://www.w3.org/2003/01
 		<wfw:commentRss>https://www.globalresearch.ca/money-meant-ukraine-disappears-belgium/5947567/feed</wfw:commentRss>
 		<slash:comments>0</slash:comments>
 	<post-id xmlns="com-wordpress:feed-additions:1">5947567</post-id>	</item>
-		<item>
-		<title>Evangelical and Callous: The Execution of Nidal Hasan</title>
-		<link>https://www.globalresearch.ca/execution-nidal-hasan/5947539</link>
-		<comments>https://www.globalresearch.ca/execution-nidal-hasan/5947539#respond</comments>
-		<pubDate>Sun, 06 Dec 2026 14:03:56 +0000</pubDate>
-		<dc:creator><![CDATA[Dr. Binoy Kampmark]]></dc:creator>
-				<category><![CDATA[English]]></category>
-		<category><![CDATA[Mobile]]></category>
-		<category><![CDATA[death sentence]]></category>
-		<category><![CDATA[nidal hasan]]></category>
-		<category><![CDATA[USA]]></category>
-
-		<guid isPermaLink="false">https://www.globalresearch.ca/?p=5947539</guid>
-		<description><![CDATA[<p class="yiv8511278156ydpf3ddf4dbyiv5932970043MsoNormal" style="text-align: justify;"><span style="font-family: arial, helvetica, sans-serif;"><em>The execution of <strong>Nidal Hasan</strong> was a very political affair. He had become part of a grotesque spectacle of process, debate and military fanfare. </em></span></p>
-<p class="yiv8511278156ydpf3ddf4dbyiv5932970043MsoNormal" style="text-align: justify;"><span style="font-family: arial, helvetica, sans-serif;"><em><strong>The former ex-US Army major and psychiatrist was sentenced to death by a military jury in </strong></em></span>&#8230;</p>
-<p>The post <a rel="nofollow" href="https://www.globalresearch.ca/execution-nidal-hasan/5947539">Evangelical and Callous: The Execution of Nidal Hasan</a> appeared first on <a rel="nofollow" href="https://www.globalresearch.ca">Global Research</a>.</p>
-]]></description>
-		<wfw:commentRss>https://www.globalresearch.ca/execution-nidal-hasan/5947539/feed</wfw:commentRss>
-		<slash:comments>0</slash:comments>
-	<post-id xmlns="com-wordpress:feed-additions:1">5947539</post-id>	</item>
 	</channel>
 </rss>

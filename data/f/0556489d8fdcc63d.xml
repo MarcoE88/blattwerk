@@ -28,6 +28,24 @@
 	<height>32</height>
 </image> 
 <site xmlns="com-wordpress:feed-additions:1">161910464</site>	<item>
+		<title>The Future of OffG&#8230;</title>
+		<link>https://off-guardian.org/2026/11/29/the-future-of-offg/</link>
+					<comments>https://off-guardian.org/2026/11/29/the-future-of-offg/#comments</comments>
+		
+		<dc:creator><![CDATA[Elvira - Admin]]></dc:creator>
+		<pubDate>Sun, 29 Nov 2026 18:00:41 +0000</pubDate>
+				<category><![CDATA[FP Top 1]]></category>
+		<category><![CDATA[latest]]></category>
+		<guid isPermaLink="false">https://off-guardian.org/?p=103690</guid>
+
+					<description><![CDATA[This is the time of year when we make one of our bi-annual funding bids. As we have said many times, if every one of our readers thought our content was worth £1.00 (or one dollar) per month we could comfortably survive. In fact we could thrive. That&#8217;s just £12.00 per year. We deeply appreciate &#8230;]]></description>
+		
+					<wfw:commentRss>https://off-guardian.org/2026/11/29/the-future-of-offg/feed/</wfw:commentRss>
+			<slash:comments>45</slash:comments>
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">103690</post-id>	</item>
+		<item>
 		<title>Greta at the Apocalypse</title>
 		<link>https://off-guardian.org/2026/11/29/greta-at-the-apocalypse/</link>
 					<comments>https://off-guardian.org/2026/11/29/greta-at-the-apocalypse/#comments</comments>
@@ -245,30 +263,6 @@
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">103832</post-id>	</item>
-		<item>
-		<title>If 83 Beals Street Could Talk</title>
-		<link>https://off-guardian.org/2026/11/22/if-83-beals-street-could-talk/</link>
-					<comments>https://off-guardian.org/2026/11/22/if-83-beals-street-could-talk/#comments</comments>
-		
-		<dc:creator><![CDATA[ADMIN TEAM]]></dc:creator>
-		<pubDate>Sun, 22 Nov 2026 16:00:28 +0000</pubDate>
-				<category><![CDATA[Edward Curtin]]></category>
-		<category><![CDATA[FP Top 2]]></category>
-		<category><![CDATA[JFK]]></category>
-		<category><![CDATA[latest]]></category>
-		<category><![CDATA[Anna Karenina]]></category>
-		<category><![CDATA[Joseph Kennedy]]></category>
-		<category><![CDATA[Leo Tolstoy]]></category>
-		<category><![CDATA[opinion]]></category>
-		<guid isPermaLink="false">https://off-guardian.org/?p=103815</guid>
-
-					<description><![CDATA[It happened by chance that I came to sit on the porch steps of the house in Brookline, Massachusetts where President John Fitzgerald Kennedy was born and spent the first four years of his life. My wife and I were visiting our granddaughter at college and had just come from breakfast in Brookline Village. I &#8230;]]></description>
-		
-					<wfw:commentRss>https://off-guardian.org/2026/11/22/if-83-beals-street-could-talk/feed/</wfw:commentRss>
-			<slash:comments>17</slash:comments>
-		
-		
-		<post-id xmlns="com-wordpress:feed-additions:1">103815</post-id>	</item>
 	</channel>
 </rss>
 
@@ -277,5 +271,5 @@ Performance optimized by W3 Total Cache. Learn more: https://www.boldgrid.com/w3
 
 Page Caching using Disk: Enhanced (Requested URI contains query) 
 
-Served from: off-guardian.org @ 2026-12-12 16:04:37 by W3 Total Cache
+Served from: off-guardian.org @ 2026-12-12 17:10:46 by W3 Total Cache
 -->

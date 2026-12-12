@@ -28,6 +28,32 @@
 	<height>32</height>
 </image> 
 <site xmlns="com-wordpress:feed-additions:1">161910464</site>	<item>
+		<title>The Pequod Sails Again</title>
+		<link>https://off-guardian.org/2026/12/06/the-pequod-sails-again/</link>
+					<comments>https://off-guardian.org/2026/12/06/the-pequod-sails-again/#comments</comments>
+		
+		<dc:creator><![CDATA[ADMIN TEAM]]></dc:creator>
+		<pubDate>Sun, 06 Dec 2026 04:00:28 +0000</pubDate>
+				<category><![CDATA[Arts & Entertainment]]></category>
+		<category><![CDATA[book reviews]]></category>
+		<category><![CDATA[Edward Curtin]]></category>
+		<category><![CDATA[latest]]></category>
+		<category><![CDATA[United States]]></category>
+		<category><![CDATA[Herman Melville]]></category>
+		<category><![CDATA[history]]></category>
+		<category><![CDATA[literature]]></category>
+		<category><![CDATA[Moby Dick]]></category>
+		<category><![CDATA[William James]]></category>
+		<guid isPermaLink="false">https://off-guardian.org/?p=104005</guid>
+
+					<description><![CDATA[“O Nature, and O soul of man! How far beyond all utterances are your linked analogies! Not the smallest atom stirs or lives on matter, but has its cunning duplicate in mind.” Ahab, Moby Dick A few weeks ago, I was looking for another book in my bookcase when I saw Moby Dick and pulled &#8230;]]></description>
+		
+					<wfw:commentRss>https://off-guardian.org/2026/12/06/the-pequod-sails-again/feed/</wfw:commentRss>
+			<slash:comments>28</slash:comments>
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">104005</post-id>	</item>
+		<item>
 		<title>&#8220;Canadian Covid&#8221; &#038; Super Flu 2.0 &#8211; The same old sorry song.</title>
 		<link>https://off-guardian.org/2026/12/05/canadian-covid-super-flu-2-0-the-same-old-sorry-song/</link>
 					<comments>https://off-guardian.org/2026/12/05/canadian-covid-super-flu-2-0-the-same-old-sorry-song/#comments</comments>
@@ -221,24 +247,6 @@
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">103943</post-id>	</item>
-		<item>
-		<title>The Future of OffG&#8230;</title>
-		<link>https://off-guardian.org/2026/11/29/the-future-of-offg/</link>
-					<comments>https://off-guardian.org/2026/11/29/the-future-of-offg/#comments</comments>
-		
-		<dc:creator><![CDATA[Elvira - Admin]]></dc:creator>
-		<pubDate>Sun, 29 Nov 2026 18:00:41 +0000</pubDate>
-				<category><![CDATA[FP Top 1]]></category>
-		<category><![CDATA[latest]]></category>
-		<guid isPermaLink="false">https://off-guardian.org/?p=103690</guid>
-
-					<description><![CDATA[This is the time of year when we make one of our bi-annual funding bids. As we have said many times, if every one of our readers thought our content was worth £1.00 (or one dollar) per month we could comfortably survive. In fact we could thrive. That&#8217;s just £12.00 per year. We deeply appreciate &#8230;]]></description>
-		
-					<wfw:commentRss>https://off-guardian.org/2026/11/29/the-future-of-offg/feed/</wfw:commentRss>
-			<slash:comments>45</slash:comments>
-		
-		
-		<post-id xmlns="com-wordpress:feed-additions:1">103690</post-id>	</item>
 	</channel>
 </rss>
 
@@ -247,5 +255,5 @@ Performance optimized by W3 Total Cache. Learn more: https://www.boldgrid.com/w3
 
 Page Caching using Disk: Enhanced (Requested URI contains query) 
 
-Served from: off-guardian.org @ 2026-12-12 16:04:37 by W3 Total Cache
+Served from: off-guardian.org @ 2026-12-12 17:10:46 by W3 Total Cache
 -->
