@@ -30,7 +30,7 @@
 <site xmlns="com-wordpress:feed-additions:1">161910464</site>	<item>
 		<title>OffG Funding update</title>
 		<link>https://off-guardian.org/2026/12/12/offg-funding-update/</link>
-					<comments>https://off-guardian.org/2026/12/12/offg-funding-update/#respond</comments>
+					<comments>https://off-guardian.org/2026/12/12/offg-funding-update/#comments</comments>
 		
 		<dc:creator><![CDATA[Elvira - Admin]]></dc:creator>
 		<pubDate>Sat, 12 Dec 2026 16:00:55 +0000</pubDate>
@@ -43,7 +43,7 @@
 					<description><![CDATA[Hi all. As promised here is an update on our progress in avoiding a paywall next year. The response has been amazing  and right now I can say that if every month was as good as the last few weeks (since Nov 29) we&#8217;d have no need for a paywall. Of course that&#8217;s a big &#8230;]]></description>
 		
 					<wfw:commentRss>https://off-guardian.org/2026/12/12/offg-funding-update/feed/</wfw:commentRss>
-			<slash:comments>0</slash:comments>
+			<slash:comments>1</slash:comments>
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">104145</post-id>	</item>
@@ -66,7 +66,7 @@
 					<description><![CDATA[Here is something I’ve noticed over many years of sitting in a therapist’s chair: the people who are most adamant that they are right are very often the people who are unconsciously the most uncertain. Not consciously, of course. Consciously, they are rock solid. Try suggesting to someone in full flight that, deep down, they &#8230;]]></description>
 		
 					<wfw:commentRss>https://off-guardian.org/2026/12/12/too-sure/feed/</wfw:commentRss>
-			<slash:comments>28</slash:comments>
+			<slash:comments>30</slash:comments>
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">104128</post-id>	</item>
@@ -110,7 +110,7 @@
 					<description><![CDATA[Have you been wondering why we’re so utterly fucked? A lot of people have been wondering this recently. I know this because some of them have written to me to ask why we’re so utterly fucked. Their emails typically begin this way. Dear C. J., I read your recent Substack column [or watched your recent &#8230;]]></description>
 		
 					<wfw:commentRss>https://off-guardian.org/2026/12/10/the-writing-on-the-wall/feed/</wfw:commentRss>
-			<slash:comments>88</slash:comments>
+			<slash:comments>90</slash:comments>
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">104109</post-id>	</item>
@@ -243,5 +243,5 @@ Performance optimized by W3 Total Cache. Learn more: https://www.boldgrid.com/w3
 
 Page Caching using Disk: Enhanced (Response sets a cookie or cart token) 
 
-Served from: off-guardian.org @ 2026-12-12 18:25:14 by W3 Total Cache
+Served from: off-guardian.org @ 2026-12-12 19:51:20 by W3 Total Cache
 -->
