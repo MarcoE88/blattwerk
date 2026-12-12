@@ -8,6 +8,8 @@
 	xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd"
 xmlns:rawvoice="http://www.rawvoice.com/rawvoiceRssModule/"
 xmlns:googleplay="http://www.google.com/schemas/play-podcasts/1.0/play-podcasts.xsd"
+
+xmlns:georss="http://www.georss.org/georss" xmlns:geo="http://www.w3.org/2003/01/geo/wgs84_pos#"
 >
 
 <channel>
@@ -15,7 +17,7 @@ xmlns:googleplay="http://www.google.com/schemas/play-podcasts/1.0/play-podcasts.
 	<atom:link href="https://www.globalresearch.ca/feed" rel="self" type="application/rss+xml" />
 	<link>https://www.globalresearch.ca</link>
 	<description></description>
-	<lastBuildDate>Sat, 12 Dec 2026 14:54:50 +0000</lastBuildDate>
+	<lastBuildDate>Sat, 12 Dec 2026 17:56:06 +0000</lastBuildDate>
 	<language>en-US</language>
 	<sy:updatePeriod>hourly</sy:updatePeriod>
 	<sy:updateFrequency>1</sy:updateFrequency>
@@ -39,8 +41,24 @@ xmlns:googleplay="http://www.google.com/schemas/play-podcasts/1.0/play-podcasts.
 		<url>https://www.globalresearch.ca/wp-content/plugins/powerpress/rss_default.jpg</url>
 		<link>https://www.globalresearch.ca</link>
 	</image>
-	<item>
-		<title>EU-NATO Sleepwalking into a Devastating Conflict with Russia. They Won&#8217;t be Ready for War, Even in 10 Years</title>
+<site xmlns="com-wordpress:feed-additions:1">37090175</site>	<item>
+		<title>Estônia preocupada com as defesas aéreas europeias</title>
+		<link>https://www.globalresearch.ca/estonia-preocupada-com-as-defesas-aereas-europeias/5948366</link>
+		<comments>https://www.globalresearch.ca/estonia-preocupada-com-as-defesas-aereas-europeias/5948366#respond</comments>
+		<pubDate>Sat, 12 Dec 2026 16:47:54 +0000</pubDate>
+		<dc:creator><![CDATA[Lucas Leiroz de Almeida]]></dc:creator>
+				<category><![CDATA[English]]></category>
+		<category><![CDATA[Português]]></category>
+
+		<guid isPermaLink="false">https://www.globalresearch.ca/?p=5948366</guid>
+		<description><![CDATA[<p>Ao que parece, alguns funcionários europeus estão começando a perceber o quão fracos seus países são em comparação com as capacidades militares da Rússia. Consequentemente, estão alarmados com a perspectiva de um conflito militar com Moscou, pois lhes parece claro &#8230;</p>
+<p>The post <a rel="nofollow" href="https://www.globalresearch.ca/estonia-preocupada-com-as-defesas-aereas-europeias/5948366">Estônia preocupada com as defesas aéreas europeias</a> appeared first on <a rel="nofollow" href="https://www.globalresearch.ca">Global Research</a>.</p>
+]]></description>
+		<wfw:commentRss>https://www.globalresearch.ca/estonia-preocupada-com-as-defesas-aereas-europeias/5948366/feed</wfw:commentRss>
+		<slash:comments>0</slash:comments>
+	<post-id xmlns="com-wordpress:feed-additions:1">5948366</post-id>	</item>
+		<item>
+		<title>EU-NATO &#8220;Sleepwalking into a Devastating Conflict&#8221; with Russia. They Won&#8217;t be Ready for War, Even in 10 Years</title>
 		<link>https://www.globalresearch.ca/eu-nato-sleepwalking-into-a-devastating-conflict-with-russia-they-wont-be-ready-for-war-even-in-10-years/5948369</link>
 		<comments>https://www.globalresearch.ca/eu-nato-sleepwalking-into-a-devastating-conflict-with-russia-they-wont-be-ready-for-war-even-in-10-years/5948369#respond</comments>
 		<pubDate>Sat, 12 Dec 2026 14:15:33 +0000</pubDate>
@@ -51,11 +69,11 @@ xmlns:googleplay="http://www.google.com/schemas/play-podcasts/1.0/play-podcasts.
 
 		<guid isPermaLink="false">https://www.globalresearch.ca/?p=5948369</guid>
 		<description><![CDATA[<p>British Royal Navy Commodore Steve Jermy delivered a stark assessment of  EU/NATO's military trajectory, warning that the "old continent" is sleepwalking into a devastating conflict it simply lacks the resources to fight.</p>
-<p>The post <a rel="nofollow" href="https://www.globalresearch.ca/eu-nato-sleepwalking-into-a-devastating-conflict-with-russia-they-wont-be-ready-for-war-even-in-10-years/5948369">EU-NATO Sleepwalking into a Devastating Conflict with Russia. They Won&#8217;t be Ready for War, Even in 10 Years</a> appeared first on <a rel="nofollow" href="https://www.globalresearch.ca">Global Research</a>.</p>
+<p>The post <a rel="nofollow" href="https://www.globalresearch.ca/eu-nato-sleepwalking-into-a-devastating-conflict-with-russia-they-wont-be-ready-for-war-even-in-10-years/5948369">EU-NATO &#8220;Sleepwalking into a Devastating Conflict&#8221; with Russia. They Won&#8217;t be Ready for War, Even in 10 Years</a> appeared first on <a rel="nofollow" href="https://www.globalresearch.ca">Global Research</a>.</p>
 ]]></description>
 		<wfw:commentRss>https://www.globalresearch.ca/eu-nato-sleepwalking-into-a-devastating-conflict-with-russia-they-wont-be-ready-for-war-even-in-10-years/5948369/feed</wfw:commentRss>
 		<slash:comments>0</slash:comments>
-		</item>
+	<post-id xmlns="com-wordpress:feed-additions:1">5948369</post-id>	</item>
 		<item>
 		<title>UE avança proposta de &#8216;Schengen de defesa&#8217;</title>
 		<link>https://www.globalresearch.ca/ue-avanca-proposta-de-schengen-de-defesa/5948363</link>
@@ -71,7 +89,7 @@ xmlns:googleplay="http://www.google.com/schemas/play-podcasts/1.0/play-podcasts.
 ]]></description>
 		<wfw:commentRss>https://www.globalresearch.ca/ue-avanca-proposta-de-schengen-de-defesa/5948363/feed</wfw:commentRss>
 		<slash:comments>0</slash:comments>
-		</item>
+	<post-id xmlns="com-wordpress:feed-additions:1">5948363</post-id>	</item>
 		<item>
 		<title>Zelensky preocupado com possível vitória de Le Pen na França</title>
 		<link>https://www.globalresearch.ca/zelensky-preocupado-com-possivel-vitoria-de-le-pen-na-franca/5948131</link>
@@ -87,7 +105,7 @@ xmlns:googleplay="http://www.google.com/schemas/play-podcasts/1.0/play-podcasts.
 ]]></description>
 		<wfw:commentRss>https://www.globalresearch.ca/zelensky-preocupado-com-possivel-vitoria-de-le-pen-na-franca/5948131/feed</wfw:commentRss>
 		<slash:comments>0</slash:comments>
-		</item>
+	<post-id xmlns="com-wordpress:feed-additions:1">5948131</post-id>	</item>
 		<item>
 		<title>Germany&#8217;s Energy Crisis.  EU Sanctions on The Import of Russian Gas. Manufacturing in a Free Fall. Massive Unemployment</title>
 		<link>https://www.globalresearch.ca/berlin-sanctions-policy-leaves-reserves-historic-lows-manufacturing-freefall/5948317</link>
@@ -105,7 +123,7 @@ xmlns:googleplay="http://www.google.com/schemas/play-podcasts/1.0/play-podcasts.
 ]]></description>
 		<wfw:commentRss>https://www.globalresearch.ca/berlin-sanctions-policy-leaves-reserves-historic-lows-manufacturing-freefall/5948317/feed</wfw:commentRss>
 		<slash:comments>0</slash:comments>
-		</item>
+	<post-id xmlns="com-wordpress:feed-additions:1">5948317</post-id>	</item>
 		<item>
 		<title>Selected Articles: Poland Brings NATO Closer to War With Russia Over Baltic States</title>
 		<link>https://www.globalresearch.ca/selected-articles-poland-brings-nato-closer-war-russia-baltic-states/5948346</link>
@@ -125,7 +143,7 @@ xmlns:googleplay="http://www.google.com/schemas/play-podcasts/1.0/play-podcasts.
 ]]></description>
 		<wfw:commentRss>https://www.globalresearch.ca/selected-articles-poland-brings-nato-closer-war-russia-baltic-states/5948346/feed</wfw:commentRss>
 		<slash:comments>0</slash:comments>
-		</item>
+	<post-id xmlns="com-wordpress:feed-additions:1">5948346</post-id>	</item>
 		<item>
 		<title>Unilateral Sanctions: An Attack on International Law. Swiss Council on Neutrality</title>
 		<link>https://www.globalresearch.ca/unilateral-sanctions-attack-international-law/5948307</link>
@@ -150,7 +168,7 @@ xmlns:googleplay="http://www.google.com/schemas/play-podcasts/1.0/play-podcasts.
 ]]></description>
 		<wfw:commentRss>https://www.globalresearch.ca/unilateral-sanctions-attack-international-law/5948307/feed</wfw:commentRss>
 		<slash:comments>0</slash:comments>
-		</item>
+	<post-id xmlns="com-wordpress:feed-additions:1">5948307</post-id>	</item>
 		<item>
 		<title>Russia Showcases Ingenious Next-Gen Jet Engine Upgrades for Legacy Fighters</title>
 		<link>https://www.globalresearch.ca/russia-showcases-ingenious-next-gen-jet-engine-upgrades-for-legacy-fighters/5948302</link>
@@ -169,7 +187,7 @@ xmlns:googleplay="http://www.google.com/schemas/play-podcasts/1.0/play-podcasts.
 ]]></description>
 		<wfw:commentRss>https://www.globalresearch.ca/russia-showcases-ingenious-next-gen-jet-engine-upgrades-for-legacy-fighters/5948302/feed</wfw:commentRss>
 		<slash:comments>0</slash:comments>
-		</item>
+	<post-id xmlns="com-wordpress:feed-additions:1">5948302</post-id>	</item>
 		<item>
 		<title>&#8220;Wild Horse Nine&#8221; and Heads. Comedic Tragedy. &#8220;Circles Around the Assassination of JFK&#8221;</title>
 		<link>https://www.globalresearch.ca/wild-horse-nine-heads/5948203</link>
@@ -188,7 +206,7 @@ xmlns:googleplay="http://www.google.com/schemas/play-podcasts/1.0/play-podcasts.
 ]]></description>
 		<wfw:commentRss>https://www.globalresearch.ca/wild-horse-nine-heads/5948203/feed</wfw:commentRss>
 		<slash:comments>0</slash:comments>
-		</item>
+	<post-id xmlns="com-wordpress:feed-additions:1">5948203</post-id>	</item>
 		<item>
 		<title>Poland Brings NATO Closer to War With Russia Over Baltic States</title>
 		<link>https://www.globalresearch.ca/poland-brings-nato-closer-war-russia-over-baltic-states/5948313</link>
@@ -209,7 +227,7 @@ xmlns:googleplay="http://www.google.com/schemas/play-podcasts/1.0/play-podcasts.
 ]]></description>
 		<wfw:commentRss>https://www.globalresearch.ca/poland-brings-nato-closer-war-russia-over-baltic-states/5948313/feed</wfw:commentRss>
 		<slash:comments>0</slash:comments>
-		</item>
+	<post-id xmlns="com-wordpress:feed-additions:1">5948313</post-id>	</item>
 		<item>
 		<title>When X Suspension is About Political Targeting</title>
 		<link>https://www.globalresearch.ca/when-x-suspension-political-targeting/5948290</link>
@@ -226,7 +244,7 @@ xmlns:googleplay="http://www.google.com/schemas/play-podcasts/1.0/play-podcasts.
 ]]></description>
 		<wfw:commentRss>https://www.globalresearch.ca/when-x-suspension-political-targeting/5948290/feed</wfw:commentRss>
 		<slash:comments>0</slash:comments>
-		</item>
+	<post-id xmlns="com-wordpress:feed-additions:1">5948290</post-id>	</item>
 		<item>
 		<title>On Human Rights Day, International Activists around the World Call for an End to the Siege on Cuba!</title>
 		<link>https://www.globalresearch.ca/human-rights-day-international-activists-world-call-end-siege-cuba/5948196</link>
@@ -244,7 +262,7 @@ xmlns:googleplay="http://www.google.com/schemas/play-podcasts/1.0/play-podcasts.
 ]]></description>
 		<wfw:commentRss>https://www.globalresearch.ca/human-rights-day-international-activists-world-call-end-siege-cuba/5948196/feed</wfw:commentRss>
 		<slash:comments>0</slash:comments>
-		</item>
+	<post-id xmlns="com-wordpress:feed-additions:1">5948196</post-id>	</item>
 		<item>
 		<title>The Formation of NATO: World War II did not End, It was Reconfigured, Directed Eastwards</title>
 		<link>https://www.globalresearch.ca/the-formation-of-nato-world-war-ii-did-not-end-it-was-reconfigured-directed-eastwards/5854676</link>
@@ -262,7 +280,7 @@ xmlns:googleplay="http://www.google.com/schemas/play-podcasts/1.0/play-podcasts.
 ]]></description>
 		<wfw:commentRss>https://www.globalresearch.ca/the-formation-of-nato-world-war-ii-did-not-end-it-was-reconfigured-directed-eastwards/5854676/feed</wfw:commentRss>
 		<slash:comments>5</slash:comments>
-		</item>
+	<post-id xmlns="com-wordpress:feed-additions:1">5854676</post-id>	</item>
 		<item>
 		<title>China: Rise, Fall and Re-Emergence as a Global Power</title>
 		<link>https://www.globalresearch.ca/china-rise-fall-and-re-emergence-as-a-global-power-2/29644</link>
@@ -278,7 +296,7 @@ xmlns:googleplay="http://www.google.com/schemas/play-podcasts/1.0/play-podcasts.
 ]]></description>
 		<wfw:commentRss>https://www.globalresearch.ca/china-rise-fall-and-re-emergence-as-a-global-power-2/29644/feed</wfw:commentRss>
 		<slash:comments>18</slash:comments>
-		</item>
+	<post-id xmlns="com-wordpress:feed-additions:1">29644</post-id>	</item>
 		<item>
 		<title>Building Africa through &#8216;Ubuntu&#8217; Philosophy. Pan-Africanism, Collectivism and Humanism.</title>
 		<link>https://www.globalresearch.ca/building-africa-through-ubuntu-philosophy/5947825</link>
@@ -297,7 +315,7 @@ xmlns:googleplay="http://www.google.com/schemas/play-podcasts/1.0/play-podcasts.
 ]]></description>
 		<wfw:commentRss>https://www.globalresearch.ca/building-africa-through-ubuntu-philosophy/5947825/feed</wfw:commentRss>
 		<slash:comments>0</slash:comments>
-		</item>
+	<post-id xmlns="com-wordpress:feed-additions:1">5947825</post-id>	</item>
 		<item>
 		<title>Sharp Decline  of EU Support for Weapons to Kiev:  Coincides With Trump’s Funding Ultimatum in U.S. Congress</title>
 		<link>https://www.globalresearch.ca/declining-european-support-weapons-kiev-coincides-trump-funding-ultimatum/5948155</link>
@@ -317,7 +335,7 @@ xmlns:googleplay="http://www.google.com/schemas/play-podcasts/1.0/play-podcasts.
 ]]></description>
 		<wfw:commentRss>https://www.globalresearch.ca/declining-european-support-weapons-kiev-coincides-trump-funding-ultimatum/5948155/feed</wfw:commentRss>
 		<slash:comments>0</slash:comments>
-		</item>
+	<post-id xmlns="com-wordpress:feed-additions:1">5948155</post-id>	</item>
 		<item>
 		<title>Selected Articles: What Is the World Buying With Net Zero Policies?</title>
 		<link>https://www.globalresearch.ca/selected-articles-what-world-buying-with-net-zero-policies/5948182</link>
@@ -337,7 +355,7 @@ xmlns:googleplay="http://www.google.com/schemas/play-podcasts/1.0/play-podcasts.
 ]]></description>
 		<wfw:commentRss>https://www.globalresearch.ca/selected-articles-what-world-buying-with-net-zero-policies/5948182/feed</wfw:commentRss>
 		<slash:comments>0</slash:comments>
-		</item>
+	<post-id xmlns="com-wordpress:feed-additions:1">5948182</post-id>	</item>
 		<item>
 		<title>Russia&#8217;s Military Capabilities: Conflict with Moscow Should be Avoided. Estonia Concerned About European Air Defenses</title>
 		<link>https://www.globalresearch.ca/estonia-concerned-about-european-air-defenses/5948177</link>
@@ -357,7 +375,7 @@ xmlns:googleplay="http://www.google.com/schemas/play-podcasts/1.0/play-podcasts.
 ]]></description>
 		<wfw:commentRss>https://www.globalresearch.ca/estonia-concerned-about-european-air-defenses/5948177/feed</wfw:commentRss>
 		<slash:comments>0</slash:comments>
-		</item>
+	<post-id xmlns="com-wordpress:feed-additions:1">5948177</post-id>	</item>
 		<item>
 		<title>&#8220;Nationwide Crisis&#8221;. Environmental Impacts of Data Centers. Mid-South Data Centers Cause Alarm Over Pollution</title>
 		<link>https://www.globalresearch.ca/mid-south-data-centers-cause-alarm-pollution/5948022</link>
@@ -378,7 +396,7 @@ xmlns:googleplay="http://www.google.com/schemas/play-podcasts/1.0/play-podcasts.
 ]]></description>
 		<wfw:commentRss>https://www.globalresearch.ca/mid-south-data-centers-cause-alarm-pollution/5948022/feed</wfw:commentRss>
 		<slash:comments>0</slash:comments>
-		</item>
+	<post-id xmlns="com-wordpress:feed-additions:1">5948022</post-id>	</item>
 		<item>
 		<title>Pro-Russian Hackers Expose Pentagon Links to Ukrainian Arms Platform</title>
 		<link>https://www.globalresearch.ca/pro-russian-hackers-expose-pentagon-links-ukrainian-arms-platform/5948018</link>
@@ -402,7 +420,7 @@ xmlns:googleplay="http://www.google.com/schemas/play-podcasts/1.0/play-podcasts.
 ]]></description>
 		<wfw:commentRss>https://www.globalresearch.ca/pro-russian-hackers-expose-pentagon-links-ukrainian-arms-platform/5948018/feed</wfw:commentRss>
 		<slash:comments>0</slash:comments>
-		</item>
+	<post-id xmlns="com-wordpress:feed-additions:1">5948018</post-id>	</item>
 		<item>
 		<title>Eisenkot Set to Form a New Israeli Government, but Can He Make Changes?</title>
 		<link>https://www.globalresearch.ca/eisenkot-form-new-israeli-government/5948158</link>
@@ -421,7 +439,7 @@ xmlns:googleplay="http://www.google.com/schemas/play-podcasts/1.0/play-podcasts.
 ]]></description>
 		<wfw:commentRss>https://www.globalresearch.ca/eisenkot-form-new-israeli-government/5948158/feed</wfw:commentRss>
 		<slash:comments>0</slash:comments>
-		</item>
+	<post-id xmlns="com-wordpress:feed-additions:1">5948158</post-id>	</item>
 		<item>
 		<title>The Democratic International: Oligarchy Against Oligarchy</title>
 		<link>https://ozcanbuze947071.substack.com/p/the-democratic-international-oligarchy?utm_source=post-email-title&#038;publication_id=5252474&#038;post_id=228700704&#038;utm_campaign=email-post-title&#038;isFreemail=true&#038;r=24a0ei&#038;triedRedirect=true&#038;utm_medium=email</link>
@@ -437,7 +455,7 @@ xmlns:googleplay="http://www.google.com/schemas/play-podcasts/1.0/play-podcasts.
 ]]></description>
 		<wfw:commentRss>https://ozcanbuze947071.substack.com/p/the-democratic-international-oligarchy?utm_source=post-email-title&#038;publication_id=5252474&#038;post_id=228700704&#038;utm_campaign=email-post-title&#038;isFreemail=true&#038;r=24a0ei&#038;triedRedirect=true&#038;utm_medium=email/feed</wfw:commentRss>
 		<slash:comments>0</slash:comments>
-		</item>
+	<post-id xmlns="com-wordpress:feed-additions:1">5948169</post-id>	</item>
 		<item>
 		<title>History of World War II: Overview of the Nazi-Soviet War in Early 1942, 80 Years Ago</title>
 		<link>https://www.globalresearch.ca/overview-nazi-soviet-war-early-1942-eight-decades-ago/5767859</link>
@@ -450,7 +468,7 @@ xmlns:googleplay="http://www.google.com/schemas/play-podcasts/1.0/play-podcasts.
 		<description><![CDATA[<p dir="ltr" style="text-align: justify;"><span style="font-family: arial, helvetica, sans-serif;">[Author&#8217;s Note: The article below first published by <i>Global Research</i> in March 2022 focuses on the struggle for supremacy in Europe between the German and Soviet militaries, analyzing events in the early 1940s. At the end of 1941 the Germans </span>&#8230;</p>
 <p>The post <a rel="nofollow" href="https://www.globalresearch.ca/overview-nazi-soviet-war-early-1942-eight-decades-ago/5767859">History of World War II: Overview of the Nazi-Soviet War in Early 1942, 80 Years Ago</a> appeared first on <a rel="nofollow" href="https://www.globalresearch.ca">Global Research</a>.</p>
 ]]></description>
-		</item>
+	<post-id xmlns="com-wordpress:feed-additions:1">5767859</post-id>	</item>
 		<item>
 		<title>&#8220;The Israeli Dream&#8221;: The Criminal Roadmap Towards &#8220;Greater Israel&#8221;? U.S. &#8220;Failed Redrawing&#8221; of the Middle East</title>
 		<link>https://www.globalresearch.ca/the-israeli-dream-the-criminal-roadmap-towards-greater-israel/5391839</link>
@@ -463,7 +481,7 @@ xmlns:googleplay="http://www.google.com/schemas/play-podcasts/1.0/play-podcasts.
 		<description><![CDATA[<p>The concept of a “Greater Israel” is a Jewish State stretching “'From the Brook of Egypt to the Euphrates. The Yinon plan is an Israeli strategic plan which seeks the balkanization of the surrounding Arab states into smaller and weaker states.</p>
 <p>The post <a rel="nofollow" href="https://www.globalresearch.ca/the-israeli-dream-the-criminal-roadmap-towards-greater-israel/5391839">&#8220;The Israeli Dream&#8221;: The Criminal Roadmap Towards &#8220;Greater Israel&#8221;? U.S. &#8220;Failed Redrawing&#8221; of the Middle East</a> appeared first on <a rel="nofollow" href="https://www.globalresearch.ca">Global Research</a>.</p>
 ]]></description>
-		</item>
+	<post-id xmlns="com-wordpress:feed-additions:1">5391839</post-id>	</item>
 		<item>
 		<title>There Was No Pandemic. Dr. Denis Rancourt</title>
 		<link>https://www.globalresearch.ca/there-was-no-pandemic-dr-denis-rancourt/5824976</link>
@@ -480,26 +498,6 @@ xmlns:googleplay="http://www.google.com/schemas/play-podcasts/1.0/play-podcasts.
 <p style="text-align: justify;"><em><span style="font-family: arial, helvetica, sans-serif;">The essay is based on my May 17, 2023 <a href="https://denisrancourt.ca/videos.php?id=86&#38;name=2023_05_17_national_citizens_inquiry_ottawa_day_1_nci" target="_blank" rel="noopener noreferrer">testimony for the National Citizens Inquiry</a> (NCI) in Ottawa, Canada, my <a href="https://archive.org/details/boe-expert-witness-denis-rancourt-nci-ce-nc/mode/1up" target="_blank" rel="noopener noreferrer">894-page book of </a></span></em>&#8230;</p>
 <p>The post <a rel="nofollow" href="https://www.globalresearch.ca/there-was-no-pandemic-dr-denis-rancourt/5824976">There Was No Pandemic. Dr. Denis Rancourt</a> appeared first on <a rel="nofollow" href="https://www.globalresearch.ca">Global Research</a>.</p>
 ]]></description>
-		</item>
-		<item>
-		<title>Palestine. No Child Left to Learn. The Strategy to Destroy Education, The Assault on &#8220;The Right to Learn, Remember and Rebuild&#8221;</title>
-		<link>https://www.globalresearch.ca/no-child-left-to-learn/5903263</link>
-		<comments>https://www.globalresearch.ca/no-child-left-to-learn/5903263#respond</comments>
-		<pubDate>Thu, 10 Dec 2026 06:50:17 +0000</pubDate>
-		<dc:creator><![CDATA[Rima Najjar]]></dc:creator>
-				<category><![CDATA[English]]></category>
-		<category><![CDATA[Mobile]]></category>
-		<category><![CDATA[Éducation]]></category>
-		<category><![CDATA[Gaza]]></category>
-		<category><![CDATA[Palestine]]></category>
-		<category><![CDATA[West Bank]]></category>
-
-		<guid isPermaLink="false">https://www.globalresearch.ca/?p=5903263</guid>
-		<description><![CDATA[<p style="text-align: justify;"><span style="font-family: arial, helvetica, sans-serif;"><em><b>Author’s Note: </b>This essay, first published by GR in October 2025, examines the destruction of Palestinian education as a <b>deliberate strategy</b> — not the byproduct of war, but a <b>sustained assault on the right to learn, remember, and rebuild</b>. </em></span>&#8230;</p>
-<p>The post <a rel="nofollow" href="https://www.globalresearch.ca/no-child-left-to-learn/5903263">Palestine. No Child Left to Learn. The Strategy to Destroy Education, The Assault on &#8220;The Right to Learn, Remember and Rebuild&#8221;</a> appeared first on <a rel="nofollow" href="https://www.globalresearch.ca">Global Research</a>.</p>
-]]></description>
-		<wfw:commentRss>https://www.globalresearch.ca/no-child-left-to-learn/5903263/feed</wfw:commentRss>
-		<slash:comments>0</slash:comments>
-		</item>
+	<post-id xmlns="com-wordpress:feed-additions:1">5824976</post-id>	</item>
 	</channel>
 </rss>
