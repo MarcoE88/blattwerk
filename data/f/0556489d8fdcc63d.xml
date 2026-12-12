@@ -12,7 +12,7 @@
 	<atom:link href="https://off-guardian.org/feed/?paged=3" rel="self" type="application/rss+xml" />
 	<link>https://off-guardian.org</link>
 	<description>because facts really should be sacred</description>
-	<lastBuildDate>Sun, 29 Nov 2026 12:23:59 +0000</lastBuildDate>
+	<lastBuildDate>Sun, 06 Dec 2026 21:17:21 +0000</lastBuildDate>
 	<language>en-US</language>
 	<sy:updatePeriod>
 	hourly	</sy:updatePeriod>
@@ -28,6 +28,31 @@
 	<height>32</height>
 </image> 
 <site xmlns="com-wordpress:feed-additions:1">161910464</site>	<item>
+		<title>Greta at the Apocalypse</title>
+		<link>https://off-guardian.org/2026/11/29/greta-at-the-apocalypse/</link>
+					<comments>https://off-guardian.org/2026/11/29/greta-at-the-apocalypse/#comments</comments>
+		
+		<dc:creator><![CDATA[ADMIN TEAM]]></dc:creator>
+		<pubDate>Sun, 29 Nov 2026 16:00:10 +0000</pubDate>
+				<category><![CDATA[Arts & Entertainment]]></category>
+		<category><![CDATA[fiction]]></category>
+		<category><![CDATA[latest]]></category>
+		<category><![CDATA[Satire & Humour]]></category>
+		<category><![CDATA[climate change]]></category>
+		<category><![CDATA[Greta Thunberg]]></category>
+		<category><![CDATA[Humour]]></category>
+		<category><![CDATA[Max AK]]></category>
+		<category><![CDATA[satire]]></category>
+		<guid isPermaLink="false">https://off-guardian.org/?p=103883</guid>
+
+					<description><![CDATA[Although her agent had warned me that this marked a distinct break from her previous career, nothing could quite prepare me for what was to come. The secular saint, who’d sent her fellow youth into a moral frenzy by proclaiming the world’s end just a few giddy years ago, was now headlining Apocalypse! Alabama’s biggest &#8230;]]></description>
+		
+					<wfw:commentRss>https://off-guardian.org/2026/11/29/greta-at-the-apocalypse/feed/</wfw:commentRss>
+			<slash:comments>45</slash:comments>
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">103883</post-id>	</item>
+		<item>
 		<title>The New Method of Propaganda</title>
 		<link>https://off-guardian.org/2026/11/28/the-new-method-of-propaganda/</link>
 					<comments>https://off-guardian.org/2026/11/28/the-new-method-of-propaganda/#comments</comments>
@@ -244,32 +269,6 @@
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">103815</post-id>	</item>
-		<item>
-		<title>Labels</title>
-		<link>https://off-guardian.org/2026/11/22/labels/</link>
-					<comments>https://off-guardian.org/2026/11/22/labels/#comments</comments>
-		
-		<dc:creator><![CDATA[ADMIN TEAM]]></dc:creator>
-		<pubDate>Sun, 22 Nov 2026 04:00:42 +0000</pubDate>
-				<category><![CDATA[FP Top 2]]></category>
-		<category><![CDATA[latest]]></category>
-		<category><![CDATA[opinion]]></category>
-		<category><![CDATA[Todd Hayen]]></category>
-		<category><![CDATA[Benjamin Netanyahu]]></category>
-		<category><![CDATA[Donald trump]]></category>
-		<category><![CDATA[identity politics]]></category>
-		<category><![CDATA[Israel]]></category>
-		<category><![CDATA[transgenderism]]></category>
-		<category><![CDATA[vaccines]]></category>
-		<guid isPermaLink="false">https://off-guardian.org/?p=103818</guid>
-
-					<description><![CDATA[It seems most of us are locked in a touchy position where we can’t really express our opinions about certain things without being labelled some awful thing like racist, antisemite, or misogynist. So, as a result, we either keep our mouths shut, or we take on the label. If we take on the false marker, &#8230;]]></description>
-		
-					<wfw:commentRss>https://off-guardian.org/2026/11/22/labels/feed/</wfw:commentRss>
-			<slash:comments>33</slash:comments>
-		
-		
-		<post-id xmlns="com-wordpress:feed-additions:1">103818</post-id>	</item>
 	</channel>
 </rss>
 
@@ -278,5 +277,5 @@ Performance optimized by W3 Total Cache. Learn more: https://www.boldgrid.com/w3
 
 Page Caching using Disk: Enhanced (Requested URI contains query) 
 
-Served from: off-guardian.org @ 2026-12-12 04:02:35 by W3 Total Cache
+Served from: off-guardian.org @ 2026-12-12 05:24:48 by W3 Total Cache
 -->

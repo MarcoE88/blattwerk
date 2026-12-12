@@ -12,7 +12,7 @@
 	<atom:link href="https://off-guardian.org/feed/?paged=2" rel="self" type="application/rss+xml" />
 	<link>https://off-guardian.org</link>
 	<description>because facts really should be sacred</description>
-	<lastBuildDate>Sun, 06 Dec 2026 21:17:21 +0000</lastBuildDate>
+	<lastBuildDate>Sun, 06 Dec 2026 21:17:19 +0000</lastBuildDate>
 	<language>en-US</language>
 	<sy:updatePeriod>
 	hourly	</sy:updatePeriod>
@@ -28,6 +28,30 @@
 	<height>32</height>
 </image> 
 <site xmlns="com-wordpress:feed-additions:1">161910464</site>	<item>
+		<title>&#8220;Canadian Covid&#8221; &#038; Super Flu 2.0 &#8211; The same old sorry song.</title>
+		<link>https://off-guardian.org/2026/12/05/canadian-covid-super-flu-2-0-the-same-old-sorry-song/</link>
+					<comments>https://off-guardian.org/2026/12/05/canadian-covid-super-flu-2-0-the-same-old-sorry-song/#comments</comments>
+		
+		<dc:creator><![CDATA[Kit Knightly]]></dc:creator>
+		<pubDate>Sat, 05 Dec 2026 23:30:52 +0000</pubDate>
+				<category><![CDATA[Covid]]></category>
+		<category><![CDATA[FP Top 1]]></category>
+		<category><![CDATA[latest]]></category>
+		<category><![CDATA[Canadian Covid]]></category>
+		<category><![CDATA[flu]]></category>
+		<category><![CDATA[flu season]]></category>
+		<category><![CDATA[NHS]]></category>
+		<category><![CDATA[vaccines]]></category>
+		<guid isPermaLink="false">https://off-guardian.org/?p=104042</guid>
+
+					<description><![CDATA[Every year, at about this time, flu season begins. And every year, at about this time, we&#8217;re told to panic. Again. They start talking about infection rates and hospital occupancy as if it&#8217;s the end times, and with no reference to the fact they said the exact same thing last year. The media treat us &#8230;]]></description>
+		
+					<wfw:commentRss>https://off-guardian.org/2026/12/05/canadian-covid-super-flu-2-0-the-same-old-sorry-song/feed/</wfw:commentRss>
+			<slash:comments>51</slash:comments>
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">104042</post-id>	</item>
+		<item>
 		<title>The Plan that Works Every Time</title>
 		<link>https://off-guardian.org/2026/12/05/the-plan-that-works-every-time/</link>
 					<comments>https://off-guardian.org/2026/12/05/the-plan-that-works-every-time/#comments</comments>
@@ -215,31 +239,6 @@
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">103690</post-id>	</item>
-		<item>
-		<title>Greta at the Apocalypse</title>
-		<link>https://off-guardian.org/2026/11/29/greta-at-the-apocalypse/</link>
-					<comments>https://off-guardian.org/2026/11/29/greta-at-the-apocalypse/#comments</comments>
-		
-		<dc:creator><![CDATA[ADMIN TEAM]]></dc:creator>
-		<pubDate>Sun, 29 Nov 2026 16:00:10 +0000</pubDate>
-				<category><![CDATA[Arts & Entertainment]]></category>
-		<category><![CDATA[fiction]]></category>
-		<category><![CDATA[latest]]></category>
-		<category><![CDATA[Satire & Humour]]></category>
-		<category><![CDATA[climate change]]></category>
-		<category><![CDATA[Greta Thunberg]]></category>
-		<category><![CDATA[Humour]]></category>
-		<category><![CDATA[Max AK]]></category>
-		<category><![CDATA[satire]]></category>
-		<guid isPermaLink="false">https://off-guardian.org/?p=103883</guid>
-
-					<description><![CDATA[Although her agent had warned me that this marked a distinct break from her previous career, nothing could quite prepare me for what was to come. The secular saint, who’d sent her fellow youth into a moral frenzy by proclaiming the world’s end just a few giddy years ago, was now headlining Apocalypse! Alabama’s biggest &#8230;]]></description>
-		
-					<wfw:commentRss>https://off-guardian.org/2026/11/29/greta-at-the-apocalypse/feed/</wfw:commentRss>
-			<slash:comments>45</slash:comments>
-		
-		
-		<post-id xmlns="com-wordpress:feed-additions:1">103883</post-id>	</item>
 	</channel>
 </rss>
 
@@ -248,5 +247,5 @@ Performance optimized by W3 Total Cache. Learn more: https://www.boldgrid.com/w3
 
 Page Caching using Disk: Enhanced (Requested URI contains query) 
 
-Served from: off-guardian.org @ 2026-12-12 04:02:31 by W3 Total Cache
+Served from: off-guardian.org @ 2026-12-12 05:24:47 by W3 Total Cache
 -->
