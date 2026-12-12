@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>urn:uuid:5b5c8d6d-a32f-4621-8f96-5caa114f82f7</id>
     <title/>
-    <updated>2026-12-12T13:00:00.000Z</updated>
+    <updated>2026-12-12T15:00:00.000Z</updated>
     <generator>Heise - Content</generator>
     <author>
         <name>Telepolis</name>
@@ -10,6 +10,15 @@
     </author>
     <link rel="alternate" href="https://www.telepolis.de/feed.xml"/>
     <rights>Copyright (c) Heise Medien</rights>
+    <entry>
+        <title type="html"><![CDATA[Europa entscheidet über eigenes bemanntes Raumfahrtprogramm]]></title>
+        <id>urn:bid:5215289</id>
+        <link href="https://www.telepolis.de/article/Europa-entscheidet-ueber-eigenes-bemanntes-Raumfahrtprogramm-11552175.html"/>
+        <updated>2026-12-12T15:00:00.000Z</updated>
+        <summary type="html"><![CDATA[Am 15. Dezember beraten die Minister der ESA-Mitgliedsstaaten in Rom über einen ersten Schritt zu einer unabhängigen europäischen Astronautenflotte.]]></summary>
+        <content type="html"><![CDATA[<section><a href="https://www.telepolis.de/article/Europa-entscheidet-ueber-eigenes-bemanntes-Raumfahrtprogramm-11552175.html"><img src="https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/1/5/2/8/9/shutterstock_2474185333-6514ac6b1996c87e.jpeg?height=300&amp;org_if_sml=1&amp;q=75" alt="Rakete vor blauem Himmel"/></a><p>Am 15. Dezember beraten die Minister der ESA-Mitgliedsstaaten in Rom über einen ersten Schritt zu einer unabhängigen europäischen Astronautenflotte.</p></section>]]></content>
+        <published>2026-12-12T15:00:00.000Z</published>
+    </entry>
     <entry>
         <title type="html"><![CDATA[Giftanschläge auf Ackerland: Wie Israel seine Nachbarländer unbewohnbar macht]]></title>
         <id>urn:bid:5217293</id>
@@ -900,14 +909,5 @@
         <summary type="html"><![CDATA[Kranke Beschäftigte, Geräte mit Sollbruchstelle: Unternehmen sparen sich Kosten, die Allgemeinheit zahlt. Was das über unseren Wohlstand verrät. Ein Essay.]]></summary>
         <content type="html"><![CDATA[<section><a href="https://www.telepolis.de/article/Kapitalismus-Wer-die-Rechnung-fuer-unseren-Wohlstand-zahlt-11541714.html"><img src="https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/0/9/9/9/0/Master_Creydt-87c7ded49f6d513f.png?height=300&amp;org_if_sml=1&amp;q=75" alt="Drei dunkel gezeichnete Arbeiter stemmen mit gebeugtem Rücken einen riesigen Karton mit leerem Preisschild vor gelbem Hintergrund."/></a><p>Kranke Beschäftigte, Geräte mit Sollbruchstelle: Unternehmen sparen sich Kosten, die Allgemeinheit zahlt. Was das über unseren Wohlstand verrät. Ein Essay.</p></section>]]></content>
         <published>2026-11-29T11:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Lebensmittelkontrolle: Bund will Meldepflicht für Labore streichen]]></title>
-        <id>urn:bid:5209292</id>
-        <link href="https://www.telepolis.de/article/Lebensmittelkontrolle-Bund-will-Meldepflicht-fuer-Labore-streichen-11540339.html"/>
-        <updated>2026-11-29T10:01:00.000Z</updated>
-        <summary type="html"><![CDATA[Wenn private Labore Keime oder Rückstände finden, sollen die Behörden es nicht mehr direkt erfahren. Der Fall Wilke zeigt, warum das heikel ist.]]></summary>
-        <content type="html"><![CDATA[<section><a href="https://www.telepolis.de/article/Lebensmittelkontrolle-Bund-will-Meldepflicht-fuer-Labore-streichen-11540339.html"><img src="https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/0/9/2/9/2/seperatorenfleisch-a9362b388a40b5e4.jpeg?height=300&amp;org_if_sml=1&amp;q=75" alt="Lupe vor Glas mit Seperatorenfleisch"/></a><p>Wenn private Labore Keime oder Rückstände finden, sollen die Behörden es nicht mehr direkt erfahren. Der Fall Wilke zeigt, warum das heikel ist.</p></section>]]></content>
-        <published>2026-11-29T10:01:00.000Z</published>
     </entry>
 </feed>

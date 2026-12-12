@@ -8,6 +8,8 @@
 	xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd"
 xmlns:rawvoice="http://www.rawvoice.com/rawvoiceRssModule/"
 xmlns:googleplay="http://www.google.com/schemas/play-podcasts/1.0/play-podcasts.xsd"
+
+xmlns:georss="http://www.georss.org/georss" xmlns:geo="http://www.w3.org/2003/01/geo/wgs84_pos#"
 >
 
 <channel>
@@ -15,7 +17,7 @@ xmlns:googleplay="http://www.google.com/schemas/play-podcasts/1.0/play-podcasts.
 	<atom:link href="https://www.globalresearch.ca/feed?paged=3" rel="self" type="application/rss+xml" />
 	<link>https://www.globalresearch.ca</link>
 	<description></description>
-	<lastBuildDate>Sat, 12 Dec 2026 14:17:03 +0000</lastBuildDate>
+	<lastBuildDate>Sat, 12 Dec 2026 14:54:50 +0000</lastBuildDate>
 	<language>en-US</language>
 	<sy:updatePeriod>hourly</sy:updatePeriod>
 	<sy:updateFrequency>1</sy:updateFrequency>
@@ -39,7 +41,7 @@ xmlns:googleplay="http://www.google.com/schemas/play-podcasts/1.0/play-podcasts.
 		<url>https://www.globalresearch.ca/wp-content/plugins/powerpress/rss_default.jpg</url>
 		<link>https://www.globalresearch.ca</link>
 	</image>
-	<item>
+<site xmlns="com-wordpress:feed-additions:1">37090175</site>	<item>
 		<title>Selected Articles: Video: Threat to Democracy. The Criminalization of Everything</title>
 		<link>https://www.globalresearch.ca/selected-articles-video-threat-democracy-criminalization-everything/5947831</link>
 		<comments>https://www.globalresearch.ca/selected-articles-video-threat-democracy-criminalization-everything/5947831#respond</comments>
@@ -58,7 +60,7 @@ xmlns:googleplay="http://www.google.com/schemas/play-podcasts/1.0/play-podcasts.
 ]]></description>
 		<wfw:commentRss>https://www.globalresearch.ca/selected-articles-video-threat-democracy-criminalization-everything/5947831/feed</wfw:commentRss>
 		<slash:comments>0</slash:comments>
-		</item>
+	<post-id xmlns="com-wordpress:feed-additions:1">5947831</post-id>	</item>
 		<item>
 		<title>Video: Threat to Democracy. The Criminalization of Everything</title>
 		<link>https://www.globalresearch.ca/video-threat-to-democracy-the-criminalization-of-everything/5947805</link>
@@ -80,7 +82,7 @@ xmlns:googleplay="http://www.google.com/schemas/play-podcasts/1.0/play-podcasts.
 ]]></description>
 		<wfw:commentRss>https://www.globalresearch.ca/video-threat-to-democracy-the-criminalization-of-everything/5947805/feed</wfw:commentRss>
 		<slash:comments>0</slash:comments>
-		</item>
+	<post-id xmlns="com-wordpress:feed-additions:1">5947805</post-id>	</item>
 		<item>
 		<title>India: The Green Courtyard That Brought Kavita Prosperity</title>
 		<link>https://www.asia-pacificresearch.com/india-green-courtyard-brought-kavita-prosperity/5633792</link>
@@ -96,7 +98,7 @@ xmlns:googleplay="http://www.google.com/schemas/play-podcasts/1.0/play-podcasts.
 ]]></description>
 		<wfw:commentRss>https://www.asia-pacificresearch.com/india-green-courtyard-brought-kavita-prosperity/5633792/feed</wfw:commentRss>
 		<slash:comments>0</slash:comments>
-		</item>
+	<post-id xmlns="com-wordpress:feed-additions:1">5947941</post-id>	</item>
 		<item>
 		<title>European Central Bank Chief Madame Christine Lagarde to Be the Next WEF CEO</title>
 		<link>https://www.globalresearch.ca/european-central-bank-chief-ms-christine-lagarde-next-wef-ceo/5947793</link>
@@ -115,7 +117,7 @@ xmlns:googleplay="http://www.google.com/schemas/play-podcasts/1.0/play-podcasts.
 ]]></description>
 		<wfw:commentRss>https://www.globalresearch.ca/european-central-bank-chief-ms-christine-lagarde-next-wef-ceo/5947793/feed</wfw:commentRss>
 		<slash:comments>0</slash:comments>
-		</item>
+	<post-id xmlns="com-wordpress:feed-additions:1">5947793</post-id>	</item>
 		<item>
 		<title>The Shadow Government Wears a Charity Mask: How Untaxed Fortunes Rule and Manipulate Humanity Through NGOs</title>
 		<link>https://www.globalresearch.ca/shadow-government-wears-charity-mask-how-untaxed-fortunes-rule-manipulate-humanity-through-ngos/5947799</link>
@@ -134,7 +136,7 @@ xmlns:googleplay="http://www.google.com/schemas/play-podcasts/1.0/play-podcasts.
 ]]></description>
 		<wfw:commentRss>https://www.globalresearch.ca/shadow-government-wears-charity-mask-how-untaxed-fortunes-rule-manipulate-humanity-through-ngos/5947799/feed</wfw:commentRss>
 		<slash:comments>0</slash:comments>
-		</item>
+	<post-id xmlns="com-wordpress:feed-additions:1">5947799</post-id>	</item>
 		<item>
 		<title>In the Blue Homeland, from Line Defense to Area Defense</title>
 		<link>https://mavivatan.substack.com/p/in-the-blue-homeland-from-line-defense?utm_source=post-email-title&#038;publication_id=3942597&#038;post_id=228383931&#038;utm_campaign=email-post-title&#038;isFreemail=true&#038;r=24a0ei&#038;triedRedirect=true&#038;utm_medium=email</link>
@@ -150,7 +152,7 @@ xmlns:googleplay="http://www.google.com/schemas/play-podcasts/1.0/play-podcasts.
 ]]></description>
 		<wfw:commentRss>https://mavivatan.substack.com/p/in-the-blue-homeland-from-line-defense?utm_source=post-email-title&#038;publication_id=3942597&#038;post_id=228383931&#038;utm_campaign=email-post-title&#038;isFreemail=true&#038;r=24a0ei&#038;triedRedirect=true&#038;utm_medium=email/feed</wfw:commentRss>
 		<slash:comments>0</slash:comments>
-		</item>
+	<post-id xmlns="com-wordpress:feed-additions:1">5947809</post-id>	</item>
 		<item>
 		<title>Ukraine: US Launches a Neo-Nazi Government, and World War Three? Felicity Arbuthnot</title>
 		<link>https://www.globalresearch.ca/ukraine-us-launches-a-fascist-government-and-world-war-three/5372945</link>
@@ -167,7 +169,7 @@ xmlns:googleplay="http://www.google.com/schemas/play-podcasts/1.0/play-podcasts.
 <p><strong><span style="font-family: arial, helvetica, sans-serif;"><em>It all </em></span></strong>&#8230;</p>
 <p>The post <a rel="nofollow" href="https://www.globalresearch.ca/ukraine-us-launches-a-fascist-government-and-world-war-three/5372945">Ukraine: US Launches a Neo-Nazi Government, and World War Three? Felicity Arbuthnot</a> appeared first on <a rel="nofollow" href="https://www.globalresearch.ca">Global Research</a>.</p>
 ]]></description>
-		</item>
+	<post-id xmlns="com-wordpress:feed-additions:1">5372945</post-id>	</item>
 		<item>
 		<title>Palestine: Why Context Is Important</title>
 		<link>https://www.globalresearch.ca/palestine-why-context-important/5876731</link>
@@ -189,7 +191,7 @@ xmlns:googleplay="http://www.google.com/schemas/play-podcasts/1.0/play-podcasts.
 ]]></description>
 		<wfw:commentRss>https://www.globalresearch.ca/palestine-why-context-important/5876731/feed</wfw:commentRss>
 		<slash:comments>0</slash:comments>
-		</item>
+	<post-id xmlns="com-wordpress:feed-additions:1">5876731</post-id>	</item>
 		<item>
 		<title>What Does Trump Mean When He Says, “I Want to Get Cuba Done”?</title>
 		<link>https://www.globalresearch.ca/what-does-trump-mean-when-he-says-i-want-to-get-cuba-done/5947782</link>
@@ -208,7 +210,7 @@ xmlns:googleplay="http://www.google.com/schemas/play-podcasts/1.0/play-podcasts.
 ]]></description>
 		<wfw:commentRss>https://www.globalresearch.ca/what-does-trump-mean-when-he-says-i-want-to-get-cuba-done/5947782/feed</wfw:commentRss>
 		<slash:comments>0</slash:comments>
-		</item>
+	<post-id xmlns="com-wordpress:feed-additions:1">5947782</post-id>	</item>
 		<item>
 		<title>USAID Behind Media Reform in Ukraine</title>
 		<link>https://www.globalresearch.ca/usaid-behind-media-reform-ukraine/5947747</link>
@@ -228,7 +230,7 @@ xmlns:googleplay="http://www.google.com/schemas/play-podcasts/1.0/play-podcasts.
 ]]></description>
 		<wfw:commentRss>https://www.globalresearch.ca/usaid-behind-media-reform-ukraine/5947747/feed</wfw:commentRss>
 		<slash:comments>0</slash:comments>
-		</item>
+	<post-id xmlns="com-wordpress:feed-additions:1">5947747</post-id>	</item>
 		<item>
 		<title>Dr. Reiner Fuellmich’s Political Persecution: Updated Summary of the Key Points</title>
 		<link>https://www.globalresearch.ca/dr-reiner-fuellmich-political-persecution/5947767</link>
@@ -245,7 +247,7 @@ xmlns:googleplay="http://www.google.com/schemas/play-podcasts/1.0/play-podcasts.
 ]]></description>
 		<wfw:commentRss>https://www.globalresearch.ca/dr-reiner-fuellmich-political-persecution/5947767/feed</wfw:commentRss>
 		<slash:comments>0</slash:comments>
-		</item>
+	<post-id xmlns="com-wordpress:feed-additions:1">5947767</post-id>	</item>
 		<item>
 		<title>Selected Articles: Money Meant for Ukraine ‘Disappears’ in Belgium</title>
 		<link>https://www.globalresearch.ca/selected-articles-money-meant-ukraine-disappears-belgium/5947752</link>
@@ -265,7 +267,7 @@ xmlns:googleplay="http://www.google.com/schemas/play-podcasts/1.0/play-podcasts.
 ]]></description>
 		<wfw:commentRss>https://www.globalresearch.ca/selected-articles-money-meant-ukraine-disappears-belgium/5947752/feed</wfw:commentRss>
 		<slash:comments>0</slash:comments>
-		</item>
+	<post-id xmlns="com-wordpress:feed-additions:1">5947752</post-id>	</item>
 		<item>
 		<title>Quo Vadis Serbia?</title>
 		<link>https://www.globalresearch.ca/quo-vadis-serbia/5947729</link>
@@ -285,7 +287,7 @@ xmlns:googleplay="http://www.google.com/schemas/play-podcasts/1.0/play-podcasts.
 ]]></description>
 		<wfw:commentRss>https://www.globalresearch.ca/quo-vadis-serbia/5947729/feed</wfw:commentRss>
 		<slash:comments>0</slash:comments>
-		</item>
+	<post-id xmlns="com-wordpress:feed-additions:1">5947729</post-id>	</item>
 		<item>
 		<title>India&#8217;s Leap in Human Development, but the Chasm of Inequality Endures</title>
 		<link>https://www.globalresearch.ca/india-leap-human-development-chasm-inequality-endures/5947716</link>
@@ -304,7 +306,7 @@ xmlns:googleplay="http://www.google.com/schemas/play-podcasts/1.0/play-podcasts.
 ]]></description>
 		<wfw:commentRss>https://www.globalresearch.ca/india-leap-human-development-chasm-inequality-endures/5947716/feed</wfw:commentRss>
 		<slash:comments>0</slash:comments>
-		</item>
+	<post-id xmlns="com-wordpress:feed-additions:1">5947716</post-id>	</item>
 		<item>
 		<title>The “Black-Level” Cyberattack Psyop</title>
 		<link>https://www.globalresearch.ca/black-level-cyberattack-psyop/5947715</link>
@@ -323,7 +325,7 @@ xmlns:googleplay="http://www.google.com/schemas/play-podcasts/1.0/play-podcasts.
 ]]></description>
 		<wfw:commentRss>https://www.globalresearch.ca/black-level-cyberattack-psyop/5947715/feed</wfw:commentRss>
 		<slash:comments>0</slash:comments>
-		</item>
+	<post-id xmlns="com-wordpress:feed-additions:1">5947715</post-id>	</item>
 		<item>
 		<title>Russia and Africa: From Strategic Agreements to Concrete Projects</title>
 		<link>https://www.globalresearch.ca/russia-africa-from-strategic-agreements-concrete-projects/5947720</link>
@@ -341,7 +343,7 @@ xmlns:googleplay="http://www.google.com/schemas/play-podcasts/1.0/play-podcasts.
 ]]></description>
 		<wfw:commentRss>https://www.globalresearch.ca/russia-africa-from-strategic-agreements-concrete-projects/5947720/feed</wfw:commentRss>
 		<slash:comments>0</slash:comments>
-		</item>
+	<post-id xmlns="com-wordpress:feed-additions:1">5947720</post-id>	</item>
 		<item>
 		<title>India and Canada: Turning a Diplomatic Reset into a Strategic Partnership</title>
 		<link>https://www.globalresearch.ca/india-canada-turning-diplomatic-reset-strategic-partnership/5947710</link>
@@ -359,7 +361,7 @@ xmlns:googleplay="http://www.google.com/schemas/play-podcasts/1.0/play-podcasts.
 ]]></description>
 		<wfw:commentRss>https://www.globalresearch.ca/india-canada-turning-diplomatic-reset-strategic-partnership/5947710/feed</wfw:commentRss>
 		<slash:comments>0</slash:comments>
-		</item>
+	<post-id xmlns="com-wordpress:feed-additions:1">5947710</post-id>	</item>
 		<item>
 		<title>Trump’s Next Iranian War? Netanyahu Pushes Bombing Beyond “Squeezing”</title>
 		<link>https://www.globalresearch.ca/trump-next-iranian-war-netanyahu-pushes-bombing-beyond-squeezing/5947698</link>
@@ -379,7 +381,7 @@ xmlns:googleplay="http://www.google.com/schemas/play-podcasts/1.0/play-podcasts.
 ]]></description>
 		<wfw:commentRss>https://www.globalresearch.ca/trump-next-iranian-war-netanyahu-pushes-bombing-beyond-squeezing/5947698/feed</wfw:commentRss>
 		<slash:comments>0</slash:comments>
-		</item>
+	<post-id xmlns="com-wordpress:feed-additions:1">5947698</post-id>	</item>
 		<item>
 		<title>Looking Back on 2022: Ukraine and the Rest of the Story</title>
 		<link>https://www.globalresearch.ca/looking-back-2022-ukraine-rest-story/5803236</link>
@@ -394,7 +396,7 @@ xmlns:googleplay="http://www.google.com/schemas/play-podcasts/1.0/play-podcasts.
 <p style="text-align: justify;"><span style="font-family: arial, helvetica, sans-serif;">Their impacts reach beyond the frontlines. </span>&#8230;</p>
 <p>The post <a rel="nofollow" href="https://www.globalresearch.ca/looking-back-2022-ukraine-rest-story/5803236">Looking Back on 2022: Ukraine and the Rest of the Story</a> appeared first on <a rel="nofollow" href="https://www.globalresearch.ca">Global Research</a>.</p>
 ]]></description>
-		</item>
+	<post-id xmlns="com-wordpress:feed-additions:1">5803236</post-id>	</item>
 		<item>
 		<title>Leaked Macron and Burnham Call Reveals Plans to Keep Ukraine Fighting Until 2029</title>
 		<link>https://michelchossudovsky.substack.com/p/leaked-macron-burnham-call-reveals-plans-keep-ukraine-fighting-2029</link>
@@ -410,7 +412,7 @@ xmlns:googleplay="http://www.google.com/schemas/play-podcasts/1.0/play-podcasts.
 ]]></description>
 		<wfw:commentRss>https://michelchossudovsky.substack.com/p/leaked-macron-burnham-call-reveals-plans-keep-ukraine-fighting-2029/feed</wfw:commentRss>
 		<slash:comments>0</slash:comments>
-		</item>
+	<post-id xmlns="com-wordpress:feed-additions:1">5947731</post-id>	</item>
 		<item>
 		<title>Tyranny in Austria. The COVID-19 Pandemic Was a Coordinated Global Power Grab</title>
 		<link>https://www.globalresearch.ca/tyranny-austria/5947677</link>
@@ -432,7 +434,7 @@ xmlns:googleplay="http://www.google.com/schemas/play-podcasts/1.0/play-podcasts.
 ]]></description>
 		<wfw:commentRss>https://www.globalresearch.ca/tyranny-austria/5947677/feed</wfw:commentRss>
 		<slash:comments>0</slash:comments>
-		</item>
+	<post-id xmlns="com-wordpress:feed-additions:1">5947677</post-id>	</item>
 		<item>
 		<title>Israeli Settlers Attack Churches in the West Bank as Residents Prepare for Christmas</title>
 		<link>https://mondoweiss.net/2026/12/israeli-settlers-attack-churches-in-the-west-bank-as-residents-prepare-for-christmas/</link>
@@ -448,7 +450,7 @@ xmlns:googleplay="http://www.google.com/schemas/play-podcasts/1.0/play-podcasts.
 ]]></description>
 		<wfw:commentRss>https://mondoweiss.net/2026/12/israeli-settlers-attack-churches-in-the-west-bank-as-residents-prepare-for-christmas/feed</wfw:commentRss>
 		<slash:comments>0</slash:comments>
-		</item>
+	<post-id xmlns="com-wordpress:feed-additions:1">5947668</post-id>	</item>
 		<item>
 		<title>Israel Occupies, Washington Pressures: The Growing Battle Over Lebanon’s Sovereignty</title>
 		<link>https://www.globalresearch.ca/growing-battle-lebanon-sovereignty/5947544</link>
@@ -467,7 +469,7 @@ xmlns:googleplay="http://www.google.com/schemas/play-podcasts/1.0/play-podcasts.
 ]]></description>
 		<wfw:commentRss>https://www.globalresearch.ca/growing-battle-lebanon-sovereignty/5947544/feed</wfw:commentRss>
 		<slash:comments>0</slash:comments>
-		</item>
+	<post-id xmlns="com-wordpress:feed-additions:1">5947544</post-id>	</item>
 		<item>
 		<title>Money Meant for Ukraine &#8216;Disappears&#8217; in Belgium</title>
 		<link>https://www.globalresearch.ca/money-meant-ukraine-disappears-belgium/5947567</link>
@@ -486,7 +488,7 @@ xmlns:googleplay="http://www.google.com/schemas/play-podcasts/1.0/play-podcasts.
 ]]></description>
 		<wfw:commentRss>https://www.globalresearch.ca/money-meant-ukraine-disappears-belgium/5947567/feed</wfw:commentRss>
 		<slash:comments>0</slash:comments>
-		</item>
+	<post-id xmlns="com-wordpress:feed-additions:1">5947567</post-id>	</item>
 		<item>
 		<title>Evangelical and Callous: The Execution of Nidal Hasan</title>
 		<link>https://www.globalresearch.ca/execution-nidal-hasan/5947539</link>
@@ -506,6 +508,6 @@ xmlns:googleplay="http://www.google.com/schemas/play-podcasts/1.0/play-podcasts.
 ]]></description>
 		<wfw:commentRss>https://www.globalresearch.ca/execution-nidal-hasan/5947539/feed</wfw:commentRss>
 		<slash:comments>0</slash:comments>
-		</item>
+	<post-id xmlns="com-wordpress:feed-additions:1">5947539</post-id>	</item>
 	</channel>
 </rss>
