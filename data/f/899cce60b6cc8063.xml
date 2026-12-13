@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>urn:uuid:5b5c8d6d-a32f-4621-8f96-5caa114f82f7</id>
     <title/>
-    <updated>2026-12-13T07:00:00.000Z</updated>
+    <updated>2026-12-13T09:00:00.000Z</updated>
     <generator>Heise - Content</generator>
     <author>
         <name>Telepolis</name>
@@ -10,6 +10,15 @@
     </author>
     <link rel="alternate" href="https://www.telepolis.de/feed.xml"/>
     <rights>Copyright (c) Heise Medien</rights>
+    <entry>
+        <title type="html"><![CDATA[Digitaler Staat unter Beschuss – das Eingeständnis der eigenen Hilflosigkeit]]></title>
+        <id>urn:bid:5217041</id>
+        <link href="https://www.telepolis.de/article/Digitaler-Staat-unter-Beschuss-das-Eingestaendnis-der-eigenen-Hilflosigkeit-11555612.html"/>
+        <updated>2026-12-13T09:00:00.000Z</updated>
+        <summary type="html"><![CDATA[Seit über sechs Tagen sind Hacker im griechischen Staatssystem aktiv. Die Regierung beschwichtigt, die Experten warnen. Was haben die Hacker bereits erbeutet?]]></summary>
+        <content type="html"><![CDATA[<section><a href="https://www.telepolis.de/article/Digitaler-Staat-unter-Beschuss-das-Eingestaendnis-der-eigenen-Hilflosigkeit-11555612.html"><img src="https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/1/7/0/4/1/griechenland-pacman-01-279df0503a13030f.gif?height=300&amp;org_if_sml=1&amp;q=75" alt="Pacman auf griechischer Flagge"/></a><p>Seit über sechs Tagen sind Hacker im griechischen Staatssystem aktiv. Die Regierung beschwichtigt, die Experten warnen. Was haben die Hacker bereits erbeutet?</p></section>]]></content>
+        <published>2026-12-13T09:00:00.000Z</published>
+    </entry>
     <entry>
         <title type="html"><![CDATA[US-Wähler setzen im Umgang mit China auf Zusammenarbeit]]></title>
         <id>urn:bid:5215249</id>
@@ -900,14 +909,5 @@
         <summary type="html"><![CDATA[Ukrainische Drohnenboote versenkten eine russische Korvette in Libyen. Laut „Times“-Analyst Galeotti könnte dahinter ein Kalkül stecken.]]></summary>
         <content type="html"><![CDATA[<section><a href="https://www.telepolis.de/article/Ukraine-Angriff-vor-Bengasi-Will-Kiew-Europa-in-den-Krieg-ziehen-11541826.html"><img src="https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/1/0/0/4/6/shutterstock_2676024747-c437dd1b19d8210b.jpeg?height=300&amp;org_if_sml=1&amp;q=75" alt="Wolodymyr Selenskyj steht an einem Rednerpult mit Mikrofonen, flankiert von Flaggen."/></a><p>Ukrainische Drohnenboote versenkten eine russische Korvette in Libyen. Laut „Times“-Analyst Galeotti könnte dahinter ein Kalkül stecken.</p></section>]]></content>
         <published>2026-11-29T14:20:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Peking lässt den Yuan aufwerten und steuert dabei das Tempo]]></title>
-        <id>urn:bid:5209954</id>
-        <link href="https://www.telepolis.de/article/Peking-laesst-den-Yuan-aufwerten-und-steuert-dabei-das-Tempo-11541642.html"/>
-        <updated>2026-11-29T13:00:00.000Z</updated>
-        <summary type="html"><![CDATA[Die chinesische Zentralbank erlaubt eine deutliche Aufwertung des Yuan. Das hilft, internationale Kritik zu dämpfen und eine Alternative zum Dollar aufzubauen.]]></summary>
-        <content type="html"><![CDATA[<section><a href="https://www.telepolis.de/article/Peking-laesst-den-Yuan-aufwerten-und-steuert-dabei-das-Tempo-11541642.html"><img src="https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/0/9/9/5/4/Frame_China__cropped-450e21e414d8427b.jpeg?height=300&amp;org_if_sml=1&amp;q=75" alt="Eine Schlaterbeamtin zählt chinesische Geldscheine"/></a><p>Die chinesische Zentralbank erlaubt eine deutliche Aufwertung des Yuan. Das hilft, internationale Kritik zu dämpfen und eine Alternative zum Dollar aufzubauen.</p></section>]]></content>
-        <published>2026-11-29T13:00:00.000Z</published>
     </entry>
 </feed>

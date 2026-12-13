@@ -12,7 +12,7 @@
 	<atom:link href="https://off-guardian.org/feed/" rel="self" type="application/rss+xml" />
 	<link>https://off-guardian.org</link>
 	<description>because facts really should be sacred</description>
-	<lastBuildDate>Sat, 12 Dec 2026 16:17:32 +0000</lastBuildDate>
+	<lastBuildDate>Sun, 13 Dec 2026 09:27:04 +0000</lastBuildDate>
 	<language>en-US</language>
 	<sy:updatePeriod>
 	hourly	</sy:updatePeriod>
@@ -36,6 +36,7 @@
 		<pubDate>Sun, 13 Dec 2026 04:00:07 +0000</pubDate>
 				<category><![CDATA[Arts & Entertainment]]></category>
 		<category><![CDATA[Film & Television]]></category>
+		<category><![CDATA[FP Top 2]]></category>
 		<category><![CDATA[JFK]]></category>
 		<category><![CDATA[latest]]></category>
 		<category><![CDATA[Reviews]]></category>
@@ -52,7 +53,7 @@
 					<description><![CDATA[Martin McDonagh’s fascinating and important new film, Wild Horse Nine, is widely called a “dark or black comedy.” It is not that. It is comedic tragedy. It is the story of two CIA agents on assignment in Santiago, Chile in 1973, played brilliantly by John Malkovich (Chris) and Sam Rockwell (Lee) – such resonant names! &#8230;]]></description>
 		
 					<wfw:commentRss>https://off-guardian.org/2026/12/13/wild-horse-nine-and-heads/feed/</wfw:commentRss>
-			<slash:comments>5</slash:comments>
+			<slash:comments>6</slash:comments>
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">104144</post-id>	</item>
@@ -72,7 +73,7 @@
 					<description><![CDATA[Hi all. As promised here is an update on our progress in avoiding a paywall next year. The response has been amazing  and right now I can say that if every month was as good as the last few weeks (since Nov 29) we&#8217;d have no need for a paywall. Of course that&#8217;s a big &#8230;]]></description>
 		
 					<wfw:commentRss>https://off-guardian.org/2026/12/12/offg-funding-update/feed/</wfw:commentRss>
-			<slash:comments>5</slash:comments>
+			<slash:comments>6</slash:comments>
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">104145</post-id>	</item>
@@ -162,7 +163,7 @@
 					<description><![CDATA[Yesterday the UK&#8217;s Parliament published the regulations governing the &#8220;social media ban&#8221;, which will come into force on the 26th May of next year. From that date Meta, X, TikTok, BlueSky, Discord and perhaps as many as two hundred further platforms will be required to apply &#8220;vigorous&#8221; age verification checks to ensure nobody under 16 &#8230;]]></description>
 		
 					<wfw:commentRss>https://off-guardian.org/2026/12/09/uk-publishes-social-media-ban-regulations-digital-id-looms/feed/</wfw:commentRss>
-			<slash:comments>33</slash:comments>
+			<slash:comments>34</slash:comments>
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">104107</post-id>	</item>
@@ -246,5 +247,5 @@ Performance optimized by W3 Total Cache. Learn more: https://www.boldgrid.com/w3
 
 Page Caching using Disk: Enhanced (Response sets a cookie or cart token) 
 
-Served from: off-guardian.org @ 2026-12-13 08:58:26 by W3 Total Cache
+Served from: off-guardian.org @ 2026-12-13 10:28:29 by W3 Total Cache
 -->
