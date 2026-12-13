@@ -15,7 +15,7 @@ xmlns:rawvoice="https://blubrry.com/developer/rawvoice-rss/"
 	<atom:link href="https://libertarianinstitute.org/feed/?paged=2" rel="self" type="application/rss+xml" />
 	<link>https://libertarianinstitute.org</link>
 	<description>Whatever it is, we&#039;re against it.</description>
-	<lastBuildDate>Thu, 19 Nov 2026 06:19:48 +0000</lastBuildDate>
+	<lastBuildDate>Thu, 19 Nov 2026 17:04:14 +0000</lastBuildDate>
 	<language>en-US</language>
 	<sy:updatePeriod>
 	hourly	</sy:updatePeriod>
@@ -54,6 +54,30 @@ xmlns:rawvoice="https://blubrry.com/developer/rawvoice-rss/"
 	<itunes:category text="News" />
 	<podcast:podping usesPodping="true" />
 	<item>
+		<title>The Kyle Anzalone Show: Is Thomas Massie the Future of the Antiwar Right?</title>
+		<link>https://libertarianinstitute.org/blog/the-kyle-anzalone-show-is-thomas-massie-the-future-of-the-antiwar-right/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=the-kyle-anzalone-show-is-thomas-massie-the-future-of-the-antiwar-right</link>
+		
+		<dc:creator><![CDATA[Kyle Anzalone]]></dc:creator>
+		<pubDate>Thu, 19 Nov 2026 17:04:14 +0000</pubDate>
+				<category><![CDATA[Blog]]></category>
+		<category><![CDATA[The Kyle Anzalone Show]]></category>
+		<guid isPermaLink="false">https://libertarianinstitute.org/?p=308874</guid>
+
+					<description><![CDATA[A nationwide FAA ground stop drops right as we’re going live, then a national radar outage report follows and the questions start flying. We walk through what’s known, what isn’t, and why the “cyberattack” angle spreads so fast whenever US critical infrastructure wobbles. We also dig into a more mundane but plausibly scarier explanation: a [&#8230;]]]></description>
+										<content:encoded><![CDATA[<p>A nationwide FAA ground stop drops right as we’re going live, then a national radar outage report follows and the questions start flying. We walk through what’s known, what isn’t, and why the “cyberattack” angle spreads so fast whenever US critical infrastructure wobbles. We also dig into a more mundane but plausibly scarier explanation: a patchwork air traffic control system colliding with a new FAA modernization push, including AI driven tools meant to manage routing across the national airspace. When government systems fail in public, trust fails with them.<iframe title="2028: Is Thomas Massie the Future of the Antiwar Right?" src="https://www.youtube.com/embed/A9QyDUrfcRQ" width="946" height="532" frameborder="0" allowfullscreen="allowfullscreen"></iframe></p>
+<p>From there, we shift to Ukraine and the politics of money. We react to Emmanuel Macron’s claim that there is no more US support for Ukraine, and we push back with the argument that Americans have already carried a massive share of the burden while Europe struggles to meet new funding demands. We connect that to the midterm results and the broader public mood: voters are not asking for more foreign commitments, and leaders who misread that signal could accelerate backlash against NATO and the entire Ukraine aid project.</p>
+<p>Then we get into the war that keeps pulling everything else into its orbit: Iran. We break down reported Iranian strikes on US-linked assets, Trump’s interview comments, and the moment where he effectively says the mission is about protecting Israel and the region’s investors. We also talk sustainability, including the strain of extended carrier deployments, the risk of escalation driven by shaky intelligence claims, and the reality of blowback, including the possibility that future conflict shows up as cyber disruption at home.</p>
+<p>If you like sharp analysis that connects foreign policy, domestic politics, and breaking news without pretending the official story is automatically true, subscribe, share the episode, and leave a review so more people can find the show.</p>
+]]></content:encoded>
+					
+		
+				<enclosure url="https://stream.redcircle.com/episodes/b696b377-8b1f-4a68-9e32-2c0c828769c4/stream.mp3" length="40782273" type="audio/mpeg" />
+
+				<itunes:episodeType>full</itunes:episodeType>
+		<itunes:explicit>false</itunes:explicit>
+		<itunes:duration>42:29</itunes:duration>
+	</item>
+		<item>
 		<title>Rand Paul&#8217;s 2028 Pitch: Pro-Trade and Anti-War</title>
 		<link>https://libertarianinstitute.org/articles/rand-pauls-2028-pitch-pro-trade-and-anti-war/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=rand-pauls-2028-pitch-pro-trade-and-anti-war</link>
 		
@@ -3110,30 +3134,6 @@ Thank you @elonmusk for dragging this into the light. The grift is over.</p>
 					
 		
 				<enclosure url="https://stream.redcircle.com/episodes/bd087532-e122-4130-9f20-5e39310c4609/stream.mp3" length="5242880" type="audio/mpeg" />
-
-				<itunes:episodeType>full</itunes:episodeType>
-		<itunes:explicit>false</itunes:explicit>
-	</item>
-		<item>
-		<title>The Kyle Anzalone Show guest Kelley Vlahos: Does Trump Know the American People Are Done</title>
-		<link>https://libertarianinstitute.org/blog/the-kyle-anzalone-show-guest-kelley-vlahos-does-trump-know-the-american-people-are-done/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=the-kyle-anzalone-show-guest-kelley-vlahos-does-trump-know-the-american-people-are-done</link>
-		
-		<dc:creator><![CDATA[Kyle Anzalone]]></dc:creator>
-		<pubDate>Thu, 29 Oct 2026 22:15:40 +0000</pubDate>
-				<category><![CDATA[Blog]]></category>
-		<category><![CDATA[The Kyle Anzalone Show]]></category>
-		<guid isPermaLink="false">https://libertarianinstitute.org/?p=308473</guid>
-
-					<description><![CDATA[A citywide Russia Ukraine ceasefire tied to a Melania Trump backchannel sounds absurd on its face, which is exactly why it’s worth taking seriously. We walk through what’s actually being reported, why a humanitarian corridor can still count as a diplomatic breakthrough, and how even “small” agreements test whether Moscow and Kyiv can coordinate anything [&#8230;]]]></description>
-										<content:encoded><![CDATA[<p>A citywide Russia Ukraine ceasefire tied to a Melania Trump backchannel sounds absurd on its face, which is exactly why it’s worth taking seriously. We walk through what’s actually being reported, why a humanitarian corridor can still count as a diplomatic breakthrough, and how even “small” agreements test whether Moscow and Kyiv can coordinate anything at all after years of grinding war.</p>
-<p><iframe title="Kelley Vlahos: Does Trump Know the American People Are Done with His Bull Sh!t ?" src="https://www.youtube.com/embed/weCwg6Sa5DE" width="927" height="521" frameborder="0" allowfullscreen="allowfullscreen"></iframe></p>
-<p>From there, we get into the story that won’t die: did Ukraine lose access to Starlink, Starshield, or neither, and who made the call? We talk about why the distinction matters, how satellite connectivity shapes drone warfare and escalation, and what the conflicting statements reveal about an unsteady US posture. If Washington wants leverage, clarity matters. If Washington is flailing, allies pay the price.</p>
-<p>We also dig into the Iran track, including the argument that the memorandum of understanding functioned more like a delay tactic than a real path to peace. We connect that to energy markets, tanker attacks, the Strait of Hormuz, alternative shipping corridors, and the uncomfortable reality that “take the oil” is a slogan, not a strategy. The big question we keep coming back to is simple: if diplomacy loses credibility and oil pressure rises, does the US reach for another round of strikes even though air power can’t bomb a political problem into submission?</p>
-<p>We close with the domestic politics angle, including Trump’s “jihadist” smear against a Michigan Senate candidate and what fear based messaging says about the midterm environment. If you care about realist foreign policy, antiwar analysis, and how elections shape war decisions, hit subscribe, share the episode, and leave a review so more people can find the show.</p>
-]]></content:encoded>
-					
-		
-				<enclosure url="https://stream.redcircle.com/episodes/7a8d74cf-673b-4198-a45f-a3fc4e20f45f/stream.mp3" length="5242880" type="audio/mpeg" />
 
 				<itunes:episodeType>full</itunes:episodeType>
 		<itunes:explicit>false</itunes:explicit>
