@@ -15,7 +15,7 @@ xmlns:rawvoice="https://blubrry.com/developer/rawvoice-rss/"
 	<atom:link href="https://corbettreport.com/feed/?paged=2" rel="self" type="application/rss+xml" />
 	<link>https://corbettreport.com</link>
 	<description>Open Source Intelligence News</description>
-	<lastBuildDate>Thu, 19 Nov 2026 23:32:58 +0000</lastBuildDate>
+	<lastBuildDate>Sat, 21 Nov 2026 00:23:48 +0000</lastBuildDate>
 	<language>en-US</language>
 	<sy:updatePeriod>
 	hourly	</sy:updatePeriod>
@@ -48,6 +48,32 @@ xmlns:rawvoice="https://blubrry.com/developer/rawvoice-rss/"
 	</image>
 	<podcast:podping usesPodping="true" />
 	<item>
+		<title>Interview 2045 &#8211; EVERYTHING is Being Hacked! (NWNW #644)</title>
+		<link>https://corbettreport.com/nwnw644/</link>
+					<comments>https://corbettreport.com/nwnw644/#comments</comments>
+		
+		<dc:creator><![CDATA[Corbett]]></dc:creator>
+		<pubDate>Thu, 19 Nov 2026 21:37:14 +0000</pubDate>
+				<category><![CDATA[Interviews]]></category>
+		<category><![CDATA[NWNW]]></category>
+		<category><![CDATA[Videos]]></category>
+		<category><![CDATA[ai]]></category>
+		<category><![CDATA[bill gates]]></category>
+		<category><![CDATA[cyberwar]]></category>
+		<category><![CDATA[virtual flag]]></category>
+		<guid isPermaLink="false">https://corbettreport.com/?p=278386</guid>
+
+					<description><![CDATA[This week on New World Next Week: everything is being hacked as Dr. Bill warns of AI deaths; APEC is underway as Yalta 2.0 takes shape; and some good news for a change.]]></description>
+		
+					<wfw:commentRss>https://corbettreport.com/nwnw644/feed/</wfw:commentRss>
+			<slash:comments>29</slash:comments>
+		
+				<enclosure url="https://www.corbettreport.com/mp3/2026-11-19_James_Evan_Pilato.mp3" length="19639742" type="audio/mpeg" />
+
+				<itunes:episodeType>full</itunes:episodeType>
+		<itunes:duration>22:07</itunes:duration>
+	</item>
+		<item>
 		<title>Episode 511 &#8211; From Jensen Huang to WWIII (in 3 Easy Steps!)</title>
 		<link>https://corbettreport.com/from-jensen-huang-to-wwiii/</link>
 					<comments>https://corbettreport.com/from-jensen-huang-to-wwiii/#comments</comments>
@@ -239,29 +265,5 @@ xmlns:rawvoice="https://blubrry.com/developer/rawvoice-rss/"
 		
 		
 			</item>
-		<item>
-		<title>Interview 2042 &#8211; Sunday(?) Update Covers the Trial of Bill Gates</title>
-		<link>https://corbettreport.com/sundayupdate3/</link>
-					<comments>https://corbettreport.com/sundayupdate3/#comments</comments>
-		
-		<dc:creator><![CDATA[Corbett]]></dc:creator>
-		<pubDate>Fri, 30 Oct 2026 10:09:23 +0000</pubDate>
-				<category><![CDATA[Interviews]]></category>
-		<category><![CDATA[Videos]]></category>
-		<category><![CDATA[bill gates]]></category>
-		<category><![CDATA[canada]]></category>
-		<category><![CDATA[vaccines]]></category>
-		<guid isPermaLink="false">https://corbettreport.com/?p=278162</guid>
-
-					<description><![CDATA[This week on Sunday(?) Update: a Dutch civil case puts the COVID criminals on trial...kind of]]></description>
-		
-					<wfw:commentRss>https://corbettreport.com/sundayupdate3/feed/</wfw:commentRss>
-			<slash:comments>39</slash:comments>
-		
-				<enclosure url="https://www.corbettreport.com/mp3/2026-10-30_Sunday_Update.mp3" length="8600046" type="audio/mpeg" />
-
-				<itunes:episodeType>full</itunes:episodeType>
-		<itunes:duration>9:50</itunes:duration>
-	</item>
 	</channel>
 </rss>

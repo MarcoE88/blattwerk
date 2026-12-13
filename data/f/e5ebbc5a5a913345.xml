@@ -15,7 +15,7 @@ xmlns:rawvoice="https://blubrry.com/developer/rawvoice-rss/"
 	<atom:link href="https://corbettreport.com/feed/?paged=3" rel="self" type="application/rss+xml" />
 	<link>https://corbettreport.com</link>
 	<description>Open Source Intelligence News</description>
-	<lastBuildDate>Fri, 30 Oct 2026 10:07:08 +0000</lastBuildDate>
+	<lastBuildDate>Thu, 12 Nov 2026 22:13:03 +0000</lastBuildDate>
 	<language>en-US</language>
 	<sy:updatePeriod>
 	hourly	</sy:updatePeriod>
@@ -48,6 +48,30 @@ xmlns:rawvoice="https://blubrry.com/developer/rawvoice-rss/"
 	</image>
 	<podcast:podping usesPodping="true" />
 	<item>
+		<title>Interview 2042 &#8211; Sunday(?) Update Covers the Trial of Bill Gates</title>
+		<link>https://corbettreport.com/sundayupdate3/</link>
+					<comments>https://corbettreport.com/sundayupdate3/#comments</comments>
+		
+		<dc:creator><![CDATA[Corbett]]></dc:creator>
+		<pubDate>Fri, 30 Oct 2026 10:09:23 +0000</pubDate>
+				<category><![CDATA[Interviews]]></category>
+		<category><![CDATA[Videos]]></category>
+		<category><![CDATA[bill gates]]></category>
+		<category><![CDATA[canada]]></category>
+		<category><![CDATA[vaccines]]></category>
+		<guid isPermaLink="false">https://corbettreport.com/?p=278162</guid>
+
+					<description><![CDATA[This week on Sunday(?) Update: a Dutch civil case puts the COVID criminals on trial...kind of]]></description>
+		
+					<wfw:commentRss>https://corbettreport.com/sundayupdate3/feed/</wfw:commentRss>
+			<slash:comments>39</slash:comments>
+		
+				<enclosure url="https://www.corbettreport.com/mp3/2026-10-30_Sunday_Update.mp3" length="8600046" type="audio/mpeg" />
+
+				<itunes:episodeType>full</itunes:episodeType>
+		<itunes:duration>9:50</itunes:duration>
+	</item>
+		<item>
 		<title>Episode 510 &#8211; No, War is NOT Good For the Economy</title>
 		<link>https://corbettreport.com/no-war-is-not-good-for-the-economy/</link>
 					<comments>https://corbettreport.com/no-war-is-not-good-for-the-economy/#comments</comments>
@@ -243,29 +267,6 @@ xmlns:rawvoice="https://blubrry.com/developer/rawvoice-rss/"
 
 				<itunes:episodeType>full</itunes:episodeType>
 		<itunes:duration>24:38</itunes:duration>
-	</item>
-		<item>
-		<title>Interview 2039 &#8211; The &#8220;Rogue AI&#8221; Psyop on the IMA Roundtable</title>
-		<link>https://corbettreport.com/the-rogue-ai-psyop-on-the-ima-roundtable/</link>
-					<comments>https://corbettreport.com/the-rogue-ai-psyop-on-the-ima-roundtable/#comments</comments>
-		
-		<dc:creator><![CDATA[Corbett]]></dc:creator>
-		<pubDate>Tue, 06 Oct 2026 13:40:43 +0000</pubDate>
-				<category><![CDATA[Interviews]]></category>
-		<category><![CDATA[Videos]]></category>
-		<category><![CDATA[ai]]></category>
-		<category><![CDATA[ima]]></category>
-		<guid isPermaLink="false">https://corbettreport.com/?p=277938</guid>
-
-					<description><![CDATA[What is the rogue AI narrative? Are we being placed into a false binary? And are we summoning the daemon with this new technology?]]></description>
-		
-					<wfw:commentRss>https://corbettreport.com/the-rogue-ai-psyop-on-the-ima-roundtable/feed/</wfw:commentRss>
-			<slash:comments>30</slash:comments>
-		
-				<enclosure url="https://www.corbettreport.com/mp3/2026-10-06_IMA_Rogue_AI.mp3" length="57877197" type="audio/mpeg" />
-
-				<itunes:episodeType>full</itunes:episodeType>
-		<itunes:duration>1:04:25</itunes:duration>
 	</item>
 	</channel>
 </rss>
