@@ -30,7 +30,7 @@
 <site xmlns="com-wordpress:feed-additions:1">161910464</site>	<item>
 		<title>Wild Horse Nine and Heads</title>
 		<link>https://off-guardian.org/2026/12/13/wild-horse-nine-and-heads/</link>
-					<comments>https://off-guardian.org/2026/12/13/wild-horse-nine-and-heads/#respond</comments>
+					<comments>https://off-guardian.org/2026/12/13/wild-horse-nine-and-heads/#comments</comments>
 		
 		<dc:creator><![CDATA[ADMIN TEAM]]></dc:creator>
 		<pubDate>Sun, 13 Dec 2026 04:00:07 +0000</pubDate>
@@ -52,7 +52,7 @@
 					<description><![CDATA[Martin McDonagh’s fascinating and important new film, Wild Horse Nine, is widely called a “dark or black comedy.” It is not that. It is comedic tragedy. It is the story of two CIA agents on assignment in Santiago, Chile in 1973, played brilliantly by John Malkovich (Chris) and Sam Rockwell (Lee) – such resonant names! &#8230;]]></description>
 		
 					<wfw:commentRss>https://off-guardian.org/2026/12/13/wild-horse-nine-and-heads/feed/</wfw:commentRss>
-			<slash:comments>0</slash:comments>
+			<slash:comments>1</slash:comments>
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">104144</post-id>	</item>
@@ -116,7 +116,7 @@
 					<description><![CDATA[David Haggith of The Daily Doom analyzes the escalating frequency of major technological disruptions, which he terms “cybergeddon.” He argues that these recurring digital failures, ranging from compromised government agencies to strained banking systems, are not mere routine maintenance issues. The discussion highlights how influential figures like Bill Gates and organizations like WEF leverage these &#8230;]]></description>
 		
 					<wfw:commentRss>https://off-guardian.org/2026/12/11/watch-cybergeddon-everything-bubble-ai-gods-war-fascism/feed/</wfw:commentRss>
-			<slash:comments>21</slash:comments>
+			<slash:comments>22</slash:comments>
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">104135</post-id>	</item>
@@ -246,5 +246,5 @@ Performance optimized by W3 Total Cache. Learn more: https://www.boldgrid.com/w3
 
 Page Caching using Disk: Enhanced (Response sets a cookie or cart token) 
 
-Served from: off-guardian.org @ 2026-12-13 04:50:11 by W3 Total Cache
+Served from: off-guardian.org @ 2026-12-13 07:02:47 by W3 Total Cache
 -->
