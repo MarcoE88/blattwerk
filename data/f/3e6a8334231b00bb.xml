@@ -12,7 +12,7 @@
 	<atom:link href="https://news.antiwar.com/feed/" rel="self" type="application/rss+xml" />
 	<link>https://news.antiwar.com</link>
 	<description>Original and up-to-date news</description>
-	<lastBuildDate>Thu, 10 Dec 2026 23:17:26 +0000</lastBuildDate>
+	<lastBuildDate>Sun, 13 Dec 2026 18:05:23 +0000</lastBuildDate>
 	<language>en-US</language>
 	<sy:updatePeriod>
 	hourly	</sy:updatePeriod>
@@ -20,6 +20,24 @@
 	1	</sy:updateFrequency>
 	<generator>https://wordpress.org/?v=7.2</generator>
 <site xmlns="com-wordpress:feed-additions:1">63342337</site>	<item>
+		<title>At Least 27 Palestinians Killed by the Israeli Military in Gaza Since Eisenkot Took Power</title>
+		<link>https://news.antiwar.com/2026/12/13/at-least-27-palestinians-killed-by-the-israeli-military-in-gaza-since-eisenkot-took-power/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=at-least-27-palestinians-killed-by-the-israeli-military-in-gaza-since-eisenkot-took-power</link>
+					<comments>https://news.antiwar.com/2026/12/13/at-least-27-palestinians-killed-by-the-israeli-military-in-gaza-since-eisenkot-took-power/#respond</comments>
+		
+		<dc:creator><![CDATA[Dave DeCamp]]></dc:creator>
+		<pubDate>Sun, 13 Dec 2026 18:05:13 +0000</pubDate>
+				<category><![CDATA[News]]></category>
+		<category><![CDATA[Gaza]]></category>
+		<guid isPermaLink="false">https://news.antiwar.com/?p=177851</guid>
+
+					<description><![CDATA[Israeli attacks in Gaza have killed at least 27 Palestinians since Israeli Prime Minister Gadi Eisenkot took power on the night of December 10, as Israeli media has reported that he&#8217;s ordered the continuation of former Prime Minister Benjamin Netanyahu&#8217;s Gaza policy. Israeli strikes and gunfire in Gaza on Friday, Eisenkot&#8217;s first full day in [&#8230;]]]></description>
+		
+					<wfw:commentRss>https://news.antiwar.com/2026/12/13/at-least-27-palestinians-killed-by-the-israeli-military-in-gaza-since-eisenkot-took-power/feed/</wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">177851</post-id>	</item>
+		<item>
 		<title>House Passes Iran War Powers Resolution for Fourth Time</title>
 		<link>https://news.antiwar.com/2026/12/10/house-passes-iran-war-powers-resolution-for-fourth-time/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=house-passes-iran-war-powers-resolution-for-fourth-time</link>
 					<comments>https://news.antiwar.com/2026/12/10/house-passes-iran-war-powers-resolution-for-fourth-time/#comments</comments>
@@ -51,7 +69,7 @@
 					<description><![CDATA[Gadi Eisenkot, a retired IDF general and the head of Israel&#8217;s Yashar party, was sworn in as the new Israeli prime minister on Thursday night, ousting Benjamin Netanyahu, who now leads the opposition. Ahead of the confidence vote, Eisenkot declared that Iran still &#8220;poses a very grave threat&#8221; to the state of Israel, a speech [&#8230;]]]></description>
 		
 					<wfw:commentRss>https://news.antiwar.com/2026/12/10/eisenkot-sworn-in-as-israeli-prime-minister-after-declaring-iran-still-poses-a-very-grave-threat/feed/</wfw:commentRss>
-			<slash:comments>93</slash:comments>
+			<slash:comments>102</slash:comments>
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">177843</post-id>	</item>
@@ -146,7 +164,7 @@
 					<description><![CDATA[The Israeli military shot and killed a three-year-old boy in Gaza on Thursday, marking the second day in a row that the IDF killed a young child in the Strip as part of its daily violations of the US-backed ceasefire deal. Witnesses told the Anadolu Agency that the boy, Mustafa Saber al-Shishi, was hit by [&#8230;]]]></description>
 		
 					<wfw:commentRss>https://news.antiwar.com/2026/12/10/israeli-forces-shoot-and-kill-three-year-old-boy-in-gaza/feed/</wfw:commentRss>
-			<slash:comments>32</slash:comments>
+			<slash:comments>34</slash:comments>
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">177824</post-id>	</item>
@@ -186,23 +204,5 @@
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">177810</post-id>	</item>
-		<item>
-		<title>House Passes Government Funding Bill That Doesn&#8217;t Restrict Iran War</title>
-		<link>https://news.antiwar.com/2026/12/09/house-passes-government-funding-bill-that-doesnt-restrict-iran-war/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=house-passes-government-funding-bill-that-doesnt-restrict-iran-war</link>
-					<comments>https://news.antiwar.com/2026/12/09/house-passes-government-funding-bill-that-doesnt-restrict-iran-war/#comments</comments>
-		
-		<dc:creator><![CDATA[Dave DeCamp]]></dc:creator>
-		<pubDate>Wed, 09 Dec 2026 21:24:29 +0000</pubDate>
-				<category><![CDATA[News]]></category>
-		<category><![CDATA[Iran]]></category>
-		<guid isPermaLink="false">https://news.antiwar.com/?p=177802</guid>
-
-					<description><![CDATA[The House on Wednesday passed a continuing resolution to fund the government into late March that doesn&#8217;t include any restrictions on President Trump&#8217;s war with Iran despite the overwhelming public opposition to the conflict. It&#8217;s unclear if the bill will make it through the Senate, as GOP senators are looking for a larger funding package [&#8230;]]]></description>
-		
-					<wfw:commentRss>https://news.antiwar.com/2026/12/09/house-passes-government-funding-bill-that-doesnt-restrict-iran-war/feed/</wfw:commentRss>
-			<slash:comments>35</slash:comments>
-		
-		
-		<post-id xmlns="com-wordpress:feed-additions:1">177802</post-id>	</item>
 	</channel>
 </rss>
