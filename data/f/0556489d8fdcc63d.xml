@@ -28,6 +28,35 @@
 	<height>32</height>
 </image> 
 <site xmlns="com-wordpress:feed-additions:1">161910464</site>	<item>
+		<title>AI Hacking Pandemic &#038; the Benefits of &#8220;Cyber War&#8221;</title>
+		<link>https://off-guardian.org/2026/11/30/ai-hacking-pandemic-the-benefits-of-cyber-war/</link>
+					<comments>https://off-guardian.org/2026/11/30/ai-hacking-pandemic-the-benefits-of-cyber-war/#comments</comments>
+		
+		<dc:creator><![CDATA[Kit Knightly]]></dc:creator>
+		<pubDate>Mon, 30 Nov 2026 19:00:29 +0000</pubDate>
+				<category><![CDATA[AI]]></category>
+		<category><![CDATA[FP Top 2]]></category>
+		<category><![CDATA[latest]]></category>
+		<category><![CDATA["Ian McKenzie"]]></category>
+		<category><![CDATA[AllState]]></category>
+		<category><![CDATA[Andy Bunrham]]></category>
+		<category><![CDATA[cyber war]]></category>
+		<category><![CDATA[Ghana]]></category>
+		<category><![CDATA[hacking]]></category>
+		<category><![CDATA[Iran]]></category>
+		<category><![CDATA[Israel]]></category>
+		<category><![CDATA[Japan]]></category>
+		<category><![CDATA[rationing]]></category>
+		<guid isPermaLink="false">https://off-guardian.org/?p=103943</guid>
+
+					<description><![CDATA[We&#8217;re now three parts into the global saga of &#8220;cybercrime&#8221; and &#8220;AI assisted hacking&#8221;, and it doesn&#8217;t look like it&#8217;s going away any time soon. The incidents continue to pile up as, even as the story is developing in two different directions &#8211; the alleged dangers of &#8221; unregulated AI&#8221; and what&#8217;s being presented as &#8230;]]></description>
+		
+					<wfw:commentRss>https://off-guardian.org/2026/11/30/ai-hacking-pandemic-the-benefits-of-cyber-war/feed/</wfw:commentRss>
+			<slash:comments>65</slash:comments>
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">103943</post-id>	</item>
+		<item>
 		<title>The Future of OffG&#8230;</title>
 		<link>https://off-guardian.org/2026/11/29/the-future-of-offg/</link>
 					<comments>https://off-guardian.org/2026/11/29/the-future-of-offg/#comments</comments>
@@ -239,30 +268,6 @@
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">103844</post-id>	</item>
-		<item>
-		<title>Forming a Universal Truth Movement &#8211; Part 2</title>
-		<link>https://off-guardian.org/2026/11/23/forming-a-universal-truth-movement-part-2/</link>
-					<comments>https://off-guardian.org/2026/11/23/forming-a-universal-truth-movement-part-2/#comments</comments>
-		
-		<dc:creator><![CDATA[ADMIN TEAM]]></dc:creator>
-		<pubDate>Mon, 23 Nov 2026 16:00:38 +0000</pubDate>
-				<category><![CDATA[Iain Davis]]></category>
-		<category><![CDATA[latest]]></category>
-		<category><![CDATA[9/11]]></category>
-		<category><![CDATA[anarchy]]></category>
-		<category><![CDATA[climate change]]></category>
-		<category><![CDATA[Covid+]]></category>
-		<category><![CDATA[democracy]]></category>
-		<category><![CDATA[truth movement]]></category>
-		<guid isPermaLink="false">https://off-guardian.org/?p=103832</guid>
-
-					<description><![CDATA[In Part 1 we considered the attributes of successful movements and determined that there is currently no functioning Truth Movement (TM). We defined the Establishment and recognised that challenging the Establishment’s status quo, to some greater or lesser extent, is what movements do. Successful movements build on campaign successes and offer compelling narratives that build &#8230;]]></description>
-		
-					<wfw:commentRss>https://off-guardian.org/2026/11/23/forming-a-universal-truth-movement-part-2/feed/</wfw:commentRss>
-			<slash:comments>59</slash:comments>
-		
-		
-		<post-id xmlns="com-wordpress:feed-additions:1">103832</post-id>	</item>
 	</channel>
 </rss>
 
@@ -271,5 +276,5 @@ Performance optimized by W3 Total Cache. Learn more: https://www.boldgrid.com/w3
 
 Page Caching using Disk: Enhanced (Requested URI contains query) 
 
-Served from: off-guardian.org @ 2026-12-13 02:47:21 by W3 Total Cache
+Served from: off-guardian.org @ 2026-12-13 04:50:15 by W3 Total Cache
 -->
