@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>urn:uuid:5b5c8d6d-a32f-4621-8f96-5caa114f82f7</id>
     <title/>
-    <updated>2026-12-13T11:00:00.000Z</updated>
+    <updated>2026-12-13T13:00:00.000Z</updated>
     <generator>Heise - Content</generator>
     <author>
         <name>Telepolis</name>
@@ -11,12 +11,21 @@
     <link rel="alternate" href="https://www.telepolis.de/feed.xml"/>
     <rights>Copyright (c) Heise Medien</rights>
     <entry>
+        <title type="html"><![CDATA[KI-Steuer: Token zur Rettung des Sozialstaats]]></title>
+        <id>urn:bid:5216333</id>
+        <link href="https://www.telepolis.de/article/KI-Steuer-Token-zur-Rettung-des-Sozialstaats-11554217.html"/>
+        <updated>2026-12-13T13:00:00.000Z</updated>
+        <summary type="html"><![CDATA[Wenn Maschinen Arbeit übernehmen, fehlen Lohnsteuer und Sozialbeiträge. Selbst Bill Gates will gegensteuern. Welche Vorschläge derzeit im Raum stehen.]]></summary>
+        <content type="html"><![CDATA[<section><a href="https://www.telepolis.de/article/KI-Steuer-Token-zur-Rettung-des-Sozialstaats-11554217.html"><img src="https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/1/6/3/3/3/Beisszange-2-F-2-53dc88148d238e1c.jpeg?height=300&amp;org_if_sml=1&amp;q=75" alt="Beißzange mit KI-Münze"/></a><p>Wenn Maschinen Arbeit übernehmen, fehlen Lohnsteuer und Sozialbeiträge. Selbst Bill Gates will gegensteuern. Welche Vorschläge derzeit im Raum stehen.</p></section>]]></content>
+        <published>2026-12-13T13:00:00.000Z</published>
+    </entry>
+    <entry>
         <title type="html"><![CDATA[„You Can See Everything“: Elizabeth Holmes schaut zurück]]></title>
         <id>urn:bid:5218596</id>
         <link href="https://www.telepolis.de/article/You-Can-See-Everything-Elizabeth-Holmes-schaut-zurueck-11558681.html"/>
         <updated>2026-12-13T11:00:00.000Z</updated>
-        <summary type="html"><![CDATA[Die Doku von Nathan Fielder und Lance Oppenheim über die Theranos-Gründerin ist ein Kinohit. Und sie löst Streit darüber aus, was man da sieht. Essay.]]></summary>
-        <content type="html"><![CDATA[<section><a href="https://www.telepolis.de/article/You-Can-See-Everything-Elizabeth-Holmes-schaut-zurueck-11558681.html"><img src="https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/1/8/5/9/6/Master_Raewel1-ae7ebb9309e9eab8.jpeg?height=300&amp;org_if_sml=1&amp;q=75" alt="Filmbild: Großaufnahme Holmes"/></a><p>Die Doku von Nathan Fielder und Lance Oppenheim über die Theranos-Gründerin ist ein Kinohit. Und sie löst Streit darüber aus, was man da sieht. Essay.</p></section>]]></content>
+        <summary type="html"><![CDATA[Die Doku von Nathan Fielder und Lance Oppenheim über die Theranos-Gründerin ist ein Kinohit. Und sie löst Streit darüber aus, was man da sieht. Ein Essay.]]></summary>
+        <content type="html"><![CDATA[<section><a href="https://www.telepolis.de/article/You-Can-See-Everything-Elizabeth-Holmes-schaut-zurueck-11558681.html"><img src="https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/1/8/5/9/6/Master_Raewel1-ae7ebb9309e9eab8.jpeg?height=300&amp;org_if_sml=1&amp;q=75" alt="Filmbild: Großaufnahme Holmes"/></a><p>Die Doku von Nathan Fielder und Lance Oppenheim über die Theranos-Gründerin ist ein Kinohit. Und sie löst Streit darüber aus, was man da sieht. Ein Essay.</p></section>]]></content>
         <published>2026-12-13T11:00:00.000Z</published>
     </entry>
     <entry>
@@ -900,14 +909,5 @@
         <summary type="html"><![CDATA[Gut 15 Prozent der Erwachsenen haben eine Angststörung. Ob hastige Schritte am Kotti einen KI-Alarm auslösen, lässt die Polizei offen.]]></summary>
         <content type="html"><![CDATA[<section><a href="https://www.telepolis.de/article/KI-Kameras-am-Kottbusser-Tor-Wer-Angst-hat-kann-schnell-verdaechtig-wirken-11539163.html"><img src="https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/0/8/7/0/0/kott-kamera-01-23ed215fa387a5c3.gif?height=300&amp;org_if_sml=1&amp;q=75" alt="Buchstaben KI mit Überwachungskamera, die verzweifelten Mann gerichtetet ist. Darüber Signet für Kriminellen mit Häkchen "/></a><p>Gut 15 Prozent der Erwachsenen haben eine Angststörung. Ob hastige Schritte am Kotti einen KI-Alarm auslösen, lässt die Polizei offen.</p></section>]]></content>
         <published>2026-11-30T07:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Palantir-Chef Karp nennt Deutschland ein Tech-Desaster und verkauft KI an Polen]]></title>
-        <id>urn:bid:5210097</id>
-        <link href="https://www.telepolis.de/article/Palantir-Chef-Karp-nennt-Deutschland-ein-Tech-Desaster-und-verkauft-KI-an-Polen-11541928.html"/>
-        <updated>2026-11-29T18:30:00.000Z</updated>
-        <summary type="html"><![CDATA[Polen verspricht, Palantir komme nicht an die Daten. Bei der Nato bedienen laut Bundeswehr Palantir-Mitarbeiter das System selbst.]]></summary>
-        <content type="html"><![CDATA[<section><a href="https://www.telepolis.de/article/Palantir-Chef-Karp-nennt-Deutschland-ein-Tech-Desaster-und-verkauft-KI-an-Polen-11541928.html"><img src="https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/1/0/0/9/7/shutterstock_2565052699-90db4d349e268397.jpeg?height=300&amp;org_if_sml=1&amp;q=75" alt="Der Firmenname Palantir an einer Glasfassade eines Gebäudes."/></a><p>Polen verspricht, Palantir komme nicht an die Daten. Bei der Nato bedienen laut Bundeswehr Palantir-Mitarbeiter das System selbst.</p></section>]]></content>
-        <published>2026-11-29T18:30:00.000Z</published>
     </entry>
 </feed>
