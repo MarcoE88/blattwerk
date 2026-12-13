@@ -12,7 +12,7 @@
 	<atom:link href="https://news.antiwar.com/feed/" rel="self" type="application/rss+xml" />
 	<link>https://news.antiwar.com</link>
 	<description>Original and up-to-date news</description>
-	<lastBuildDate>Sun, 13 Dec 2026 20:13:48 +0000</lastBuildDate>
+	<lastBuildDate>Sun, 13 Dec 2026 21:32:14 +0000</lastBuildDate>
 	<language>en-US</language>
 	<sy:updatePeriod>
 	hourly	</sy:updatePeriod>
@@ -20,6 +20,25 @@
 	1	</sy:updateFrequency>
 	<generator>https://wordpress.org/?v=7.2</generator>
 <site xmlns="com-wordpress:feed-additions:1">63342337</site>	<item>
+		<title>Saudi Strike on Civilian Home in Yemen&#8217;s Saada Kills Seven as Large-Scale Massacres Continue</title>
+		<link>https://news.antiwar.com/2026/12/13/saudi-strike-on-civilian-home-in-yemens-saada-kills-seven-as-large-scale-massacres-continue/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=saudi-strike-on-civilian-home-in-yemens-saada-kills-seven-as-large-scale-massacres-continue</link>
+					<comments>https://news.antiwar.com/2026/12/13/saudi-strike-on-civilian-home-in-yemens-saada-kills-seven-as-large-scale-massacres-continue/#respond</comments>
+		
+		<dc:creator><![CDATA[Dave DeCamp]]></dc:creator>
+		<pubDate>Sun, 13 Dec 2026 21:32:06 +0000</pubDate>
+				<category><![CDATA[News]]></category>
+		<category><![CDATA[Saudi Arabia]]></category>
+		<category><![CDATA[Yemen]]></category>
+		<guid isPermaLink="false">https://news.antiwar.com/?p=177865</guid>
+
+					<description><![CDATA[A Saudi airstrike hit a home in the Sahar District of Yemen&#8217;s northern Saada province, killing at least seven civilians, as Saudi airstrikes continue inflicting major civilian casualties. Yemen&#8217;s SABA news agency reported that the dead included an elderly man, two women, and four children, but a statement from the Sanaa-based Yemeni Health Ministry that [&#8230;]]]></description>
+		
+					<wfw:commentRss>https://news.antiwar.com/2026/12/13/saudi-strike-on-civilian-home-in-yemens-saada-kills-seven-as-large-scale-massacres-continue/feed/</wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">177865</post-id>	</item>
+		<item>
 		<title>Saudi Airstrikes in Yemen Killed 263 Civilians, Including 63 Children, in November</title>
 		<link>https://news.antiwar.com/2026/12/13/saudi-airstrikes-in-yemen-killed-263-civilians-including-63-children-in-november/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=saudi-airstrikes-in-yemen-killed-263-civilians-including-63-children-in-november</link>
 					<comments>https://news.antiwar.com/2026/12/13/saudi-airstrikes-in-yemen-killed-263-civilians-including-63-children-in-november/#respond</comments>
@@ -145,7 +164,7 @@
 					<description><![CDATA[Gadi Eisenkot, a retired IDF general and the head of Israel&#8217;s Yashar party, was sworn in as the new Israeli prime minister on Thursday night, ousting Benjamin Netanyahu, who now leads the opposition. Ahead of the confidence vote, Eisenkot declared that Iran still &#8220;poses a very grave threat&#8221; to the state of Israel, a speech [&#8230;]]]></description>
 		
 					<wfw:commentRss>https://news.antiwar.com/2026/12/10/eisenkot-sworn-in-as-israeli-prime-minister-after-declaring-iran-still-poses-a-very-grave-threat/feed/</wfw:commentRss>
-			<slash:comments>111</slash:comments>
+			<slash:comments>122</slash:comments>
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">177843</post-id>	</item>
@@ -188,23 +207,5 @@
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">177831</post-id>	</item>
-		<item>
-		<title>CENTCOM Chief Urged More Planning and Warned Things Could Get &#8216;Ugly&#8217; Before Iran War: NYT</title>
-		<link>https://news.antiwar.com/2026/12/10/centcom-chief-urged-more-planning-and-warned-things-could-get-ugly-before-iran-war-nyt/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=centcom-chief-urged-more-planning-and-warned-things-could-get-ugly-before-iran-war-nyt</link>
-					<comments>https://news.antiwar.com/2026/12/10/centcom-chief-urged-more-planning-and-warned-things-could-get-ugly-before-iran-war-nyt/#comments</comments>
-		
-		<dc:creator><![CDATA[Dave DeCamp]]></dc:creator>
-		<pubDate>Thu, 10 Dec 2026 18:58:56 +0000</pubDate>
-				<category><![CDATA[News]]></category>
-		<category><![CDATA[Iran]]></category>
-		<guid isPermaLink="false">https://news.antiwar.com/?p=177830</guid>
-
-					<description><![CDATA[The New York Times reported on Thursday night that Adm. Brad Cooper, the head of US Central Command, had warned Trump administration officials just 13 days before the US and Israel launched the war with Iran that &#8220;more rigorous planning&#8221; about what would come after the strikes was needed. The warning was sent in a [&#8230;]]]></description>
-		
-					<wfw:commentRss>https://news.antiwar.com/2026/12/10/centcom-chief-urged-more-planning-and-warned-things-could-get-ugly-before-iran-war-nyt/feed/</wfw:commentRss>
-			<slash:comments>20</slash:comments>
-		
-		
-		<post-id xmlns="com-wordpress:feed-additions:1">177830</post-id>	</item>
 	</channel>
 </rss>

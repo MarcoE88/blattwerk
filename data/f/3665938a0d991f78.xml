@@ -15,7 +15,7 @@ xmlns:rawvoice="https://blubrry.com/developer/rawvoice-rss/"
 	<atom:link href="https://libertarianinstitute.org/feed/?paged=2" rel="self" type="application/rss+xml" />
 	<link>https://libertarianinstitute.org</link>
 	<description>Whatever it is, we&#039;re against it.</description>
-	<lastBuildDate>Thu, 19 Nov 2026 17:04:14 +0000</lastBuildDate>
+	<lastBuildDate>Thu, 19 Nov 2026 18:55:42 +0000</lastBuildDate>
 	<language>en-US</language>
 	<sy:updatePeriod>
 	hourly	</sy:updatePeriod>
@@ -54,6 +54,31 @@ xmlns:rawvoice="https://blubrry.com/developer/rawvoice-rss/"
 	<itunes:category text="News" />
 	<podcast:podping usesPodping="true" />
 	<item>
+		<title>Ansar Allah Hits Riyadh&#8217;s Tallest Building</title>
+		<link>https://libertarianinstitute.org/news/ansar-allah-hits-riyadhs-tallest-building/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=ansar-allah-hits-riyadhs-tallest-building</link>
+		
+		<dc:creator><![CDATA[Kyle Anzalone]]></dc:creator>
+		<pubDate>Thu, 19 Nov 2026 18:55:42 +0000</pubDate>
+				<category><![CDATA[News]]></category>
+		<guid isPermaLink="false">https://libertarianinstitute.org/?p=308876</guid>
+
+					<description><![CDATA[A missile attack attributed to Ansar Allah caused damage to the Public Investment Fund Tower in Riyadh. Video shows a projectile slamming into the building that houses the headquarters of the Saudi sovereign wealth fund. The Saudi civil defense force confirmed the damage to the building, claiming it was debris from an interception, without reporting [&#8230;]]]></description>
+										<content:encoded><![CDATA[<p><span style="font-weight: 400;">A missile attack attributed to </span><a href="https://www.reuters.com/world/middle-east/houthi-missile-threat-towards-riyadh-causes-damage-saudi-led-coalition-says-2026-11-19/"><span style="font-weight: 400;">Ansar Allah caused</span></a><span style="font-weight: 400;"> damage to the Public Investment Fund Tower in Riyadh.</span></p>
+<p><span style="font-weight: 400;">Video shows a projectile slamming into the building that houses the headquarters of the Saudi sovereign wealth fund. The Saudi civil defense force confirmed the damage to the building, claiming it was debris from an interception, without reporting any injuries. Images show damage to several floors near one corner of the building. </span></p>
+<p><span style="font-weight: 400;">The Saudi Foreign Ministry said that Riyadh reserved the right to ​take &#8220;all necessary measures&#8221; following the attack. </span></p>
+<p><span style="font-weight: 400;">In 2014, Ansar Allah seized the capital city and took control over most populated regions in Yemen. Initially, the US worked with Ansar Allah to target Al-Qaeda in the Arabian Peninsula. However, Saudi Arabia viewed Ansar Allah&#8217;s control of Yemen as problematic. Riyadh backed a government-in-exile, which it attempted to install in power with a mass bombing campaign, a blockade, and by backing militias opposed to Ansar Allah. </span></p>
+<p><span style="font-weight: 400;">The Barack Obama administration elected to support the Saudi war to alleviate Riyadh’s concerns over the Iran Nuclear Deal. The war killed hundreds of thousands of people, caused a cholera epidemic, and the blockade resulted in widespread malnutrition among children. </span></p>
+<p><span style="font-weight: 400;">During the war, Ansar Allah developed missile and drone capabilities that were able to cause significant damage to Saudi Arabia’s energy infrastructure. While Riyadh and Sanaa agreed to a ceasefire in 2022, they have not reached an agreement to end the war. The fighting between Ansar Allah and Saudi Arabia reignited after the Saudis hit the Sanaa airport twice in July. </span></p>
+<p><span style="font-weight: 400;">Since then, Ansar Allah has conducted a massive offensive that has resulted in the capture of key cities and Yemen’s Red Sea coastline from Saudi-backed forces. Additionally, Houthi missiles and drones have done significant damage to Saudi Arabia’s energy infrastructure and threatened buildings in Riyadh. </span></p>
+<p><span style="font-weight: 400;">Saudi Arabia </span><a href="https://www.reuters.com/world/middle-east/saudis-preparing-yemen-campaign-last-well-into-2027-2026-11-18/"><span style="font-weight: 400;">now believes</span></a><span style="font-weight: 400;"> that the war against Ansar Allah will continue well into 2027. Riyadh hopes it will secure offensive US support to assist the forces Saudi Arabia backs in Yemen recapture territory, then negotiate on more favorable terms. </span></p>
+<p><span style="font-weight: 400;">So far, President Donald Trump has rebuffed requests from Saudi Arabia to conduct direct strikes on Yemen. In 2025, Trump ordered a heavy bombing campaign against Yemen that lasted several weeks in an effort to force Ansar Allah to lift its blockade of Israeli-linked shipping in the Red Sea. </span></p>
+<p><span style="font-weight: 400;">The strikes caused Ansar Allah to expand the blockade to include US-linked shipping and targeted American warships in the region. Trump agreed to a ceasefire with Ansar Allah that lifted the blockade against the US, but left the restrictions against Israeli-linked shipping in place. </span></p>
+]]></content:encoded>
+					
+		
+		
+			</item>
+		<item>
 		<title>The Kyle Anzalone Show: Is Thomas Massie the Future of the Antiwar Right?</title>
 		<link>https://libertarianinstitute.org/blog/the-kyle-anzalone-show-is-thomas-massie-the-future-of-the-antiwar-right/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=the-kyle-anzalone-show-is-thomas-massie-the-future-of-the-antiwar-right</link>
 		
@@ -3114,29 +3139,6 @@ Thank you @elonmusk for dragging this into the light. The grift is over.</p>
 				<itunes:episodeType>full</itunes:episodeType>
 		<itunes:explicit>false</itunes:explicit>
 		<itunes:duration>34:23</itunes:duration>
-	</item>
-		<item>
-		<title>The Kyle Anzalone Show guest hosts Producer Chris &#038; LtCOL. Karen Kwiatkowski: Could Voting Independent Change Washington Politics?</title>
-		<link>https://libertarianinstitute.org/blog/the-kyle-anzalone-show-guest-hosts-producer-chris-ltcol-karen-kwiatkowski-could-voting-independent-change-washington-politics/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=the-kyle-anzalone-show-guest-hosts-producer-chris-ltcol-karen-kwiatkowski-could-voting-independent-change-washington-politics</link>
-		
-		<dc:creator><![CDATA[Kyle Anzalone]]></dc:creator>
-		<pubDate>Thu, 29 Oct 2026 22:45:50 +0000</pubDate>
-				<category><![CDATA[Blog]]></category>
-		<category><![CDATA[The Kyle Anzalone Show]]></category>
-		<guid isPermaLink="false">https://libertarianinstitute.org/?p=308475</guid>
-
-					<description><![CDATA[They’ve spent years telling you an independent vote is a wasted vote. We don’t buy it, and we walk through why the “safe” choice keeps delivering the same disappointment, the same hypocrisy, and the same top-down control. Karen Kotowski sits in for Kyle and talks with producer Chris Leonard about what independent voting actually looks [&#8230;]]]></description>
-										<content:encoded><![CDATA[<p>They’ve spent years telling you an independent vote is a wasted vote. We don’t buy it, and we walk through why the “safe” choice keeps delivering the same disappointment, the same hypocrisy, and the same top-down control. Karen Kotowski sits in for Kyle and talks with producer Chris Leonard about what independent voting actually looks like when you’re not trying to fit your life into a red-team or blue-team identity.</p>
-<p><iframe title="&#x1f534; Producer Chris &amp; LtCOL. Karen Kwiatkowski - Could Voting Independent Change Washington Politics?" src="https://www.youtube.com/embed/9t-Z8OPu9Hw" width="927" height="521" frameborder="0" allowfullscreen="allowfullscreen"></iframe></p>
-<p>We use Matthew McConaughey’s viral case for independent thinking as a jumping-off point, then get specific about power. In a narrowly divided Congress, three to five truly independent members could become the deciding votes, forcing real debate before war, slowing the Uniparty steamroll, and making leadership negotiate in the open. We also dig into why “principle” still matters by looking at figures like Ron Paul and Thomas Massie, and why issues like the Epstein files expose how quickly both parties close ranks when accountability threatens dark money, blackmail, and the permanent political class.</p>
-<p>Then we zoom out to the structural problem: ballot access and rigged incentives. Joe Manchin’s warning about predetermined seats, low-turnout primaries, and the hoops independents must jump through raises the question of whether the United States is still operating like a representative republic or sliding deeper into empire, with a deep state and a military-industrial complex that elections can’t easily touch. A sharp clip from Robert Barnes adds one more twist, predicting a multi-party future that could break the two-party system from both left and right.</p>
-]]></content:encoded>
-					
-		
-				<enclosure url="https://stream.redcircle.com/episodes/bd087532-e122-4130-9f20-5e39310c4609/stream.mp3" length="5242880" type="audio/mpeg" />
-
-				<itunes:episodeType>full</itunes:episodeType>
-		<itunes:explicit>false</itunes:explicit>
 	</item>
 	</channel>
 </rss>

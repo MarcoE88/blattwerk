@@ -15,7 +15,7 @@ xmlns:rawvoice="https://blubrry.com/developer/rawvoice-rss/"
 	<atom:link href="https://corbettreport.com/feed/" rel="self" type="application/rss+xml" />
 	<link>https://corbettreport.com</link>
 	<description>Open Source Intelligence News</description>
-	<lastBuildDate>Sun, 13 Dec 2026 11:35:37 +0000</lastBuildDate>
+	<lastBuildDate>Sun, 13 Dec 2026 21:42:30 +0000</lastBuildDate>
 	<language>en-US</language>
 	<sy:updatePeriod>
 	hourly	</sy:updatePeriod>
@@ -62,7 +62,7 @@ xmlns:rawvoice="https://blubrry.com/developer/rawvoice-rss/"
 					<description><![CDATA[Do you think we're in the middle of an operation to transition us into a new, locked-down, digital ID-driven internet? So do I.]]></description>
 		
 					<wfw:commentRss>https://corbettreport.com/problem-reaction-solution-internet-lockdown-edition/feed/</wfw:commentRss>
-			<slash:comments>7</slash:comments>
+			<slash:comments>12</slash:comments>
 		
 		
 			</item>
