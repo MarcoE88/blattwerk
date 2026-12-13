@@ -28,6 +28,31 @@
 	<height>32</height>
 </image> 
 <site xmlns="com-wordpress:feed-additions:1">161910464</site>	<item>
+		<title>Reality Check Radio &#8211; Kit Knightly &#038; Paul Brennan Talk Cyber Attacks and Russell Brand</title>
+		<link>https://off-guardian.org/2026/12/01/reality-check-radio-kit-knightly-paul-brennan-talk-cyber-attacks-and-russell-brand/</link>
+					<comments>https://off-guardian.org/2026/12/01/reality-check-radio-kit-knightly-paul-brennan-talk-cyber-attacks-and-russell-brand/#comments</comments>
+		
+		<dc:creator><![CDATA[ADMIN TEAM]]></dc:creator>
+		<pubDate>Tue, 01 Dec 2026 19:30:08 +0000</pubDate>
+				<category><![CDATA[Kit Interviews]]></category>
+		<category><![CDATA[latest]]></category>
+		<category><![CDATA[video]]></category>
+		<category><![CDATA[AI]]></category>
+		<category><![CDATA[cyber attacks]]></category>
+		<category><![CDATA[hacking]]></category>
+		<category><![CDATA[interview]]></category>
+		<category><![CDATA[interviews]]></category>
+		<category><![CDATA[Russell Brand]]></category>
+		<guid isPermaLink="false">https://off-guardian.org/?p=103956</guid>
+
+					<description><![CDATA[OffG editor Kit Knightly joins Paul Brennan of Reality Check Radio to discuss some of the biggest news stories from the last month. They talk about the trial and conviction of Russell Brand, as well as the on-going reaction in the media, and what it means for the future of British justice; and break down &#8230;]]></description>
+		
+					<wfw:commentRss>https://off-guardian.org/2026/12/01/reality-check-radio-kit-knightly-paul-brennan-talk-cyber-attacks-and-russell-brand/feed/</wfw:commentRss>
+			<slash:comments>35</slash:comments>
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">103956</post-id>	</item>
+		<item>
 		<title>AI Hacking Pandemic &#038; the Benefits of &#8220;Cyber War&#8221;</title>
 		<link>https://off-guardian.org/2026/11/30/ai-hacking-pandemic-the-benefits-of-cyber-war/</link>
 					<comments>https://off-guardian.org/2026/11/30/ai-hacking-pandemic-the-benefits-of-cyber-war/#comments</comments>
@@ -240,34 +265,6 @@
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">103856</post-id>	</item>
-		<item>
-		<title>Is &#8220;Epstein Didn&#8217;t Kill Himself&#8221; going mainstream?</title>
-		<link>https://off-guardian.org/2026/11/24/is-epstein-didnt-kill-himself-going-mainstream/</link>
-					<comments>https://off-guardian.org/2026/11/24/is-epstein-didnt-kill-himself-going-mainstream/#comments</comments>
-		
-		<dc:creator><![CDATA[Kit Knightly]]></dc:creator>
-		<pubDate>Tue, 24 Nov 2026 16:00:54 +0000</pubDate>
-				<category><![CDATA[Epstein]]></category>
-		<category><![CDATA[Epstein Suicide]]></category>
-		<category><![CDATA[Kit Knightly]]></category>
-		<category><![CDATA[latest]]></category>
-		<category><![CDATA[bbc]]></category>
-		<category><![CDATA[CBS]]></category>
-		<category><![CDATA[democrats]]></category>
-		<category><![CDATA[Donald trump]]></category>
-		<category><![CDATA[Jeffrey Epstein]]></category>
-		<category><![CDATA[Newsnight]]></category>
-		<category><![CDATA[Robert Garcia]]></category>
-		<category><![CDATA[Sam Harris]]></category>
-		<guid isPermaLink="false">https://off-guardian.org/?p=103844</guid>
-
-					<description><![CDATA[When it comes to anti-establishment catchphrases, &#8220;Epstein Didn&#8217;t Kill Himself&#8221; is probably second only to &#8220;Jet Fuel Doesn&#8217;t Melt Steel Beams&#8221; in terms of pop culture footprint. The two phrases are twinned in that way, punchlines removed from the jokes. Words memed into quasi-meaninglessness by over repetition. But the Epstein line appears  &#8211; suddenly &#8211; &#8230;]]></description>
-		
-					<wfw:commentRss>https://off-guardian.org/2026/11/24/is-epstein-didnt-kill-himself-going-mainstream/feed/</wfw:commentRss>
-			<slash:comments>73</slash:comments>
-		
-		
-		<post-id xmlns="com-wordpress:feed-additions:1">103844</post-id>	</item>
 	</channel>
 </rss>
 
@@ -276,5 +273,5 @@ Performance optimized by W3 Total Cache. Learn more: https://www.boldgrid.com/w3
 
 Page Caching using Disk: Enhanced (Requested URI contains query) 
 
-Served from: off-guardian.org @ 2026-12-13 16:04:51 by W3 Total Cache
+Served from: off-guardian.org @ 2026-12-13 17:11:36 by W3 Total Cache
 -->
