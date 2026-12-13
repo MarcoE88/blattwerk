@@ -12,7 +12,7 @@
 	<atom:link href="https://news.antiwar.com/feed/" rel="self" type="application/rss+xml" />
 	<link>https://news.antiwar.com</link>
 	<description>Original and up-to-date news</description>
-	<lastBuildDate>Sun, 13 Dec 2026 21:32:14 +0000</lastBuildDate>
+	<lastBuildDate>Sun, 13 Dec 2026 22:21:37 +0000</lastBuildDate>
 	<language>en-US</language>
 	<sy:updatePeriod>
 	hourly	</sy:updatePeriod>
@@ -20,6 +20,25 @@
 	1	</sy:updateFrequency>
 	<generator>https://wordpress.org/?v=7.2</generator>
 <site xmlns="com-wordpress:feed-additions:1">63342337</site>	<item>
+		<title>Trump To Host Israel&#8217;s Eisenkot at Mar-a-Lago Next Week</title>
+		<link>https://news.antiwar.com/2026/12/13/trump-to-host-israels-eisenkot-at-mar-a-lago-next-week/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=trump-to-host-israels-eisenkot-at-mar-a-lago-next-week</link>
+					<comments>https://news.antiwar.com/2026/12/13/trump-to-host-israels-eisenkot-at-mar-a-lago-next-week/#respond</comments>
+		
+		<dc:creator><![CDATA[Dave DeCamp]]></dc:creator>
+		<pubDate>Sun, 13 Dec 2026 22:21:29 +0000</pubDate>
+				<category><![CDATA[News]]></category>
+		<category><![CDATA[Iran]]></category>
+		<category><![CDATA[Israel]]></category>
+		<guid isPermaLink="false">https://news.antiwar.com/?p=177870</guid>
+
+					<description><![CDATA[President Trump is expected to host new Israeli Prime Minister Gadi Eisenkot at the Mar-a-Lago resort in Florida next week, according to multiple media reports. The meeting will mark Trump&#8217;s first with an Israeli prime minister who is not Benjamin Netanyahu, and the news of it comes as the US and Israel are deliberating restarting [&#8230;]]]></description>
+		
+					<wfw:commentRss>https://news.antiwar.com/2026/12/13/trump-to-host-israels-eisenkot-at-mar-a-lago-next-week/feed/</wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">177870</post-id>	</item>
+		<item>
 		<title>Saudi Strike on Civilian Home in Yemen&#8217;s Saada Kills Seven as Large-Scale Massacres Continue</title>
 		<link>https://news.antiwar.com/2026/12/13/saudi-strike-on-civilian-home-in-yemens-saada-kills-seven-as-large-scale-massacres-continue/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=saudi-strike-on-civilian-home-in-yemens-saada-kills-seven-as-large-scale-massacres-continue</link>
 					<comments>https://news.antiwar.com/2026/12/13/saudi-strike-on-civilian-home-in-yemens-saada-kills-seven-as-large-scale-massacres-continue/#respond</comments>
@@ -164,7 +183,7 @@
 					<description><![CDATA[Gadi Eisenkot, a retired IDF general and the head of Israel&#8217;s Yashar party, was sworn in as the new Israeli prime minister on Thursday night, ousting Benjamin Netanyahu, who now leads the opposition. Ahead of the confidence vote, Eisenkot declared that Iran still &#8220;poses a very grave threat&#8221; to the state of Israel, a speech [&#8230;]]]></description>
 		
 					<wfw:commentRss>https://news.antiwar.com/2026/12/10/eisenkot-sworn-in-as-israeli-prime-minister-after-declaring-iran-still-poses-a-very-grave-threat/feed/</wfw:commentRss>
-			<slash:comments>122</slash:comments>
+			<slash:comments>128</slash:comments>
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">177843</post-id>	</item>
@@ -188,24 +207,5 @@
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">177838</post-id>	</item>
-		<item>
-		<title>Lebanese Cabinet Meeting Postponed as Protests Continue to Rage</title>
-		<link>https://news.antiwar.com/2026/12/10/lebanese-cabinet-meeting-postponed-as-protests-continue-to-rage/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=lebanese-cabinet-meeting-postponed-as-protests-continue-to-rage</link>
-					<comments>https://news.antiwar.com/2026/12/10/lebanese-cabinet-meeting-postponed-as-protests-continue-to-rage/#comments</comments>
-		
-		<dc:creator><![CDATA[Jason Ditz]]></dc:creator>
-		<pubDate>Thu, 10 Dec 2026 19:16:46 +0000</pubDate>
-				<category><![CDATA[News]]></category>
-		<category><![CDATA[Hezbollah]]></category>
-		<category><![CDATA[Lebanon]]></category>
-		<guid isPermaLink="false">https://news.antiwar.com/?p=177831</guid>
-
-					<description><![CDATA[The Lebanese government was forced to postpone a planned cabinet meeting today as the protests in the capital city of Beirut have gotten so substantial that a number of the members simply couldn’t navigate the various blocked and closed roads to attend. The meeting was meant to discuss urban reform as well as the ongoing [&#8230;]]]></description>
-		
-					<wfw:commentRss>https://news.antiwar.com/2026/12/10/lebanese-cabinet-meeting-postponed-as-protests-continue-to-rage/feed/</wfw:commentRss>
-			<slash:comments>4</slash:comments>
-		
-		
-		<post-id xmlns="com-wordpress:feed-additions:1">177831</post-id>	</item>
 	</channel>
 </rss>

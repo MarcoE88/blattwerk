@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>urn:uuid:5b5c8d6d-a32f-4621-8f96-5caa114f82f7</id>
     <title/>
-    <updated>2026-12-13T15:00:00.000Z</updated>
+    <updated>2026-12-13T23:00:00.000Z</updated>
     <generator>Heise - Content</generator>
     <author>
         <name>Telepolis</name>
@@ -10,6 +10,15 @@
     </author>
     <link rel="alternate" href="https://www.telepolis.de/feed.xml"/>
     <rights>Copyright (c) Heise Medien</rights>
+    <entry>
+        <title type="html"><![CDATA[Haben Archäologen Alexanders Grab gefunden?]]></title>
+        <id>urn:bid:5215273</id>
+        <link href="https://www.telepolis.de/article/Haben-Archaeologen-Alexanders-Grab-gefunden-11552146.html"/>
+        <updated>2026-12-13T23:00:00.000Z</updated>
+        <summary type="html"><![CDATA[Ein monumentales Bauwerk aus ptolemäischer Zeit könnte Teil der Sema sein, der königlichen Grabanlage Alexanders des Großen. Ein Überblick.]]></summary>
+        <content type="html"><![CDATA[<section><a href="https://www.telepolis.de/article/Haben-Archaeologen-Alexanders-Grab-gefunden-11552146.html"><img src="https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/1/5/2/7/3/Picture_at_the_Shallalat_garden-8e66359863bddbf9.jpeg?height=300&amp;org_if_sml=1&amp;q=75" alt="Ein trockener Garten mit Bäumen"/></a><p>Ein monumentales Bauwerk aus ptolemäischer Zeit könnte Teil der Sema sein, der königlichen Grabanlage Alexanders des Großen. Ein Überblick.</p></section>]]></content>
+        <published>2026-12-13T23:00:00.000Z</published>
+    </entry>
     <entry>
         <title type="html"><![CDATA[Miserable Abfangquoten von THAAD und Patriot – ein schlecht gehütetes Geheimnis]]></title>
         <id>urn:bid:5214645</id>
@@ -900,14 +909,5 @@
         <summary type="html"><![CDATA[Anonyme Bieter wollen Chatverläufe von mehr als 21 Millionen US-Konten aufkaufen. Was werden Datenschutzversprechen bei Zahlungsunfähigkeit künftig wert sein?]]></summary>
         <content type="html"><![CDATA[<section><a href="https://www.telepolis.de/article/Character-AI-Wenn-private-KI-Chats-Insolvenzmasse-werden-11541850.html"><img src="https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/1/0/0/5/8/NONGASIMO_cropped-10d48dcdc6465386.jpeg?height=300&amp;org_if_sml=1&amp;q=75" alt="Symbolbild: Mann mit Laptop im Anzug, vor dem virtuelle Symbole schweben, die mit Datenschutz zusammenhängen. "/></a><p>Anonyme Bieter wollen Chatverläufe von mehr als 21 Millionen US-Konten aufkaufen. Was werden Datenschutzversprechen bei Zahlungsunfähigkeit künftig wert sein?</p></section>]]></content>
         <published>2026-11-30T09:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Wenn Frankreichs Polizei schießt, wer muss dann was beweisen?]]></title>
-        <id>urn:bid:5210175</id>
-        <link href="https://www.telepolis.de/article/Wenn-Frankreichs-Polizei-schiesst-wer-muss-dann-was-beweisen-11542084.html"/>
-        <updated>2026-11-30T08:30:00.000Z</updated>
-        <summary type="html"><![CDATA[Ein Gesetz soll Frankreichs Polizei nach Schüssen einen Vertrauensvorschuss geben. Die Fälle Nahel und Zecler zeigen, was auf dem Spiel steht. Ein Kommentar.]]></summary>
-        <content type="html"><![CDATA[<section><a href="https://www.telepolis.de/article/Wenn-Frankreichs-Polizei-schiesst-wer-muss-dann-was-beweisen-11542084.html"><img src="https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/1/0/1/7/5/Master_Westphalen-df6f693834fe39be.jpeg?height=300&amp;org_if_sml=1&amp;q=75" alt="Foto einer Demonstration in Paris im Oktober 2026"/></a><p>Ein Gesetz soll Frankreichs Polizei nach Schüssen einen Vertrauensvorschuss geben. Die Fälle Nahel und Zecler zeigen, was auf dem Spiel steht. Ein Kommentar.</p></section>]]></content>
-        <published>2026-11-30T08:30:00.000Z</published>
     </entry>
 </feed>
