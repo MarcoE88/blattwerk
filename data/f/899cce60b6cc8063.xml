@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>urn:uuid:5b5c8d6d-a32f-4621-8f96-5caa114f82f7</id>
     <title/>
-    <updated>2026-12-14T12:30:00.000Z</updated>
+    <updated>2026-12-14T18:00:00.000Z</updated>
     <generator>Heise - Content</generator>
     <author>
         <name>Telepolis</name>
@@ -10,6 +10,15 @@
     </author>
     <link rel="alternate" href="https://www.telepolis.de/feed.xml"/>
     <rights>Copyright (c) Heise Medien</rights>
+    <entry>
+        <title type="html"><![CDATA[Deutschlandticket, Klinik, Rezepte: Was 2027 alles teurer wird]]></title>
+        <id>urn:bid:5219488</id>
+        <link href="https://www.telepolis.de/article/Deutschlandticket-Klinik-Rezepte-Was-2027-alles-teurer-wird-11560445.html"/>
+        <updated>2026-12-14T18:00:00.000Z</updated>
+        <summary type="html"><![CDATA[66,80 Euro fürs Deutschlandticket, 15 Euro pro Kliniktag: Was sich ab Januar ändert und welche Grenze viele Versicherte nicht kennen.]]></summary>
+        <content type="html"><![CDATA[<section><a href="https://www.telepolis.de/article/Deutschlandticket-Klinik-Rezepte-Was-2027-alles-teurer-wird-11560445.html"><img src="https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/1/9/4/8/8/shutterstock_2284892727-97150afdff6b979f.jpeg?height=300&amp;org_if_sml=1&amp;q=75" alt="Germany,-,April,2023:,Mobile,App,For,49,Euro,Ticket,"/></a><p>66,80 Euro fürs Deutschlandticket, 15 Euro pro Kliniktag: Was sich ab Januar ändert und welche Grenze viele Versicherte nicht kennen.</p></section>]]></content>
+        <published>2026-12-14T18:00:00.000Z</published>
+    </entry>
     <entry>
         <title type="html"><![CDATA[Kernfusion: Was hinter dem 11.339-Sekunden-Rekord steckt]]></title>
         <id>urn:bid:5218206</id>
@@ -900,14 +909,5 @@
         <summary type="html"><![CDATA[Tunnel unter der Mondoberfläche könnten der Menschheit dienen, den Erdtrabanten zu besiedeln. Doch der Weg vom Schwerefeldsignal zur Mondstation ist noch weit.]]></summary>
         <content type="html"><![CDATA[<section><a href="https://www.telepolis.de/article/Riesige-Lavatunnel-auf-dem-Mond-entdeckt-11542986.html"><img src="https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/1/0/6/3/9/Collapsed_lava_tube_near_Gruithuisen-54a45d1af25391af.jpeg?height=300&amp;org_if_sml=1&amp;q=75" alt="Foto der Mondoberfläche mit länglicher Struktur"/></a><p>Tunnel unter der Mondoberfläche könnten der Menschheit dienen, den Erdtrabanten zu besiedeln. Doch der Weg vom Schwerefeldsignal zur Mondstation ist noch weit.</p></section>]]></content>
         <published>2026-12-01T09:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[„Im Umkreis des Paradieses“: Unter Querdenkern in Paraguay]]></title>
-        <id>urn:bid:5211090</id>
-        <link href="https://www.telepolis.de/article/Im-Umkreis-des-Paradieses-Unter-Querdenkern-in-Paraguay-11543880.html"/>
-        <updated>2026-12-01T08:00:00.000Z</updated>
-        <summary type="html"><![CDATA[Europäische Aussteiger ziehen nach Paraguay, um dem Weltuntergang zu entkommen. Yulia Lokshina beobachtet mit Witz, was sie dort aufbauen. Eine Filmkritik.]]></summary>
-        <content type="html"><![CDATA[<section><a href="https://www.telepolis.de/article/Im-Umkreis-des-Paradieses-Unter-Querdenkern-in-Paraguay-11543880.html"><img src="https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/1/1/0/9/0/master_Suchsland-67e1b059c245a731.jpeg?height=300&amp;org_if_sml=1&amp;q=75" alt="Filmbild: eine junge Frau vor einem Fluss "/></a><p>Europäische Aussteiger ziehen nach Paraguay, um dem Weltuntergang zu entkommen. Yulia Lokshina beobachtet mit Witz, was sie dort aufbauen. Eine Filmkritik.</p></section>]]></content>
-        <published>2026-12-01T08:00:00.000Z</published>
     </entry>
 </feed>
