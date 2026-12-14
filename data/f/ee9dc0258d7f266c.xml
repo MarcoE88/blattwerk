@@ -15,7 +15,7 @@ xmlns:rawvoice="https://blubrry.com/developer/rawvoice-rss/"
 	<atom:link href="https://libertarianinstitute.org/feed/" rel="self" type="application/rss+xml" />
 	<link>https://libertarianinstitute.org</link>
 	<description>Whatever it is, we&#039;re against it.</description>
-	<lastBuildDate>Mon, 14 Dec 2026 14:43:23 +0000</lastBuildDate>
+	<lastBuildDate>Mon, 14 Dec 2026 15:56:45 +0000</lastBuildDate>
 	<language>en-US</language>
 	<sy:updatePeriod>
 	hourly	</sy:updatePeriod>
@@ -54,6 +54,67 @@ xmlns:rawvoice="https://blubrry.com/developer/rawvoice-rss/"
 	<itunes:category text="News" />
 	<podcast:podping usesPodping="true" />
 	<item>
+		<title>The Kyle Anzalone Show guest Lt. Col. Karen Kwiatkowski: Did the Israel Lobby Lose a Major Battle?</title>
+		<link>https://libertarianinstitute.org/blog/the-kyle-anzalone-show-guest-lt-col-karen-kwiatkowski-did-the-israel-lobby-lose-a-major-battle/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=the-kyle-anzalone-show-guest-lt-col-karen-kwiatkowski-did-the-israel-lobby-lose-a-major-battle</link>
+		
+		<dc:creator><![CDATA[Kyle Anzalone]]></dc:creator>
+		<pubDate>Mon, 14 Dec 2026 15:56:45 +0000</pubDate>
+				<category><![CDATA[Blog]]></category>
+		<category><![CDATA[The Kyle Anzalone Show]]></category>
+		<guid isPermaLink="false">https://libertarianinstitute.org/?p=309287</guid>
+
+					<description><![CDATA[A US warplane goes down near Iran, and instead of plain accountability, we get a new phrase from the Pentagon: “incorrect targeting.” That small change opens a much bigger conversation about how modern wars are sold, how mistakes get sanitized, and how a military bureaucracy learns to protect careers instead of telling the truth. We [&#8230;]]]></description>
+										<content:encoded><![CDATA[<p>A US warplane goes down near Iran, and instead of plain accountability, we get a new phrase from the Pentagon: “incorrect targeting.” That small change opens a much bigger conversation about how modern wars are sold, how mistakes get sanitized, and how a military bureaucracy learns to protect careers instead of telling the truth.</p>
+<p><iframe title="LtCOL. Karen Kwiatkowski: Did the Israel Lobby Lose a Major Battle?" src="https://www.youtube.com/embed/XSHtLY1g-0U" width="1093" height="615" frameborder="0" allowfullscreen="allowfullscreen"></iframe></p>
+<p>We walk through what “friendly fire” really signals in a crowded battlespace like the Strait of Hormuz, then pull the thread into a deeper critique: when leaders demand a preferred narrative, competence becomes a liability. Karen Quakowski explains how politicized intelligence, fear-based incentives, and institutional laziness can create a force that looks powerful while becoming brittle, error-prone, and dangerously overconfident.</p>
+<p>From there we zoom out to the long arc of US empire decline: overstretched deployments, debt pressure, resource-driven interventions, and the predictable turn toward domestic narrative control when public support collapses. We also dig into the NDAA fight over Section 219 and the controversy around US-Israel military integration, including why pulling one section may not matter if the same authorities are scattered throughout thousands of pages and left to executive interpretation.</p>
+<p>We close with something practical: how AI can help citizens, journalists, and staffers read complex legislation and decode government documents, and why civil disobedience becomes a real topic when institutions stop listening. If you want sharper analysis of US foreign policy, the war in Iran, Pentagon messaging, and what comes next, subscribe, share the episode, and leave a review with your biggest takeaway.</p>
+]]></content:encoded>
+					
+		
+				<enclosure url="https://stream.redcircle.com/episodes/62fb450f-e413-4a70-a184-b9078c4514f0/stream.mp3" length="42746580" type="audio/mpeg" />
+
+				<itunes:episodeType>full</itunes:episodeType>
+		<itunes:explicit>false</itunes:explicit>
+		<itunes:duration>44:32</itunes:duration>
+	</item>
+		<item>
+		<title>Trump Seeks Greater Federal Control Over Critical Infrastructure Amid AI Cyber Threats</title>
+		<link>https://libertarianinstitute.org/news/trump-seeks-greater-federal-control-over-critical-infrastructure-amid-ai-cyber-threats/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=trump-seeks-greater-federal-control-over-critical-infrastructure-amid-ai-cyber-threats</link>
+		
+		<dc:creator><![CDATA[Veronika Kyrylenko]]></dc:creator>
+		<pubDate>Mon, 14 Dec 2026 15:47:23 +0000</pubDate>
+				<category><![CDATA[News]]></category>
+		<guid isPermaLink="false">https://libertarianinstitute.org/?p=309284</guid>
+
+					<description><![CDATA[The Trump administration is moving to expand federal oversight of America’s digital infrastructure. On Friday, President Donald Trump issued a national security memorandum directing federal agencies to accelerate the adoption of advanced artificial intelligence (AI), deepen cooperation with technology companies, and condition certain federal funding on compliance with cybersecurity standards. The memo comes amid a [&#8230;]]]></description>
+										<content:encoded><![CDATA[<p><span style="font-weight: 400;">The Trump administration is moving to expand federal oversight of America’s digital infrastructure. On Friday, President Donald Trump issued a national security memorandum directing federal agencies to accelerate the adoption of advanced artificial intelligence (AI), deepen cooperation with technology companies, and condition certain federal funding on compliance with cybersecurity standards.</span></p>
+<p><span style="font-weight: 400;">The memo comes amid a wave of suspected AI-driven cyberattacks. Last week, such incidents affected government payroll and unemployment insurance systems in more than a dozen states, according to the </span><a href="https://apnews.com/article/trump-cybersecurity-presidential-memorandum-ai-29551f3dce15430cab197919bfaa04f6"><span style="font-weight: 400;">Associated Press</span></a><span style="font-weight: 400;">. On Friday, Maryland Governor Wes Moore </span><a href="https://governor.maryland.gov/news/press-releases/governor-moore-declares-state-emergency-protect-marylanders-against-recent-ai-driven-cyber-inc"><span style="font-weight: 400;">declared</span></a><span style="font-weight: 400;"> a state of emergency. Similar disruptions have been reported across the technology and financial sectors, and even within U.S. intelligence agencies.</span></p>
+<p><b>AI as Both Threat and Solution</b></p>
+<p><span style="font-weight: 400;">In the </span><a href="https://www.whitehouse.gov/presidential-actions/2026/12/national-security-presidential-memorandum-nspm-19/"><span style="font-weight: 400;">memorandum</span></a><span style="font-weight: 400;">, designated NSPM-19, Trump credited what his administration calls Super Intelligence (SI) with driving “unprecedented” economic gains. Yet he also acknowledged the vulnerabilities arising from America’s growing technological dependence.</span></p>
+<p><span style="font-weight: 400;">“Many of these digital systems are aging and increasingly vulnerable to cyberattack,” Trump wrote.</span></p>
+<p><span style="font-weight: 400;">The memo similarly portrays AI as a double-edged sword in matters of national security. While emphasizing the technology’s potential to enhance America’s defensive capabilities, it warns that foreign adversaries seek to exploit American AI innovations for their own purposes. The administration thus makes the case for continued investment in the technology alongside greater government control over its development and deployment.</span></p>
+<p><span style="font-weight: 400;">Trump directed civilian federal agencies to employ advanced AI models and tools, where authorized and appropriate, to assess and strengthen their cybersecurity.</span></p>
+<p><span style="font-weight: 400;">Within 30 days, agencies must compile inventories of their internet-facing systems, including those controlling physical equipment and processes. Within 90 days, they must assess and begin addressing their vulnerabilities. Agencies must also eliminate unnecessary internet exposure and, subject to available funding, replace or retire outdated systems within a year.</span></p>
+<p><span style="font-weight: 400;">The memo establishes additional requirements for systems whose compromise could have particularly severe consequences. Agencies must conduct more extensive vulnerability scans and extend that analysis to other systems within 180 days.</span></p>
+<p><span style="font-weight: 400;">The National Cyber Director (NCD) will oversee implementation. Each agency must designate a senior official responsible for implementing the directive, documenting progress, and reporting findings to the White House.</span></p>
+<p><b>Beyond Federal Networks</b></p>
+<p><span style="font-weight: 400;">The memo’s provisions extend well beyond federal computer networks.</span></p>
+<p><span style="font-weight: 400;">Within 60 days, administration officials must review federal funding programs supporting infrastructure, preparedness, and cybersecurity. Where appropriate and legally permissible, officials must condition funding on the adoption of “minimum, risk-based cybersecurity practices.”</span></p>
+<p><span style="font-weight: 400;">The significance of this provision becomes apparent when considering the extraordinarily broad federal definition of critical infrastructure. </span><a href="https://www.law.cornell.edu/uscode/text/42/5195c"><span style="font-weight: 400;">Under federal law</span></a><span style="font-weight: 400;">, the term </span><a href="https://www.law.cornell.edu/definitions/uscode.php?width=840&amp;height=800&amp;iframe=true&amp;def_id=42-USC-616744004-48891172&amp;term_occur=999&amp;term_src=title:42:chapter:68:subchapter:IV%E2%80%93B:section:5195c"><span style="font-weight: 400;">encompasses</span></a><span style="font-weight: 400;"> physical and virtual assets essential to “security, national economic security, national public health or safety, or any combination of those matters.”</span></p>
+<p><span style="font-weight: 400;">The federal government </span><a href="https://csrc.nist.gov/glossary/term/critical_infrastructure_sectors"><span style="font-weight: 400;">recognizes</span></a><span style="font-weight: 400;"> 16 critical infrastructure sectors covering much of American economic and civilian life. They range from energy, manufacturing, and transportation to finance, healthcare, agriculture, and commercial facilities. Indeed, very few aspects of American economic and civilian life fall entirely outside the scope of this designation. </span></p>
+<p><span style="font-weight: 400;">Within 90 days, officials must also develop a plan for replacing inadequately secured systems or protecting them through a Zero Trust Architecture (</span><a href="https://www.state.gov/understanding-zero-trust-architecture"><span style="font-weight: 400;">ZTA</span></a><span style="font-weight: 400;">), which requires verification of users and devices seeking access to digital resources.</span></p>
+<p><span style="font-weight: 400;">To encourage information sharing, the memorandum offers another incentive: companies that promptly disclose and correct eligible cybersecurity deficiencies could receive conditional relief from civil penalties. According to the AP, the administration also seeks to alleviate concerns among AI companies that exchanging cybersecurity information could invite antitrust scrutiny.</span></p>
+<p><b>Preparedness and Digital Integration</b></p>
+<p><span style="font-weight: 400;">The memorandum builds upon Trump’s June 2 </span><a href="https://www.whitehouse.gov/presidential-actions/2026/06/promoting-advanced-artificial-intelligence-innovation-and-security/"><span style="font-weight: 400;">executive order</span></a><span style="font-weight: 400;">, which directed the establishment of an AI cybersecurity clearinghouse and envisioned granting the federal government early access to advanced AI models.</span></p>
+<p><span style="font-weight: 400;">The initiative also complements Trump’s broader digital-integration agenda. It includes the </span><a href="https://www.whitehouse.gov/presidential-actions/2025/03/stopping-waste-fraud-and-abuse-by-eliminating-information-silos/"><span style="font-weight: 400;">elimination of federal “information silos</span></a><span style="font-weight: 400;">,” which raised concerns over the state’s creation of the “</span><a href="https://sites.suffolk.edu/jhtl/2025/10/07/palantir-spearheads-as-the-master-database-on-americans/"><span style="font-weight: 400;">master database on Americans</span></a><span style="font-weight: 400;">,” and the </span><a href="https://www.whitehouse.gov/presidential-actions/2026/09/streamlining-access-to-government-services-through-america-gov/"><span style="font-weight: 400;">establishment of America.gov</span></a><span style="font-weight: 400;"> as a unified digital gateway to federal services.</span></p>
+<p><span style="font-weight: 400;">Notably, the administration’s response to the security deficiencies created by America’s growing dependence on digital technology is to deepen that dependence. Rather than leaving local communities and private enterprises free to determine how best to secure their infrastructure, including through decentralized systems, offline capabilities, and analog alternatives, Washington is pursuing greater technological integration under federal control. While such measures may improve cybersecurity in certain respects, they leave a more fundamental vulnerability largely unaddressed: society’s diminishing ability to function independently of interconnected digital systems.</span></p>
+]]></content:encoded>
+					
+		
+		
+			</item>
+		<item>
 		<title>The Kyle Anzalone Show guest Harrison Berger: Are the US and Israel About to Ignite a Civil War in Lebanon?</title>
 		<link>https://libertarianinstitute.org/blog/the-kyle-anzalone-show-guest-harrison-berger-are-the-us-and-israel-about-to-ignite-a-civil-war-in-lebanon/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=the-kyle-anzalone-show-guest-harrison-berger-are-the-us-and-israel-about-to-ignite-a-civil-war-in-lebanon</link>
 		
@@ -3050,52 +3111,5 @@ Kyle Anzalone and Jack dig into how that same machinery shows up today as the Ir
 		<itunes:explicit>false</itunes:explicit>
 		<itunes:duration>37:28</itunes:duration>
 	</item>
-		<item>
-		<title>The Kyle Anzalone Show: Was Jensen Huang a Causality in the White House’s Civil War? + Is the US under Cyber Attack?</title>
-		<link>https://libertarianinstitute.org/blog/the-kyle-anzalone-show-was-jensen-huang-a-causality-in-the-white-houses-civil-war-is-the-us-under-cyber-attack/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=the-kyle-anzalone-show-was-jensen-huang-a-causality-in-the-white-houses-civil-war-is-the-us-under-cyber-attack</link>
-		
-		<dc:creator><![CDATA[Kyle Anzalone]]></dc:creator>
-		<pubDate>Mon, 23 Nov 2026 01:30:58 +0000</pubDate>
-				<category><![CDATA[Blog]]></category>
-		<category><![CDATA[The Kyle Anzalone Show]]></category>
-		<guid isPermaLink="false">https://libertarianinstitute.org/?p=308907</guid>
-
-					<description><![CDATA[Your bank app goes down, you drive to the branch, and a simple question turns into something heavier: “Can I withdraw $10,000?” We walk through Chris’s on-the-ground test of a reported banking outage, including the moment staff blame a “glitch,” transactions get capped, recording is challenged, and the ATM points customers right back to the [&#8230;]]]></description>
-										<content:encoded><![CDATA[<p>Your bank app goes down, you drive to the branch, and a simple question turns into something heavier: “Can I withdraw $10,000?” We walk through Chris’s on-the-ground test of a reported banking outage, including the moment staff blame a “glitch,” transactions get capped, recording is challenged, and the ATM points customers right back to the mobile app that isn’t working. It’s a practical look at how quickly “digital convenience” becomes “cash access,” and why even a small line at a local branch can change the mood fast.</p>
-<p><iframe title="Was Jensen Huang a Causality in the White House’s Civil War? + Is the US under Cyber Attack?" src="https://www.youtube.com/embed/gOW6Ol9ZIr4" width="1105" height="622" frameborder="0" allowfullscreen="allowfullscreen"></iframe></p>
-<p>Then we zoom out to the bigger risk hiding in plain sight: centralized, cloud-based infrastructure. When so much of modern life runs through a handful of platforms and vendors, outages don’t stay contained. Even when events are unrelated, the public experiences them as a rapid chain of failures, and that’s how confidence in the financial system, tech reliability, and basic governance starts to erode.</p>
-<p>We also dig into the Washington Post reporting on Nvidia CEO Jensen Huang, the alleged affair and “spy” narrative, and what it reveals about a real political fight over U.S. China policy. Chip export controls, rare earth leverage, and Trump’s comments about avoiding a blow-up with China all point to the same tension: national security goals colliding with economic reality. We close with the stakes around Trump’s upcoming meetings abroad, including nuclear arms control dynamics and how messaging on Ukraine shapes what any peace talks can realistically deliver.</p>
-<p>Subscribe for more, share the episode with someone who still assumes the system always works, and leave a review with your take: are we watching random glitches, or the start of a confidence problem?</p>
-]]></content:encoded>
-					
-		
-				<enclosure url="https://stream.redcircle.com/episodes/08ba2610-b7cc-48be-9bf0-e4f392df9a9d/stream.mp3" length="34782050" type="audio/mpeg" />
-
-				<itunes:episodeType>full</itunes:episodeType>
-		<itunes:explicit>false</itunes:explicit>
-		<itunes:duration>36:14</itunes:duration>
-	</item>
-		<item>
-		<title>Trump Says Agreement with Iran Must Be Permanent</title>
-		<link>https://libertarianinstitute.org/news/trump-says-agreement-with-iran-must-be-permanent/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=trump-says-agreement-with-iran-must-be-permanent</link>
-		
-		<dc:creator><![CDATA[Kyle Anzalone]]></dc:creator>
-		<pubDate>Sun, 22 Nov 2026 21:43:24 +0000</pubDate>
-				<category><![CDATA[News]]></category>
-		<guid isPermaLink="false">https://libertarianinstitute.org/?p=308904</guid>
-
-					<description><![CDATA[President Donald Trump says any agreement with Iran must be permanent.  &#8220;What I&#8217;m doing is I&#8217;m going to make it so that if we have an incompetent president in four years or 15 years or 20 years, I&#8217;m going to make a deal that is going to be permanent,&#8221; Trump told Fox News on Saturday. [&#8230;]]]></description>
-										<content:encoded><![CDATA[<p><span style="font-weight: 400;">President Donald Trump says any agreement with Iran must be permanent. </span></p>
-<p><span style="font-weight: 400;">&#8220;What I&#8217;m doing is I&#8217;m going to make it so that if we have an incompetent president in four years or 15 years or 20 years, I&#8217;m going to make a deal that is going to be permanent,&#8221; </span><a href="https://www.cbsnews.com/live-updates/iran-war-trump-tehran-denies-chemical-weapons/"><span style="font-weight: 400;">Trump told</span></a><span style="font-weight: 400;"> Fox News on Saturday. &#8220;I&#8217;m not going to let somebody allow them to have a nuclear weapon.&#8221; </span></p>
-<p><span style="font-weight: 400;">Trump is likely referring to the sunset provisions included in the nuclear agreement negotiated by President Barack Obama. That deal, the JCPOA, included sunset provisions that gradually removed additional restrictions on Iran&#8217;s uranium enrichment program beyond those required by the Nuclear Non-Proliferation Treaty.</span></p>
-<p><span style="font-weight: 400;">Trump has frequently equated the expiration of those restrictions with allowing Iran to obtain nuclear weapons.</span></p>
-<p><span style="font-weight: 400;">The President also claimed that negotiations with Iran were &#8220;very, very difficult.&#8221; He asserted, &#8220;I mean, we make a deal, and then they break the deal the next day.&#8221;</span></p>
-<p><span style="font-weight: 400;">However, Trump has broken two agreements with Iran. During his first term, Trump withdrew the US from the JCPOA while Iran was complying with the agreement. In June, Trump signed the Islamabad Memorandum of Understanding (MOU).</span></p>
-<p><span style="font-weight: 400;">Trump broke the MOU and declared it dead just weeks after signing it. Iran has maintained that if the US comes into compliance with the MOU, it will reopen the Strait of Hormuz and enter into talks on ending the war. </span></p>
-]]></content:encoded>
-					
-		
-		
-			</item>
 	</channel>
 </rss>

@@ -15,7 +15,7 @@ xmlns:rawvoice="https://blubrry.com/developer/rawvoice-rss/"
 	<atom:link href="https://libertarianinstitute.org/feed/?paged=2" rel="self" type="application/rss+xml" />
 	<link>https://libertarianinstitute.org</link>
 	<description>Whatever it is, we&#039;re against it.</description>
-	<lastBuildDate>Sun, 22 Nov 2026 21:31:57 +0000</lastBuildDate>
+	<lastBuildDate>Mon, 23 Nov 2026 01:30:58 +0000</lastBuildDate>
 	<language>en-US</language>
 	<sy:updatePeriod>
 	hourly	</sy:updatePeriod>
@@ -54,6 +54,53 @@ xmlns:rawvoice="https://blubrry.com/developer/rawvoice-rss/"
 	<itunes:category text="News" />
 	<podcast:podping usesPodping="true" />
 	<item>
+		<title>The Kyle Anzalone Show: Was Jensen Huang a Causality in the White House’s Civil War? + Is the US under Cyber Attack?</title>
+		<link>https://libertarianinstitute.org/blog/the-kyle-anzalone-show-was-jensen-huang-a-causality-in-the-white-houses-civil-war-is-the-us-under-cyber-attack/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=the-kyle-anzalone-show-was-jensen-huang-a-causality-in-the-white-houses-civil-war-is-the-us-under-cyber-attack</link>
+		
+		<dc:creator><![CDATA[Kyle Anzalone]]></dc:creator>
+		<pubDate>Mon, 23 Nov 2026 01:30:58 +0000</pubDate>
+				<category><![CDATA[Blog]]></category>
+		<category><![CDATA[The Kyle Anzalone Show]]></category>
+		<guid isPermaLink="false">https://libertarianinstitute.org/?p=308907</guid>
+
+					<description><![CDATA[Your bank app goes down, you drive to the branch, and a simple question turns into something heavier: “Can I withdraw $10,000?” We walk through Chris’s on-the-ground test of a reported banking outage, including the moment staff blame a “glitch,” transactions get capped, recording is challenged, and the ATM points customers right back to the [&#8230;]]]></description>
+										<content:encoded><![CDATA[<p>Your bank app goes down, you drive to the branch, and a simple question turns into something heavier: “Can I withdraw $10,000?” We walk through Chris’s on-the-ground test of a reported banking outage, including the moment staff blame a “glitch,” transactions get capped, recording is challenged, and the ATM points customers right back to the mobile app that isn’t working. It’s a practical look at how quickly “digital convenience” becomes “cash access,” and why even a small line at a local branch can change the mood fast.</p>
+<p><iframe title="Was Jensen Huang a Causality in the White House’s Civil War? + Is the US under Cyber Attack?" src="https://www.youtube.com/embed/gOW6Ol9ZIr4" width="1105" height="622" frameborder="0" allowfullscreen="allowfullscreen"></iframe></p>
+<p>Then we zoom out to the bigger risk hiding in plain sight: centralized, cloud-based infrastructure. When so much of modern life runs through a handful of platforms and vendors, outages don’t stay contained. Even when events are unrelated, the public experiences them as a rapid chain of failures, and that’s how confidence in the financial system, tech reliability, and basic governance starts to erode.</p>
+<p>We also dig into the Washington Post reporting on Nvidia CEO Jensen Huang, the alleged affair and “spy” narrative, and what it reveals about a real political fight over U.S. China policy. Chip export controls, rare earth leverage, and Trump’s comments about avoiding a blow-up with China all point to the same tension: national security goals colliding with economic reality. We close with the stakes around Trump’s upcoming meetings abroad, including nuclear arms control dynamics and how messaging on Ukraine shapes what any peace talks can realistically deliver.</p>
+<p>Subscribe for more, share the episode with someone who still assumes the system always works, and leave a review with your take: are we watching random glitches, or the start of a confidence problem?</p>
+]]></content:encoded>
+					
+		
+				<enclosure url="https://stream.redcircle.com/episodes/08ba2610-b7cc-48be-9bf0-e4f392df9a9d/stream.mp3" length="34782050" type="audio/mpeg" />
+
+				<itunes:episodeType>full</itunes:episodeType>
+		<itunes:explicit>false</itunes:explicit>
+		<itunes:duration>36:14</itunes:duration>
+	</item>
+		<item>
+		<title>Trump Says Agreement with Iran Must Be Permanent</title>
+		<link>https://libertarianinstitute.org/news/trump-says-agreement-with-iran-must-be-permanent/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=trump-says-agreement-with-iran-must-be-permanent</link>
+		
+		<dc:creator><![CDATA[Kyle Anzalone]]></dc:creator>
+		<pubDate>Sun, 22 Nov 2026 21:43:24 +0000</pubDate>
+				<category><![CDATA[News]]></category>
+		<guid isPermaLink="false">https://libertarianinstitute.org/?p=308904</guid>
+
+					<description><![CDATA[President Donald Trump says any agreement with Iran must be permanent.  &#8220;What I&#8217;m doing is I&#8217;m going to make it so that if we have an incompetent president in four years or 15 years or 20 years, I&#8217;m going to make a deal that is going to be permanent,&#8221; Trump told Fox News on Saturday. [&#8230;]]]></description>
+										<content:encoded><![CDATA[<p><span style="font-weight: 400;">President Donald Trump says any agreement with Iran must be permanent. </span></p>
+<p><span style="font-weight: 400;">&#8220;What I&#8217;m doing is I&#8217;m going to make it so that if we have an incompetent president in four years or 15 years or 20 years, I&#8217;m going to make a deal that is going to be permanent,&#8221; </span><a href="https://www.cbsnews.com/live-updates/iran-war-trump-tehran-denies-chemical-weapons/"><span style="font-weight: 400;">Trump told</span></a><span style="font-weight: 400;"> Fox News on Saturday. &#8220;I&#8217;m not going to let somebody allow them to have a nuclear weapon.&#8221; </span></p>
+<p><span style="font-weight: 400;">Trump is likely referring to the sunset provisions included in the nuclear agreement negotiated by President Barack Obama. That deal, the JCPOA, included sunset provisions that gradually removed additional restrictions on Iran&#8217;s uranium enrichment program beyond those required by the Nuclear Non-Proliferation Treaty.</span></p>
+<p><span style="font-weight: 400;">Trump has frequently equated the expiration of those restrictions with allowing Iran to obtain nuclear weapons.</span></p>
+<p><span style="font-weight: 400;">The President also claimed that negotiations with Iran were &#8220;very, very difficult.&#8221; He asserted, &#8220;I mean, we make a deal, and then they break the deal the next day.&#8221;</span></p>
+<p><span style="font-weight: 400;">However, Trump has broken two agreements with Iran. During his first term, Trump withdrew the US from the JCPOA while Iran was complying with the agreement. In June, Trump signed the Islamabad Memorandum of Understanding (MOU).</span></p>
+<p><span style="font-weight: 400;">Trump broke the MOU and declared it dead just weeks after signing it. Iran has maintained that if the US comes into compliance with the MOU, it will reopen the Strait of Hormuz and enter into talks on ending the war. </span></p>
+]]></content:encoded>
+					
+		
+		
+			</item>
+		<item>
 		<title>Moscow Rebukes Kushner Claim that Russia IS ‘Comfortable’ with NATO-Like Security Guarantee for Ukraine</title>
 		<link>https://libertarianinstitute.org/news/moscow-rebukes-kushner-claim-that-russia-is-comfortable-with-nato-like-security-guarantee-for-ukraine/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=moscow-rebukes-kushner-claim-that-russia-is-comfortable-with-nato-like-security-guarantee-for-ukraine</link>
 		
@@ -3018,77 +3065,5 @@ Thank you @elonmusk for dragging this into the light. The grift is over.</p>
 		
 		
 			</item>
-		<item>
-		<title>US Approves Sale of 500 Patriot Missiles to Ukraine, Deliveries May Take Years</title>
-		<link>https://libertarianinstitute.org/news/us-approves-sale-of-500-patriot-missiles-to-ukraine-deliveries-may-take-years/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=us-approves-sale-of-500-patriot-missiles-to-ukraine-deliveries-may-take-years</link>
-		
-		<dc:creator><![CDATA[Kyle Anzalone]]></dc:creator>
-		<pubDate>Sun, 01 Nov 2026 16:57:44 +0000</pubDate>
-				<category><![CDATA[News]]></category>
-		<guid isPermaLink="false">https://libertarianinstitute.org/?p=308494</guid>
-
-					<description><![CDATA[The State Department announced it had approved a potential $2.1 billion sale of Patriot missiles to Ukraine. Patriots are the most advanced interceptors available to Ukraine; however, Kiev is dealing with a shortage of Patriots, leading to more Russian missiles hitting Ukrainian cities.  “The US Department of State has made a determination approving a possible [&#8230;]]]></description>
-										<content:encoded><![CDATA[<p><span style="font-weight: 400;">The State Department announced it had approved a potential $2.1 billion sale of Patriot missiles to Ukraine. Patriots are the most advanced interceptors available to Ukraine; however, Kiev is dealing with a shortage of Patriots, leading to more Russian missiles hitting Ukrainian cities. </span></p>
-<p><span style="font-weight: 400;">“The US Department of State has made a determination approving a possible Foreign Military Sale to the Government of Ukraine for purchase of PATRIOT Advanced Capability-3 (PAC-3) Missile Segment Enhancement (MSE) missiles, and related equipment,” the </span><a href="https://www.state.gov/releases/bureau-of-political-military-affairs/2026/10/ukraine-patriot-advanced-capability-3-pac-3-missiles"><span style="font-weight: 400;">statement released</span></a><span style="font-weight: 400;"> on Friday explained. “The estimated total cost is $2.1 billion funded entirely by partners and allies.”</span></p>
-<p><span style="font-weight: 400;">The State Department said Ukraine requested 500 Patriot missiles, and European countries will pay for the interceptors. </span></p>
-<p><span style="font-weight: 400;">Ukrainian President Volodymyr Zelensky has been pleading for a winter package of Patriot missiles. The Ukrainian leader praised the decision to approve the sale of interceptors; however, he called for the timeline to be accelerated. </span></p>
-<p><span style="font-weight: 400;">“A strong decision by the U.S. State Department – authorizing Ukraine’s purchase of Patriot interceptors to counter Russian ballistic missiles. Five hundred PAC-3 interceptors is a substantial number, and very soon – this winter – they COULD make for a highly effective defense package,” </span><a href="https://x.com/ZelenskyyUa/status/2116299987856306255"><span style="font-weight: 400;">he wrote on X</span></a><span style="font-weight: 400;">. “However, it has been stipulated that deliveries may begin ONLY IN A FEW YEARS.”</span></p>
-<p><span style="font-weight: 400;">Zelensky called on the US to deliver 100 Patriot missiles to Ukraine each month during winter. Washington may not be able to deliver interceptors at that pace, as the wars in Ukraine and the Middle East have depleted US stockpiles. </span></p>
-<p><span style="font-weight: 400;">Zelensky suggested that Washington and its allies could provide Ukraine with interceptors from their existing stockpiles and replace them with newly produced missiles in the coming years.</span></p>
-<p><span style="font-weight: 400;">Last month, </span><a href="https://www.marketscreener.com/news/zelenskiy-to-meet-witkoff-as-trump-praises-russia-and-rebukes-ukraine-ce785cd8d989f52d"><span style="font-weight: 400;">Reuters reported</span></a><span style="font-weight: 400;"> that Secretary of War Pete Hegseth had not approved new sales of Patriot interceptors to Ukraine amid concerns about dwindling US stockpiles.</span></p>
-<p><span style="font-weight: 400;">President Donald Trump appears to be positioning the US military in the Middle East for another escalation against Iran. Last week, the Wall Street Journal </span><a href="https://www.msn.com/en-us/news/other/us-warns-gulf-of-possible-short-intense-renewal-of-iran-war-after-midterms/ar-AA2gcZ2a?ocid=BingNewsSerp"><span style="font-weight: 400;">reported</span></a><span style="font-weight: 400;"> that an additional Patriot missile defense system was deployed to Israel. </span></p>
-<p><span style="font-weight: 400;">Iran has pledged to respond to any US attack with strikes on Israel and US assets across the Middle East. </span></p>
-]]></content:encoded>
-					
-		
-		
-			</item>
-		<item>
-		<title>DHP Ep. 293: DHP Halloween Special 2026</title>
-		<link>https://libertarianinstitute.org/dangerous-history-podcast/dhpep293/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=dhpep293</link>
-		
-		<dc:creator><![CDATA[Prof CJ]]></dc:creator>
-		<pubDate>Sun, 01 Nov 2026 01:43:53 +0000</pubDate>
-				<category><![CDATA[The Dangerous History Podcast]]></category>
-		<guid isPermaLink="false">https://libertarianinstitute.org/?p=308491</guid>
-
-					<description><![CDATA[Join CJ as he reads the following Halloween-y poems &#38; short stories: &#8220;Halloween&#8221; by Madison Julius Cawein &#8220;The Erl-King&#8221; by Johann Wolfgang Von Goethe &#8220;The Music of Erich Zann&#8221; by H.P. Lovecraft &#8220;The Vampire&#8221; by Madison Julius Cawein &#8220;SOCJ!&#8221; &#8212; Save Our CJ (&#38; the DHP!) Due to events of the past couple months &#8212; [&#8230;]]]></description>
-										<content:encoded><![CDATA[<p>Join CJ as he reads the following Halloween-y poems &amp; short stories:</p>
-<ul>
-<li>&#8220;Halloween&#8221; by Madison Julius Cawein</li>
-<li>&#8220;The Erl-King&#8221; by Johann Wolfgang Von Goethe</li>
-<li>&#8220;The Music of Erich Zann&#8221; by H.P. Lovecraft</li>
-<li>&#8220;The Vampire&#8221; by Madison Julius Cawein</li>
-</ul>
-<p><a href="https://www.paypal.com/donate/?hosted_button_id=D6VUYSYQ4EU6L" target="_blank" rel="noopener noreferrer nofollow"><strong><em>&#8220;SOCJ!&#8221; &#8212; Save Our CJ (&amp; the DHP!)</em></strong></a></p>
-<p><em>Due to events of the past couple months &#8212; <strong>including Mrs. CJ undergoing yet another spinal procedure the week before last!</strong> &#8212; CJ has not only been slowed down on multiple DHP projects, but, unfortunately, this has also caused his family to be in an acute financial emergency!</em></p>
-<p><a href="https://www.paypal.com/donate/?hosted_button_id=D6VUYSYQ4EU6L" target="_blank" rel="noopener noreferrer nofollow"><em>If you&#8217;re not in a financial crisis yourself, &amp; you value the DHP &amp; want to help it continue, (and/or if you care about CJ &amp; want to help him out), please consider sending him a few bucks or quid or doubloons or denarii or whatever!</em></a></p>
-<p><strong>Many thanks to the amazing individuals who sent in contributions over the last couple weeks since DHP Ep. 292 was published &#8211; it was a huge help! Unfortunately, I still need a bit more help getting caught up on some essential bills ASAP, <a href="https://www.paypal.com/donate/?hosted_button_id=D6VUYSYQ4EU6L">so please consider donating!</a><a href="https://www.paypal.com/donate/?hosted_button_id=D6VUYSYQ4EU6L"> Thank you!</a><a href="https://www.paypal.com/donate/?hosted_button_id=D6VUYSYQ4EU6L"> &#8211; CJ</a></strong></p>
-<p><a href="https://www.paypal.com/donate/?hosted_button_id=D6VUYSYQ4EU6L"><em>Click here to <strong>Donate via Paypal or Venmo!</strong></em></a></p>
-<p><strong>Or throw CJ a BTC tip here:</strong></p>
-<p>bc1qfrz9erz7dqazh9rhz3j7nv696nl52ux8unw79z</p>
-<p><a href="https://patreon.com/profcj">Sign up as a supporter of CJ&#8217;s work via <strong>Patreon</strong> &amp; get TONS of material not available to the general public!</a></p>
-<p><a href="https://www.amazon.com/?&amp;linkCode=ll2&amp;tag=profcj-20&amp;linkId=69a7c2929fee497b8b1b801fd8a7f5ce&amp;language=en_US&amp;ref_=as_li_ss_tl" target="_blank" rel="noopener noreferrer nofollow"><strong>Support the DHP via Amazon Affiliate Links</strong></a><strong> (buy ANYTHING from Amazon using any of these links &amp; CJ gets a small commission at no cost to you!)</strong></p>
-<p>The 2 collections below of short horror &amp; suspense stories collect many of the absolute best short horror &amp; suspense fiction from the 19th &amp; early- to mid-20th century. The majority of stories CJ has shared in all of his DHP Halloween Specials over the years have come from one of these 2 anthologies. If you&#8217;re into this genre, these are must-haves to experience the best of pre-Stephen King scary short stories!</p>
-<ul>
-<li><a href="https://link.amazon/B04u8NSXY"><em>Great Tales of Terror &amp; the Supernatural</em> (collected &amp; edited by Phyllis Wagner &amp; Herbert Wise)</a></li>
-<li><a href="https://link.amazon/B02jDvjCI"><em>Masterpieces of Terror &amp; the Supernatural</em> (collected &amp; edited by Marvin Kaye)</a></li>
-</ul>
-<p data-pm-slice="1 1 []"><strong>CJ’s PO Box Address</strong></p>
-<p>(For Sending Him Items of Support, Including, but not Limited to: Wads of Bills, Sacks of Gold Doubloons, Pieces of Eight, Freeze-Dried Flapjacks, etc. 😉</p>
-<p data-node-text-align="center">CJ Killmer</p>
-<p data-node-text-align="center">Dangerous Media Productions</p>
-<p data-node-text-align="center">704 E Moody Blvd #43</p>
-<p data-node-text-align="center">Bunnell, FL 32110</p>
-]]></content:encoded>
-					
-		
-				<enclosure url="https://media.blubrry.com/3776772/mc.blubrry.com/3776772/DHP_Ep_293_2026_Halloween_Special.mp3?awCollectionId=3776772&amp;awEpisodeId=12298526&amp;aw_0_azn.pgenre=History&amp;aw_0_1st.ri=blubrry&amp;aw_0_azn.pcountry=US&amp;aw_0_azn.planguage=en&amp;cat_exclude=IAB1-8%2CIAB1-9%2CIAB7-41%2CIAB8-5%2CIAB8-18%2CIAB11-4%2CIAB23%2CIAB24%2CIAB25%2CIAB26&amp;aw_0_cnt.rss=https%3A%2F%2Fprofcj.org%2Ffeed%2Fpodcast%2F" length="37032961" type="audio/mpeg" />
-
-				<itunes:image href="https://profcj.org/wp-content/uploads/2026/10/DHP-Ep-293.jpg" />
-		<itunes:episodeType>full</itunes:episodeType>
-		<itunes:explicit>false</itunes:explicit>
-		<itunes:duration>38:34</itunes:duration>
-	</item>
 	</channel>
 </rss>
