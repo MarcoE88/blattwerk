@@ -12,7 +12,7 @@
 	<atom:link href="https://thegrayzone.com/feed/?paged=3" rel="self" type="application/rss+xml" />
 	<link>https://thegrayzone.com</link>
 	<description>News and investigative journalism on empire</description>
-	<lastBuildDate>Mon, 03 Aug 2026 03:10:12 +0000</lastBuildDate>
+	<lastBuildDate>Thu, 06 Aug 2026 18:02:58 +0000</lastBuildDate>
 	<language>en-US</language>
 	<sy:updatePeriod>
 	hourly	</sy:updatePeriod>
@@ -28,6 +28,32 @@
 	<height>32</height>
 </image> 
 <site xmlns="com-wordpress:feed-additions:1">144556534</site>	<item>
+		<title>US DOJ relying on anonymous Israeli intel agent to convict US resident of Oct 7 participation</title>
+		<link>https://thegrayzone.com/2026/08/03/doj-israeli-evidence-idf-intel-agent-oct-7/</link>
+		
+		<dc:creator><![CDATA[Max Blumenthal]]></dc:creator>
+		<pubDate>Mon, 03 Aug 2026 10:00:13 +0000</pubDate>
+				<category><![CDATA[Israel-Palestine]]></category>
+		<category><![CDATA[US Police State]]></category>
+		<category><![CDATA[Avi Kalo]]></category>
+		<category><![CDATA[Department of Justice]]></category>
+		<category><![CDATA[Gaza]]></category>
+		<category><![CDATA[Holy Land 5]]></category>
+		<category><![CDATA[Holy Land Foundation]]></category>
+		<category><![CDATA[IDF]]></category>
+		<category><![CDATA[Israel]]></category>
+		<category><![CDATA[Mahmoud Amin Ya'qub al-Muhtadi]]></category>
+		<category><![CDATA[October 7]]></category>
+		<guid isPermaLink="false">https://thegrayzone.com/?p=142929</guid>
+
+					<description><![CDATA[<p>US prosecutors are accusing a legal permanent resident of Louisiana of participating in the October 7 attacks in Israel. Yet their case relies almost entirely on intelligence from Israel which the defendant’s lawyers are unable to see, and an Israeli agent they can not identify. The US Department of Justice has accused a 33-year-old Louisiana resident named Mahmoud Amin Ya&#8217;qub al-Muhtadi of joining Hamas’ attack on Israel on the morning of October 7. They say Muhtadi was a member of [&#8230;]</p>
+<p>The post <a href="https://thegrayzone.com/2026/08/03/doj-israeli-evidence-idf-intel-agent-oct-7/">US DOJ relying on anonymous Israeli intel agent to convict US resident of Oct 7 participation</a> first appeared on <a href="https://thegrayzone.com">The Grayzone</a>.</p>]]></description>
+		
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">142929</post-id>		<dc:creator><![CDATA[Michelle Witte]]></dc:creator>
+	</item>
+		<item>
 		<title>Israel protects Mexican official wanted for mass kidnap-murder, along with accused sex criminals and fraudsters</title>
 		<link>https://thegrayzone.com/2026/08/02/israel-mexican-official-wanted-for-mass-kidnap-murder-criminals-fraudsters/</link>
 		
@@ -312,27 +338,5 @@
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">142233</post-id>	</item>
-		<item>
-		<title>Soros&#8217; OSF helped stir Indonesian rebellion, leaks reveal</title>
-		<link>https://thegrayzone.com/2026/06/05/soros-osf-indonesian-insurrection-leaks/</link>
-		
-		<dc:creator><![CDATA[Kit Klarenberg]]></dc:creator>
-		<pubDate>Fri, 05 Jun 2026 19:05:56 +0000</pubDate>
-				<category><![CDATA[Indonesia]]></category>
-		<category><![CDATA[Alexander Soros]]></category>
-		<category><![CDATA[George Soros]]></category>
-		<category><![CDATA[Joko Widodo]]></category>
-		<category><![CDATA[Kurawal Foundation]]></category>
-		<category><![CDATA[Open Society Foundations]]></category>
-		<category><![CDATA[Prabowo Subianto]]></category>
-		<category><![CDATA[Soros]]></category>
-		<guid isPermaLink="false">https://thegrayzone.com/?p=142071</guid>
-
-					<description><![CDATA[<p>Leaked documents reviewed by The Grayzone expose how the Soros-run Open Society Foundations plotted to “prevent the continuation” of Indonesia’s elected government by bankrolling opposition media, youth activists groups and lawfare operations to remove President Prabowo Subianto. Ever since the election of Prabowo Subianto as Indonesia’s President in February 2024, Jakarta has faced continuous waves of anti-government protests. Activists enraged by harsh economic conditions and elite corruption have taken to the streets in vast numbers, often engaging in fiery clashes [&#8230;]</p>
-<p>The post <a href="https://thegrayzone.com/2026/06/05/soros-osf-indonesian-insurrection-leaks/">Soros’ OSF helped stir Indonesian rebellion, leaks reveal</a> first appeared on <a href="https://thegrayzone.com">The Grayzone</a>.</p>]]></description>
-		
-		
-		
-		<post-id xmlns="com-wordpress:feed-additions:1">142071</post-id>	</item>
 	</channel>
 </rss>

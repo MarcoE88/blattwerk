@@ -56,6 +56,30 @@ xmlns:rawvoice="https://blubrry.com/developer/rawvoice-rss/"
 	<podcast:funding url="https://www.mediamonarchy.com/join">Join the Media Monarchy Community!</podcast:funding>
 	<podcast:podping usesPodping="true" />
 <site xmlns="com-wordpress:feed-additions:1">152532594</site>	<item>
+		<title>#NewWorldNextWeek: Was Lindsay Graham Assassinated? (Video)</title>
+		<link>https://mediamonarchy.com/nwnw637-video/</link>
+		
+		<dc:creator><![CDATA[James Evan Pilato]]></dc:creator>
+		<pubDate>Fri, 17 Jul 2026 00:18:00 +0000</pubDate>
+				<category><![CDATA[@MediaMonarchy]]></category>
+		<category><![CDATA[#NewWorldNextWeek]]></category>
+		<category><![CDATA[Alternative News]]></category>
+		<category><![CDATA[Corbett Report]]></category>
+		<category><![CDATA[Media Monarchy]]></category>
+		<category><![CDATA[New World Next Week]]></category>
+		<category><![CDATA[Podcast]]></category>
+		<category><![CDATA[Video]]></category>
+		<guid isPermaLink="false">https://mediamonarchy.com/?p=115002</guid>
+
+					<description><![CDATA[Was Lindsay Graham assassinated?; Are Politicians Leading the data centre parade?; And Is Ahmadinejad working for Mossad?]]></description>
+		
+		
+				<enclosure url="https://mediamonarchy.com/wp-content/uploads/2026/07/20260716_NewWorldNextWeek637.mp4" length="71431511" type="video/mp4" />
+
+				<itunes:episodeType>full</itunes:episodeType>
+		<itunes:explicit>false</itunes:explicit>
+<post-id xmlns="com-wordpress:feed-additions:1">115002</post-id>	</item>
+		<item>
 		<title>#NewWorldNextWeek: Died Suddenlys, Rate Hikes, Mossad Assets (Audio)</title>
 		<link>https://mediamonarchy.com/nwnw637-audio/</link>
 		
@@ -1525,34 +1549,5 @@ xmlns:rawvoice="https://blubrry.com/developer/rawvoice-rss/"
 		<itunes:explicit>false</itunes:explicit>
 		<itunes:duration>1:00:23</itunes:duration>
 <post-id xmlns="com-wordpress:feed-additions:1">113925</post-id>	</item>
-		<item>
-		<title>#MorningMonarchy: May 18, 2026</title>
-		<link>https://mediamonarchy.com/20260518morningmonarchy/</link>
-		
-		<dc:creator><![CDATA[James Evan Pilato]]></dc:creator>
-		<pubDate>Mon, 18 May 2026 17:44:42 +0000</pubDate>
-				<category><![CDATA[@MediaMonarchy]]></category>
-		<category><![CDATA[#Geopolitiks]]></category>
-		<category><![CDATA[#MorningMonarchy]]></category>
-		<category><![CDATA[Alternative News]]></category>
-		<category><![CDATA[Cheekface]]></category>
-		<category><![CDATA[Geopolitiks]]></category>
-		<category><![CDATA[Media Monarchy]]></category>
-		<category><![CDATA[Morning Monarchy]]></category>
-		<category><![CDATA[MP3]]></category>
-		<category><![CDATA[Podcast]]></category>
-		<category><![CDATA[Song Of The Day]]></category>
-		<category><![CDATA[This Day In History]]></category>
-		<guid isPermaLink="false">https://mediamonarchy.com/?p=113924</guid>
-
-					<description><![CDATA[Eurotrash visions, heartland rallies and sped limits + this day in history w/Wolfowitz resigns and our song of the day by Cheekface on your #MorningMonarchy for May 18, 2026.]]></description>
-		
-		
-				<enclosure url="https://mediamonarchy.com/wp-content/uploads/2026/05/20260518_MorningMonarchy.mp3" length="43273353" type="audio/mpeg" />
-
-				<itunes:episodeType>full</itunes:episodeType>
-		<itunes:explicit>false</itunes:explicit>
-		<itunes:duration>1:00:00</itunes:duration>
-<post-id xmlns="com-wordpress:feed-additions:1">113924</post-id>	</item>
 	</channel>
 </rss>

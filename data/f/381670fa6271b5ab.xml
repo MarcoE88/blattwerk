@@ -15,7 +15,7 @@ xmlns:rawvoice="https://blubrry.com/developer/rawvoice-rss/"
 	<atom:link href="https://mediamonarchy.com/feed/" rel="self" type="application/rss+xml" />
 	<link>https://mediamonarchy.com</link>
 	<description>Since 2005</description>
-	<lastBuildDate>Fri, 11 Dec 2026 19:02:11 +0000</lastBuildDate>
+	<lastBuildDate>Mon, 14 Dec 2026 18:53:26 +0000</lastBuildDate>
 	<language>en-US</language>
 	<sy:updatePeriod>
 	hourly	</sy:updatePeriod>
@@ -56,6 +56,59 @@ xmlns:rawvoice="https://blubrry.com/developer/rawvoice-rss/"
 	<podcast:funding url="https://www.mediamonarchy.com/join">Join the Media Monarchy Community!</podcast:funding>
 	<podcast:podping usesPodping="true" />
 <site xmlns="com-wordpress:feed-additions:1">152532594</site>	<item>
+		<title>#MorningMonarchy: December 14, 2026</title>
+		<link>https://mediamonarchy.com/20261214morningmonarchy/</link>
+		
+		<dc:creator><![CDATA[James Evan Pilato]]></dc:creator>
+		<pubDate>Mon, 14 Dec 2026 18:49:43 +0000</pubDate>
+				<category><![CDATA[@MediaMonarchy]]></category>
+		<category><![CDATA[#Geopolitiks]]></category>
+		<category><![CDATA[#MorningMonarchy]]></category>
+		<category><![CDATA[Adam Sandler]]></category>
+		<category><![CDATA[Aerosmith]]></category>
+		<category><![CDATA[Alternative News]]></category>
+		<category><![CDATA[benjamin netanyahu]]></category>
+		<category><![CDATA[Bhutan]]></category>
+		<category><![CDATA[Bill Cosby]]></category>
+		<category><![CDATA[Cheekface]]></category>
+		<category><![CDATA[christmas]]></category>
+		<category><![CDATA[Gadi Eisenkot]]></category>
+		<category><![CDATA[Geopolitiks]]></category>
+		<category><![CDATA[ireland]]></category>
+		<category><![CDATA[irs]]></category>
+		<category><![CDATA[israel]]></category>
+		<category><![CDATA[Jay Mohr]]></category>
+		<category><![CDATA[JD Vance]]></category>
+		<category><![CDATA[Media Monarchy]]></category>
+		<category><![CDATA[Medicare]]></category>
+		<category><![CDATA[Morning Monarchy]]></category>
+		<category><![CDATA[MP3]]></category>
+		<category><![CDATA[MxPx]]></category>
+		<category><![CDATA[Nancy Pelosi]]></category>
+		<category><![CDATA[nbc]]></category>
+		<category><![CDATA[nyse]]></category>
+		<category><![CDATA[pennsylvania]]></category>
+		<category><![CDATA[Podcast]]></category>
+		<category><![CDATA[protests]]></category>
+		<category><![CDATA[Raveonettes]]></category>
+		<category><![CDATA[Rosie O'Donnell]]></category>
+		<category><![CDATA[snl]]></category>
+		<category><![CDATA[Song Of The Day]]></category>
+		<category><![CDATA[The Beach Boys]]></category>
+		<category><![CDATA[This Day In History]]></category>
+		<category><![CDATA[welfare]]></category>
+		<guid isPermaLink="false">https://mediamonarchy.com/?p=117771</guid>
+
+					<description><![CDATA[Cosby cropped out, Bibi ousted and the Bhutan clan + this day in history w/new nuclear waste facilities and our song of the year by Cheekface on your #MorningMonarchy for December 14, 2026.]]></description>
+		
+		
+				<enclosure url="https://mediamonarchy.com/wp-content/uploads/2026/12/20261214_MorningMonarchy.mp3" length="44182564" type="audio/mpeg" />
+
+				<itunes:episodeType>full</itunes:episodeType>
+		<itunes:explicit>false</itunes:explicit>
+		<itunes:duration>1:01:03</itunes:duration>
+<post-id xmlns="com-wordpress:feed-additions:1">117771</post-id>	</item>
+		<item>
 		<title>#MorningMonarchy: December 11, 2026</title>
 		<link>https://mediamonarchy.com/20261211morningmonarchy/</link>
 		
@@ -3082,67 +3135,5 @@ xmlns:rawvoice="https://blubrry.com/developer/rawvoice-rss/"
 		<itunes:explicit>false</itunes:explicit>
 		<itunes:duration>1:18:44</itunes:duration>
 <post-id xmlns="com-wordpress:feed-additions:1">116013</post-id>	</item>
-		<item>
-		<title>#MorningMonarchy: September 30, 2026</title>
-		<link>https://mediamonarchy.com/20260930morningmonarchy/</link>
-		
-		<dc:creator><![CDATA[James Evan Pilato]]></dc:creator>
-		<pubDate>Wed, 30 Sep 2026 17:44:54 +0000</pubDate>
-				<category><![CDATA[@MediaMonarchy]]></category>
-		<category><![CDATA[#FoodWorldOrder]]></category>
-		<category><![CDATA[#MorningMonarchy]]></category>
-		<category><![CDATA[Albuquerque]]></category>
-		<category><![CDATA[Alternative News]]></category>
-		<category><![CDATA[blinded]]></category>
-		<category><![CDATA[brazil]]></category>
-		<category><![CDATA[Buckwheat Zydeco]]></category>
-		<category><![CDATA[canada]]></category>
-		<category><![CDATA[congress]]></category>
-		<category><![CDATA[Denmark]]></category>
-		<category><![CDATA[Dept. Of Energy]]></category>
-		<category><![CDATA[Donald Trump]]></category>
-		<category><![CDATA[ecstasy]]></category>
-		<category><![CDATA[Food World Order]]></category>
-		<category><![CDATA[Garrett Steele]]></category>
-		<category><![CDATA[George W. Bush]]></category>
-		<category><![CDATA[Hank Williams]]></category>
-		<category><![CDATA[heinz]]></category>
-		<category><![CDATA[John McCain]]></category>
-		<category><![CDATA[johnny cash]]></category>
-		<category><![CDATA[kraft]]></category>
-		<category><![CDATA[lawsuits]]></category>
-		<category><![CDATA[light bulbs]]></category>
-		<category><![CDATA[louisiana]]></category>
-		<category><![CDATA[Lula da Silva]]></category>
-		<category><![CDATA[Media Monarchy]]></category>
-		<category><![CDATA[Morning Monarchy]]></category>
-		<category><![CDATA[MP3]]></category>
-		<category><![CDATA[museum]]></category>
-		<category><![CDATA[nestle]]></category>
-		<category><![CDATA[netherlands]]></category>
-		<category><![CDATA[obituary]]></category>
-		<category><![CDATA[out of business]]></category>
-		<category><![CDATA[pennsylvania]]></category>
-		<category><![CDATA[Podcast]]></category>
-		<category><![CDATA[recalls]]></category>
-		<category><![CDATA[Reverend Horton Heat]]></category>
-		<category><![CDATA[soda]]></category>
-		<category><![CDATA[Song Of The Day]]></category>
-		<category><![CDATA[Soundgarden]]></category>
-		<category><![CDATA[the the]]></category>
-		<category><![CDATA[This Day In History]]></category>
-		<category><![CDATA[Tom Woods]]></category>
-		<category><![CDATA[weight loss drugs]]></category>
-		<guid isPermaLink="false">https://mediamonarchy.com/?p=116012</guid>
-
-					<description><![CDATA[Incandescent bulbs, recalled foods and weight-loss blindness + this day in history w/Zydeco is dead and our song of the day by Garrett Steele on your #MorningMonarchy for September 30, 2026.]]></description>
-		
-		
-				<enclosure url="https://mediamonarchy.com/wp-content/uploads/2026/09/20260930_MorningMonarchy.mp3" length="44906681" type="audio/mpeg" />
-
-				<itunes:episodeType>full</itunes:episodeType>
-		<itunes:explicit>false</itunes:explicit>
-		<itunes:duration>1:02:18</itunes:duration>
-<post-id xmlns="com-wordpress:feed-additions:1">116012</post-id>	</item>
 	</channel>
 </rss>

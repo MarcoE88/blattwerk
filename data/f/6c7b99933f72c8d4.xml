@@ -12,7 +12,7 @@
 	<atom:link href="https://thegrayzone.com/feed/" rel="self" type="application/rss+xml" />
 	<link>https://thegrayzone.com</link>
 	<description>News and investigative journalism on empire</description>
-	<lastBuildDate>Thu, 10 Dec 2026 20:03:08 +0000</lastBuildDate>
+	<lastBuildDate>Mon, 14 Dec 2026 18:54:41 +0000</lastBuildDate>
 	<language>en-US</language>
 	<sy:updatePeriod>
 	hourly	</sy:updatePeriod>
@@ -28,6 +28,33 @@
 	<height>32</height>
 </image> 
 <site xmlns="com-wordpress:feed-additions:1">144556534</site>	<item>
+		<title>Bondi Beach cover-up: Australian commission to whitewash rogue intelligence agency&#8217;s role</title>
+		<link>https://thegrayzone.com/2026/12/14/bondi-beach-australian-commission-whitewashes-intelligence/</link>
+		
+		<dc:creator><![CDATA[William Evans]]></dc:creator>
+		<pubDate>Mon, 14 Dec 2026 18:52:30 +0000</pubDate>
+				<category><![CDATA[Australia]]></category>
+		<category><![CDATA[antisemitism]]></category>
+		<category><![CDATA[ASIO]]></category>
+		<category><![CDATA[Bondi Beach]]></category>
+		<category><![CDATA[Daesh]]></category>
+		<category><![CDATA[ISIS]]></category>
+		<category><![CDATA[Israel]]></category>
+		<category><![CDATA[Mike Burgess]]></category>
+		<category><![CDATA[Naveed Akram]]></category>
+		<category><![CDATA[Royal Commission]]></category>
+		<category><![CDATA[Royal Commission on Antisemitism and Social Cohesion]]></category>
+		<category><![CDATA[Sajid Akram]]></category>
+		<category><![CDATA[terrorism]]></category>
+		<guid isPermaLink="false">https://thegrayzone.com/?p=144468</guid>
+
+					<description><![CDATA[<p>Australia’s notoriously opaque ASIO intelligence agency has been implicated in the radicalization of the Bondi Beach gunmen. A year later, the government is suppressing evidence that the attack could have been stopped. Due to report on December 18, the inquiry set up to probe the Bondi massacre is protecting the rogue security agency from scrutiny, focusing instead on politicized claims of antisemitism. Australian reporter William Evans outlines the damning evidence against ASIO, and the hyping of a national antisemitism crisis [&#8230;]</p>
+<p>The post <a href="https://thegrayzone.com/2026/12/14/bondi-beach-australian-commission-whitewashes-intelligence/">Bondi Beach cover-up: Australian commission to whitewash rogue intelligence agency’s role</a> first appeared on <a href="https://thegrayzone.com">The Grayzone</a>.</p>]]></description>
+		
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">144468</post-id>	</item>
+		<item>
 		<title>EU sanctions Palestinian journalist on trial for &#8216;financing terror&#8217; with aid to Gaza</title>
 		<link>https://thegrayzone.com/2026/12/10/eu-sanctions-palestinian-journalist-aid-gaza/</link>
 		
@@ -317,33 +344,5 @@
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">143778</post-id>	</item>
-		<item>
-		<title>&#8216;Last American hostage in Gaza&#8217; Edan Alexander was not US citizen, source says</title>
-		<link>https://thegrayzone.com/2026/10/03/american-hostage-gaza-edan-alexander-citizen-source/</link>
-		
-		<dc:creator><![CDATA[Max Blumenthal]]></dc:creator>
-		<pubDate>Sat, 03 Oct 2026 17:45:08 +0000</pubDate>
-				<category><![CDATA[Israel-Palestine]]></category>
-		<category><![CDATA[Adam Boehler]]></category>
-		<category><![CDATA[Ben Shapiro]]></category>
-		<category><![CDATA[Donald Trump]]></category>
-		<category><![CDATA[Edan Alexander]]></category>
-		<category><![CDATA[Gaza]]></category>
-		<category><![CDATA[Gaza Humanitarian Foundation]]></category>
-		<category><![CDATA[GHF]]></category>
-		<category><![CDATA[Hamas]]></category>
-		<category><![CDATA[hostages]]></category>
-		<category><![CDATA[IDF]]></category>
-		<category><![CDATA[Israel]]></category>
-		<category><![CDATA[Palestine]]></category>
-		<category><![CDATA[Steve Witkoff]]></category>
-		<guid isPermaLink="false">https://thegrayzone.com/?p=143717</guid>
-
-					<description><![CDATA[<p>The Trump administration took the unusual step of negotiating directly for the release of captive IDF soldier Edan Alexander on the grounds that he was a dual American-Israeli citizen. But a source who&#8217;s been in contact with his family says he was not a US citizen at all. The Grayzone has confirmed Alexander is a client of elite immigration lawyers. On May 11, 2025, President Donald Trump took to his Truth Social app to proclaim that his administration had secured [&#8230;]</p>
-<p>The post <a href="https://thegrayzone.com/2026/10/03/american-hostage-gaza-edan-alexander-citizen-source/">‘Last American hostage in Gaza’ Edan Alexander was not US citizen, source says</a> first appeared on <a href="https://thegrayzone.com">The Grayzone</a>.</p>]]></description>
-		
-		
-		
-		<post-id xmlns="com-wordpress:feed-additions:1">143717</post-id>	</item>
 	</channel>
 </rss>
