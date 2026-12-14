@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>urn:uuid:5b5c8d6d-a32f-4621-8f96-5caa114f82f7</id>
     <title/>
-    <updated>2026-12-13T23:00:00.000Z</updated>
+    <updated>2026-12-14T07:00:00.000Z</updated>
     <generator>Heise - Content</generator>
     <author>
         <name>Telepolis</name>
@@ -10,6 +10,15 @@
     </author>
     <link rel="alternate" href="https://www.telepolis.de/feed.xml"/>
     <rights>Copyright (c) Heise Medien</rights>
+    <entry>
+        <title type="html"><![CDATA[Wehrpflicht-Debatte: Wer arm ist, kann schwerer Nein zur Bundeswehr sagen]]></title>
+        <id>urn:bid:5217947</id>
+        <link href="https://www.telepolis.de/article/Wehrpflicht-Debatte-Wer-arm-ist-kann-schwerer-Nein-zur-Bundeswehr-sagen-11557401.html"/>
+        <updated>2026-12-14T07:00:00.000Z</updated>
+        <summary type="html"><![CDATA[BSW-Politiker Juri Kilian unterstützt Kasseler Schulstreiks gegen die Wehrpflicht. Seine These: Wer wenig Geld hat, landet eher beim Militär.]]></summary>
+        <content type="html"><![CDATA[<section><a href="https://www.telepolis.de/article/Wehrpflicht-Debatte-Wer-arm-ist-kann-schwerer-Nein-zur-Bundeswehr-sagen-11557401.html"><img src="https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/1/7/9/4/7/Bundeswehr-jugend_1-7da5fd629898193c.jpeg?height=300&amp;org_if_sml=1&amp;q=75" alt="Jugendlicher auf einer Münze wird von Bundeswehrhelm geschluckt. Jugendlicher auf Münzstapel nicht"/></a><p>BSW-Politiker Juri Kilian unterstützt Kasseler Schulstreiks gegen die Wehrpflicht. Seine These: Wer wenig Geld hat, landet eher beim Militär.</p></section>]]></content>
+        <published>2026-12-14T07:00:00.000Z</published>
+    </entry>
     <entry>
         <title type="html"><![CDATA[Haben Archäologen Alexanders Grab gefunden?]]></title>
         <id>urn:bid:5215273</id>
@@ -900,14 +909,5 @@
         <summary type="html"><![CDATA[Ab 2028 geht ein neuer Rentenbeitrag vom Lohn ab. Was davon im Alter ankommt, regelt der Entwurf noch nicht. Wir haben nachgerechnet.]]></summary>
         <content type="html"><![CDATA[<section><a href="https://www.telepolis.de/article/Kapitalrente-30-Euro-vom-Lohn-was-25-Jaehrige-dafuer-bekommen-11542266.html"><img src="https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/1/0/2/6/6/rentenreform-kapitalrente-ungewissheit-4008bd568462b5bc.png?height=300&amp;org_if_sml=1&amp;q=75" alt="Eine stilisierte Illustration zeigt eine große, orangefarbene Hand, die Euro-Münzen und -Geldscheine hält, die nach rechts wegfliegen und ein großes, transparentes Fragezeichen im Hintergrund bilden. Am Ende des Geldstroms sitzt eine winzige, ältere Person auf einem kleinen Stapel Münzen. Der Hintergrund wechselt von einem kräftigen Blaugrün auf der linken Seite zu einem neutralen Grau auf der rechten Seite."/></a><p>Ab 2028 geht ein neuer Rentenbeitrag vom Lohn ab. Was davon im Alter ankommt, regelt der Entwurf noch nicht. Wir haben nachgerechnet.</p></section>]]></content>
         <published>2026-11-30T11:15:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Character.AI: Wenn private KI-Chats Insolvenzmasse werden]]></title>
-        <id>urn:bid:5210058</id>
-        <link href="https://www.telepolis.de/article/Character-AI-Wenn-private-KI-Chats-Insolvenzmasse-werden-11541850.html"/>
-        <updated>2026-11-30T09:00:00.000Z</updated>
-        <summary type="html"><![CDATA[Anonyme Bieter wollen Chatverläufe von mehr als 21 Millionen US-Konten aufkaufen. Was werden Datenschutzversprechen bei Zahlungsunfähigkeit künftig wert sein?]]></summary>
-        <content type="html"><![CDATA[<section><a href="https://www.telepolis.de/article/Character-AI-Wenn-private-KI-Chats-Insolvenzmasse-werden-11541850.html"><img src="https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/1/0/0/5/8/NONGASIMO_cropped-10d48dcdc6465386.jpeg?height=300&amp;org_if_sml=1&amp;q=75" alt="Symbolbild: Mann mit Laptop im Anzug, vor dem virtuelle Symbole schweben, die mit Datenschutz zusammenhängen. "/></a><p>Anonyme Bieter wollen Chatverläufe von mehr als 21 Millionen US-Konten aufkaufen. Was werden Datenschutzversprechen bei Zahlungsunfähigkeit künftig wert sein?</p></section>]]></content>
-        <published>2026-11-30T09:00:00.000Z</published>
     </entry>
 </feed>
