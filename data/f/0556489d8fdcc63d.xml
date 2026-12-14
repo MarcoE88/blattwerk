@@ -28,6 +28,31 @@
 	<height>32</height>
 </image> 
 <site xmlns="com-wordpress:feed-additions:1">161910464</site>	<item>
+		<title>An Elegy for Wendell Berry (1934-2026): Agrarian, Decentralist, Ecologist and Man of Letters</title>
+		<link>https://off-guardian.org/2026/12/02/an-elegy-for-wendell-berry-1934-2026-agrarian-decentralist-ecologist-and-man-of-letters/</link>
+					<comments>https://off-guardian.org/2026/12/02/an-elegy-for-wendell-berry-1934-2026-agrarian-decentralist-ecologist-and-man-of-letters/#comments</comments>
+		
+		<dc:creator><![CDATA[ADMIN TEAM]]></dc:creator>
+		<pubDate>Wed, 02 Dec 2026 16:00:32 +0000</pubDate>
+				<category><![CDATA[agriculture]]></category>
+		<category><![CDATA[In Memoriam]]></category>
+		<category><![CDATA[latest]]></category>
+		<category><![CDATA[farming]]></category>
+		<category><![CDATA[Michael Bryant]]></category>
+		<category><![CDATA[obituary]]></category>
+		<category><![CDATA[organic farming]]></category>
+		<category><![CDATA[poetry]]></category>
+		<category><![CDATA[Wendell Berry]]></category>
+		<guid isPermaLink="false">https://off-guardian.org/?p=103962</guid>
+
+					<description><![CDATA[In one of those funny quirks of fate, we had two of our regular authors send us two different elegies for Wendell Berry within a couple of days of each other. We have published them simultaneously, you can read Colin Todhunter&#8217;s piece HERE &#8211; Ed. “Many are the lives of men unwritten, which have nevertheless &#8230;]]></description>
+		
+					<wfw:commentRss>https://off-guardian.org/2026/12/02/an-elegy-for-wendell-berry-1934-2026-agrarian-decentralist-ecologist-and-man-of-letters/feed/</wfw:commentRss>
+			<slash:comments>8</slash:comments>
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">103962</post-id>	</item>
+		<item>
 		<title>Reality Check Radio &#8211; Kit Knightly &#038; Paul Brennan Talk Cyber Attacks and Russell Brand</title>
 		<link>https://off-guardian.org/2026/12/01/reality-check-radio-kit-knightly-paul-brennan-talk-cyber-attacks-and-russell-brand/</link>
 					<comments>https://off-guardian.org/2026/12/01/reality-check-radio-kit-knightly-paul-brennan-talk-cyber-attacks-and-russell-brand/#comments</comments>
@@ -237,34 +262,6 @@
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">103852</post-id>	</item>
-		<item>
-		<title>Why &#8220;AI Hacking&#8221; Will Make Tech Outages &#8220;The New Normal&#8221;</title>
-		<link>https://off-guardian.org/2026/11/25/why-ai-hacking-will-make-tech-outages-the-new-normal/</link>
-					<comments>https://off-guardian.org/2026/11/25/why-ai-hacking-will-make-tech-outages-the-new-normal/#comments</comments>
-		
-		<dc:creator><![CDATA[Kit Knightly]]></dc:creator>
-		<pubDate>Wed, 25 Nov 2026 16:30:41 +0000</pubDate>
-				<category><![CDATA[AI]]></category>
-		<category><![CDATA[FP Top 1]]></category>
-		<category><![CDATA[Kit Knightly]]></category>
-		<category><![CDATA[latest]]></category>
-		<category><![CDATA[Chna]]></category>
-		<category><![CDATA[CIA]]></category>
-		<category><![CDATA[cyber attacks]]></category>
-		<category><![CDATA[Donald trump]]></category>
-		<category><![CDATA[EU]]></category>
-		<category><![CDATA[FBI]]></category>
-		<category><![CDATA[Iran]]></category>
-		<category><![CDATA[multipolarity]]></category>
-		<guid isPermaLink="false">https://off-guardian.org/?p=103856</guid>
-
-					<description><![CDATA[Last week, we posted an article highlighting all the (allegedly unrelated) tech outages that had afflicted Microsoft, Apple, the FAA, JP Morgan, Anthropic and the NSA. Since then it&#8217;s just gone on and on. Two days ago, the FBI&#8217;s crime database was allegedly hacked. And, for some reason, the FBI rushed to tell everybody about &#8230;]]></description>
-		
-					<wfw:commentRss>https://off-guardian.org/2026/11/25/why-ai-hacking-will-make-tech-outages-the-new-normal/feed/</wfw:commentRss>
-			<slash:comments>59</slash:comments>
-		
-		
-		<post-id xmlns="com-wordpress:feed-additions:1">103856</post-id>	</item>
 	</channel>
 </rss>
 
@@ -273,5 +270,5 @@ Performance optimized by W3 Total Cache. Learn more: https://www.boldgrid.com/w3
 
 Page Caching using Disk: Enhanced (Requested URI contains query) 
 
-Served from: off-guardian.org @ 2026-12-14 03:38:21 by W3 Total Cache
+Served from: off-guardian.org @ 2026-12-14 05:49:25 by W3 Total Cache
 -->
