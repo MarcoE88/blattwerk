@@ -18,6 +18,25 @@ xmlns:content="http://purl.org/rss/1.0/modules/content/">
 	<atom:link href="https://www.corbettreport.com/newrss.xml" rel="self" type="application/rss+xml" />
 
 <item>
+		<title>The Future of Pre-Crime</title>
+		<itunes:episode>513</itunes:episode>
+		<itunes:author>The Corbett Report</itunes:author>
+		<podcast:transcript url="https://www.corbettreport.com/vtt/ep513-precrime.vtt" type="text/vtt" />
+		<description>In the name of predicting crime and preventing terror, predictive technologies are increasingly being employed by law enforcement authorities, government agencies and even militaries. But rather than catching evildoers, these technologies are being used to target their political enemies and lock away dissenters. This is an examination of the ignoble past, the worrying present and the nightmarish future of pre-crime technology. You're tuned in to The Corbett Report.</description>
+		<enclosure 
+			url="https://www.corbettreport.com/mp3/episode513_precrime.mp3" 
+			length="40389155" 
+			type="audio/mpeg"/>
+		<guid>https://www.corbettreport.com/mp3/episode513_precrime.mp3</guid>
+		<link>https://corbettreport.com/the-future-of-pre-crime/</link>
+		<pubDate>Wed, 16 Dec 2026 08:09:00 +0900</pubDate>
+		<itunes:duration>44:58</itunes:duration>
+		<itunes:image href="https://corbettreport.com/images/ep513-precrime.jpg" />
+		<itunes:keywords>technocracy,policing,flock</itunes:keywords>
+		<itunes:explicit>false</itunes:explicit>
+	</item>
+
+<item>
 		<title>What is the West?</title>
 		<itunes:episode>512</itunes:episode>
 		<itunes:author>The Corbett Report</itunes:author>

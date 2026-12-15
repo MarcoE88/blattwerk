@@ -15,7 +15,7 @@ xmlns:rawvoice="https://blubrry.com/developer/rawvoice-rss/"
 	<atom:link href="https://corbettreport.com/feed/" rel="self" type="application/rss+xml" />
 	<link>https://corbettreport.com</link>
 	<description>Open Source Intelligence News</description>
-	<lastBuildDate>Sun, 13 Dec 2026 21:42:30 +0000</lastBuildDate>
+	<lastBuildDate>Tue, 15 Dec 2026 23:05:55 +0000</lastBuildDate>
 	<language>en-US</language>
 	<sy:updatePeriod>
 	hourly	</sy:updatePeriod>
@@ -48,6 +48,31 @@ xmlns:rawvoice="https://blubrry.com/developer/rawvoice-rss/"
 	</image>
 	<podcast:podping usesPodping="true" />
 	<item>
+		<title>Episode 513 &#8211; The Future of Pre-Crime</title>
+		<link>https://corbettreport.com/the-future-of-pre-crime/</link>
+					<comments>https://corbettreport.com/the-future-of-pre-crime/#respond</comments>
+		
+		<dc:creator><![CDATA[Corbett]]></dc:creator>
+		<pubDate>Tue, 15 Dec 2026 23:01:39 +0000</pubDate>
+				<category><![CDATA[Documentaries]]></category>
+		<category><![CDATA[Podcasts]]></category>
+		<category><![CDATA[Videos]]></category>
+		<category><![CDATA[police state]]></category>
+		<category><![CDATA[predictions]]></category>
+		<category><![CDATA[technocracy]]></category>
+		<guid isPermaLink="false">https://corbettreport.com/?p=277766</guid>
+
+					<description><![CDATA[This is an examination of the ignoble past, the worrying present and the nightmarish future of pre-crime technology.]]></description>
+		
+					<wfw:commentRss>https://corbettreport.com/the-future-of-pre-crime/feed/</wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+				<enclosure url="https://www.corbettreport.com/mp3/episode513_precrime.mp3" length="40389155" type="audio/mpeg" />
+
+				<itunes:episodeType>full</itunes:episodeType>
+		<itunes:duration>44:58</itunes:duration>
+	</item>
+		<item>
 		<title>Problem &#8211; Reaction &#8211; Solution: Internet Lockdown Edition</title>
 		<link>https://corbettreport.com/problem-reaction-solution-internet-lockdown-edition/</link>
 					<comments>https://corbettreport.com/problem-reaction-solution-internet-lockdown-edition/#comments</comments>
@@ -62,7 +87,7 @@ xmlns:rawvoice="https://blubrry.com/developer/rawvoice-rss/"
 					<description><![CDATA[Do you think we're in the middle of an operation to transition us into a new, locked-down, digital ID-driven internet? So do I.]]></description>
 		
 					<wfw:commentRss>https://corbettreport.com/problem-reaction-solution-internet-lockdown-edition/feed/</wfw:commentRss>
-			<slash:comments>37</slash:comments>
+			<slash:comments>38</slash:comments>
 		
 		
 			</item>
@@ -242,25 +267,5 @@ xmlns:rawvoice="https://blubrry.com/developer/rawvoice-rss/"
 				<itunes:episodeType>full</itunes:episodeType>
 		<itunes:duration>56:19</itunes:duration>
 	</item>
-		<item>
-		<title>Yes, the Ukraine War is a Hoax, Too</title>
-		<link>https://corbettreport.com/yes-the-ukraine-war-is-a-hoax-too/</link>
-					<comments>https://corbettreport.com/yes-the-ukraine-war-is-a-hoax-too/#comments</comments>
-		
-		<dc:creator><![CDATA[Corbett]]></dc:creator>
-		<pubDate>Sun, 22 Nov 2026 07:19:34 +0000</pubDate>
-				<category><![CDATA[Newsletter]]></category>
-		<category><![CDATA[russia]]></category>
-		<category><![CDATA[ukraine]]></category>
-		<category><![CDATA[war]]></category>
-		<guid isPermaLink="false">https://corbettreport.com/?p=278063</guid>
-
-					<description><![CDATA[Yes, the Ukraine war is a hoax. But just because we can identify a hoax doesn't mean we understand it. What kind of hoax is the Ukraine war, exactly?]]></description>
-		
-					<wfw:commentRss>https://corbettreport.com/yes-the-ukraine-war-is-a-hoax-too/feed/</wfw:commentRss>
-			<slash:comments>36</slash:comments>
-		
-		
-			</item>
 	</channel>
 </rss>

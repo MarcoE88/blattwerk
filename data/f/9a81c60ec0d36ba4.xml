@@ -18,6 +18,19 @@ xmlns:content="http://purl.org/rss/1.0/modules/content/">
 	<atom:link href="https://www.corbettreport.com/videorss.xml" rel="self" type="application/rss+xml" />
 
 <item>
+		<title>The Future of Pre-Crime</title>
+		<itunes:author>The Corbett Report</itunes:author>
+		<description>In the name of predicting crime and preventing terror, predictive technologies are increasingly being employed by law enforcement authorities, government agencies and even militaries. But rather than catching evildoers, these technologies are being used to target their political enemies and lock away dissenters. This is an examination of the ignoble past, the worrying present and the nightmarish future of pre-crime technology. You're tuned in to The Corbett Report.</description>
+		<enclosure
+			url="https://www.corbettreport.com/mp4/ep513-precrime.mp4"
+ 			length="126755065"
+			type="video/mpeg"/>
+		<guid>https://www.corbettreport.com/mp4/ep513-precrime.mp4</guid>
+		<pubDate>Wed, 16 Dec 2026 08:07:00 +0900</pubDate>
+		<itunes:duration>44:58</itunes:duration>
+	</item>
+
+<item>
 		<title>Did a Railroad Cause WWI (and will it cause WWIII)? - Questions For Corbett</title>
 		<itunes:author>The Corbett Report</itunes:author>
 		<description>How can a railroad help pave the way to a global war? And what does the Berlin-Baghdad Railway have to teach us about the engineered WWIII conflict that's coming into view between the US and China? Find out in this intriguing edition of the Questions For Corbett podcast.</description>

@@ -48,6 +48,25 @@ xmlns:rawvoice="https://blubrry.com/developer/rawvoice-rss/"
 	</image>
 	<podcast:podping usesPodping="true" />
 	<item>
+		<title>The Great Corbett Book-Off! (and November Open Thread)</title>
+		<link>https://corbettreport.com/the-great-corbett-book-off-and-november-open-thread/</link>
+					<comments>https://corbettreport.com/the-great-corbett-book-off-and-november-open-thread/#comments</comments>
+		
+		<dc:creator><![CDATA[Corbett]]></dc:creator>
+		<pubDate>Sun, 01 Nov 2026 07:25:46 +0000</pubDate>
+				<category><![CDATA[Articles]]></category>
+		<category><![CDATA[books]]></category>
+		<category><![CDATA[open thread]]></category>
+		<guid isPermaLink="false">https://corbettreport.com/?p=278198</guid>
+
+					<description><![CDATA[It's the first weekend of November, so it's time to open up the November Open Thread. Also, there's a Subscriber Exclusive video with a literary duel between Tim Lacy and James Corbett!]]></description>
+		
+					<wfw:commentRss>https://corbettreport.com/the-great-corbett-book-off-and-november-open-thread/feed/</wfw:commentRss>
+			<slash:comments>68</slash:comments>
+		
+		
+			</item>
+		<item>
 		<title>Interview 2042 &#8211; Sunday(?) Update Covers the Trial of Bill Gates</title>
 		<link>https://corbettreport.com/sundayupdate3/</link>
 					<comments>https://corbettreport.com/sundayupdate3/#comments</comments>
@@ -246,27 +265,5 @@ xmlns:rawvoice="https://blubrry.com/developer/rawvoice-rss/"
 		
 		
 			</item>
-		<item>
-		<title>Unvandalism &#8211; #SolutionsWatch</title>
-		<link>https://corbettreport.com/unvandalism/</link>
-					<comments>https://corbettreport.com/unvandalism/#comments</comments>
-		
-		<dc:creator><![CDATA[Corbett]]></dc:creator>
-		<pubDate>Thu, 08 Oct 2026 21:33:32 +0000</pubDate>
-				<category><![CDATA[Solutions Watch]]></category>
-		<category><![CDATA[Videos]]></category>
-		<category><![CDATA[solutions]]></category>
-		<guid isPermaLink="false">https://corbettreport.com/?p=277904</guid>
-
-					<description><![CDATA[Join James for this week's edition of #SolutionsWatch as he explains unvandalism and how this seemingly trivial activity can have very large consequences.]]></description>
-		
-					<wfw:commentRss>https://corbettreport.com/unvandalism/feed/</wfw:commentRss>
-			<slash:comments>70</slash:comments>
-		
-				<enclosure url="https://www.corbettreport.com/mp3/solutionswatch-unvandalism.mp3" length="21557072" type="audio/mpeg" />
-
-				<itunes:episodeType>full</itunes:episodeType>
-		<itunes:duration>24:38</itunes:duration>
-	</item>
 	</channel>
 </rss>

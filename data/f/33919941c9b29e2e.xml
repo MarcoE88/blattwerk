@@ -15,7 +15,7 @@ xmlns:rawvoice="https://blubrry.com/developer/rawvoice-rss/"
 	<atom:link href="https://corbettreport.com/feed/?paged=2" rel="self" type="application/rss+xml" />
 	<link>https://corbettreport.com</link>
 	<description>Open Source Intelligence News</description>
-	<lastBuildDate>Sat, 21 Nov 2026 00:23:48 +0000</lastBuildDate>
+	<lastBuildDate>Sun, 22 Nov 2026 23:00:06 +0000</lastBuildDate>
 	<language>en-US</language>
 	<sy:updatePeriod>
 	hourly	</sy:updatePeriod>
@@ -48,6 +48,26 @@ xmlns:rawvoice="https://blubrry.com/developer/rawvoice-rss/"
 	</image>
 	<podcast:podping usesPodping="true" />
 	<item>
+		<title>Yes, the Ukraine War is a Hoax, Too</title>
+		<link>https://corbettreport.com/yes-the-ukraine-war-is-a-hoax-too/</link>
+					<comments>https://corbettreport.com/yes-the-ukraine-war-is-a-hoax-too/#comments</comments>
+		
+		<dc:creator><![CDATA[Corbett]]></dc:creator>
+		<pubDate>Sun, 22 Nov 2026 07:19:34 +0000</pubDate>
+				<category><![CDATA[Newsletter]]></category>
+		<category><![CDATA[russia]]></category>
+		<category><![CDATA[ukraine]]></category>
+		<category><![CDATA[war]]></category>
+		<guid isPermaLink="false">https://corbettreport.com/?p=278063</guid>
+
+					<description><![CDATA[Yes, the Ukraine war is a hoax. But just because we can identify a hoax doesn't mean we understand it. What kind of hoax is the Ukraine war, exactly?]]></description>
+		
+					<wfw:commentRss>https://corbettreport.com/yes-the-ukraine-war-is-a-hoax-too/feed/</wfw:commentRss>
+			<slash:comments>36</slash:comments>
+		
+		
+			</item>
+		<item>
 		<title>Interview 2045 &#8211; EVERYTHING is Being Hacked! (NWNW #644)</title>
 		<link>https://corbettreport.com/nwnw644/</link>
 					<comments>https://corbettreport.com/nwnw644/#comments</comments>
@@ -246,24 +266,5 @@ xmlns:rawvoice="https://blubrry.com/developer/rawvoice-rss/"
 				<itunes:episodeType>full</itunes:episodeType>
 		<itunes:duration>27:34</itunes:duration>
 	</item>
-		<item>
-		<title>The Great Corbett Book-Off! (and November Open Thread)</title>
-		<link>https://corbettreport.com/the-great-corbett-book-off-and-november-open-thread/</link>
-					<comments>https://corbettreport.com/the-great-corbett-book-off-and-november-open-thread/#comments</comments>
-		
-		<dc:creator><![CDATA[Corbett]]></dc:creator>
-		<pubDate>Sun, 01 Nov 2026 07:25:46 +0000</pubDate>
-				<category><![CDATA[Articles]]></category>
-		<category><![CDATA[books]]></category>
-		<category><![CDATA[open thread]]></category>
-		<guid isPermaLink="false">https://corbettreport.com/?p=278198</guid>
-
-					<description><![CDATA[It's the first weekend of November, so it's time to open up the November Open Thread. Also, there's a Subscriber Exclusive video with a literary duel between Tim Lacy and James Corbett!]]></description>
-		
-					<wfw:commentRss>https://corbettreport.com/the-great-corbett-book-off-and-november-open-thread/feed/</wfw:commentRss>
-			<slash:comments>68</slash:comments>
-		
-		
-			</item>
 	</channel>
 </rss>
