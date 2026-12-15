@@ -12,7 +12,7 @@
 	<atom:link href="https://news.antiwar.com/feed/" rel="self" type="application/rss+xml" />
 	<link>https://news.antiwar.com</link>
 	<description>Original and up-to-date news</description>
-	<lastBuildDate>Tue, 15 Dec 2026 20:01:59 +0000</lastBuildDate>
+	<lastBuildDate>Tue, 15 Dec 2026 21:28:55 +0000</lastBuildDate>
 	<language>en-US</language>
 	<sy:updatePeriod>
 	hourly	</sy:updatePeriod>
@@ -20,6 +20,25 @@
 	1	</sy:updateFrequency>
 	<generator>https://wordpress.org/?v=7.2</generator>
 <site xmlns="com-wordpress:feed-additions:1">63342337</site>	<item>
+		<title>Trump Expects To Decide on Next Steps in Iran War During Meeting With Israel&#8217;s Eisenkot Next Week</title>
+		<link>https://news.antiwar.com/2026/12/15/trump-expects-to-decide-on-next-steps-in-iran-war-during-meeting-with-israels-eisenkot-next-week/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=trump-expects-to-decide-on-next-steps-in-iran-war-during-meeting-with-israels-eisenkot-next-week</link>
+					<comments>https://news.antiwar.com/2026/12/15/trump-expects-to-decide-on-next-steps-in-iran-war-during-meeting-with-israels-eisenkot-next-week/#respond</comments>
+		
+		<dc:creator><![CDATA[Dave DeCamp]]></dc:creator>
+		<pubDate>Tue, 15 Dec 2026 21:28:47 +0000</pubDate>
+				<category><![CDATA[News]]></category>
+		<category><![CDATA[Iran]]></category>
+		<category><![CDATA[Israel]]></category>
+		<guid isPermaLink="false">https://news.antiwar.com/?p=177957</guid>
+
+					<description><![CDATA[President Trump confirmed on Tuesday that he&#8217;s planning to host Israel&#8217;s new Prime Minister Gadi Eisenkot for talks in the US next week, a meeting that will come as the US and Israel are considering restarting major strikes against Iran. When asked if he expects to make a determination on the way forward in the [&#8230;]]]></description>
+		
+					<wfw:commentRss>https://news.antiwar.com/2026/12/15/trump-expects-to-decide-on-next-steps-in-iran-war-during-meeting-with-israels-eisenkot-next-week/feed/</wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">177957</post-id>	</item>
+		<item>
 		<title>Araghchi: US Must Fulfill Its Commitments Under Islamabad MoU for Strait of Hormuz To Reopen</title>
 		<link>https://news.antiwar.com/2026/12/15/araghchi-us-must-fulfill-its-commitments-under-islamabad-mou-for-strait-of-hormuz-to-reopen/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=araghchi-us-must-fulfill-its-commitments-under-islamabad-mou-for-strait-of-hormuz-to-reopen</link>
 					<comments>https://news.antiwar.com/2026/12/15/araghchi-us-must-fulfill-its-commitments-under-islamabad-mou-for-strait-of-hormuz-to-reopen/#respond</comments>
@@ -146,7 +165,7 @@
 					<description><![CDATA[Mohsen Rezaei, the head of Iran&#8217;s Supreme National Security Council, has said that the &#8220;first order&#8221; aimed at breaking the US blockade has been issued that tells its armed forces to strike US ships &#8220;if they ‌come closer than a certain distance,&#8221; Reuters reported, citing an interview broadcast on Iranian TV on Monday. For several [&#8230;]]]></description>
 		
 					<wfw:commentRss>https://news.antiwar.com/2026/12/14/irans-rezaei-says-the-first-order-to-break-us-blockade-has-been-issued/feed/</wfw:commentRss>
-			<slash:comments>16</slash:comments>
+			<slash:comments>17</slash:comments>
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">177918</post-id>	</item>
@@ -188,24 +207,5 @@
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">177908</post-id>	</item>
-		<item>
-		<title>Saudi Airstrike Hits Hospital in Yemen&#8217;s Hodeidah, Killing Seven: Health Ministry</title>
-		<link>https://news.antiwar.com/2026/12/14/saudi-airstrike-hits-hospital-in-yemens-hodeidah-killing-seven-health-ministry/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=saudi-airstrike-hits-hospital-in-yemens-hodeidah-killing-seven-health-ministry</link>
-					<comments>https://news.antiwar.com/2026/12/14/saudi-airstrike-hits-hospital-in-yemens-hodeidah-killing-seven-health-ministry/#comments</comments>
-		
-		<dc:creator><![CDATA[Dave DeCamp]]></dc:creator>
-		<pubDate>Mon, 14 Dec 2026 18:27:05 +0000</pubDate>
-				<category><![CDATA[News]]></category>
-		<category><![CDATA[Saudi Arabia]]></category>
-		<category><![CDATA[Yemen]]></category>
-		<guid isPermaLink="false">https://news.antiwar.com/?p=177890</guid>
-
-					<description><![CDATA[A Saudi airstrike hit a hospital in Yemen&#8217;s Hodeidah province on Monday, according to the Health Ministry within the Sanaa-based Yemeni government, as the Saudi bombing campaign continues to inflict major civilian casualties. The Health Ministry said in a statement on Telegram that the strike on the Bajil Hospital killed at least seven people and [&#8230;]]]></description>
-		
-					<wfw:commentRss>https://news.antiwar.com/2026/12/14/saudi-airstrike-hits-hospital-in-yemens-hodeidah-killing-seven-health-ministry/feed/</wfw:commentRss>
-			<slash:comments>3</slash:comments>
-		
-		
-		<post-id xmlns="com-wordpress:feed-additions:1">177890</post-id>	</item>
 	</channel>
 </rss>
