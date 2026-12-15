@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>urn:uuid:5b5c8d6d-a32f-4621-8f96-5caa114f82f7</id>
     <title/>
-    <updated>2026-12-15T14:00:00.000Z</updated>
+    <updated>2026-12-15T20:22:00.000Z</updated>
     <generator>Heise - Content</generator>
     <author>
         <name>Telepolis</name>
@@ -10,6 +10,15 @@
     </author>
     <link rel="alternate" href="https://www.telepolis.de/feed.xml"/>
     <rights>Copyright (c) Heise Medien</rights>
+    <entry>
+        <title type="html"><![CDATA[Australiens Social-Media-Ban: Teens scrollen weiter – trotzdem sinkt das Mobbing]]></title>
+        <id>urn:bid:5220354</id>
+        <link href="https://www.telepolis.de/article/Australiens-Social-Media-Ban-Teens-scrollen-weiter-trotzdem-sinkt-das-Mobbing-11562191.html"/>
+        <updated>2026-12-15T20:22:00.000Z</updated>
+        <summary type="html"><![CDATA[Jugendliche umgehen das Verbot laut Studie massenhaft. Doch Eltern melden weniger Mobbing und sexuelle Nachrichten – bei kleinen Stichproben.]]></summary>
+        <content type="html"><![CDATA[<section><a href="https://www.telepolis.de/article/Australiens-Social-Media-Ban-Teens-scrollen-weiter-trotzdem-sinkt-das-Mobbing-11562191.html"><img src="https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/2/0/3/5/4/shutterstock_2532406609-a25fb84a87f79e83.jpeg?height=300&amp;org_if_sml=1&amp;q=75" alt="Eine Mutter hält ihrer Tochter die Augen zu, während diese am Handy daddelt."/></a><p>Jugendliche umgehen das Verbot laut Studie massenhaft. Doch Eltern melden weniger Mobbing und sexuelle Nachrichten – bei kleinen Stichproben.</p></section>]]></content>
+        <published>2026-12-15T20:22:00.000Z</published>
+    </entry>
     <entry>
         <title type="html"><![CDATA[EZB-Zinsschritt: Neue Kredite teuer, Sparer gehen fast leer aus]]></title>
         <id>urn:bid:5220004</id>
@@ -900,14 +909,5 @@
         <summary type="html"><![CDATA[Zwei politische Posts, einer davon von einer KI. In einer US-Studie lagen die Teilnehmer bei dieser Wahl nur in knapp 59 Prozent der Fälle richtig.]]></summary>
         <content type="html"><![CDATA[<section><a href="https://www.telepolis.de/article/Mensch-oder-Maschine-Bei-politischen-Posts-faellt-die-Unterscheidung-schwer-11545341.html"><img src="https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/1/1/8/3/1/Master_Koehler-8588f24aed4577c4.png?height=300&amp;org_if_sml=1&amp;q=75" alt="Eine menschliche Hand und ein Roboterarm halten zwei nahezu identische, leere gelbe Sprechblasen."/></a><p>Zwei politische Posts, einer davon von einer KI. In einer US-Studie lagen die Teilnehmer bei dieser Wahl nur in knapp 59 Prozent der Fälle richtig.</p></section>]]></content>
         <published>2026-12-02T08:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Neue Teamarbeit: Der KI-Agent als Gast auf der Weihnachtsfeier?]]></title>
-        <id>urn:bid:5210499</id>
-        <link href="https://www.telepolis.de/article/Neue-Teamarbeit-Der-KI-Agent-als-Gast-auf-der-Weihnachtsfeier-11542711.html"/>
-        <updated>2026-12-02T07:00:00.000Z</updated>
-        <summary type="html"><![CDATA[Fast alle Befragten sagen ‚Bitte‘ zur KI, einer leitet ein ‚Team von KIs‘. Doch nur 38 Prozent nutzen KI im Job – oft am Arbeitgeber vorbei.]]></summary>
-        <content type="html"><![CDATA[<section><a href="https://www.telepolis.de/article/Neue-Teamarbeit-Der-KI-Agent-als-Gast-auf-der-Weihnachtsfeier-11542711.html"><img src="https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/1/0/4/9/9/chatbot-2-65359c259bb87c88.jpeg?height=300&amp;org_if_sml=1&amp;q=75" alt="Chatbot mit Gesicht und Nikolausmütze und Chatbot mit Schraubenschlüssel "/></a><p>Fast alle Befragten sagen ‚Bitte‘ zur KI, einer leitet ein ‚Team von KIs‘. Doch nur 38 Prozent nutzen KI im Job – oft am Arbeitgeber vorbei.</p></section>]]></content>
-        <published>2026-12-02T07:00:00.000Z</published>
     </entry>
 </feed>

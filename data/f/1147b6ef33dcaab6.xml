@@ -12,7 +12,7 @@
 	<atom:link href="https://news.antiwar.com/feed/?paged=2" rel="self" type="application/rss+xml" />
 	<link>https://news.antiwar.com</link>
 	<description>Original and up-to-date news</description>
-	<lastBuildDate>Mon, 14 Dec 2026 17:32:52 +0000</lastBuildDate>
+	<lastBuildDate>Mon, 14 Dec 2026 18:12:13 +0000</lastBuildDate>
 	<language>en-US</language>
 	<sy:updatePeriod>
 	hourly	</sy:updatePeriod>
@@ -20,6 +20,25 @@
 	1	</sy:updateFrequency>
 	<generator>https://wordpress.org/?v=7.2</generator>
 <site xmlns="com-wordpress:feed-additions:1">63342337</site>	<item>
+		<title>Hezbollah MP Warns Protests Will Escalate If Lebanon Govt Ignores Them</title>
+		<link>https://news.antiwar.com/2026/12/14/hezbollah-mp-warns-protests-will-escalate-if-lebanon-govt-ignores-them/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=hezbollah-mp-warns-protests-will-escalate-if-lebanon-govt-ignores-them</link>
+					<comments>https://news.antiwar.com/2026/12/14/hezbollah-mp-warns-protests-will-escalate-if-lebanon-govt-ignores-them/#respond</comments>
+		
+		<dc:creator><![CDATA[Jason Ditz]]></dc:creator>
+		<pubDate>Mon, 14 Dec 2026 18:12:13 +0000</pubDate>
+				<category><![CDATA[News]]></category>
+		<category><![CDATA[Hezbollah]]></category>
+		<category><![CDATA[Lebanon]]></category>
+		<guid isPermaLink="false">https://news.antiwar.com/?p=177904</guid>
+
+					<description><![CDATA[As the pro-Hezbollah protests in Beirut and elsewhere across Lebanon enter their third week, Hezbollah MP Hassan Fadlallah cautioned the government today that failure to respond to the protesters demands will lead to further expansions of the unrest. Protests began at the beginning of December, with demonstrators objecting to the government’s attempt to criminally charge [&#8230;]]]></description>
+		
+					<wfw:commentRss>https://news.antiwar.com/2026/12/14/hezbollah-mp-warns-protests-will-escalate-if-lebanon-govt-ignores-them/feed/</wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">177904</post-id>	</item>
+		<item>
 		<title>Iran&#8217;s IRGC Says It Struck US Drone Communications Center at Kuwait Air Base</title>
 		<link>https://news.antiwar.com/2026/12/14/irans-irgc-says-it-struck-us-drone-communications-center-at-kuwait-air-base/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=irans-irgc-says-it-struck-us-drone-communications-center-at-kuwait-air-base</link>
 					<comments>https://news.antiwar.com/2026/12/14/irans-irgc-says-it-struck-us-drone-communications-center-at-kuwait-air-base/#comments</comments>
@@ -34,7 +53,7 @@
 					<description><![CDATA[Iran&#8217;s Islamic Revolutionary Guard Corps (IRGC) announced on Monday that its forces launched an attack targeting a US drone communications center at an air base in Kuwait that it said supported &#8220;oil smuggling&#8221; and was a response to an &#8220;unsuccessful US-Israeli airstrike&#8221; targeting a telecommunications tower on Iran&#8217;s Hengam Island. The IRGC claimed that the [&#8230;]]]></description>
 		
 					<wfw:commentRss>https://news.antiwar.com/2026/12/14/irans-irgc-says-it-struck-us-drone-communications-center-at-kuwait-air-base/feed/</wfw:commentRss>
-			<slash:comments>16</slash:comments>
+			<slash:comments>17</slash:comments>
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">177894</post-id>	</item>
@@ -190,23 +209,5 @@
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">177856</post-id>	</item>
-		<item>
-		<title>At Least 31 Palestinians Killed by the Israeli Military in Gaza Since Eisenkot Took Power</title>
-		<link>https://news.antiwar.com/2026/12/13/at-least-27-palestinians-killed-by-the-israeli-military-in-gaza-since-eisenkot-took-power/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=at-least-27-palestinians-killed-by-the-israeli-military-in-gaza-since-eisenkot-took-power</link>
-					<comments>https://news.antiwar.com/2026/12/13/at-least-27-palestinians-killed-by-the-israeli-military-in-gaza-since-eisenkot-took-power/#comments</comments>
-		
-		<dc:creator><![CDATA[Dave DeCamp]]></dc:creator>
-		<pubDate>Sun, 13 Dec 2026 18:05:13 +0000</pubDate>
-				<category><![CDATA[News]]></category>
-		<category><![CDATA[Gaza]]></category>
-		<guid isPermaLink="false">https://news.antiwar.com/?p=177851</guid>
-
-					<description><![CDATA[Updated on December 13, 2026 at 8:54 pm EST Israeli attacks in Gaza have killed at least 31 Palestinians since Israeli Prime Minister Gadi Eisenkot took power on the night of December 10, as Israeli media has reported that he&#8217;s ordered the continuation of former Prime Minister Benjamin Netanyahu&#8217;s Gaza policy. Israeli strikes and gunfire [&#8230;]]]></description>
-		
-					<wfw:commentRss>https://news.antiwar.com/2026/12/13/at-least-27-palestinians-killed-by-the-israeli-military-in-gaza-since-eisenkot-took-power/feed/</wfw:commentRss>
-			<slash:comments>4</slash:comments>
-		
-		
-		<post-id xmlns="com-wordpress:feed-additions:1">177851</post-id>	</item>
 	</channel>
 </rss>

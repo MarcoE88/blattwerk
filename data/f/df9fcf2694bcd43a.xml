@@ -15,7 +15,7 @@ xmlns:rawvoice="https://blubrry.com/developer/rawvoice-rss/"
 	<atom:link href="https://libertarianinstitute.org/feed/?paged=3" rel="self" type="application/rss+xml" />
 	<link>https://libertarianinstitute.org</link>
 	<description>Whatever it is, we&#039;re against it.</description>
-	<lastBuildDate>Mon, 02 Nov 2026 06:25:30 +0000</lastBuildDate>
+	<lastBuildDate>Mon, 02 Nov 2026 20:54:40 +0000</lastBuildDate>
 	<language>en-US</language>
 	<sy:updatePeriod>
 	hourly	</sy:updatePeriod>
@@ -54,6 +54,28 @@ xmlns:rawvoice="https://blubrry.com/developer/rawvoice-rss/"
 	<itunes:category text="News" />
 	<podcast:podping usesPodping="true" />
 	<item>
+		<title>Hackers Send False Nuclear Warnings to Ukrainian and Russian Emergency Notification Apps</title>
+		<link>https://libertarianinstitute.org/news/hackers-send-false-nuclear-warnings-to-ukrainian-and-russian-emergency-notification-apps/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=hackers-send-false-nuclear-warnings-to-ukrainian-and-russian-emergency-notification-apps</link>
+		
+		<dc:creator><![CDATA[Kyle Anzalone]]></dc:creator>
+		<pubDate>Mon, 02 Nov 2026 20:54:40 +0000</pubDate>
+				<category><![CDATA[News]]></category>
+		<guid isPermaLink="false">https://libertarianinstitute.org/?p=308539</guid>
+
+					<description><![CDATA[Ukrainian and Russian citizens received false notifications on their emergency warning apps, alerting them to incoming strikes with potential radiation and chemical weapons.  The Ukrainian Air Force reported late Sunday that its early notification system was hacked, leading air raid sirens to sound and citizens to receive warnings of nuclear, chemical, and street fighting threats. [&#8230;]]]></description>
+										<content:encoded><![CDATA[<p><span style="font-weight: 400;">Ukrainian and Russian citizens received false notifications on their emergency warning apps, alerting them to incoming strikes with potential radiation and chemical weapons. </span></p>
+<p><span style="font-weight: 400;">The Ukrainian Air Force </span><a href="https://kyivindependent.com/ukraines-air-raid-alert-system-hacked-air-force-says-as-false-nuclear-chemical-warnings-sound/"><span style="font-weight: 400;">reported</span></a><span style="font-weight: 400;"> late Sunday that its early notification system was hacked, leading air raid sirens to sound and citizens to receive warnings of nuclear, chemical, and street fighting threats.</span></p>
+<p><span style="font-weight: 400;">Hours later, the Russian Emergencies ​Ministry said Russian citizens also received false warnings after an attack. On Monday, Kremlin spokesman Dmitry Peskov said, &#8220;The website of the president of the Russian Federation is subjected to cyberattacks many times a day, every day. The same goes for other government agencies.&#8221;</span></p>
+<p><span style="font-weight: 400;">It is unclear who is behind the hacks and if the false alerts were part of the same operation. Ukraine </span><a href="https://www.reuters.com/world/europe/ukrainian-air-force-says-public-air-raid-alert-app-has-been-hacked-2026-11-01/"><span style="font-weight: 400;">claimed</span></a><span style="font-weight: 400;"> that Russia was behind the false alerts. &#8220;The air alert app appears to have been subjected to enemy influence,&#8221; the Air Force said. &#8220;There is no radiation threat! Stay calm and follow our updates on our channel!&#8221;</span></p>
+<p><span style="font-weight: 400;">A Russian Telegram channel said the Ukrainian attack was conducted by the hacking group </span><a href="https://www.navytimes.com/news/2018/01/13/ballistic-missile-alert-in-hawaii-was-false-alarm-officials-say/"><span style="font-weight: 400;">Hitcore</span></a><span style="font-weight: 400;">. A separate hacking group, </span><a href="https://therecord.media/ukraine-hackers-russia-alert-system"><span style="font-weight: 400;">DC8044</span></a><span style="font-weight: 400;">, took responsibility for the Russian attack. Moscow blamed DC8044 for previous cyberoperations directed at Russia. </span></p>
+<p><span style="font-weight: 400;">Americans living in Hawaii received a false alert that there was an incoming nuclear attack in 2018. The emergency alert, which was sent to cellphones shortly after 8 AM, said in all caps, “Ballistic missile threat inbound to Hawaii. Seek immediate shelter. This is not a drill.”</span></p>
+<p><span style="font-weight: 400;">It took 38 minutes for the US government to officially rescind it. </span></p>
+]]></content:encoded>
+					
+		
+		
+			</item>
+		<item>
 		<title>The Good Cop &#8211; a short story</title>
 		<link>https://libertarianinstitute.org/blog/the-good-cop-a-short-story/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=the-good-cop-a-short-story</link>
 		
@@ -3061,35 +3083,6 @@ Character is unimportant now. It’s the anti-character age. It is a period of p
 <p><span style="font-weight: 400;">Trump scaled back the war games as he offered to meet with Supreme Leader Kim Jong Un and predicted the two would meet later this year. However, Kim’s sister, Kim Yo Jong, rebuked the overture, saying that merely scaling back the war games did not change the hostile US policy towards North Korea. </span></p>
 <p><span style="font-weight: 400;">Adding to the tensions in the region are moves by South Korea and Japan toward acquiring nuclear-powered submarines. Washington has approved Seoul&#8217;s plan to build nuclear-powered attack submarines, while the possibility of Japan acquiring similar vessels has also drawn support from a US Navy official.</span></p>
 <p><span style="font-weight: 400;">Additionally, last month, a mine exploded south of the border, injuring three South Korean soldiers. Seoul has accused North Korea of planting mines within its territory, a charge Pyongyang denies. </span></p>
-]]></content:encoded>
-					
-		
-		
-			</item>
-		<item>
-		<title>F35: To the 2080s and Beyond!</title>
-		<link>https://libertarianinstitute.org/blog/f35-to-the-2080s-and-beyond/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=f35-to-the-2080s-and-beyond</link>
-		
-		<dc:creator><![CDATA[Bill Buppert]]></dc:creator>
-		<pubDate>Mon, 12 Oct 2026 10:05:11 +0000</pubDate>
-				<category><![CDATA[Blog]]></category>
-		<guid isPermaLink="false">https://libertarianinstitute.org/?p=308129</guid>
-
-					<description><![CDATA[One of the cursed blessings of the F-35B Vertical Takeoff and Landing (VTOL) requirement, the spec that created made Fat Amy fat. Without the VTOL configuration, the extra internal volume is used for additional fuel, creating single engine jet with almost as much internal fuel as a Sukhoi Su-27. In the 21st century, long loiter [&#8230;]]]></description>
-										<content:encoded><![CDATA[<p><img decoding="async" id="dimg_i7DMaoieCuDhwN4P-f7U8A8_155" class="aligncenter" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR1530nwMp8B5Ggwh0RTwwODIdqfWm3eqrmRO27zHbFwQ&amp;s=10" alt="The Main Reason Why The F-35 So Expensive" data-csiid="i7DMaoieCuDhwN4P-f7U8A8_14" data-atf="1" /></p>
-<p><span class="css-1jxf684 r-bcqeeo r-1ttztb7 r-qvutc0 r-poiln3">One of the cursed blessings of the F-35B Vertical Takeoff and Landing (VTOL) requirement, the spec that created made </span><span class="css-1jxf684 r-bcqeeo r-1ttztb7 r-qvutc0 r-poiln3 r-b88u0q">Fat</span> <span class="css-1jxf684 r-bcqeeo r-1ttztb7 r-qvutc0 r-poiln3 r-b88u0q">Amy</span> <span class="css-1jxf684 r-bcqeeo r-1ttztb7 r-qvutc0 r-poiln3 r-b88u0q">fat</span><span class="css-1jxf684 r-bcqeeo r-1ttztb7 r-qvutc0 r-poiln3">. Without the VTOL configuration, the extra internal volume is used for additional fuel, creating single engine </span><span class="css-1jxf684 r-bcqeeo r-1ttztb7 r-qvutc0 r-poiln3 r-b88u0q">jet</span><span class="css-1jxf684 r-bcqeeo r-1ttztb7 r-qvutc0 r-poiln3"> with almost as much internal fuel as a <em>Sukhoi Su-27</em>. In the 21st century, long loiter time and sensors are what make an aerial platform, and for this the F-35 did achieve something, by being the smallest possible airframe to fit a large radar and fuel tank. </span></p>
-<p><span class="css-1jxf684 r-bcqeeo r-1ttztb7 r-qvutc0 r-poiln3">The pointlessness of the 35B, can&#8217;t even do supersonic for more than one</span><span class="css-1jxf684 r-bcqeeo r-1ttztb7 r-qvutc0 r-poiln3"> minute without burning off its RAM coating and damaging the airframe. I&#8217;m not sure that vulnerability is still around, they&#8217;ve changed the RAM several times.</span></p>
-<p>The basket of Soviet technology developed for the Russian <em>Yak-141</em> (first flight was 1987) made its way to the X-35 and later the F-35 Lightning II. The greatest difference, of course, being the F-35&#8217;s lift-fan configuration taking the place of the <em>Yak&#8217;s</em> lift jets.The lift technology is essentially over fifty years old.</p>
-<p>And just so you know:</p>
-<blockquote>
-<p class="wp-block-paragraph"><em><strong>The F-35 program is projected to last until the 2080s,</strong> and sustainment accounts for a vast portion of its nearly <a href="https://breakingdefense.com/2026/08/f-35-lifetime-price-tag-dips-beneath-2-trillion-even-as-buying-costs-rise/" target="_blank" rel="noreferrer noopener" aria-label="$2 trillion lifecycle cost estimate (Opens in a new window)">$2 trillion lifecycle cost estimate</a>. Improvi<mark class="has-inline-color has-black-color">ng the jet’s mission capable rates i</mark>s a <a href="https://breakingdefense.com/2026/06/as-f-35-readiness-lags-pentagon-seeks-13-7-billion-boost-gao/" target="_blank" rel="noreferrer noopener" aria-label="leading focus (Opens in a new window)">leading focus</a> for the program, as previous <a href="https://breakingdefense.com/2023/09/only-55-percent-of-f-35s-mission-capable-putting-depot-work-in-spotlight-gao/" target="_blank" rel="noreferrer noopener" aria-label="government watchdog reports (Opens in a new window)">government watchdog reports</a> have found that readiness hampered by a lack of depot capacity, shortages of spare parts and insufficient access for military maintainers to the jet’s technical data. </em></p>
-<p class="wp-block-paragraph"><em>More than 1,000 F-35s have been delivered to date. But over the last two years, many newly delivered jets have been <a href="https://breakingdefense.com/2024/07/pentagon-resumes-accepting-f-35-deliveries/" target="_blank" rel="noreferrer noopener" aria-label="held for training (Opens in a new window)">held for training</a> as officials struggle to clear a new upgrade for combat.</em></p>
-</blockquote>
-<p><strong>2080s!</strong></p>
-<p>Imagine using WWII aircraft until the 21st century. The insanity of the Pentagon is matched only by the fraud, waste and abuse that is its primary marker for existence.</p>
-<p class="post-single__title"><a href="https://breakingdefense.com/2026/10/pentagon-lockheed-weigh-multi-year-f-35-production-sustainment-deal/"><em>Pentagon, Lockheed weigh multi-year F-35 production, sustainment deal</em></a></p>
-<p><img decoding="async" class="css-9pa8cd aligncenter" src="https://pbs.twimg.com/media/GzbxHH3W8AATTUQ?format=jpg&amp;name=small" alt="Image" /></p>
-<p>&nbsp;</p>
 ]]></content:encoded>
 					
 		

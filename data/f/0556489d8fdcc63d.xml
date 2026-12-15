@@ -28,6 +28,29 @@
 	<height>32</height>
 </image> 
 <site xmlns="com-wordpress:feed-additions:1">161910464</site>	<item>
+		<title>Wendell Berry Remembered (1934 –2026): The Preservation of Possibility</title>
+		<link>https://off-guardian.org/2026/12/02/wendell-berry-remembered-1934-2026-the-preservation-of-possibility/</link>
+					<comments>https://off-guardian.org/2026/12/02/wendell-berry-remembered-1934-2026-the-preservation-of-possibility/#comments</comments>
+		
+		<dc:creator><![CDATA[ADMIN TEAM]]></dc:creator>
+		<pubDate>Wed, 02 Dec 2026 16:00:50 +0000</pubDate>
+				<category><![CDATA[agriculture]]></category>
+		<category><![CDATA[Colin Todhunter]]></category>
+		<category><![CDATA[latest]]></category>
+		<category><![CDATA[farming]]></category>
+		<category><![CDATA[in memoriam]]></category>
+		<category><![CDATA[poetry]]></category>
+		<category><![CDATA[Wendell Berry]]></category>
+		<guid isPermaLink="false">https://off-guardian.org/?p=103961</guid>
+
+					<description><![CDATA[In one of those funny quirks of fate, we had two of our regular authors send us two different elegies for Wendell Berry within a couple of days of each other. We have published them simultaneously, you can read Michael Bryant&#8217;s piece HERE &#8211; Ed. Farmer, poet and writer Wendell Berry defended agrarian life and &#8230;]]></description>
+		
+					<wfw:commentRss>https://off-guardian.org/2026/12/02/wendell-berry-remembered-1934-2026-the-preservation-of-possibility/feed/</wfw:commentRss>
+			<slash:comments>20</slash:comments>
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">103961</post-id>	</item>
+		<item>
 		<title>An Elegy for Wendell Berry (1934-2026): Agrarian, Decentralist, Ecologist and Man of Letters</title>
 		<link>https://off-guardian.org/2026/12/02/an-elegy-for-wendell-berry-1934-2026-agrarian-decentralist-ecologist-and-man-of-letters/</link>
 					<comments>https://off-guardian.org/2026/12/02/an-elegy-for-wendell-berry-1934-2026-agrarian-decentralist-ecologist-and-man-of-letters/#comments</comments>
@@ -236,32 +259,6 @@
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">103836</post-id>	</item>
-		<item>
-		<title>This Thanksgiving in the New Normal &#8211; 2026 Edition</title>
-		<link>https://off-guardian.org/2026/11/26/this-thanksgiving-in-the-new-normal-2026-edition/</link>
-					<comments>https://off-guardian.org/2026/11/26/this-thanksgiving-in-the-new-normal-2026-edition/#comments</comments>
-		
-		<dc:creator><![CDATA[Kit Knightly]]></dc:creator>
-		<pubDate>Thu, 26 Nov 2026 18:00:06 +0000</pubDate>
-				<category><![CDATA[FP Top 2]]></category>
-		<category><![CDATA[latest]]></category>
-		<category><![CDATA[This Week in the New Normal]]></category>
-		<category><![CDATA[Bigfoot]]></category>
-		<category><![CDATA[Donald trump]]></category>
-		<category><![CDATA[lab grown meat]]></category>
-		<category><![CDATA[Mr Beast]]></category>
-		<category><![CDATA[Real Ice]]></category>
-		<category><![CDATA[Thanksgiving]]></category>
-		<category><![CDATA[TWitNN]]></category>
-		<guid isPermaLink="false">https://off-guardian.org/?p=103852</guid>
-
-					<description><![CDATA[Our successor to This Week in the Guardian, This Week in the New Normal is our weekly chart of the progress of autocracy, authoritarianism and economic restructuring around the world. It&#8217;s Thanksgiving week and, in keeping with our past festive editions, we&#8217;re gathering up quasi-topical news that demonstrates a simple truth: No matter how awful &#8230;]]></description>
-		
-					<wfw:commentRss>https://off-guardian.org/2026/11/26/this-thanksgiving-in-the-new-normal-2026-edition/feed/</wfw:commentRss>
-			<slash:comments>53</slash:comments>
-		
-		
-		<post-id xmlns="com-wordpress:feed-additions:1">103852</post-id>	</item>
 	</channel>
 </rss>
 
@@ -270,5 +267,5 @@ Performance optimized by W3 Total Cache. Learn more: https://www.boldgrid.com/w3
 
 Page Caching using Disk: Enhanced (Requested URI contains query) 
 
-Served from: off-guardian.org @ 2026-12-15 19:22:12 by W3 Total Cache
+Served from: off-guardian.org @ 2026-12-15 20:47:02 by W3 Total Cache
 -->
