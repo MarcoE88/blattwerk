@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>urn:uuid:5b5c8d6d-a32f-4621-8f96-5caa114f82f7</id>
     <title/>
-    <updated>2026-12-14T18:00:00.000Z</updated>
+    <updated>2026-12-14T23:00:00.000Z</updated>
     <generator>Heise - Content</generator>
     <author>
         <name>Telepolis</name>
@@ -10,6 +10,15 @@
     </author>
     <link rel="alternate" href="https://www.telepolis.de/feed.xml"/>
     <rights>Copyright (c) Heise Medien</rights>
+    <entry>
+        <title type="html"><![CDATA[Ex-Nasa-Mitarbeiter bietet Mondrover-Rad bei Facebook an]]></title>
+        <id>urn:bid:5215824</id>
+        <link href="https://www.telepolis.de/article/Ex-Nasa-Mitarbeiter-bietet-Mondrover-Rad-bei-Facebook-an-11553221.html"/>
+        <updated>2026-12-14T23:00:00.000Z</updated>
+        <summary type="html"><![CDATA[Ein früherer Nasa-Auftragnehmer hat ein Rad eines Mondfahrzeugs gestohlen und für 2.000 US-Dollar online angeboten. Nun hat er sich schuldig bekannt.]]></summary>
+        <content type="html"><![CDATA[<section><a href="https://www.telepolis.de/article/Ex-Nasa-Mitarbeiter-bietet-Mondrover-Rad-bei-Facebook-an-11553221.html"><img src="https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/1/5/8/2/4/shutterstock_2276427601-570edee665250b96.jpeg?height=300&amp;org_if_sml=1&amp;q=75" alt="Illustration eines Rovers"/></a><p>Ein früherer Nasa-Auftragnehmer hat ein Rad eines Mondfahrzeugs gestohlen und für 2.000 US-Dollar online angeboten. Nun hat er sich schuldig bekannt.</p></section>]]></content>
+        <published>2026-12-14T23:00:00.000Z</published>
+    </entry>
     <entry>
         <title type="html"><![CDATA[Deutschlandticket, Klinik, Rezepte: Was 2027 alles teurer wird]]></title>
         <id>urn:bid:5219488</id>
@@ -900,14 +909,5 @@
         <summary type="html"><![CDATA[Die Koalition streitet noch, der Entwurf ist fertig: Minijobber sollen ab 2028 einzahlen. Was das kostet und was es bringt.]]></summary>
         <content type="html"><![CDATA[<section><a href="https://www.telepolis.de/article/Minijob-ab-2028-Rentenpflicht-kostet-bis-zu-28-Euro-im-Monat-11543868.html"><img src="https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/1/1/0/8/4/shutterstock_2820635709-310332e107b58b98.jpeg?height=300&amp;org_if_sml=1&amp;q=75" alt="Eine Haushaltshilfe, die auf Minijob-Basis arbeitet, putzt einen Spiegel im Bad."/></a><p>Die Koalition streitet noch, der Entwurf ist fertig: Minijobber sollen ab 2028 einzahlen. Was das kostet und was es bringt.</p></section>]]></content>
         <published>2026-12-01T09:35:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Riesige Lavatunnel auf dem Mond entdeckt?]]></title>
-        <id>urn:bid:5210639</id>
-        <link href="https://www.telepolis.de/article/Riesige-Lavatunnel-auf-dem-Mond-entdeckt-11542986.html"/>
-        <updated>2026-12-01T09:00:00.000Z</updated>
-        <summary type="html"><![CDATA[Tunnel unter der Mondoberfläche könnten der Menschheit dienen, den Erdtrabanten zu besiedeln. Doch der Weg vom Schwerefeldsignal zur Mondstation ist noch weit.]]></summary>
-        <content type="html"><![CDATA[<section><a href="https://www.telepolis.de/article/Riesige-Lavatunnel-auf-dem-Mond-entdeckt-11542986.html"><img src="https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/1/0/6/3/9/Collapsed_lava_tube_near_Gruithuisen-54a45d1af25391af.jpeg?height=300&amp;org_if_sml=1&amp;q=75" alt="Foto der Mondoberfläche mit länglicher Struktur"/></a><p>Tunnel unter der Mondoberfläche könnten der Menschheit dienen, den Erdtrabanten zu besiedeln. Doch der Weg vom Schwerefeldsignal zur Mondstation ist noch weit.</p></section>]]></content>
-        <published>2026-12-01T09:00:00.000Z</published>
     </entry>
 </feed>
