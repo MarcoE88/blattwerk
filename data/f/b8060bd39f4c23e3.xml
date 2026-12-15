@@ -12,7 +12,7 @@
 	<atom:link href="https://original.antiwar.com/feed/?paged=3" rel="self" type="application/rss+xml" />
 	<link>https://original.antiwar.com</link>
 	<description>Antiwar News and Opinions</description>
-	<lastBuildDate>Sun, 29 Nov 2026 15:48:47 +0000</lastBuildDate>
+	<lastBuildDate>Mon, 30 Nov 2026 15:17:00 +0000</lastBuildDate>
 	<language>en-US</language>
 	<sy:updatePeriod>
 	hourly	</sy:updatePeriod>
@@ -20,6 +20,23 @@
 	1	</sy:updateFrequency>
 	
 <site xmlns="com-wordpress:feed-additions:1">35639265</site>	<item>
+		<title>Israel&#8217;s Coalition Gambit: Netanyahu, Eisenkot, and the Limits of Political Change</title>
+		<link>https://original.antiwar.com/dan_steinbock/2026/11/30/israels-coalition-gambit-netanyahu-eisenkot-and-the-limits-of-political-change/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=israels-coalition-gambit-netanyahu-eisenkot-and-the-limits-of-political-change</link>
+					<comments>https://original.antiwar.com/dan_steinbock/2026/11/30/israels-coalition-gambit-netanyahu-eisenkot-and-the-limits-of-political-change/#respond</comments>
+		
+		<dc:creator><![CDATA[Dan Steinbock]]></dc:creator>
+		<pubDate>Tue, 01 Dec 2026 00:00:12 +0000</pubDate>
+				<category><![CDATA[Uncategorized]]></category>
+		<guid isPermaLink="false">https://original.antiwar.com/?p=2012365251</guid>
+
+					<description><![CDATA[Israel’s October 27, 2026 election produced a political deadlock, but also a significant repudiation of Benjamin Netanyahu’s governing alliance. His Likud party won 27 of 120 Knesset seats; and his far-right and ultra-Orthodox bloc secured 53 seats. Gadi Eisenkot’s centrist Yashar-led opposition bloc won 48, while Arab-led parties captured a record 19. Neither side commands [&#8230;]]]></description>
+		
+					<wfw:commentRss>https://original.antiwar.com/dan_steinbock/2026/11/30/israels-coalition-gambit-netanyahu-eisenkot-and-the-limits-of-political-change/feed/</wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">2012365251</post-id>	</item>
+		<item>
 		<title>Not in God&#8217;s Name: Why Palestine’s Liberation Struggle Is Not a Religious War</title>
 		<link>https://original.antiwar.com/ramzy-baroud/2026/11/29/not-in-gods-name-why-palestines-liberation-struggle-is-not-a-religious-war/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=not-in-gods-name-why-palestines-liberation-struggle-is-not-a-religious-war</link>
 					<comments>https://original.antiwar.com/ramzy-baroud/2026/11/29/not-in-gods-name-why-palestines-liberation-struggle-is-not-a-religious-war/#respond</comments>
@@ -172,23 +189,5 @@
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">2012365204</post-id>	</item>
-		<item>
-		<title>Will Democrats Pour More Fuel on the Fire in Ukraine?</title>
-		<link>https://original.antiwar.com/mbenjamin/2026/11/23/will-democrats-pour-more-fuel-on-the-fire-in-ukraine/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=will-democrats-pour-more-fuel-on-the-fire-in-ukraine</link>
-					<comments>https://original.antiwar.com/mbenjamin/2026/11/23/will-democrats-pour-more-fuel-on-the-fire-in-ukraine/#respond</comments>
-		
-		<dc:creator><![CDATA[Medea Benjamin]]></dc:creator>
-		<pubDate>Tue, 24 Nov 2026 00:00:44 +0000</pubDate>
-				<category><![CDATA[Uncategorized]]></category>
-		<guid isPermaLink="false">https://original.antiwar.com/?p=2012365191</guid>
-
-					<description><![CDATA[As Democrats prepare to take control of Congress in January, they face a critical choice on Ukraine: Will they help bring an end to a devastating war that is killing and wounding hundreds of thousands of people, or will they double down on a failed strategy of sending more weapons, pouring billions more dollars into [&#8230;]]]></description>
-		
-					<wfw:commentRss>https://original.antiwar.com/mbenjamin/2026/11/23/will-democrats-pour-more-fuel-on-the-fire-in-ukraine/feed/</wfw:commentRss>
-			<slash:comments>0</slash:comments>
-		
-		
-		<post-id xmlns="com-wordpress:feed-additions:1">2012365191</post-id>		<dc:creator><![CDATA[Nicolas J. S. Davies]]></dc:creator>
-	</item>
 	</channel>
 </rss>
