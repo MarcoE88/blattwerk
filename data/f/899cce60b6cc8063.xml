@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>urn:uuid:5b5c8d6d-a32f-4621-8f96-5caa114f82f7</id>
     <title/>
-    <updated>2026-12-14T23:00:00.000Z</updated>
+    <updated>2026-12-15T08:15:00.000Z</updated>
     <generator>Heise - Content</generator>
     <author>
         <name>Telepolis</name>
@@ -10,6 +10,24 @@
     </author>
     <link rel="alternate" href="https://www.telepolis.de/feed.xml"/>
     <rights>Copyright (c) Heise Medien</rights>
+    <entry>
+        <title type="html"><![CDATA[Rundfunk-Ausstieg: Sieben Verträge kündigen, und der MDR sendet weiter?]]></title>
+        <id>urn:bid:5219695</id>
+        <link href="https://www.telepolis.de/article/Rundfunk-Ausstieg-Sieben-Vertraege-kuendigen-und-der-MDR-sendet-weiter-11560857.html"/>
+        <updated>2026-12-15T08:15:00.000Z</updated>
+        <summary type="html"><![CDATA[Das BSW will den AfD-Antrag in Sachsen-Anhalt mittragen. Ein Medienrechtler erklärt, warum selbst nach der Kündigung der Rundfunkbeitrag fällig bliebe.]]></summary>
+        <content type="html"><![CDATA[<section><a href="https://www.telepolis.de/article/Rundfunk-Ausstieg-Sieben-Vertraege-kuendigen-und-der-MDR-sendet-weiter-11560857.html"><img src="https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/1/9/6/9/5/Master_Fess-c4d00c6508aed730.jpeg?height=300&amp;org_if_sml=1&amp;q=75" alt="MDR-Gebäude"/></a><p>Das BSW will den AfD-Antrag in Sachsen-Anhalt mittragen. Ein Medienrechtler erklärt, warum selbst nach der Kündigung der Rundfunkbeitrag fällig bliebe.</p></section>]]></content>
+        <published>2026-12-15T08:15:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Wenn KI die Arbeit steuert: Warum Beschäftigte intensiver statt weniger arbeiten]]></title>
+        <id>urn:bid:5217867</id>
+        <link href="https://www.telepolis.de/article/Wenn-KI-die-Arbeit-steuert-Warum-Beschaeftigte-intensiver-statt-weniger-arbeiten-11557242.html"/>
+        <updated>2026-12-15T07:00:00.000Z</updated>
+        <summary type="html"><![CDATA[Einfache Aufgaben übernimmt die Software, komplexe bleiben beim Menschen. Die kognitive Belastung steigt – mit messbaren gesundheitlichen Folgen.]]></summary>
+        <content type="html"><![CDATA[<section><a href="https://www.telepolis.de/article/Wenn-KI-die-Arbeit-steuert-Warum-Beschaeftigte-intensiver-statt-weniger-arbeiten-11557242.html"><img src="https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/1/7/8/6/7/schraubstock-2-illu-F-d20162229f5ece62.jpeg?height=300&amp;org_if_sml=1&amp;q=75" alt="Büroklammer in Schraubstock mit KI-Chip-Aufdruck"/></a><p>Einfache Aufgaben übernimmt die Software, komplexe bleiben beim Menschen. Die kognitive Belastung steigt – mit messbaren gesundheitlichen Folgen.</p></section>]]></content>
+        <published>2026-12-15T07:00:00.000Z</published>
+    </entry>
     <entry>
         <title type="html"><![CDATA[Ex-Nasa-Mitarbeiter bietet Mondrover-Rad bei Facebook an]]></title>
         <id>urn:bid:5215824</id>
@@ -891,23 +909,5 @@
         <summary type="html"><![CDATA[Auf ihrem Parteitag wollte das BSW den Kurs neu-justieren. Doch wo einst Frieden versprochen wurde, regiert nun Furcht vor Bedeutungslosigkeit. Ein Kommentar.]]></summary>
         <content type="html"><![CDATA[<section><a href="https://www.telepolis.de/article/Ende-der-Brandmauer-in-Dresden-Das-Ende-der-BSW-Illusion-11544197.html"><img src="https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/1/1/2/5/8/Zwischenablage-1-2698106248f244a5.jpeg?height=300&amp;org_if_sml=1&amp;q=75" alt="Plakate mit Werbeanzeigen für das BSW und die AfD."/></a><p>Auf ihrem Parteitag wollte das BSW den Kurs neu-justieren. Doch wo einst Frieden versprochen wurde, regiert nun Furcht vor Bedeutungslosigkeit. Ein Kommentar.</p></section>]]></content>
         <published>2026-12-01T13:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Mehr Menschen gehen wieder ins Kino – auch die Jüngeren]]></title>
-        <id>urn:bid:5211385</id>
-        <link href="https://www.telepolis.de/article/Mehr-Menschen-gehen-wieder-ins-Kino-auch-die-Juengeren-11544450.html"/>
-        <updated>2026-12-01T12:15:00.000Z</updated>
-        <summary type="html"><![CDATA[Rund 29 Millionen Menschen in Deutschland waren binnen eines Jahres im Kino. Was bleibt von einem Film, wenn man den Saal verlässt?]]></summary>
-        <content type="html"><![CDATA[<section><a href="https://www.telepolis.de/article/Mehr-Menschen-gehen-wieder-ins-Kino-auch-die-Juengeren-11544450.html"><img src="https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/1/1/3/8/5/master_kino-5adb0fd31f83551b.jpeg?height=300&amp;org_if_sml=1&amp;q=75" alt="Kinosessel mit Popcorn"/></a><p>Rund 29 Millionen Menschen in Deutschland waren binnen eines Jahres im Kino. Was bleibt von einem Film, wenn man den Saal verlässt?</p></section>]]></content>
-        <published>2026-12-01T12:15:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Minijob ab 2028: Rentenpflicht kostet bis zu 28 Euro im Monat]]></title>
-        <id>urn:bid:5211084</id>
-        <link href="https://www.telepolis.de/article/Minijob-ab-2028-Rentenpflicht-kostet-bis-zu-28-Euro-im-Monat-11543868.html"/>
-        <updated>2026-12-01T09:35:00.000Z</updated>
-        <summary type="html"><![CDATA[Die Koalition streitet noch, der Entwurf ist fertig: Minijobber sollen ab 2028 einzahlen. Was das kostet und was es bringt.]]></summary>
-        <content type="html"><![CDATA[<section><a href="https://www.telepolis.de/article/Minijob-ab-2028-Rentenpflicht-kostet-bis-zu-28-Euro-im-Monat-11543868.html"><img src="https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/1/1/0/8/4/shutterstock_2820635709-310332e107b58b98.jpeg?height=300&amp;org_if_sml=1&amp;q=75" alt="Eine Haushaltshilfe, die auf Minijob-Basis arbeitet, putzt einen Spiegel im Bad."/></a><p>Die Koalition streitet noch, der Entwurf ist fertig: Minijobber sollen ab 2028 einzahlen. Was das kostet und was es bringt.</p></section>]]></content>
-        <published>2026-12-01T09:35:00.000Z</published>
     </entry>
 </feed>
