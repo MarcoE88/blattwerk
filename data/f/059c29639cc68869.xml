@@ -56,6 +56,41 @@ xmlns:rawvoice="https://blubrry.com/developer/rawvoice-rss/"
 	<podcast:funding url="https://www.mediamonarchy.com/join">Join the Media Monarchy Community!</podcast:funding>
 	<podcast:podping usesPodping="true" />
 <site xmlns="com-wordpress:feed-additions:1">152532594</site>	<item>
+		<title>#MorningMonarchy: July 17, 2026</title>
+		<link>https://mediamonarchy.com/20260717morningmonarchy/</link>
+		
+		<dc:creator><![CDATA[James Evan Pilato]]></dc:creator>
+		<pubDate>Fri, 17 Jul 2026 17:51:10 +0000</pubDate>
+				<category><![CDATA[@MediaMonarchy]]></category>
+		<category><![CDATA[#BookSmarts]]></category>
+		<category><![CDATA[#MediaMemes]]></category>
+		<category><![CDATA[#MorningMonarchy]]></category>
+		<category><![CDATA[Alternative News]]></category>
+		<category><![CDATA[BookSmarts]]></category>
+		<category><![CDATA[Massive Attack]]></category>
+		<category><![CDATA[media memes]]></category>
+		<category><![CDATA[Media Monarchy]]></category>
+		<category><![CDATA[Morning Monarchy]]></category>
+		<category><![CDATA[mos def]]></category>
+		<category><![CDATA[MP3]]></category>
+		<category><![CDATA[Podcast]]></category>
+		<category><![CDATA[Song Of The Day]]></category>
+		<category><![CDATA[The Traveling Wilburys]]></category>
+		<category><![CDATA[This Day In History]]></category>
+		<category><![CDATA[Tom Petty]]></category>
+		<category><![CDATA[Yasiin Bey]]></category>
+		<guid isPermaLink="false">https://mediamonarchy.com/?p=114920</guid>
+
+					<description><![CDATA[Your cover's blown, sandy bottoms and no law at all + this day in history w/viral pandemic survival shows and our song of the day by Massive Attack x Mos Def on your #MorningMonarchy for July 17, 2026.]]></description>
+		
+		
+				<enclosure url="https://mediamonarchy.com/wp-content/uploads/2026/07/20260717_MorningMonarchy.mp3" length="49168198" type="audio/mpeg" />
+
+				<itunes:episodeType>full</itunes:episodeType>
+		<itunes:explicit>false</itunes:explicit>
+		<itunes:duration>1:08:06</itunes:duration>
+<post-id xmlns="com-wordpress:feed-additions:1">114920</post-id>	</item>
+		<item>
 		<title>#NewWorldNextWeek: Was Lindsay Graham Assassinated? (Video)</title>
 		<link>https://mediamonarchy.com/nwnw637-video/</link>
 		
@@ -1520,34 +1555,5 @@ xmlns:rawvoice="https://blubrry.com/developer/rawvoice-rss/"
 		<itunes:explicit>false</itunes:explicit>
 		<itunes:duration>1:05:49</itunes:duration>
 <post-id xmlns="com-wordpress:feed-additions:1">113926</post-id>	</item>
-		<item>
-		<title>#MorningMonarchy: May 19, 2026</title>
-		<link>https://mediamonarchy.com/20260519morningmonarchy/</link>
-		
-		<dc:creator><![CDATA[James Evan Pilato]]></dc:creator>
-		<pubDate>Tue, 19 May 2026 17:40:02 +0000</pubDate>
-				<category><![CDATA[@MediaMonarchy]]></category>
-		<category><![CDATA[#CyberSpaceWar]]></category>
-		<category><![CDATA[#MorningMonarchy]]></category>
-		<category><![CDATA[Alternative News]]></category>
-		<category><![CDATA[Blooded The Brave]]></category>
-		<category><![CDATA[cyber space war]]></category>
-		<category><![CDATA[Media Monarchy]]></category>
-		<category><![CDATA[Morning Monarchy]]></category>
-		<category><![CDATA[MP3]]></category>
-		<category><![CDATA[Podcast]]></category>
-		<category><![CDATA[Song Of The Day]]></category>
-		<category><![CDATA[This Day In History]]></category>
-		<guid isPermaLink="false">https://mediamonarchy.com/?p=113925</guid>
-
-					<description><![CDATA[Trim jobs, chip factories and a fairly bright light source + this day in history w/Veitch v. Canada and our song of the day by Blooded The Brave on your #MorningMonarchy for May 19, 2026.]]></description>
-		
-		
-				<enclosure url="https://mediamonarchy.com/wp-content/uploads/2026/05/20260519_MorningMonarchy.mp3" length="43539968" type="audio/mpeg" />
-
-				<itunes:episodeType>full</itunes:episodeType>
-		<itunes:explicit>false</itunes:explicit>
-		<itunes:duration>1:00:23</itunes:duration>
-<post-id xmlns="com-wordpress:feed-additions:1">113925</post-id>	</item>
 	</channel>
 </rss>
