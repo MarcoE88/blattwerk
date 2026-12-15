@@ -136,7 +136,7 @@ xmlns:rawvoice="https://blubrry.com/developer/rawvoice-rss/"
 		<item>
 		<title>Section 219 Has NOT Been Removed From The NDAA &#038; There&#8217;s One Section Everyone Is Missing</title>
 		<link>https://www.thelastamericanvagabond.com/ndaa-section-219-not-removed/</link>
-					<comments>https://www.thelastamericanvagabond.com/ndaa-section-219-not-removed/#respond</comments>
+					<comments>https://www.thelastamericanvagabond.com/ndaa-section-219-not-removed/#comments</comments>
 		
 		<dc:creator><![CDATA[Ryan Cristián]]></dc:creator>
 		<pubDate>Wed, 09 Dec 2026 22:17:37 +0000</pubDate>
@@ -167,7 +167,7 @@ xmlns:rawvoice="https://blubrry.com/developer/rawvoice-rss/"
 ]]></description>
 		
 					<wfw:commentRss>https://www.thelastamericanvagabond.com/ndaa-section-219-not-removed/feed/</wfw:commentRss>
-			<slash:comments>0</slash:comments>
+			<slash:comments>1</slash:comments>
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">75834</post-id>	</item>
