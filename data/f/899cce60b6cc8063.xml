@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>urn:uuid:5b5c8d6d-a32f-4621-8f96-5caa114f82f7</id>
     <title/>
-    <updated>2026-12-15T08:15:00.000Z</updated>
+    <updated>2026-12-15T09:00:00.000Z</updated>
     <generator>Heise - Content</generator>
     <author>
         <name>Telepolis</name>
@@ -10,6 +10,15 @@
     </author>
     <link rel="alternate" href="https://www.telepolis.de/feed.xml"/>
     <rights>Copyright (c) Heise Medien</rights>
+    <entry>
+        <title type="html"><![CDATA[Warum der Ölpreis trotz neuer Angriffe in Hormus fällt]]></title>
+        <id>urn:bid:5219730</id>
+        <link href="https://www.telepolis.de/article/Warum-der-Oelpreis-trotz-neuer-Angriffe-in-Hormus-faellt-11560927.html"/>
+        <updated>2026-12-15T09:00:00.000Z</updated>
+        <summary type="html"><![CDATA[Die Märkte wirken gelassen, obwohl die Spannungen steigen. Überangebot und Winterbenzin drücken die Preise. Wie lange geht das noch so weiter? Ein Gastbeitrag.]]></summary>
+        <content type="html"><![CDATA[<section><a href="https://www.telepolis.de/article/Warum-der-Oelpreis-trotz-neuer-Angriffe-in-Hormus-faellt-11560927.html"><img src="https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/1/9/7/3/0/shutterstock_2732464103-73d0dfbc31393847.jpeg?height=300&amp;org_if_sml=1&amp;q=75" alt="Raffinerie bei Nacht von oben"/></a><p>Die Märkte wirken gelassen, obwohl die Spannungen steigen. Überangebot und Winterbenzin drücken die Preise. Wie lange geht das noch so weiter? Ein Gastbeitrag.</p></section>]]></content>
+        <published>2026-12-15T09:00:00.000Z</published>
+    </entry>
     <entry>
         <title type="html"><![CDATA[Rundfunk-Ausstieg: Sieben Verträge kündigen, und der MDR sendet weiter?]]></title>
         <id>urn:bid:5219695</id>
@@ -900,14 +909,5 @@
         <summary type="html"><![CDATA[Hausärzte hafteten nicht selbst, Länder auch nicht – bleibt der Bund. Doch Aufklärungsfehler und Kausalität muss der Kläger weiterhin selbst beweisen.]]></summary>
         <content type="html"><![CDATA[<section><a href="https://www.telepolis.de/article/BGH-Urteil-Bund-haftet-bei-Corona-Impfschaeden-aus-Arztpraxen-11544420.html"><img src="https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/1/1/3/7/0/shutterstock_2623461921-55c70e19a379460e.jpeg?height=300&amp;org_if_sml=1&amp;q=75" alt="Eine mit Handschuhen gekleidete Hand hält eine Spritze und ein Fläschchen mRNA-Impfstoff."/></a><p>Hausärzte hafteten nicht selbst, Länder auch nicht – bleibt der Bund. Doch Aufklärungsfehler und Kausalität muss der Kläger weiterhin selbst beweisen.</p></section>]]></content>
         <published>2026-12-01T14:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Ende der Brandmauer in Dresden: Das Ende der BSW-Illusion]]></title>
-        <id>urn:bid:5211258</id>
-        <link href="https://www.telepolis.de/article/Ende-der-Brandmauer-in-Dresden-Das-Ende-der-BSW-Illusion-11544197.html"/>
-        <updated>2026-12-01T13:00:00.000Z</updated>
-        <summary type="html"><![CDATA[Auf ihrem Parteitag wollte das BSW den Kurs neu-justieren. Doch wo einst Frieden versprochen wurde, regiert nun Furcht vor Bedeutungslosigkeit. Ein Kommentar.]]></summary>
-        <content type="html"><![CDATA[<section><a href="https://www.telepolis.de/article/Ende-der-Brandmauer-in-Dresden-Das-Ende-der-BSW-Illusion-11544197.html"><img src="https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/1/1/2/5/8/Zwischenablage-1-2698106248f244a5.jpeg?height=300&amp;org_if_sml=1&amp;q=75" alt="Plakate mit Werbeanzeigen für das BSW und die AfD."/></a><p>Auf ihrem Parteitag wollte das BSW den Kurs neu-justieren. Doch wo einst Frieden versprochen wurde, regiert nun Furcht vor Bedeutungslosigkeit. Ein Kommentar.</p></section>]]></content>
-        <published>2026-12-01T13:00:00.000Z</published>
     </entry>
 </feed>
