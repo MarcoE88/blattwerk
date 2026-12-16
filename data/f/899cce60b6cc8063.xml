@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>urn:uuid:5b5c8d6d-a32f-4621-8f96-5caa114f82f7</id>
     <title/>
-    <updated>2026-12-15T23:00:00.000Z</updated>
+    <updated>2026-12-16T07:00:00.000Z</updated>
     <generator>Heise - Content</generator>
     <author>
         <name>Telepolis</name>
@@ -10,6 +10,15 @@
     </author>
     <link rel="alternate" href="https://www.telepolis.de/feed.xml"/>
     <rights>Copyright (c) Heise Medien</rights>
+    <entry>
+        <title type="html"><![CDATA[Russisches LNG fällt weg: Warum Europas Gaspreise trotzdem stabil bleiben]]></title>
+        <id>urn:bid:5220364</id>
+        <link href="https://www.telepolis.de/article/Russisches-LNG-faellt-weg-Warum-Europas-Gaspreise-trotzdem-stabil-bleiben-11562211.html"/>
+        <updated>2026-12-16T07:00:00.000Z</updated>
+        <summary type="html"><![CDATA[Russisches LNG soll nach Asien umgeleitet werden, was Europa entlasten könnte. Doch Speicherstände sind so niedrig wie seit 2011 nicht mehr.]]></summary>
+        <content type="html"><![CDATA[<section><a href="https://www.telepolis.de/article/Russisches-LNG-faellt-weg-Warum-Europas-Gaspreise-trotzdem-stabil-bleiben-11562211.html"><img src="https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/2/0/3/6/4/shutterstock_1707820648-8922067c197ae92e.jpeg?height=300&amp;org_if_sml=1&amp;q=75" alt="Ein LNG-Tanker in Nahaufnahme"/></a><p>Russisches LNG soll nach Asien umgeleitet werden, was Europa entlasten könnte. Doch Speicherstände sind so niedrig wie seit 2011 nicht mehr.</p></section>]]></content>
+        <published>2026-12-16T07:00:00.000Z</published>
+    </entry>
     <entry>
         <title type="html"><![CDATA[Kuba unter US-Invasionsdrohnung: Berlin setzt auf „Dialog“]]></title>
         <id>urn:bid:5219830</id>
@@ -900,14 +909,5 @@
         <summary type="html"><![CDATA[Prunkprojekte, Polizeidrohnen, Perspektivlosigkeit: Warum Tirana nicht zur Ruhe kommt und welche ausländischen Interessen im  Spiel sind. Eine Analyse.]]></summary>
         <content type="html"><![CDATA[<section><a href="https://www.telepolis.de/article/Traenengas-und-Polizeidrohnen-Wie-Albaniens-Proteste-kontrolliert-werden-11545629.html"><img src="https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/1/1/9/7/5/shutterstock_4250780965-378cac3b5a47b3a1.jpeg?height=300&amp;org_if_sml=1&amp;q=75" alt="Müllcontainer ausgebrannt auf Straße"/></a><p>Prunkprojekte, Polizeidrohnen, Perspektivlosigkeit: Warum Tirana nicht zur Ruhe kommt und welche ausländischen Interessen im  Spiel sind. Eine Analyse.</p></section>]]></content>
         <published>2026-12-02T10:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Mekka-Pakt: Was dürfen Pakistans Truppen in Saudi-Arabien?]]></title>
-        <id>urn:bid:5211600</id>
-        <link href="https://www.telepolis.de/article/Mekka-Pakt-Was-duerfen-Pakistans-Truppen-in-Saudi-Arabien-11544881.html"/>
-        <updated>2026-12-02T09:00:00.000Z</updated>
-        <summary type="html"><![CDATA[Pakistans Armee meldet die Entsendung von Soldaten nach Saudi-Arabien. Truppenstärke, Einsatzregeln und Befehlsstruktur unterschlägt sie.]]></summary>
-        <content type="html"><![CDATA[<section><a href="https://www.telepolis.de/article/Mekka-Pakt-Was-duerfen-Pakistans-Truppen-in-Saudi-Arabien-11544881.html"><img src="https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/1/1/6/0/0/Mohammad_Bash__cropped_-ea710515a570bb7d.jpeg?height=300&amp;org_if_sml=1&amp;q=75" alt="Ein großes Turboprop-Flugzeug auf einer Startbahn."/></a><p>Pakistans Armee meldet die Entsendung von Soldaten nach Saudi-Arabien. Truppenstärke, Einsatzregeln und Befehlsstruktur unterschlägt sie.</p></section>]]></content>
-        <published>2026-12-02T09:00:00.000Z</published>
     </entry>
 </feed>
