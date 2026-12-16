@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>urn:uuid:5b5c8d6d-a32f-4621-8f96-5caa114f82f7</id>
     <title/>
-    <updated>2026-12-16T11:00:00.000Z</updated>
+    <updated>2026-12-16T13:00:00.000Z</updated>
     <generator>Heise - Content</generator>
     <author>
         <name>Telepolis</name>
@@ -10,6 +10,15 @@
     </author>
     <link rel="alternate" href="https://www.telepolis.de/feed.xml"/>
     <rights>Copyright (c) Heise Medien</rights>
+    <entry>
+        <title type="html"><![CDATA[ESA will bis 2036 eigene Astronauten ins All bringen]]></title>
+        <id>urn:bid:5220677</id>
+        <link href="https://www.telepolis.de/article/ESA-will-bis-2036-eigene-Astronauten-ins-All-bringen-11562823.html"/>
+        <updated>2026-12-16T13:00:00.000Z</updated>
+        <summary type="html"><![CDATA[In Rom haben 23 ESA-Staaten den Grundstein für eigene Raumflüge gelegt. Bisher fliegt man mit den USA mit. Wohin aber soll – bald ohne ISS – die Reise gehen?]]></summary>
+        <content type="html"><![CDATA[<section><a href="https://www.telepolis.de/article/ESA-will-bis-2036-eigene-Astronauten-ins-All-bringen-11562823.html"><img src="https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/2/0/6/7/7/Ariane_6_upper_stage_on_DLR_P5.2_test_stand_03-53002d169356e511.jpeg?height=300&amp;org_if_sml=1&amp;q=75" alt="Teile der Ariane-6-Rakete in einer Montagehalle"/></a><p>In Rom haben 23 ESA-Staaten den Grundstein für eigene Raumflüge gelegt. Bisher fliegt man mit den USA mit. Wohin aber soll – bald ohne ISS – die Reise gehen?</p></section>]]></content>
+        <published>2026-12-16T13:00:00.000Z</published>
+    </entry>
     <entry>
         <title type="html"><![CDATA[Wohngeld-Nullrunde: Was sie Mieter kostet und was der Staat spart]]></title>
         <id>urn:bid:5220666</id>
@@ -65,7 +74,7 @@
         <published>2026-12-16T07:00:00.000Z</published>
     </entry>
     <entry>
-        <title type="html"><![CDATA[Kuba unter US-Invasionsdrohnung: Berlin setzt auf „Dialog“]]></title>
+        <title type="html"><![CDATA[Kuba unter US-Invasionsdrohung: Berlin setzt auf „Dialog“]]></title>
         <id>urn:bid:5219830</id>
         <link href="https://www.telepolis.de/article/Kuba-unter-US-Invasionsdrohnung-Berlin-setzt-auf-Dialog-11561149.html"/>
         <updated>2026-12-15T23:00:00.000Z</updated>
@@ -900,14 +909,5 @@
         <summary type="html"><![CDATA[Ab 2031 zahlen Stromkunden 800 Mio. Euro im Jahr für Back-up-Kraftwerke. Fast alles geht an alte Kohlestandorte, Speicher bekamen nichts.]]></summary>
         <content type="html"><![CDATA[<section><a href="https://www.telepolis.de/article/Gaskraftwerke-800-Millionen-Euro-im-Jahr-fast-alles-fuer-RWE-und-Leag-11543954.html"><img src="https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/1/1/1/2/7/Geldbo__rse-strom-acd29a433108088c.jpeg?height=300&amp;org_if_sml=1&amp;q=75" alt="100-euro-Note in Geldbörse mit Stromkosten-Symbol"/></a><p>Ab 2031 zahlen Stromkunden 800 Mio. Euro im Jahr für Back-up-Kraftwerke. Fast alles geht an alte Kohlestandorte, Speicher bekamen nichts.</p></section>]]></content>
         <published>2026-12-03T07:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Spaniens Wahl verändert Europas außenpolitische Balance]]></title>
-        <id>urn:bid:5212264</id>
-        <link href="https://www.telepolis.de/article/Spaniens-Wahl-veraendert-Europas-aussenpolitische-Balance-11546205.html"/>
-        <updated>2026-12-02T23:00:00.000Z</updated>
-        <summary type="html"><![CDATA[Madrid steht vor einem Kurswechsel, Washington und Tel Aviv jubeln. Doch wie weit treibt Vox die Konservativen? Ein Gastbeitrag.]]></summary>
-        <content type="html"><![CDATA[<section><a href="https://www.telepolis.de/article/Spaniens-Wahl-veraendert-Europas-aussenpolitische-Balance-11546205.html"><img src="https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/1/2/2/6/4/shutterstock_2659044543-9611fcf18c27d1d6.jpeg?height=300&amp;org_if_sml=1&amp;q=75" alt="Pedro Sánchez"/></a><p>Madrid steht vor einem Kurswechsel, Washington und Tel Aviv jubeln. Doch wie weit treibt Vox die Konservativen? Ein Gastbeitrag.</p></section>]]></content>
-        <published>2026-12-02T23:00:00.000Z</published>
     </entry>
 </feed>
