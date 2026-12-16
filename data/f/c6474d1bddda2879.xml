@@ -13,7 +13,7 @@
 	<atom:link href="https://caitlinjohnstone.com.au/feed/?paged=3" rel="self" type="application/rss+xml" />
 	<link>https://caitlinjohnstone.com.au</link>
 	<description>Daily writings about the end of illusions.</description>
-	<lastBuildDate>Mon, 09 Nov 2026 03:27:45 +0000</lastBuildDate>
+	<lastBuildDate>Tue, 10 Nov 2026 04:01:44 +0000</lastBuildDate>
 	<language>en</language>
 	<sy:updatePeriod>
 	hourly	</sy:updatePeriod>
@@ -33,6 +33,214 @@
 <atom:link rel="search" type="application/opensearchdescription+xml" href="https://caitlinjohnstone.com.au/osd.xml" title="Caitlin Johnstone" />
 	<atom:link rel='hub' href='https://caitlinjohnstone.com.au/?pushpress=hub'/>
 	<item>
+		<title>They Want To Use AI To Re-Centralize Control Of Information</title>
+		<link>https://caitlinjohnstone.com.au/2026/11/10/they-want-to-use-ai-to-re-centralize-control-of-information/</link>
+		
+		<dc:creator><![CDATA[Caitlin Johnstone]]></dc:creator>
+		<pubDate>Tue, 10 Nov 2026 04:01:44 +0000</pubDate>
+				<category><![CDATA[Article]]></category>
+		<category><![CDATA[adl]]></category>
+		<category><![CDATA[ai]]></category>
+		<category><![CDATA[julian assange]]></category>
+		<category><![CDATA[propaganda]]></category>
+		<guid isPermaLink="false">http://caitlinjohnstone.com.au/?p=7422</guid>
+
+					<description><![CDATA[Assange described a future where AI-powered algorithms serve us a customized feed of information based on data collected about our search queries and interests, calculated to appeal to our biases and construct a worldview for us which advances the agendas of those who control the machines.]]></description>
+										<content:encoded><![CDATA[
+<p class="wp-block-paragraph"><a href="https://www.youtube.com/watch?v=9XWbl-dn4go" rel="noopener" target="_blank"><em>Video reading by Tim Foley</em></a>:</p>
+
+
+
+<figure class="wp-block-embed is-type-video is-provider-youtube wp-block-embed-youtube wp-embed-aspect-16-9 wp-has-aspect-ratio"><div class="wp-block-embed__wrapper">
+<iframe class="youtube-player" title="YouTube video player" width="640" height="360" src="https://www.youtube.com/embed/9XWbl-dn4go?version=3&#038;rel=1&#038;showsearch=0&#038;showinfo=1&#038;iv_load_policy=1&#038;fs=1&#038;hl=en&#038;autohide=2&#038;wmode=transparent" allowfullscreen="true" style="border:0;" sandbox="allow-scripts allow-same-origin allow-popups allow-presentation allow-popups-to-escape-sandbox"></iframe>
+</div></figure>
+
+
+
+<p class="wp-block-paragraph">I keep thinking about a talk I listened to <a href="https://www.youtube.com/watch?v=cQRZvnGp1Gs&amp;t=658s" rel="noopener" target="_blank">by Julian Assange back in 2017</a> where he warned that one day AI could be used to facilitate the propaganda interests of the powerful by manipulating news media and information in ways that are too subtle for the human mind to notice.</p>
+
+
+
+<p class="wp-block-paragraph">Assange described a future where AI-powered algorithms serve us a customized feed of information based on data collected about our search queries and interests, calculated to appeal to our biases and construct a worldview for us which advances the agendas of those who control the machines.</p>
+
+
+
+<p class="wp-block-paragraph">He explained that sufficiently advanced artificial intelligence systems could arrange this information with more subtlety and complexity than human perception can pick up on, in much the same way a computer can outperform any human brain at a game of chess.</p>
+
+
+
+<figure class="wp-block-embed is-type-video is-provider-youtube wp-block-embed-youtube wp-embed-aspect-16-9 wp-has-aspect-ratio"><div class="wp-block-embed__wrapper">
+<iframe class="youtube-player" title="YouTube video player" width="640" height="360" src="https://www.youtube.com/embed/cQRZvnGp1Gs?version=3&#038;rel=1&#038;showsearch=0&#038;showinfo=1&#038;iv_load_policy=1&#038;fs=1&#038;hl=en&#038;autohide=2&#038;start=658&#038;wmode=transparent" allowfullscreen="true" style="border:0;" sandbox="allow-scripts allow-same-origin allow-popups allow-presentation allow-popups-to-escape-sandbox"></iframe>
+</div></figure>
+
+
+
+<p class="wp-block-paragraph">Here’s an excerpt from Assange’s remarks, delivered via video chat at the Meltdown Festival in June 2017:</p>
+
+
+
+<blockquote class="wp-block-quote is-layout-flow wp-block-quote-is-layout-flow">
+<p class="wp-block-paragraph">“What I think is probably the most important development that is happening as far as the fate of human beings is concerned is that we are getting close to the threshold where the traditional propaganda function that is employed by, you know, the BBC, the Daily Mail, etc… can be encapsulated by AI processes.</p>
+</blockquote>
+
+
+
+<blockquote class="wp-block-quote is-layout-flow wp-block-quote-is-layout-flow">
+<p class="wp-block-paragraph">“Now, if you think about when you’re playing chess, already we’re in a situation where AI can do better than any human chess player. So you can see a certain number of moves ahead. And someone moves a piece onto the board and you go ‘Why did they put that knight there?’ And you start to think what is the intentionality behind it, and you try and look several steps ahead to work out what the intentionality was and then counter it: Okay, they want to manipulate me into moving here so this will happen and so I will lose.</p>
+</blockquote>
+
+
+
+<blockquote class="wp-block-quote is-layout-flow wp-block-quote-is-layout-flow">
+<p class="wp-block-paragraph">“We take these considerations already when we’re — well, some of us — when we’re reading stories in the press. What is the intentionality of this story? Why is this particular information being pushed to the public and not some other form of information? Who’s the name of the author? What publication is it appearing in? What language? Etc. Well, possibly the reason is because someone wanted to promote a particular agenda, therefore we should read it in a different light.</p>
+</blockquote>
+
+
+
+<blockquote class="wp-block-quote is-layout-flow wp-block-quote-is-layout-flow">
+<p class="wp-block-paragraph">“But when you have artificial intelligence programs harvesting all the search queries that people have on their phones, all the YouTube videos that human beings have uploaded etc, and it starts to lay out perceptual influence campaigns 20 to 30 moves ahead, this starts to become totally beneath the levels of human perception. And once a computer-augmented organization such as Google is able to engage in influencing human beings 20 to 30 moves ahead, keeping each move beneath the level of human perception, there’s nothing we can do about it, because we can’t see it.”</p>
+</blockquote>
+
+
+
+<p class="wp-block-paragraph">I keep thinking about these remarks nearly a decade later because this does seem to be the goal. It’s becoming clearer and clearer to everyone that these new technologies are not intended to improve the lives of ordinary people, but to serve the interests of the oligarchs and empire managers who rule our world. That’s why they’re being rammed into existence at breakneck pace despite the obvious fact that they’re making life worse for most people without advancing human quality of life in any meaningful way.</p>
+
+
+
+<p class="wp-block-paragraph">A big part of the agenda seems to be to re-centralize the control of information that was temporarily lost with the advent of the internet. Revolutionary sentiments are rumbling around the world as our species becomes increasingly discontented with the abuses of capitalism and the US-led world order, assisted by humanity’s unprecedented ability to network and share information around the world in real time.</p>
+
+
+
+<figure class="wp-block-embed is-type-rich is-provider-x wp-block-embed-x"><div class="wp-block-embed__wrapper">
+<div class="embed-x"><blockquote class="twitter-tweet" data-width="500" data-dnt="true"><p lang="en" dir="ltr">AI presents an incredible opportunity for Jews because &quot;instead of trying to control the whole world&quot; and &quot;manage&quot; social media, &quot;we can go directly to the companies&quot; with &quot;advocacy solutions,&quot; Dr. Maya Ackerman tells the American Jewish Committee.<br><br>&quot;For the first time, there is… <a href="https://t.co/V95Qfcn0Vh">pic.twitter.com/V95Qfcn0Vh</a></p>&mdash; Chris Menahan <img src="https://s0.wp.com/wp-content/mu-plugins/wpcom-smileys/twemoji/2/72x72/1f1fa-1f1f8.png" alt="🇺🇸" class="wp-smiley" style="height: 1em; max-height: 1em;" /> (@infolibnews) <a href="https://x.com/infolibnews/status/2062610559216873482?ref_src=twsrc%5Etfw">June 4, 2026</a></blockquote><script async src="https://platform.x.com/widgets.js" charset="utf-8"></script></div>
+</div></figure>
+
+
+
+<p class="wp-block-paragraph">Artificial intelligence’s usefulness in re-centralizing information in ways that can be easily manipulated has already been noted by the Israel lobby.</p>
+
+
+
+<p class="wp-block-paragraph">At an <a href="https://www.ajc.org/news/ai-and-the-fight-against-antisemitism-the-good-the-bad-and-whats-next-ajc-global-forum-2026" rel="noopener" target="_blank">American Jewish Committee event</a> this past June, Santa Clara University’s Maya Ackerman <a href="https://www.youtube.com/watch?v=85XKm4l-AgM&amp;t=1167s" rel="noopener" target="_blank">argued</a> that generative AI presents an exciting new opportunity for imposing pro-Israel narratives on public consciousness, because AI companies can be lobbied directly to push pro-Israel narratives since their leaders can control what information people see.</p>
+
+
+
+<p class="wp-block-paragraph">Here’s a transcript of what she said:</p>
+
+
+
+<blockquote class="wp-block-quote is-layout-flow wp-block-quote-is-layout-flow">
+<p class="wp-block-paragraph">“The really cool thing about AI is that while it can become a great ally for our enemies, if we act early it could be exactly the opportunity that we need after missing the boat with social media. AI is now becoming the dominant source of information — the main source of information. People trust AI more than anything else. They trust AI more than social media. They turn to chatbots like ChatGPT and Gemini instead of using Google. And young people use these bots instead of Google in very, very very large numbers. So this is becoming the main source of information.</p>
+</blockquote>
+
+
+
+<blockquote class="wp-block-quote is-layout-flow wp-block-quote-is-layout-flow">
+<p class="wp-block-paragraph">“And so when I say this, I still find Jewish people being discouraged, they say ‘Oh, but Wikipedia is already so antisemitic and social media is so antisemitic — why bother? The AI just learns from all of this data.’ So, you know, whatever, not much we can do.</p>
+</blockquote>
+
+
+
+<blockquote class="wp-block-quote is-layout-flow wp-block-quote-is-layout-flow">
+<p class="wp-block-paragraph">“But that’s not true, because over the past two years the AI companies have been moving towards alignment. So instead of algorithms sort of honestly representing what’s in the data, we’re finding that these chatbots and the text to image models are increasingly showing us exactly what the companies want us to see.</p>
+</blockquote>
+
+
+
+<blockquote class="wp-block-quote is-layout-flow wp-block-quote-is-layout-flow">
+<p class="wp-block-paragraph">“Okay, so it’s becoming intentional. Which means that instead of trying to control the whole world and trying to somehow manage what’s happening in this big blob called Wikipedia and social media, we can go directly to the companies with clear technical and advocacy solutions. For the first time, there is a path to correcting the digital world.”</p>
+</blockquote>
+
+
+
+<figure class="wp-block-embed is-type-rich is-provider-x wp-block-embed-x"><div class="wp-block-embed__wrapper">
+<div class="embed-x"><blockquote class="twitter-tweet" data-width="500" data-dnt="true"><p lang="en" dir="ltr"><img src="https://s0.wp.com/wp-content/mu-plugins/wpcom-smileys/twemoji/2/72x72/1f6a8.png" alt="🚨" class="wp-smiley" style="height: 1em; max-height: 1em;" /> ADL CEO Jonathan Greenblatt reveals in Israel that he&#39;s been working with all the top AI Frontier Labs to push them to suppress &quot;anti-Semitism.&quot;<br><br>&quot;We&#39;ve been working with the Frontier Labs—OpenAI, Anthropic, Alphabet, the company that runs Gemini, Google, Meta, who runs Muse,… <a href="https://t.co/EK6LCRIPtY">pic.twitter.com/EK6LCRIPtY</a></p>&mdash; Chris Menahan <img src="https://s0.wp.com/wp-content/mu-plugins/wpcom-smileys/twemoji/2/72x72/1f1fa-1f1f8.png" alt="🇺🇸" class="wp-smiley" style="height: 1em; max-height: 1em;" /> (@infolibnews) <a href="https://x.com/infolibnews/status/2110091224627441737?ref_src=twsrc%5Etfw">October 13, 2026</a></blockquote><script async src="https://platform.x.com/widgets.js" charset="utf-8"></script></div>
+</div></figure>
+
+
+
+<p class="wp-block-paragraph">Anti-Defamation League CEO Jonathan Greenblatt recently confirmed that this was the Israel lobby’s new MO, saying the ADL has been “working with” all the top AI companies and pushing them to into alignment with the pro-Israel agenda.</p>
+
+
+
+<p class="wp-block-paragraph">Speaking <a href="https://www.instagram.com/reels/DeejTcFgscx/" rel="noopener" target="_blank">at a Jerusalem Post conference</a> last month, Greenblatt said the following:</p>
+
+
+
+<blockquote class="wp-block-quote is-layout-flow wp-block-quote-is-layout-flow">
+<p class="wp-block-paragraph">“So we’ve been working with the Frontier Labs — OpenAI, Anthropic, Alphabet the company that runs Gemini, Google, Meta who runs Muse, and others, X, who run Grok — testing their models and using the results to push them to do better.”</p>
+</blockquote>
+
+
+
+<blockquote class="wp-block-quote is-layout-flow wp-block-quote-is-layout-flow">
+<p class="wp-block-paragraph">“Look, we’ve had excellent collaboration with Silicon Valley. These companies want to improve ChatGPT and Claude. We’ve got to help them. So we’ve run the tests and seen where antisemitism shows up and helped them develop strategies to tackle it right in the source code.”</p>
+</blockquote>
+
+
+
+<p class="wp-block-paragraph">If the Israel lobby manipulators are doing this, then we can assume that all the high-level imperial narrative managers are doing it as well.</p>
+
+
+
+<figure class="wp-block-embed is-type-rich is-provider-x wp-block-embed-x"><div class="wp-block-embed__wrapper">
+<div class="embed-x"><blockquote class="twitter-tweet" data-width="500" data-dnt="true"><p lang="zxx" dir="ltr"><a href="https://t.co/nqm7QIMHGA">pic.twitter.com/nqm7QIMHGA</a></p>&mdash; Julian Assange (@JulianAssange) <a href="https://x.com/JulianAssange/status/953437902335283201?ref_src=twsrc%5Etfw">January 17, 2018</a></blockquote><script async src="https://platform.x.com/widgets.js" charset="utf-8"></script></div>
+</div></figure>
+
+
+
+<p class="wp-block-paragraph">In January 2018, Assange <a href="https://x.com/JulianAssange/status/953437902335283201" rel="noopener" target="_blank">tweeted</a> the following:</p>
+
+
+
+<blockquote class="wp-block-quote is-layout-flow wp-block-quote-is-layout-flow">
+<p class="wp-block-paragraph">“The future of humanity is the struggle between humans that control machines and machines that control humans.</p>
+</blockquote>
+
+
+
+<blockquote class="wp-block-quote is-layout-flow wp-block-quote-is-layout-flow">
+<p class="wp-block-paragraph">“While the internet has brought about a revolution in our ability to educate each other, the consequent democratic explosion has shaken existing establishments to their core. Burgeoning digital super states such as Google, Facebook and their Chinese equivalents, who are integrated with the existing order, have moved to re-establish discourse control. This is not simply a corrective action. Undetectable mass social influence powered by artificial intelligence is an existential threat to humanity.</p>
+</blockquote>
+
+
+
+<blockquote class="wp-block-quote is-layout-flow wp-block-quote-is-layout-flow">
+<p class="wp-block-paragraph">“While still in its infancy, the geometric nature of this trend is clear. The phenomenon differs from traditional attempts to shape culture and politics by operating at a scale, speed, and increasingly at a subtlety, that appears highly likely to eclipse human counter-measures.</p>
+</blockquote>
+
+
+
+<blockquote class="wp-block-quote is-layout-flow wp-block-quote-is-layout-flow">
+<p class="wp-block-paragraph">“Nuclear war, climate change or global pandemics are existential threats that we can work through with discussion and thought. Discourse is humanity’s immune system for existential threats. Diseases that infect the immune system are usually fatal. In this case, at a planetary scale.”</p>
+</blockquote>
+
+
+
+<p class="wp-block-paragraph">Anyway, just some things we should keep in mind as we make our way into this strange new future.</p>
+
+
+
+<p class="wp-block-paragraph">________________</p>
+
+
+
+<p class="wp-block-paragraph"><em>My work is</em> <em>entirely reader-supported, so if you enjoyed this piece</em> <a href="https://www.caitlinjohnst.one/about" rel="noopener" target="_blank"><em>here are some options</em></a> <em>where you can toss some money into my tip jar if you feel inspired. All my work is</em> <em>free to bootleg and use</em> <em>in any way, shape or form; republish it, translate it, use it on merchandise; whatever you want. All works co-authored with my husband Tim Foley. No generative AI used in any works.</em></p>
+]]></content:encoded>
+					
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">7422</post-id>
+		<media:thumbnail url="https://caitlinjohnstone.com.au/wp-content/uploads/2026/11/screenshot-2026-11-10-at-13.16.31.png" />
+		<media:content url="https://caitlinjohnstone.com.au/wp-content/uploads/2026/11/screenshot-2026-11-10-at-13.16.31.png" medium="image">
+			<media:title type="html">Screenshot 2026-11-10 at 13.16.31</media:title>
+		</media:content>
+
+		<media:content url="https://0.gravatar.com/avatar/91b152d4b915622ba5075d7e27e851eeb9f1bb1a30a3760e3af00a01940c8624?s=96&#38;d=identicon&#38;r=G" medium="image">
+			<media:title type="html">dissentersunite</media:title>
+		</media:content>
+	</item>
+		<item>
 		<title>Trump Official Claims Those Who Oppose Iran War Are Blinded By “Satan”, And Other Notes</title>
 		<link>https://caitlinjohnstone.com.au/2026/11/09/trump-official-claims-those-who-oppose-iran-war-are-blinded-by-satan-and-other-notes/</link>
 		
@@ -207,7 +415,7 @@
 
 
 <figure class="wp-block-embed is-type-video is-provider-youtube wp-block-embed-youtube wp-embed-aspect-16-9 wp-has-aspect-ratio"><div class="wp-block-embed__wrapper">
-<iframe class="youtube-player" title="YouTube video player" width="640" height="360" src="https://www.youtube.com/embed/BnjHBLDsH1k?version=3&#038;rel=1&#038;showsearch=0&#038;showinfo=1&#038;iv_load_policy=1&#038;fs=1&#038;hl=en&#038;autohide=2&#038;wmode=transparent" allowfullscreen="true" style="border:0;" sandbox="allow-scripts allow-same-origin allow-popups allow-presentation allow-popups-to-escape-sandbox"></iframe>
+<iframe loading="lazy" class="youtube-player" title="YouTube video player" width="640" height="360" src="https://www.youtube.com/embed/BnjHBLDsH1k?version=3&#038;rel=1&#038;showsearch=0&#038;showinfo=1&#038;iv_load_policy=1&#038;fs=1&#038;hl=en&#038;autohide=2&#038;wmode=transparent" allowfullscreen="true" style="border:0;" sandbox="allow-scripts allow-same-origin allow-popups allow-presentation allow-popups-to-escape-sandbox"></iframe>
 </div></figure>
 
 
@@ -309,7 +517,7 @@
 
 
 <figure class="wp-block-embed is-type-video is-provider-youtube wp-block-embed-youtube wp-embed-aspect-16-9 wp-has-aspect-ratio"><div class="wp-block-embed__wrapper">
-<iframe class="youtube-player" title="YouTube video player" width="640" height="360" src="https://www.youtube.com/embed/XBdMJey_WNs?version=3&#038;rel=1&#038;showsearch=0&#038;showinfo=1&#038;iv_load_policy=1&#038;fs=1&#038;hl=en&#038;autohide=2&#038;wmode=transparent" allowfullscreen="true" style="border:0;" sandbox="allow-scripts allow-same-origin allow-popups allow-presentation allow-popups-to-escape-sandbox"></iframe>
+<iframe loading="lazy" class="youtube-player" title="YouTube video player" width="640" height="360" src="https://www.youtube.com/embed/XBdMJey_WNs?version=3&#038;rel=1&#038;showsearch=0&#038;showinfo=1&#038;iv_load_policy=1&#038;fs=1&#038;hl=en&#038;autohide=2&#038;wmode=transparent" allowfullscreen="true" style="border:0;" sandbox="allow-scripts allow-same-origin allow-popups allow-presentation allow-popups-to-escape-sandbox"></iframe>
 </div></figure>
 
 
@@ -1240,137 +1448,6 @@
 		</media:content>
 
 		<media:content url="https://cdn-images-1.medium.com/max/1600/0*eUtlHMKhomGhheVz" medium="image" />
-	</item>
-		<item>
-		<title>Australia’s “Antisemitism Envoy” Says The Pro-Palestine Left Are The Real Nazis</title>
-		<link>https://caitlinjohnstone.com.au/2026/10/30/australias-antisemitism-envoy-says-the-pro-palestine-left-are-the-real-nazis/</link>
-		
-		<dc:creator><![CDATA[Caitlin Johnstone]]></dc:creator>
-		<pubDate>Fri, 30 Oct 2026 02:58:00 +0000</pubDate>
-				<category><![CDATA[Article]]></category>
-		<category><![CDATA[antisemitism]]></category>
-		<category><![CDATA[australia]]></category>
-		<category><![CDATA[israel]]></category>
-		<category><![CDATA[jillian segal]]></category>
-		<category><![CDATA[news]]></category>
-		<guid isPermaLink="false">http://caitlinjohnstone.com.au/?p=7385</guid>
-
-					<description><![CDATA[Jillian Segal is an immoral, manipulative white South African whose job is to deceive the public in order to facilitate genocide and apartheid. ]]></description>
-										<content:encoded><![CDATA[
-<p class="wp-block-paragraph"><a href="https://www.youtube.com/watch?v=7WSdfceRYPg" rel="noopener" target="_blank"><em>Video reading by Tim Foley</em></a>:</p>
-
-
-
-<figure class="wp-block-embed is-type-video is-provider-youtube wp-block-embed-youtube wp-embed-aspect-16-9 wp-has-aspect-ratio"><div class="wp-block-embed__wrapper">
-<iframe loading="lazy" class="youtube-player" title="YouTube video player" width="640" height="360" src="https://www.youtube.com/embed/7WSdfceRYPg?version=3&#038;rel=1&#038;showsearch=0&#038;showinfo=1&#038;iv_load_policy=1&#038;fs=1&#038;hl=en&#038;autohide=2&#038;wmode=transparent" allowfullscreen="true" style="border:0;" sandbox="allow-scripts allow-same-origin allow-popups allow-presentation allow-popups-to-escape-sandbox"></iframe>
-</div></figure>
-
-
-
-<p class="wp-block-paragraph">Australia’s “antisemitism envoy” Jillian Segal <a href="https://www.aseca.gov.au/news/article/special-envoy-releases-updated-priorities-push-antisemitism-back-margins" rel="noopener" target="_blank">has released</a> a new <a href="https://www.aseca.gov.au/sites/default/files/2026-10/combatting-antisemitism-special-envoys-priorities.pdf" rel="noopener" target="_blank">report</a> claiming that the primary threat to Jews in our country comes from left-wing pro-Palestine activists, which Segal hilariously labels “issue-motivated antisemitism”.</p>
-
-
-
-<p class="wp-block-paragraph">(Genocide. The “issue” is genocide.)</p>
-
-
-
-<p class="wp-block-paragraph">This, obviously, is an admission that Jillian Segal’s whole entire mission in Australia is to encourage government powers to stomp out pro-Palestine activism and protect the information interests of the apartheid state of Israel.</p>
-
-
-
-<figure class="wp-block-embed is-type-rich is-provider-x wp-block-embed-x"><div class="wp-block-embed__wrapper">
-<div class="embed-x"><blockquote class="twitter-tweet" data-width="500" data-dnt="true"><p lang="en" dir="ltr">So there we have it. Segal&#39;s new report openly accuses progressives of being the main vector of antisemitism in society. The corollary: the left and its calls for justice and equality must be defeated.</p>&mdash; Nick Riemer (@NickRiemer1) <a href="https://x.com/NickRiemer1/status/2115918171513426173?ref_src=twsrc%5Etfw">October 29, 2026</a></blockquote><script async src="https://platform.x.com/widgets.js" charset="utf-8"></script></div>
-</div></figure>
-
-
-
-<p class="wp-block-paragraph">“Modern, progressive antisemitism is the most pervasive manifestation of antisemitism facing Australia today,” Segal’s report asserts. “It is often not a standalone hatred like the other sources. Rather, it serves to justify and legitimise antisemitism, providing it with intellectual and cultural credibility and, ultimately, making it fashionable. It does this by effectively laundering far-left antisemitism and Islamic extremism through a progressive lens, such as social justice and human rights, together with traditional antisemitic tropes, giving fundamentally extremist ideologies an apparently acceptable face.”</p>
-
-
-
-<p class="wp-block-paragraph">In a section titled “Far-left antisemitism or issue-motivated antisemitism,” Segal’s office complains that “Israel is portrayed as a colonial project that is inherently racist,” which she says “allows longstanding antisemitic motifs to be repackaged in the academic language of antiracism, decolonisation, human rights, social justice and intersectionality, often in service of a traditional Marxist revolutionary agenda.”</p>
-
-
-
-<p class="wp-block-paragraph">Here’s an excerpt:</p>
-
-
-
-<p class="wp-block-paragraph"><strong><em>“Over time, the language of human rights and its greatest crimes — apartheid, ethnic cleansing, genocide, etc. — has increasingly been appropriated to portray Israel (and, relevantly, members of the Jewish community who support it) as morally evil, often to the point of being equated to Nazis.</em></strong></p>
-
-
-
-<p class="wp-block-paragraph"><strong><em>“In contemporary Australia, elements of Australia’s historically fringe radical left have sought to appeal to well-meaning mainstream progressive Australians who may perceive the Palestinian cause as a matter of social justice. This ‘gateway’ issue, of sorts, has been used by far-left activists to magnify their appeal and prominence and to attempt to introduce traditionally moderate Australians to radical and anti-Jewish propaganda that would previously have been of little interest.”</em></strong></p>
-
-
-
-<p class="wp-block-paragraph">Segal repeatedly warns that antisemites are guilty of the “conflation” of Jewish people with the state of Israel while also repeatedly going out of her way to lump Jews in with support for the Israeli state, complaining of the view that “anyone who identifies as a Zionist is themselves fundamentally wicked, notably including the overwhelming majority of Jewish Australians who, as an inextricable part of their Jewish identity, hold a belief in the right of Israel to exist.”</p>
-
-
-
-<p class="wp-block-paragraph">In reality, Israel lobbyists like Segal are the ones who are guilty of conflating all Jews with the actions of Israel. That is what you are doing when you claim that opposition to a genocidal apartheid state is hateful toward Jews.</p>
-
-
-
-<p class="wp-block-paragraph">To help curb the actions of the “issue-motivated” antisemites, Segal <a href="https://www.abc.net.au/news/2026-10-30/jillian-segal-antisemitism-report-ban-face-coverings/107325604" rel="noopener" target="_blank">recommends</a> the implementation of exclusion zones for protesters, a ban on face coverings for demonstrators, extra review measures for people who are in this country on visas, and extra oversight of public broadcasters the ABC and SBS to ensure fair and balanced coverage of Israeli atrocities.</p>
-
-
-
-<figure class="wp-block-embed is-type-rich is-provider-x wp-block-embed-x"><div class="wp-block-embed__wrapper">
-<div class="embed-x"><blockquote class="twitter-tweet" data-width="500" data-dnt="true"><p lang="en" dir="ltr">She wants Australian judges to be coached by pro-Israel lobby groups to apply the IHRA definition of antisemitism to Australian law. <a href="https://t.co/jFjgBNbWdg">https://t.co/jFjgBNbWdg</a> <a href="https://t.co/84vlEQN085">pic.twitter.com/84vlEQN085</a></p>&mdash; Alternate Media Watchers (@AltMediaWatch) <a href="https://x.com/AltMediaWatch/status/2115968950186197155?ref_src=twsrc%5Etfw">October 30, 2026</a></blockquote><script async src="https://platform.x.com/widgets.js" charset="utf-8"></script></div>
-</div></figure>
-
-
-
-<p class="wp-block-paragraph">Segal’s office also recommends incorporating the <a href="https://www.theguardian.com/news/2021/jan/07/antisemitism-definition-is-undermining-free-speech" rel="noopener" target="_blank">authoritarian, pro-Israel</a> IHRA <a href="https://holocaustremembrance.com/resources/working-definition-antisemitism" rel="noopener" target="_blank">working definition of antisemitism</a> into every level of the law, calling for “Facilitation by law enforcement agencies, prosecutors and judicial education bodies of ongoing, appropriate and tailored education to their members regarding antisemitism, its contemporary expressions and the application of the IHRA definition.”</p>
-
-
-
-<p class="wp-block-paragraph">Segal also recommends forcing online platforms to adopt “the IHRA definition into community standards and policies for content moderation,” which would see people banned from social media for such self-evidently correct actions as comparing Israel to Nazi Germany or saying that Zionism is a racist endeavor.</p>
-
-
-
-<p class="wp-block-paragraph">As you might expect, the Australian press are dutifully regurgitating Segal’s left-punching propaganda with zero pushback. The Australian ran the story on the new report with the headline “<a href="https://www.theaustralian.com.au/nation/politics/most-pervasive-jillian-segal-calls-for-sweeping-crackdown-on-progressive-antisemitism-across-institutions/news-story/0e01777377f962fbe6fdc2a5f60e56c5" rel="noopener" target="_blank">‘Pervasive progressive hate’: antisemitism envoy’s new blueprint</a>,” while The Age and The Sydney Morning Herald went with “<a href="https://archive.is/CuVBt" rel="noopener" target="_blank">New wave of Australian antisemitism comes from progressive social justice critics, says antisemitism envoy</a>.”</p>
-
-
-
-<p class="wp-block-paragraph">I have said it before and I will say it again: anyone who talks about “left-wing antisemitism” like it’s a real problem which presents a real threat is a lying manipulator and should be treated as such. They are pretending to believe things that no one actually believes in order to promote the interests of a genocidal apartheid state.</p>
-
-
-
-<figure class="wp-block-embed is-type-rich is-provider-x wp-block-embed-x"><div class="wp-block-embed__wrapper">
-<div class="embed-x"><blockquote class="twitter-tweet" data-width="500" data-dnt="true"><p lang="en" dir="ltr">The antisemitism envoy told the Royal Commission that Gaza’s death toll was “grossly inflated” and that the UN accepted this. The UN said otherwise. When I asked she said she “notes” the UN’s views. <a href="https://t.co/VdPbTfv7Ge">pic.twitter.com/VdPbTfv7Ge</a></p>&mdash; David Shoebridge (@DavidShoebridge) <a href="https://x.com/DavidShoebridge/status/2115183690687111673?ref_src=twsrc%5Etfw">October 27, 2026</a></blockquote><script async src="https://platform.x.com/widgets.js" charset="utf-8"></script></div>
-</div></figure>
-
-
-
-<p class="wp-block-paragraph">At a recent Senate hearing, Jillian Segal <a href="https://x.com/DavidShoebridge/status/2115183690687111673" rel="noopener" target="_blank">was confronted</a> by the leader of the Australian Greens, David Shoebridge, for her false Royal Commission testimony asserting that the Gaza death toll has been “grossly inflated” according to the United Nations. The spokesperson for the UN Secretary-General directly <a href="https://michaelwest.com.au/un-refutes-jillian-segals-gaza-death-toll-claim-before-royal-commission/" rel="noopener" target="_blank">refuted this claim</a> earlier this year, saying, “For us the Ministry of Health in Gaza is a source we, and many others, often cite. Independent validation of subsets of the data has found no significant discrepancies in their numbers.”</p>
-
-
-
-<p class="wp-block-paragraph">Jillian Segal is an immoral, manipulative white South African whose job is to deceive the public in order to facilitate genocide and apartheid. That is the light under which her recommendations should be viewed, and any government which espouses them should be viewed as supportive of the most extensively documented crimes against humanity in the history of the human species.</p>
-
-
-
-<p class="wp-block-paragraph">_________________</p>
-
-
-
-<p class="wp-block-paragraph"><em>My work is</em> <em>entirely reader-supported, so if you enjoyed this piece</em> <a href="https://www.caitlinjohnst.one/about" rel="noopener" target="_blank"><em>here are some options</em></a> <em>where you can toss some money into my tip jar if you feel inspired. All my work is</em> <em>free to bootleg and use</em> <em>in any way, shape or form; republish it, translate it, use it on merchandise; whatever you want. All works co-authored with my husband Tim Foley. No generative AI used in any works.</em></p>
-]]></content:encoded>
-					
-		
-		
-		<post-id xmlns="com-wordpress:feed-additions:1">7385</post-id>
-		<media:thumbnail url="https://caitlinjohnstone.com.au/wp-content/uploads/2026/10/screenshot-2026-10-30-at-12.16.49.png" />
-		<media:content url="https://caitlinjohnstone.com.au/wp-content/uploads/2026/10/screenshot-2026-10-30-at-12.16.49.png" medium="image">
-			<media:title type="html">Screenshot 2026-10-30 at 12.16.49</media:title>
-		</media:content>
-
-		<media:content url="https://0.gravatar.com/avatar/91b152d4b915622ba5075d7e27e851eeb9f1bb1a30a3760e3af00a01940c8624?s=96&#38;d=identicon&#38;r=G" medium="image">
-			<media:title type="html">dissentersunite</media:title>
-		</media:content>
 	</item>
 	</channel>
 </rss>
