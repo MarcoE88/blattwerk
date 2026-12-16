@@ -56,6 +56,37 @@ xmlns:rawvoice="https://blubrry.com/developer/rawvoice-rss/"
 	<podcast:funding url="https://www.mediamonarchy.com/join">Join the Media Monarchy Community!</podcast:funding>
 	<podcast:podping usesPodping="true" />
 <site xmlns="com-wordpress:feed-additions:1">152532594</site>	<item>
+		<title>#MorningMonarchy: July 20, 2026</title>
+		<link>https://mediamonarchy.com/20260720morningmonarchy/</link>
+		
+		<dc:creator><![CDATA[James Evan Pilato]]></dc:creator>
+		<pubDate>Mon, 20 Jul 2026 17:59:38 +0000</pubDate>
+				<category><![CDATA[@MediaMonarchy]]></category>
+		<category><![CDATA[#Geopolitiks]]></category>
+		<category><![CDATA[#MorningMonarchy]]></category>
+		<category><![CDATA[Alternative News]]></category>
+		<category><![CDATA[Downtown Boys]]></category>
+		<category><![CDATA[Geopolitiks]]></category>
+		<category><![CDATA[Media Monarchy]]></category>
+		<category><![CDATA[Morning Monarchy]]></category>
+		<category><![CDATA[MP3]]></category>
+		<category><![CDATA[Podcast]]></category>
+		<category><![CDATA[Song Of The Day]]></category>
+		<category><![CDATA[Suicidal Tendencies]]></category>
+		<category><![CDATA[This Day In History]]></category>
+		<category><![CDATA[Three For Silver]]></category>
+		<guid isPermaLink="false">https://mediamonarchy.com/?p=115058</guid>
+
+					<description><![CDATA[Chuck doomer, intelligence failures and not merging militaries + this day in history w/troop surges and our song of the day by Downtown Boys on your #MorningMonarchy for July 20, 2026.]]></description>
+		
+		
+				<enclosure url="https://mediamonarchy.com/wp-content/uploads/2026/07/20260720_MorningMonarchy.mp3" length="44467537" type="audio/mpeg" />
+
+				<itunes:episodeType>full</itunes:episodeType>
+		<itunes:explicit>false</itunes:explicit>
+		<itunes:duration>1:01:37</itunes:duration>
+<post-id xmlns="com-wordpress:feed-additions:1">115058</post-id>	</item>
+		<item>
 		<title>#MorningMonarchy: July 17, 2026</title>
 		<link>https://mediamonarchy.com/20260717morningmonarchy/</link>
 		
@@ -1503,57 +1534,5 @@ xmlns:rawvoice="https://blubrry.com/developer/rawvoice-rss/"
 		<itunes:explicit>false</itunes:explicit>
 		<itunes:duration>1:10:32</itunes:duration>
 <post-id xmlns="com-wordpress:feed-additions:1">113927</post-id>	</item>
-		<item>
-		<title>#MorningMonarchy: May 20, 2026</title>
-		<link>https://mediamonarchy.com/20260520morningmonarchy/</link>
-		
-		<dc:creator><![CDATA[James Evan Pilato]]></dc:creator>
-		<pubDate>Wed, 20 May 2026 17:47:57 +0000</pubDate>
-				<category><![CDATA[@MediaMonarchy]]></category>
-		<category><![CDATA[#FoodWorldOrder]]></category>
-		<category><![CDATA[#MorningMonarchy]]></category>
-		<category><![CDATA[#WeedWorldOrder]]></category>
-		<category><![CDATA[Abigail Spanberger]]></category>
-		<category><![CDATA[Afroman]]></category>
-		<category><![CDATA[Alternative News]]></category>
-		<category><![CDATA[ben & jerry's]]></category>
-		<category><![CDATA[Chandra Levy]]></category>
-		<category><![CDATA[china]]></category>
-		<category><![CDATA[cocaine]]></category>
-		<category><![CDATA[Curtis Lovejoy]]></category>
-		<category><![CDATA[Donald Trump]]></category>
-		<category><![CDATA[farms]]></category>
-		<category><![CDATA[Food World Order]]></category>
-		<category><![CDATA[Gary Condit]]></category>
-		<category><![CDATA[japan]]></category>
-		<category><![CDATA[kim kardashian]]></category>
-		<category><![CDATA[Luke Combs]]></category>
-		<category><![CDATA[Magnum]]></category>
-		<category><![CDATA[Media Monarchy]]></category>
-		<category><![CDATA[medical marijuana]]></category>
-		<category><![CDATA[Megan Moroney]]></category>
-		<category><![CDATA[Morning Monarchy]]></category>
-		<category><![CDATA[MP3]]></category>
-		<category><![CDATA[oregon]]></category>
-		<category><![CDATA[Patrick Morrisey]]></category>
-		<category><![CDATA[Podcast]]></category>
-		<category><![CDATA[Song Of The Day]]></category>
-		<category><![CDATA[Steven Keene]]></category>
-		<category><![CDATA[Sushi]]></category>
-		<category><![CDATA[This Day In History]]></category>
-		<category><![CDATA[ufology]]></category>
-		<category><![CDATA[weed world order]]></category>
-		<category><![CDATA[Yukmouth]]></category>
-		<guid isPermaLink="false">https://mediamonarchy.com/?p=113926</guid>
-
-					<description><![CDATA[Floating solar projects, China ag deals and ganjasaurus rex + this day in history w/McStocks and our song of the day by Steven Keene on your #MorningMonarchy for May 20, 2026.]]></description>
-		
-		
-				<enclosure url="https://mediamonarchy.com/wp-content/uploads/2026/05/20260520_MorningMonarchy.mp3" length="47468437" type="audio/mpeg" />
-
-				<itunes:episodeType>full</itunes:episodeType>
-		<itunes:explicit>false</itunes:explicit>
-		<itunes:duration>1:05:49</itunes:duration>
-<post-id xmlns="com-wordpress:feed-additions:1">113926</post-id>	</item>
 	</channel>
 </rss>

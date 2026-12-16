@@ -15,7 +15,7 @@ xmlns:rawvoice="https://blubrry.com/developer/rawvoice-rss/"
 	<atom:link href="https://mediamonarchy.com/feed/" rel="self" type="application/rss+xml" />
 	<link>https://mediamonarchy.com</link>
 	<description>Since 2005</description>
-	<lastBuildDate>Tue, 15 Dec 2026 18:36:49 +0000</lastBuildDate>
+	<lastBuildDate>Wed, 16 Dec 2026 18:52:57 +0000</lastBuildDate>
 	<language>en-US</language>
 	<sy:updatePeriod>
 	hourly	</sy:updatePeriod>
@@ -56,6 +56,65 @@ xmlns:rawvoice="https://blubrry.com/developer/rawvoice-rss/"
 	<podcast:funding url="https://www.mediamonarchy.com/join">Join the Media Monarchy Community!</podcast:funding>
 	<podcast:podping usesPodping="true" />
 <site xmlns="com-wordpress:feed-additions:1">152532594</site>	<item>
+		<title>#MorningMonarchy: December 16, 2026</title>
+		<link>https://mediamonarchy.com/20261216morningmonarchy/</link>
+		
+		<dc:creator><![CDATA[James Evan Pilato]]></dc:creator>
+		<pubDate>Wed, 16 Dec 2026 18:52:55 +0000</pubDate>
+				<category><![CDATA[@MediaMonarchy]]></category>
+		<category><![CDATA[#FoodWorldOrder]]></category>
+		<category><![CDATA[#MorningMonarchy]]></category>
+		<category><![CDATA[#WeedWorldOrder]]></category>
+		<category><![CDATA[ai]]></category>
+		<category><![CDATA[Alternative News]]></category>
+		<category><![CDATA[Anthropic]]></category>
+		<category><![CDATA[banned]]></category>
+		<category><![CDATA[california]]></category>
+		<category><![CDATA[christmas]]></category>
+		<category><![CDATA[court cases]]></category>
+		<category><![CDATA[cyberattacks]]></category>
+		<category><![CDATA[Dario Amodei]]></category>
+		<category><![CDATA[Food World Order]]></category>
+		<category><![CDATA[garlic]]></category>
+		<category><![CDATA[Gas Prices]]></category>
+		<category><![CDATA[hemp]]></category>
+		<category><![CDATA[hoax]]></category>
+		<category><![CDATA[horses]]></category>
+		<category><![CDATA[japan]]></category>
+		<category><![CDATA[Media Monarchy]]></category>
+		<category><![CDATA[metlife]]></category>
+		<category><![CDATA[Morning Monarchy]]></category>
+		<category><![CDATA[MP3]]></category>
+		<category><![CDATA[nuclear]]></category>
+		<category><![CDATA[oregon]]></category>
+		<category><![CDATA[Podcast]]></category>
+		<category><![CDATA[pregnancy]]></category>
+		<category><![CDATA[raids]]></category>
+		<category><![CDATA[research]]></category>
+		<category><![CDATA[Ron Sexsmith]]></category>
+		<category><![CDATA[Song Of The Day]]></category>
+		<category><![CDATA[The Bellamy Brothers]]></category>
+		<category><![CDATA[This Day In History]]></category>
+		<category><![CDATA[time magazine]]></category>
+		<category><![CDATA[tokyo]]></category>
+		<category><![CDATA[Tracey Thorn]]></category>
+		<category><![CDATA[VidAngel]]></category>
+		<category><![CDATA[Vince Gill]]></category>
+		<category><![CDATA[weed world order]]></category>
+		<category><![CDATA[wisconsin]]></category>
+		<category><![CDATA[Zach Bryan]]></category>
+		<guid isPermaLink="false">https://mediamonarchy.com/?p=117773</guid>
+
+					<description><![CDATA[2,600 barrels of radioactive waste rotting in New Mexico, the poop baby and a nationwide hemp ban + this day in history w/shut sanitized streaming service and our song of the year by Zach Bryan on your #MorningMonarchy for December 16, 2026.]]></description>
+		
+		
+				<enclosure url="https://mediamonarchy.com/wp-content/uploads/2026/12/20261216_MorningMonarchy.mp3" length="46375103" type="audio/mpeg" />
+
+				<itunes:episodeType>full</itunes:episodeType>
+		<itunes:explicit>false</itunes:explicit>
+		<itunes:duration>1:04:00</itunes:duration>
+<post-id xmlns="com-wordpress:feed-additions:1">117773</post-id>	</item>
+		<item>
 		<title>#MorningMonarchy: December 15, 2026</title>
 		<link>https://mediamonarchy.com/20261215morningmonarchy/</link>
 		
@@ -3063,60 +3122,5 @@ xmlns:rawvoice="https://blubrry.com/developer/rawvoice-rss/"
 		<itunes:explicit>false</itunes:explicit>
 		<itunes:duration>1:08:18</itunes:duration>
 <post-id xmlns="com-wordpress:feed-additions:1">116150</post-id>	</item>
-		<item>
-		<title>#MorningMonarchy: October 2, 2026</title>
-		<link>https://mediamonarchy.com/20261002morningmonarchy/</link>
-		
-		<dc:creator><![CDATA[James Evan Pilato]]></dc:creator>
-		<pubDate>Fri, 02 Oct 2026 17:58:48 +0000</pubDate>
-				<category><![CDATA[@MediaMonarchy]]></category>
-		<category><![CDATA[#MagazineTime]]></category>
-		<category><![CDATA[#MediaMemes]]></category>
-		<category><![CDATA[#MorningMonarchy]]></category>
-		<category><![CDATA[Alternative News]]></category>
-		<category><![CDATA[Astro Burger]]></category>
-		<category><![CDATA[Bandcamp Friday]]></category>
-		<category><![CDATA[Bodega]]></category>
-		<category><![CDATA[california]]></category>
-		<category><![CDATA[cancer]]></category>
-		<category><![CDATA[Chad Gilbert]]></category>
-		<category><![CDATA[Covid-19]]></category>
-		<category><![CDATA[Duncan Sheik]]></category>
-		<category><![CDATA[Ed Sheeran]]></category>
-		<category><![CDATA[los angeles]]></category>
-		<category><![CDATA[Macklemore]]></category>
-		<category><![CDATA[magazines]]></category>
-		<category><![CDATA[media memes]]></category>
-		<category><![CDATA[Media Monarchy]]></category>
-		<category><![CDATA[MediaMemes]]></category>
-		<category><![CDATA[Mike D]]></category>
-		<category><![CDATA[Mojo Magazine]]></category>
-		<category><![CDATA[Morning Monarchy]]></category>
-		<category><![CDATA[MP3]]></category>
-		<category><![CDATA[netflix]]></category>
-		<category><![CDATA[New Found Glory]]></category>
-		<category><![CDATA[obituary]]></category>
-		<category><![CDATA[paramount]]></category>
-		<category><![CDATA[Podcast]]></category>
-		<category><![CDATA[Robert Kraft]]></category>
-		<category><![CDATA[Sandra Bernhard]]></category>
-		<category><![CDATA[Song Of The Day]]></category>
-		<category><![CDATA[Stanford Prison Experiment]]></category>
-		<category><![CDATA[The Foundations]]></category>
-		<category><![CDATA[The Goops]]></category>
-		<category><![CDATA[This Day In History]]></category>
-		<category><![CDATA[Tom Petty]]></category>
-		<category><![CDATA[vaccines]]></category>
-		<guid isPermaLink="false">https://mediamonarchy.com/?p=116014</guid>
-
-					<description><![CDATA[Barely breathing, Paramount relocating and you don't know how it feels + this day in history w/the economics of sports bribery and our song of the day by Bodega on your #MorningMonarchy for October 2, 2026.]]></description>
-		
-		
-				<enclosure url="https://mediamonarchy.com/wp-content/uploads/2026/10/20261002_MorningMonarchy.mp3" length="55133770" type="audio/mpeg" />
-
-				<itunes:episodeType>full</itunes:episodeType>
-		<itunes:explicit>false</itunes:explicit>
-		<itunes:duration>1:16:29</itunes:duration>
-<post-id xmlns="com-wordpress:feed-additions:1">116014</post-id>	</item>
 	</channel>
 </rss>
