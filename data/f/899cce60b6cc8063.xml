@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>urn:uuid:5b5c8d6d-a32f-4621-8f96-5caa114f82f7</id>
     <title/>
-    <updated>2026-12-16T09:30:00.000Z</updated>
+    <updated>2026-12-16T10:00:00.000Z</updated>
     <generator>Heise - Content</generator>
     <author>
         <name>Telepolis</name>
@@ -10,6 +10,15 @@
     </author>
     <link rel="alternate" href="https://www.telepolis.de/feed.xml"/>
     <rights>Copyright (c) Heise Medien</rights>
+    <entry>
+        <title type="html"><![CDATA[Hypergamie im Punjab: Eine Heiratsregel, die Mädchen das Leben kostete]]></title>
+        <id>urn:bid:5220375</id>
+        <link href="https://www.telepolis.de/article/Hypergamie-im-Punjab-Eine-Heiratsregel-die-Maedchen-das-Leben-kostete-11562233.html"/>
+        <updated>2026-12-16T10:00:00.000Z</updated>
+        <summary type="html"><![CDATA[Im Punjab kommen noch immer zu wenige Mädchen zur Welt. Kolonialbeamte gaben einst der Hypergamie die Schuld. Ihre Zahlen passten nur zum Teil. (Teil 2)]]></summary>
+        <content type="html"><![CDATA[<section><a href="https://www.telepolis.de/article/Hypergamie-im-Punjab-Eine-Heiratsregel-die-Maedchen-das-Leben-kostete-11562233.html"><img src="https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/2/0/3/7/5/shutterstock_2642699111-dbfbe1fc5e9fe52a.jpeg?height=300&amp;org_if_sml=1&amp;q=75" alt="Junges indisches Mädchen steht neben Holzpfeiler, trägt ein weißes Kleid mit Blumen und schaut ernst: Durch Hypergamie kann es für ihre Familie teuer werden, sie zu verheiraten."/></a><p>Im Punjab kommen noch immer zu wenige Mädchen zur Welt. Kolonialbeamte gaben einst der Hypergamie die Schuld. Ihre Zahlen passten nur zum Teil. (Teil 2)</p></section>]]></content>
+        <published>2026-12-16T10:00:00.000Z</published>
+    </entry>
     <entry>
         <title type="html"><![CDATA[Deutsche All-Macht? Berlin rüstet im Orbit auf]]></title>
         <id>urn:bid:5220607</id>
@@ -900,14 +909,5 @@
         <summary type="html"><![CDATA[Die frühere Rundfunkratschefin erinnert sich an Boni und Zulagen. Ob der zuständige Verwaltungsrat die Vereinbarungen billigte, bleibt offen.]]></summary>
         <content type="html"><![CDATA[<section><a href="https://www.telepolis.de/article/Schlesinger-Prozess-Die-RBB-Boni-waren-Thema-im-Rundfunkrat-11546787.html"><img src="https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/1/2/5/5/5/Master_Schlesinger-ebc594998a0d13db.jpeg?height=300&amp;org_if_sml=1&amp;q=75" alt="Porträt Patricia Schlesinger von 2018"/></a><p>Die frühere Rundfunkratschefin erinnert sich an Boni und Zulagen. Ob der zuständige Verwaltungsrat die Vereinbarungen billigte, bleibt offen.</p></section>]]></content>
         <published>2026-12-02T17:04:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Isar Aerospace kündigt Schwerlastrakete an: Europas Antwort auf SpaceX?]]></title>
-        <id>urn:bid:5212204</id>
-        <link href="https://www.telepolis.de/article/Isar-Aerospace-kuendigt-Schwerlastrakete-an-Europas-Antwort-auf-SpaceX-11546085.html"/>
-        <updated>2026-12-02T13:30:00.000Z</updated>
-        <summary type="html"><![CDATA[Das bayerische Start-up will bis 2031 eine wiederverwendbare Rakete mit 50 Tonnen Nutzlast starten. Offen bleiben Finanzierung und Triebwerksdetails.]]></summary>
-        <content type="html"><![CDATA[<section><a href="https://www.telepolis.de/article/Isar-Aerospace-kuendigt-Schwerlastrakete-an-Europas-Antwort-auf-SpaceX-11546085.html"><img src="https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/1/2/2/0/4/isaraerospaceNewSuperheavy-812998b39a87045b.jpeg?height=300&amp;org_if_sml=1&amp;q=75" alt="Illustration einer Rakete"/></a><p>Das bayerische Start-up will bis 2031 eine wiederverwendbare Rakete mit 50 Tonnen Nutzlast starten. Offen bleiben Finanzierung und Triebwerksdetails.</p></section>]]></content>
-        <published>2026-12-02T13:30:00.000Z</published>
     </entry>
 </feed>
