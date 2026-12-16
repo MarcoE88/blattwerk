@@ -12,7 +12,7 @@
 	<atom:link href="https://news.antiwar.com/feed/" rel="self" type="application/rss+xml" />
 	<link>https://news.antiwar.com</link>
 	<description>Original and up-to-date news</description>
-	<lastBuildDate>Tue, 15 Dec 2026 23:05:57 +0000</lastBuildDate>
+	<lastBuildDate>Wed, 16 Dec 2026 00:49:36 +0000</lastBuildDate>
 	<language>en-US</language>
 	<sy:updatePeriod>
 	hourly	</sy:updatePeriod>
@@ -20,6 +20,24 @@
 	1	</sy:updateFrequency>
 	<generator>https://wordpress.org/?v=7.2</generator>
 <site xmlns="com-wordpress:feed-additions:1">63342337</site>	<item>
+		<title>House Again Blocks Advancement of $1.15 Trillion NDAA</title>
+		<link>https://news.antiwar.com/2026/12/15/house-again-blocks-advancement-of-1-15-trillion-ndaa/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=house-again-blocks-advancement-of-1-15-trillion-ndaa</link>
+					<comments>https://news.antiwar.com/2026/12/15/house-again-blocks-advancement-of-1-15-trillion-ndaa/#respond</comments>
+		
+		<dc:creator><![CDATA[Dave DeCamp]]></dc:creator>
+		<pubDate>Wed, 16 Dec 2026 00:48:10 +0000</pubDate>
+				<category><![CDATA[News]]></category>
+		<category><![CDATA[ndaa]]></category>
+		<guid isPermaLink="false">https://news.antiwar.com/?p=177968</guid>
+
+					<description><![CDATA[The House on Tuesday night voted to block the advancement of the mammoth $1.15 trillion 2027 National Defense Authorization Act (NDAA) for the second time within one week. The House voted 212-216 on a procedural rule to push forward the NDAA, with four Republicans &#8212; Reps. Tim Burchett (R-TN), Warren Davidson (R-OH), Thomas Massie (R-KY), [&#8230;]]]></description>
+		
+					<wfw:commentRss>https://news.antiwar.com/2026/12/15/house-again-blocks-advancement-of-1-15-trillion-ndaa/feed/</wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">177968</post-id>	</item>
+		<item>
 		<title>Trump Expects To Decide on Next Steps in Iran War During Meeting With Israel&#8217;s Eisenkot Next Week</title>
 		<link>https://news.antiwar.com/2026/12/15/trump-expects-to-decide-on-next-steps-in-iran-war-during-meeting-with-israels-eisenkot-next-week/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=trump-expects-to-decide-on-next-steps-in-iran-war-during-meeting-with-israels-eisenkot-next-week</link>
 					<comments>https://news.antiwar.com/2026/12/15/trump-expects-to-decide-on-next-steps-in-iran-war-during-meeting-with-israels-eisenkot-next-week/#comments</comments>
@@ -188,24 +206,5 @@
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">177913</post-id>	</item>
-		<item>
-		<title>Russia&#8217;s Military Announces Three 48 Hour Holiday Ceasefires</title>
-		<link>https://news.antiwar.com/2026/12/14/russias-military-announces-three-48-hour-holiday-ceasefires/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=russias-military-announces-three-48-hour-holiday-ceasefires</link>
-					<comments>https://news.antiwar.com/2026/12/14/russias-military-announces-three-48-hour-holiday-ceasefires/#comments</comments>
-		
-		<dc:creator><![CDATA[Dave DeCamp]]></dc:creator>
-		<pubDate>Mon, 14 Dec 2026 20:14:32 +0000</pubDate>
-				<category><![CDATA[News]]></category>
-		<category><![CDATA[Russia]]></category>
-		<category><![CDATA[Ukraine]]></category>
-		<guid isPermaLink="false">https://news.antiwar.com/?p=177908</guid>
-
-					<description><![CDATA[The Russian Defense Ministry has announced that its forces will observe three 48-hour ceasefires in Ukraine around Christmas on December 25, New Year&#8217;s Day, and Christmas as observed by the Russian Orthodox Church around January 7. The ministry said that during these periods, &#8220;artillery fire, missile strikes, airstrikes, strikes with long-range precision weapons of all [&#8230;]]]></description>
-		
-					<wfw:commentRss>https://news.antiwar.com/2026/12/14/russias-military-announces-three-48-hour-holiday-ceasefires/feed/</wfw:commentRss>
-			<slash:comments>26</slash:comments>
-		
-		
-		<post-id xmlns="com-wordpress:feed-additions:1">177908</post-id>	</item>
 	</channel>
 </rss>

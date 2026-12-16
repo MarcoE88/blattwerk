@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>urn:uuid:5b5c8d6d-a32f-4621-8f96-5caa114f82f7</id>
     <title/>
-    <updated>2026-12-15T20:22:00.000Z</updated>
+    <updated>2026-12-15T23:00:00.000Z</updated>
     <generator>Heise - Content</generator>
     <author>
         <name>Telepolis</name>
@@ -10,6 +10,15 @@
     </author>
     <link rel="alternate" href="https://www.telepolis.de/feed.xml"/>
     <rights>Copyright (c) Heise Medien</rights>
+    <entry>
+        <title type="html"><![CDATA[Kuba unter US-Invasionsdrohnung: Berlin setzt auf „Dialog“]]></title>
+        <id>urn:bid:5219830</id>
+        <link href="https://www.telepolis.de/article/Kuba-unter-US-Invasionsdrohnung-Berlin-setzt-auf-Dialog-11561149.html"/>
+        <updated>2026-12-15T23:00:00.000Z</updated>
+        <summary type="html"><![CDATA[Washington soll Kubas Führung ein Exil angeboten und andernfalls mit einem Militäreinsatz gedroht haben. Die Bundesregierung hält sich zurück. Ein Überblick.]]></summary>
+        <content type="html"><![CDATA[<section><a href="https://www.telepolis.de/article/Kuba-unter-US-Invasionsdrohnung-Berlin-setzt-auf-Dialog-11561149.html"><img src="https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/1/9/8/3/0/shutterstock_2737218063-41aae5e3aa197e8b.jpeg?height=300&amp;org_if_sml=1&amp;q=75" alt="Eine verwaiste Tankstelle"/></a><p>Washington soll Kubas Führung ein Exil angeboten und andernfalls mit einem Militäreinsatz gedroht haben. Die Bundesregierung hält sich zurück. Ein Überblick.</p></section>]]></content>
+        <published>2026-12-15T23:00:00.000Z</published>
+    </entry>
     <entry>
         <title type="html"><![CDATA[Australiens Social-Media-Ban: Teens scrollen weiter – trotzdem sinkt das Mobbing]]></title>
         <id>urn:bid:5220354</id>
@@ -900,14 +909,5 @@
         <summary type="html"><![CDATA[Pakistans Armee meldet die Entsendung von Soldaten nach Saudi-Arabien. Truppenstärke, Einsatzregeln und Befehlsstruktur unterschlägt sie.]]></summary>
         <content type="html"><![CDATA[<section><a href="https://www.telepolis.de/article/Mekka-Pakt-Was-duerfen-Pakistans-Truppen-in-Saudi-Arabien-11544881.html"><img src="https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/1/1/6/0/0/Mohammad_Bash__cropped_-ea710515a570bb7d.jpeg?height=300&amp;org_if_sml=1&amp;q=75" alt="Ein großes Turboprop-Flugzeug auf einer Startbahn."/></a><p>Pakistans Armee meldet die Entsendung von Soldaten nach Saudi-Arabien. Truppenstärke, Einsatzregeln und Befehlsstruktur unterschlägt sie.</p></section>]]></content>
         <published>2026-12-02T09:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Mensch oder Maschine? Bei politischen Posts fällt die Unterscheidung schwer]]></title>
-        <id>urn:bid:5211831</id>
-        <link href="https://www.telepolis.de/article/Mensch-oder-Maschine-Bei-politischen-Posts-faellt-die-Unterscheidung-schwer-11545341.html"/>
-        <updated>2026-12-02T08:00:00.000Z</updated>
-        <summary type="html"><![CDATA[Zwei politische Posts, einer davon von einer KI. In einer US-Studie lagen die Teilnehmer bei dieser Wahl nur in knapp 59 Prozent der Fälle richtig.]]></summary>
-        <content type="html"><![CDATA[<section><a href="https://www.telepolis.de/article/Mensch-oder-Maschine-Bei-politischen-Posts-faellt-die-Unterscheidung-schwer-11545341.html"><img src="https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/1/1/8/3/1/Master_Koehler-8588f24aed4577c4.png?height=300&amp;org_if_sml=1&amp;q=75" alt="Eine menschliche Hand und ein Roboterarm halten zwei nahezu identische, leere gelbe Sprechblasen."/></a><p>Zwei politische Posts, einer davon von einer KI. In einer US-Studie lagen die Teilnehmer bei dieser Wahl nur in knapp 59 Prozent der Fälle richtig.</p></section>]]></content>
-        <published>2026-12-02T08:00:00.000Z</published>
     </entry>
 </feed>
