@@ -12,7 +12,7 @@
 	<atom:link href="https://news.antiwar.com/feed/" rel="self" type="application/rss+xml" />
 	<link>https://news.antiwar.com</link>
 	<description>Original and up-to-date news</description>
-	<lastBuildDate>Wed, 16 Dec 2026 21:29:50 +0000</lastBuildDate>
+	<lastBuildDate>Wed, 16 Dec 2026 23:13:31 +0000</lastBuildDate>
 	<language>en-US</language>
 	<sy:updatePeriod>
 	hourly	</sy:updatePeriod>
@@ -30,7 +30,7 @@
 		<category><![CDATA[Cuba]]></category>
 		<guid isPermaLink="false">https://news.antiwar.com/?p=178005</guid>
 
-					<description><![CDATA[The US is planning to potentially move hundreds of additional troops to its bae in Guantanamo Bay, Cuba, as the Trump administration is threatening Cuban leaders with war if they don&#8217;t agree to live in exile, NBC News reported on Tuesday. US officials told NBC that no military operation against Cuba has been ordered but [&#8230;]]]></description>
+					<description><![CDATA[The US is planning to potentially move hundreds of additional troops to its base in Guantanamo Bay, Cuba, as the Trump administration is threatening Cuban leaders with war if they don&#8217;t agree to live in exile, NBC News reported on Tuesday. US officials told NBC that no military operation against Cuba has been ordered but [&#8230;]]]></description>
 		
 					<wfw:commentRss>https://news.antiwar.com/2026/12/16/us-plans-to-send-additional-troops-to-guantanamo-bay-for-exercises-as-it-threatens-cuba-with-war/feed/</wfw:commentRss>
 			<slash:comments>0</slash:comments>
@@ -203,7 +203,7 @@
 					<description><![CDATA[An Israeli strike killed at least one Palestinian in Gaza on Tuesday, an attack that came as Hamas urged President Trump&#8217;s so-called &#8220;Board of Peace&#8221; to take action to halt Israel&#8217;s constant attacks. The Palestinian news agency WAFA reported that an Israeli drone struck near the al-Maghazi refugee camp in central Gaza, killing one person [&#8230;]]]></description>
 		
 					<wfw:commentRss>https://news.antiwar.com/2026/12/15/israeli-strike-kills-palestinian-in-gaza-as-hamas-urges-trumps-board-of-peace-to-halt-israeli-attacks/feed/</wfw:commentRss>
-			<slash:comments>39</slash:comments>
+			<slash:comments>41</slash:comments>
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">177949</post-id>	</item>
