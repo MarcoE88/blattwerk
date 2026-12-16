@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>urn:uuid:5b5c8d6d-a32f-4621-8f96-5caa114f82f7</id>
     <title/>
-    <updated>2026-12-16T07:00:00.000Z</updated>
+    <updated>2026-12-16T08:00:00.000Z</updated>
     <generator>Heise - Content</generator>
     <author>
         <name>Telepolis</name>
@@ -10,6 +10,24 @@
     </author>
     <link rel="alternate" href="https://www.telepolis.de/feed.xml"/>
     <rights>Copyright (c) Heise Medien</rights>
+    <entry>
+        <title type="html"><![CDATA[Drohnenkrieg am Fließband: Wer baut genug Triebwerke?]]></title>
+        <id>urn:bid:5220349</id>
+        <link href="https://www.telepolis.de/article/Drohnenkrieg-am-Fliessband-Wer-baut-genug-Triebwerke-11562181.html"/>
+        <updated>2026-12-16T08:00:00.000Z</updated>
+        <summary type="html"><![CDATA[China kündigt gewaltige Stückzahlen an, Russlands tatsächlicher Ausstoß bleibt unklar. Auch Europas Hersteller kämpfen mit dem Engpass beim Antrieb.]]></summary>
+        <content type="html"><![CDATA[<section><a href="https://www.telepolis.de/article/Drohnenkrieg-am-Fliessband-Wer-baut-genug-Triebwerke-11562181.html"><img src="https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/2/0/3/4/9/Master_Lars_Lange-4c433cf82ddccf07.jpeg?height=300&amp;org_if_sml=1&amp;q=75" alt="Kleines Strahltriebwerk auf einer Werkbank, dahinter drei Drohnen in einer gelb-grünen Fabrikhalle."/></a><p>China kündigt gewaltige Stückzahlen an, Russlands tatsächlicher Ausstoß bleibt unklar. Auch Europas Hersteller kämpfen mit dem Engpass beim Antrieb.</p></section>]]></content>
+        <published>2026-12-16T08:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Ausländische Truppen sollen in Gaza einrücken. Ist das eine gute Nachricht?]]></title>
+        <id>urn:bid:5218538</id>
+        <link href="https://www.telepolis.de/article/Auslaendische-Truppen-sollen-in-Gaza-einruecken-Ist-das-eine-gute-Nachricht-11558570.html"/>
+        <updated>2026-12-16T08:00:00.000Z</updated>
+        <summary type="html"><![CDATA[Es bestehen ernsthafte Fragen zu den Zielen, der Zusammensetzung und der grundsätzlichen Tragfähigkeit der künftigen Internationalen Stabilisierungstruppe.]]></summary>
+        <content type="html"><![CDATA[<section><a href="https://www.telepolis.de/article/Auslaendische-Truppen-sollen-in-Gaza-einruecken-Ist-das-eine-gute-Nachricht-11558570.html"><img src="https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/1/8/5/3/8/Anas-Mohammed__cropped_-f8f8e8ddcebe7303.jpeg?height=300&amp;org_if_sml=1&amp;q=75" alt="Frau vor Zelten. Im Vordergrund eine Pfütze, im Hintergrund zerstörte Häuser."/></a><p>Es bestehen ernsthafte Fragen zu den Zielen, der Zusammensetzung und der grundsätzlichen Tragfähigkeit der künftigen Internationalen Stabilisierungstruppe.</p></section>]]></content>
+        <published>2026-12-16T08:00:00.000Z</published>
+    </entry>
     <entry>
         <title type="html"><![CDATA[Russisches LNG fällt weg: Warum Europas Gaspreise trotzdem stabil bleiben]]></title>
         <id>urn:bid:5220364</id>
@@ -891,23 +909,5 @@
         <summary type="html"><![CDATA[Seine drei Kinder sollen das Vermögen bis Ende 2034 in Familienstiftungen überführen – und dann ausgeben. Der US-Fiskus geht leer aus.]]></summary>
         <content type="html"><![CDATA[<section><a href="https://www.telepolis.de/article/Warren-Buffett-hinterlaesst-160-Milliarden-Dollar-Wer-entscheidet-ueber-das-Geld-11546119.html"><img src="https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/1/2/2/2/1/shutterstock_4206081091-bb04e6fa0816334c.jpeg?height=300&amp;org_if_sml=1&amp;q=75" alt="Porträt von Warren Buffett"/></a><p>Seine drei Kinder sollen das Vermögen bis Ende 2034 in Familienstiftungen überführen – und dann ausgeben. Der US-Fiskus geht leer aus.</p></section>]]></content>
         <published>2026-12-02T12:58:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Bundeswehr kauft 2.000 neue Lkw – alle bei Lieferung schon veraltet]]></title>
-        <id>urn:bid:5211954</id>
-        <link href="https://www.telepolis.de/article/Bundeswehr-kauft-2-000-neue-Lkw-alle-bei-Lieferung-schon-veraltet-11545587.html"/>
-        <updated>2026-12-02T10:30:00.000Z</updated>
-        <summary type="html"><![CDATA[Eine Vertragsklausel blockierte moderne Technik bis 2031. Statt sie rechtzeitig zu ändern, bestellte die Bundeswehr weiter veraltet.]]></summary>
-        <content type="html"><![CDATA[<section><a href="https://www.telepolis.de/article/Bundeswehr-kauft-2-000-neue-Lkw-alle-bei-Lieferung-schon-veraltet-11545587.html"><img src="https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/1/1/9/5/4/shutterstock_2728946275-7b7909c7358eebc5.jpeg?height=300&amp;org_if_sml=1&amp;q=75" alt="Ein Militärlastwagen mit Anhänger auf einer Autobahn"/></a><p>Eine Vertragsklausel blockierte moderne Technik bis 2031. Statt sie rechtzeitig zu ändern, bestellte die Bundeswehr weiter veraltet.</p></section>]]></content>
-        <published>2026-12-02T10:30:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Tränengas und Polizeidrohnen: Wie Albaniens Proteste kontrolliert werden]]></title>
-        <id>urn:bid:5211975</id>
-        <link href="https://www.telepolis.de/article/Traenengas-und-Polizeidrohnen-Wie-Albaniens-Proteste-kontrolliert-werden-11545629.html"/>
-        <updated>2026-12-02T10:00:00.000Z</updated>
-        <summary type="html"><![CDATA[Prunkprojekte, Polizeidrohnen, Perspektivlosigkeit: Warum Tirana nicht zur Ruhe kommt und welche ausländischen Interessen im  Spiel sind. Eine Analyse.]]></summary>
-        <content type="html"><![CDATA[<section><a href="https://www.telepolis.de/article/Traenengas-und-Polizeidrohnen-Wie-Albaniens-Proteste-kontrolliert-werden-11545629.html"><img src="https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/1/1/9/7/5/shutterstock_4250780965-378cac3b5a47b3a1.jpeg?height=300&amp;org_if_sml=1&amp;q=75" alt="Müllcontainer ausgebrannt auf Straße"/></a><p>Prunkprojekte, Polizeidrohnen, Perspektivlosigkeit: Warum Tirana nicht zur Ruhe kommt und welche ausländischen Interessen im  Spiel sind. Eine Analyse.</p></section>]]></content>
-        <published>2026-12-02T10:00:00.000Z</published>
     </entry>
 </feed>
