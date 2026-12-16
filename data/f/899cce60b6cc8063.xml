@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>urn:uuid:5b5c8d6d-a32f-4621-8f96-5caa114f82f7</id>
     <title/>
-    <updated>2026-12-16T13:00:00.000Z</updated>
+    <updated>2026-12-16T14:00:00.000Z</updated>
     <generator>Heise - Content</generator>
     <author>
         <name>Telepolis</name>
@@ -10,6 +10,15 @@
     </author>
     <link rel="alternate" href="https://www.telepolis.de/feed.xml"/>
     <rights>Copyright (c) Heise Medien</rights>
+    <entry>
+        <title type="html"><![CDATA[Ukraine-Kredit: Deutschland drohen 480 bis 625 Millionen Euro Zinsen im Jahr]]></title>
+        <id>urn:bid:5220855</id>
+        <link href="https://www.telepolis.de/article/Ukraine-Kredit-Deutschland-drohen-480-bis-625-Millionen-Euro-Zinsen-im-Jahr-11563164.html"/>
+        <updated>2026-12-16T14:00:00.000Z</updated>
+        <summary type="html"><![CDATA[Brüssel will weitere 45 Milliarden Euro leihen. Die Zinsen lägen außerhalb der EU-Ausgabengrenzen, um die Kanzler Merz gerade feilscht.]]></summary>
+        <content type="html"><![CDATA[<section><a href="https://www.telepolis.de/article/Ukraine-Kredit-Deutschland-drohen-480-bis-625-Millionen-Euro-Zinsen-im-Jahr-11563164.html"><img src="https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/2/0/8/5/5/merz-3332ebb17fcf063b.jpeg?height=300&amp;org_if_sml=1&amp;q=75" alt="Flensburg,,Germany,,Jan.,20,,2025,Cdu,Federal,Election,Campaign,With"/></a><p>Brüssel will weitere 45 Milliarden Euro leihen. Die Zinsen lägen außerhalb der EU-Ausgabengrenzen, um die Kanzler Merz gerade feilscht.</p></section>]]></content>
+        <published>2026-12-16T14:00:00.000Z</published>
+    </entry>
     <entry>
         <title type="html"><![CDATA[ESA will bis 2036 eigene Astronauten ins All bringen]]></title>
         <id>urn:bid:5220677</id>
@@ -900,14 +909,5 @@
         <summary type="html"><![CDATA[Eine Expertenkommission will Sexarbeiterinnen ohne Anmeldung künftig straffrei lassen. Kunden sollen dafür den Anmeldenachweis prüfen müssen.]]></summary>
         <content type="html"><![CDATA[<section><a href="https://www.telepolis.de/article/Sexarbeit-erst-ab-21-Was-die-Reform-fuer-Freier-bedeutet-11546963.html"><img src="https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/1/2/6/4/3/master_Jehle-4248d94cf60f2e8e.jpeg?height=300&amp;org_if_sml=1&amp;q=75" alt="Werbung auf einem Balkon mit einer Puppe für Prostitution"/></a><p>Eine Expertenkommission will Sexarbeiterinnen ohne Anmeldung künftig straffrei lassen. Kunden sollen dafür den Anmeldenachweis prüfen müssen.</p></section>]]></content>
         <published>2026-12-03T08:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Gaskraftwerke: 800 Millionen Euro im Jahr, fast alles für RWE und Leag]]></title>
-        <id>urn:bid:5211127</id>
-        <link href="https://www.telepolis.de/article/Gaskraftwerke-800-Millionen-Euro-im-Jahr-fast-alles-fuer-RWE-und-Leag-11543954.html"/>
-        <updated>2026-12-03T07:00:00.000Z</updated>
-        <summary type="html"><![CDATA[Ab 2031 zahlen Stromkunden 800 Mio. Euro im Jahr für Back-up-Kraftwerke. Fast alles geht an alte Kohlestandorte, Speicher bekamen nichts.]]></summary>
-        <content type="html"><![CDATA[<section><a href="https://www.telepolis.de/article/Gaskraftwerke-800-Millionen-Euro-im-Jahr-fast-alles-fuer-RWE-und-Leag-11543954.html"><img src="https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/1/1/1/2/7/Geldbo__rse-strom-acd29a433108088c.jpeg?height=300&amp;org_if_sml=1&amp;q=75" alt="100-euro-Note in Geldbörse mit Stromkosten-Symbol"/></a><p>Ab 2031 zahlen Stromkunden 800 Mio. Euro im Jahr für Back-up-Kraftwerke. Fast alles geht an alte Kohlestandorte, Speicher bekamen nichts.</p></section>]]></content>
-        <published>2026-12-03T07:00:00.000Z</published>
     </entry>
 </feed>
