@@ -15,7 +15,7 @@ xmlns:rawvoice="https://blubrry.com/developer/rawvoice-rss/"
 	<atom:link href="https://libertarianinstitute.org/feed/?paged=3" rel="self" type="application/rss+xml" />
 	<link>https://libertarianinstitute.org</link>
 	<description>Whatever it is, we&#039;re against it.</description>
-	<lastBuildDate>Mon, 02 Nov 2026 21:27:22 +0000</lastBuildDate>
+	<lastBuildDate>Tue, 03 Nov 2026 01:34:09 +0000</lastBuildDate>
 	<language>en-US</language>
 	<sy:updatePeriod>
 	hourly	</sy:updatePeriod>
@@ -54,6 +54,31 @@ xmlns:rawvoice="https://blubrry.com/developer/rawvoice-rss/"
 	<itunes:category text="News" />
 	<podcast:podping usesPodping="true" />
 	<item>
+		<title>Netanyahu Pushes Trump to Attack Iran Immediately After Midterm Elections</title>
+		<link>https://libertarianinstitute.org/news/netanyahu-pushes-trump-to-attack-iran-immediately-after-midterm-elections/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=netanyahu-pushes-trump-to-attack-iran-immediately-after-midterm-elections</link>
+		
+		<dc:creator><![CDATA[Kyle Anzalone]]></dc:creator>
+		<pubDate>Tue, 03 Nov 2026 01:34:09 +0000</pubDate>
+				<category><![CDATA[News]]></category>
+		<guid isPermaLink="false">https://libertarianinstitute.org/?p=308551</guid>
+
+					<description><![CDATA[Israeli Prime Minister Benjamin Netanyahu pushed President Donald Trump to escalate the war against Iran immediately after the US midterm elections on Tuesday.  According to sources speaking with Axios, Trump and Netanyahu held a phone call on Saturday that officials described as “tough” or “direct.” Publicly, the President gave a less confrontational description of the [&#8230;]]]></description>
+										<content:encoded><![CDATA[<p><span style="font-weight: 400;">Israeli Prime Minister Benjamin Netanyahu pushed President Donald Trump to escalate the war against Iran immediately after the US midterm elections on Tuesday. </span></p>
+<p><span style="font-weight: 400;">According to sources </span><a href="https://www.axios.com/2026/11/01/trump-netanyahu-iran-negotiations-war"><span style="font-weight: 400;">speaking with Axios</span></a><span style="font-weight: 400;">, Trump and Netanyahu held a phone call on Saturday that officials described as “tough” or “direct.” Publicly, the President gave a less confrontational description of the conversation, saying he had a &#8220;very good talk with [Netanyahu].&#8221;</span></p>
+<p><span style="font-weight: 400;">Netanyahu advocated for resuming attacks on Iran following the midterm elections, while Trump wanted to wait until the current round of diplomacy with Iran ends. In a phone interview with Axios on Monday, Trump said he was “in no rush” to make a decision on Iran. &#8220;One way or the other, we will do something, but there is no rush. We crippled them financially. They have no money, no gasoline and their people are getting very tired of it,&#8221; the President </span><a href="https://www.axios.com/2026/11/02/trump-axios-interview-no-rush-resume-war"><span style="font-weight: 400;">told the outlet</span></a><span style="font-weight: 400;">. </span></p>
+<p><span style="font-weight: 400;">He went on to give a seemingly contradictory statement, saying Iran wanted to make a deal with the US more than ever, but was also showing no urgency to pursue diplomacy. &#8220;We are talking to them. It&#8217;s going fine. The problem with them is &#8230; they try and tap tap tap [us along].” Trump continued, “There&#8217;s less urgency [on the Iranian side] than you think there would be, but they want to make a deal more than they ever wanted.&#8221;</span></p>
+<p><span style="font-weight: 400;">Axios reports that Trump is considering three options. The first is to make a deal with Iran, a position advocated for by Vice President JD Vance and envoy Steve Witkoff. Netanyahu and Secretary of War Pete Hegseth are pushing Trump to take the second option and launch new strikes on Iran.</span></p>
+<p><span style="font-weight: 400;">The third option, continuing the economic war, is supported by Treasury Secretary Scott Bessent and CIA Director John Ratcliffe.</span></p>
+<p><span style="font-weight: 400;">Iranian negotiators have been meeting with Qatari mediators to develop a proposal to end the 9-month-long conflict. On Sunday, Foreign ⁠Minister Abbas Araqchi </span><a href="https://www.reuters.com/world/middle-east/iranian-negotiators-doha-continue-talks-end-us-iran-war-official-says-2026-11-01/"><span style="font-weight: 400;">said</span></a><span style="font-weight: 400;"> that the talks were &#8220;ongoing and progressing.&#8221; The talks have resulted in an Iranian proposal to reopen the Strait of Hormuz within 48 hours. President Donald Trump downplayed the negotiations on Saturday, saying they were &#8220;going fine but you know they&#8217;re not very reliable.&#8221;</span></p>
+<p><span style="font-weight: 400;">The President also threatened to attack Iran during public remarks on Saturday. &#8220;We&#8217;ve knocked out their nuclear. We still have to take care of, I would say, one or two sites, but we can do that in 10 minutes,&#8221; he said.  </span></p>
+<p><span style="font-weight: 400;">On Sunday, Trump said he expected the war to rapidly come to an end, with or without an agreement. &#8220;We&#8217;ve had such a victory, and we&#8217;ll put it away very soon, one way or the other,&#8221; Trump said. &#8220;Either they&#8217;ll make a deal, or we&#8217;ll just end it. … The job we&#8217;ve done is amazing.&#8221;</span></p>
+<p><span style="font-weight: 400;">Araqchi said Iran was ready for &#8220;both defense and diplomacy.&#8221; He added, &#8220;We are doing our best in this process, and we hope that there is rationality on the other side so that they prioritize diplomacy ​over other paths.&#8221;</span></p>
+]]></content:encoded>
+					
+		
+		
+			</item>
+		<item>
 		<title>UN: More Than 300,000 Displaced By Fighting in Yemen</title>
 		<link>https://libertarianinstitute.org/news/un-more-than-300000-displaced-by-fighting-in-yemen/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=un-more-than-300000-displaced-by-fighting-in-yemen</link>
 		
@@ -3057,32 +3082,6 @@ Character is unimportant now. It’s the anti-character age. It is a period of p
 <p><span style="font-weight: 400;">He announced a major diesel deal with Russia. The agreement suggests Trump is willing to sacrifice a central pillar of Washington&#8217;s economic pressure campaign against Moscow to lower fuel prices at home. The attempt to economically isolate Russia was a key part of Ukraine’s strategy to prevail in the war. </span></p>
 <p><span style="font-weight: 400;">Axios reported that the deal was a result of Ukrainian President Volodymyr Zelensky refusing to stop attacking Russian energy targets. &#8220;Zelensky is misreading the room. By continuing to hit refineries, he is eroding the good will that he has built with Trump over the last six months,&#8221; a US official told the outlet. </span></p>
 <p><span style="font-weight: 400;">Trump also suggested Ukraine should replace Zelensky with a leader willing to reach a deal with Russia. &#8220;He&#8217;d better damn well stop,&#8221; Trump said, before suggesting Ukraine should &#8220;get a new leader who can make a deal.&#8221;</span></p>
-]]></content:encoded>
-					
-		
-		
-			</item>
-		<item>
-		<title>Trump Says US ‘Looking At’ Direct Strikes Against Ansar Allah</title>
-		<link>https://libertarianinstitute.org/news/trump-says-us-looking-at-direct-strikes-against-ansar-allah/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=trump-says-us-looking-at-direct-strikes-against-ansar-allah</link>
-		
-		<dc:creator><![CDATA[Kyle Anzalone]]></dc:creator>
-		<pubDate>Mon, 12 Oct 2026 19:17:59 +0000</pubDate>
-				<category><![CDATA[News]]></category>
-		<guid isPermaLink="false">https://libertarianinstitute.org/?p=308135</guid>
-
-					<description><![CDATA[President Donald Trump is again considering direct attacks against Ansar Allah in Yemen. Saudi Arabia has requested that the US join its war against the Houthis, but so far, the President has limited American involvement to intelligence sharing and military planning. “We may. We’re going to look at it,” Trump told reporters outside the White [&#8230;]]]></description>
-										<content:encoded><![CDATA[<p><span style="font-weight: 400;">President Donald Trump is again considering direct attacks against Ansar Allah in Yemen. Saudi Arabia has requested that the US join its war against the Houthis, but so far, the President has limited American involvement to intelligence sharing and military planning.</span></p>
-<p><span style="font-weight: 400;">“We may. We’re going to look at it,” </span><a href="https://www.cnbc.com/2026/10/11/trump-saudi-arabia-iran-houthis.html"><span style="font-weight: 400;">Trump told</span></a><span style="font-weight: 400;"> reporters outside the White House on Saturday when asked if he would order direct strikes on Yemen. “We just found out about the recent attack. So, we’ll make a decision. We move very quickly.”</span></p>
-<p><span style="font-weight: 400;">Trump&#8217;s statement followed an Ansar Allah attack on Riyadh&#8217;s airport that killed 13 people and injured more than 300. Two Saudi defense officials told MS NOW that the kingdom was requesting “urgent defense support” from the US. </span></p>
-<p><span style="font-weight: 400;">Trump has rejected multiple requests from Saudi Crown Prince Mohammed bin Salman for direct US strikes on Ansar Allah. Last month, The New York Times </span><a href="https://archive.is/vmQRz"><span style="font-weight: 400;">reported</span></a><span style="font-weight: 400;"> that Trump met with military advisers to discuss strikes on Ansar Allah. The week before, bin Salman called the President to request that the US directly intervene in Yemen as Ansar Allah was taking swaths of territory, including the Red Sea coastline, from Saudi-backed forces. </span></p>
-<p><span style="font-weight: 400;">At the conclusion of the meeting, the President decided not to authorize strikes. However, bin Salman made a second appeal to Trump. The President appeared to change his mind and ordered the Pentagon to prepare for war with Yemen. </span></p>
-<p><span style="font-weight: 400;">According to the Times’ accounting, Trump changed direction again that Sunday and elected to hold off on strikes. The President’s decision came so late that target lists had been approved and bombs were already loaded on the planes. </span></p>
-<p><span style="font-weight: 400;">A senior administration official told the outlet that most members of Trump’s inner circle are “deeply skeptical or outright opposed” to attacking Ansar Allah. Current and former officials do not believe that limited US strikes against Ansar Allah will change the situation on the ground. </span></p>
-<p><span style="font-weight: 400;">One particular concern is that even if the US strikes Ansar Allah targets, the Saudi and UAE-backed forces in Yemen are ill-equipped to exploit the American support. </span></p>
-<p><span style="font-weight: 400;">Trump ordered strikes on Ansar Allah in March of 2025 in response to a blockade of Israeli shipping. The US conducted a major, weeks-long bombing campaign in Yemen. The campaign ended with a US-Ansar Allah ceasefire in May, after the group came close to striking a US aircraft carrier. The agreement notably did not require Ansar Allah to lift its blockade against Israeli shipping.</span></p>
-<p><span style="font-weight: 400;">The blockade of Israeli shipping was later lifted when Israel and Hamas agreed to a ceasefire in October 2025. Ansar Allah would impose a blockade against Saudi shipping once fighting reignited in July. </span></p>
-<p><span style="font-weight: 400;">Following the outbreak of fighting in Yemen, Ansar Allah has met with US officials and expressed that the group is committed to the ceasefire with the US. US officials also say that Ansar Allah has pledged to limit its blockade to Saudi shipping rather than completely close the Bab el-Mandeb Strait. However, US officials </span><a href="https://archive.is/u5Tgj"><span style="font-weight: 400;">are concerned</span></a><span style="font-weight: 400;"> that the group will close the narrow chokepoint if American planes begin bombing Yemen. </span></p>
 ]]></content:encoded>
 					
 		
