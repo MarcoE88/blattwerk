@@ -12,7 +12,7 @@
 	<atom:link href="https://off-guardian.org/feed/" rel="self" type="application/rss+xml" />
 	<link>https://off-guardian.org</link>
 	<description>because facts really should be sacred</description>
-	<lastBuildDate>Tue, 15 Dec 2026 18:54:23 +0000</lastBuildDate>
+	<lastBuildDate>Wed, 16 Dec 2026 16:11:28 +0000</lastBuildDate>
 	<language>en-US</language>
 	<sy:updatePeriod>
 	hourly	</sy:updatePeriod>
@@ -28,6 +28,30 @@
 	<height>32</height>
 </image> 
 <site xmlns="com-wordpress:feed-additions:1">161910464</site>	<item>
+		<title>A Cattle Tag for Every Russian Schoolchild</title>
+		<link>https://off-guardian.org/2026/12/16/a-cattle-tag-for-every-russian-schoolchild/</link>
+					<comments>https://off-guardian.org/2026/12/16/a-cattle-tag-for-every-russian-schoolchild/#respond</comments>
+		
+		<dc:creator><![CDATA[ADMIN TEAM]]></dc:creator>
+		<pubDate>Wed, 16 Dec 2026 16:30:36 +0000</pubDate>
+				<category><![CDATA[Digital ID]]></category>
+		<category><![CDATA[latest]]></category>
+		<category><![CDATA[Riley Waggaman]]></category>
+		<category><![CDATA[Russia]]></category>
+		<category><![CDATA[biometrics]]></category>
+		<category><![CDATA[digital id]]></category>
+		<category><![CDATA[russia]]></category>
+		<category><![CDATA[Sberbank]]></category>
+		<guid isPermaLink="false">https://off-guardian.org/?p=104178</guid>
+
+					<description><![CDATA[When Russia’s friendliest bank, Sber, launched “Pay with a Smile” in August 2023, I received a touching email from a despondent Duran subscriber. “What about the children?” he asked me. “There is no hope for the multipolar world if Russian children can’t use their smile as a cradle-to-grave ID.” “Please have patience. Putin needs time &#8230;]]></description>
+		
+					<wfw:commentRss>https://off-guardian.org/2026/12/16/a-cattle-tag-for-every-russian-schoolchild/feed/</wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">104178</post-id>	</item>
+		<item>
 		<title>No One Cares About the BBC</title>
 		<link>https://off-guardian.org/2026/12/15/no-one-cares-about-the-bbc/</link>
 					<comments>https://off-guardian.org/2026/12/15/no-one-cares-about-the-bbc/#comments</comments>
@@ -212,33 +236,10 @@
 					<description><![CDATA[Have you been wondering why we’re so utterly fucked? A lot of people have been wondering this recently. I know this because some of them have written to me to ask why we’re so utterly fucked. Their emails typically begin this way. Dear C. J., I read your recent Substack column [or watched your recent &#8230;]]></description>
 		
 					<wfw:commentRss>https://off-guardian.org/2026/12/10/the-writing-on-the-wall/feed/</wfw:commentRss>
-			<slash:comments>105</slash:comments>
+			<slash:comments>106</slash:comments>
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">104109</post-id>	</item>
-		<item>
-		<title>UK Publishes &#8220;Social Media Ban&#8221; Regulations&#8230;Digital ID Looms</title>
-		<link>https://off-guardian.org/2026/12/09/uk-publishes-social-media-ban-regulations-digital-id-looms/</link>
-					<comments>https://off-guardian.org/2026/12/09/uk-publishes-social-media-ban-regulations-digital-id-looms/#comments</comments>
-		
-		<dc:creator><![CDATA[Kit Knightly]]></dc:creator>
-		<pubDate>Wed, 09 Dec 2026 20:00:02 +0000</pubDate>
-				<category><![CDATA[Digital ID]]></category>
-		<category><![CDATA[FP Top 1]]></category>
-		<category><![CDATA[latest]]></category>
-		<category><![CDATA[Australia]]></category>
-		<category><![CDATA[digital id]]></category>
-		<category><![CDATA[Japan]]></category>
-		<category><![CDATA[social media ban]]></category>
-		<guid isPermaLink="false">https://off-guardian.org/?p=104107</guid>
-
-					<description><![CDATA[Yesterday the UK&#8217;s Parliament published the regulations governing the &#8220;social media ban&#8221;, which will come into force on the 26th May of next year. From that date Meta, X, TikTok, BlueSky, Discord and perhaps as many as two hundred further platforms will be required to apply &#8220;vigorous&#8221; age verification checks to ensure nobody under 16 &#8230;]]></description>
-		
-					<wfw:commentRss>https://off-guardian.org/2026/12/09/uk-publishes-social-media-ban-regulations-digital-id-looms/feed/</wfw:commentRss>
-			<slash:comments>36</slash:comments>
-		
-		
-		<post-id xmlns="com-wordpress:feed-additions:1">104107</post-id>	</item>
 	</channel>
 </rss>
 
@@ -247,5 +248,5 @@ Performance optimized by W3 Total Cache. Learn more: https://www.boldgrid.com/w3
 
 Page Caching using Disk: Enhanced (Response sets a cookie or cart token) 
 
-Served from: off-guardian.org @ 2026-12-16 15:40:19 by W3 Total Cache
+Served from: off-guardian.org @ 2026-12-16 16:38:34 by W3 Total Cache
 -->
