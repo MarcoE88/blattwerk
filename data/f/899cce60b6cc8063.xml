@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>urn:uuid:5b5c8d6d-a32f-4621-8f96-5caa114f82f7</id>
     <title/>
-    <updated>2026-12-16T08:00:00.000Z</updated>
+    <updated>2026-12-16T09:30:00.000Z</updated>
     <generator>Heise - Content</generator>
     <author>
         <name>Telepolis</name>
@@ -10,6 +10,15 @@
     </author>
     <link rel="alternate" href="https://www.telepolis.de/feed.xml"/>
     <rights>Copyright (c) Heise Medien</rights>
+    <entry>
+        <title type="html"><![CDATA[Deutsche All-Macht? Berlin rüstet im Orbit auf]]></title>
+        <id>urn:bid:5220607</id>
+        <link href="https://www.telepolis.de/article/Deutsche-All-Macht-Berlin-ruestet-im-Orbit-auf-11562688.html"/>
+        <updated>2026-12-16T09:30:00.000Z</updated>
+        <summary type="html"><![CDATA[Berlin plant Milliarden für Waffen im All. Laser, Inspektor- und Effektorsatelliten sollen kommen. Doch wer zieht die Grenze zwischen Schutz und Angriff?]]></summary>
+        <content type="html"><![CDATA[<section><a href="https://www.telepolis.de/article/Deutsche-All-Macht-Berlin-ruestet-im-Orbit-auf-11562688.html"><img src="https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/2/0/6/0/7/shutterstock_2177079947-1851bad5034cc73a.jpeg?height=300&amp;org_if_sml=1&amp;q=75" alt="Radarsysteme vor bewölktem Himmel"/></a><p>Berlin plant Milliarden für Waffen im All. Laser, Inspektor- und Effektorsatelliten sollen kommen. Doch wer zieht die Grenze zwischen Schutz und Angriff?</p></section>]]></content>
+        <published>2026-12-16T09:30:00.000Z</published>
+    </entry>
     <entry>
         <title type="html"><![CDATA[Drohnenkrieg am Fließband: Wer baut genug Triebwerke?]]></title>
         <id>urn:bid:5220349</id>
@@ -900,14 +909,5 @@
         <summary type="html"><![CDATA[Das bayerische Start-up will bis 2031 eine wiederverwendbare Rakete mit 50 Tonnen Nutzlast starten. Offen bleiben Finanzierung und Triebwerksdetails.]]></summary>
         <content type="html"><![CDATA[<section><a href="https://www.telepolis.de/article/Isar-Aerospace-kuendigt-Schwerlastrakete-an-Europas-Antwort-auf-SpaceX-11546085.html"><img src="https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/1/2/2/0/4/isaraerospaceNewSuperheavy-812998b39a87045b.jpeg?height=300&amp;org_if_sml=1&amp;q=75" alt="Illustration einer Rakete"/></a><p>Das bayerische Start-up will bis 2031 eine wiederverwendbare Rakete mit 50 Tonnen Nutzlast starten. Offen bleiben Finanzierung und Triebwerksdetails.</p></section>]]></content>
         <published>2026-12-02T13:30:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Warren Buffett hinterlässt 160 Milliarden Dollar: Wer entscheidet über das Geld?]]></title>
-        <id>urn:bid:5212221</id>
-        <link href="https://www.telepolis.de/article/Warren-Buffett-hinterlaesst-160-Milliarden-Dollar-Wer-entscheidet-ueber-das-Geld-11546119.html"/>
-        <updated>2026-12-02T12:58:00.000Z</updated>
-        <summary type="html"><![CDATA[Seine drei Kinder sollen das Vermögen bis Ende 2034 in Familienstiftungen überführen – und dann ausgeben. Der US-Fiskus geht leer aus.]]></summary>
-        <content type="html"><![CDATA[<section><a href="https://www.telepolis.de/article/Warren-Buffett-hinterlaesst-160-Milliarden-Dollar-Wer-entscheidet-ueber-das-Geld-11546119.html"><img src="https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/1/2/2/2/1/shutterstock_4206081091-bb04e6fa0816334c.jpeg?height=300&amp;org_if_sml=1&amp;q=75" alt="Porträt von Warren Buffett"/></a><p>Seine drei Kinder sollen das Vermögen bis Ende 2034 in Familienstiftungen überführen – und dann ausgeben. Der US-Fiskus geht leer aus.</p></section>]]></content>
-        <published>2026-12-02T12:58:00.000Z</published>
     </entry>
 </feed>
