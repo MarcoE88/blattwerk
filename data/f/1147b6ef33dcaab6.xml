@@ -12,7 +12,7 @@
 	<atom:link href="https://news.antiwar.com/feed/?paged=2" rel="self" type="application/rss+xml" />
 	<link>https://news.antiwar.com</link>
 	<description>Original and up-to-date news</description>
-	<lastBuildDate>Tue, 15 Dec 2026 17:28:45 +0000</lastBuildDate>
+	<lastBuildDate>Tue, 15 Dec 2026 18:19:14 +0000</lastBuildDate>
 	<language>en-US</language>
 	<sy:updatePeriod>
 	hourly	</sy:updatePeriod>
@@ -20,6 +20,25 @@
 	1	</sy:updateFrequency>
 	<generator>https://wordpress.org/?v=7.2</generator>
 <site xmlns="com-wordpress:feed-additions:1">63342337</site>	<item>
+		<title>Saudi Airstrikes on Homes in Yemen&#8217;s Taiz Province Kill Three Children, Injure Others: Health Ministry</title>
+		<link>https://news.antiwar.com/2026/12/15/saudi-airstrikes-on-homes-in-yemens-taiz-province-kill-three-children-injure-others-health-ministry/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=saudi-airstrikes-on-homes-in-yemens-taiz-province-kill-three-children-injure-others-health-ministry</link>
+					<comments>https://news.antiwar.com/2026/12/15/saudi-airstrikes-on-homes-in-yemens-taiz-province-kill-three-children-injure-others-health-ministry/#comments</comments>
+		
+		<dc:creator><![CDATA[Dave DeCamp]]></dc:creator>
+		<pubDate>Tue, 15 Dec 2026 18:19:06 +0000</pubDate>
+				<category><![CDATA[News]]></category>
+		<category><![CDATA[Saudi Arabia]]></category>
+		<category><![CDATA[Yemen]]></category>
+		<guid isPermaLink="false">https://news.antiwar.com/?p=177943</guid>
+
+					<description><![CDATA[Saudi airstrikes hit two homes in Yemen&#8217;s southwestern Taiz province on Tuesday, killing at least four civilians, including three children, according to the Sanaa-based Yemeni Health Ministry and Yemeni media. The Health Ministry said that one Saudi airstrike hit a house in the Sabir al-Mawadim District of Taiz, killing a man and three children, and [&#8230;]]]></description>
+		
+					<wfw:commentRss>https://news.antiwar.com/2026/12/15/saudi-airstrikes-on-homes-in-yemens-taiz-province-kill-three-children-injure-others-health-ministry/feed/</wfw:commentRss>
+			<slash:comments>2</slash:comments>
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">177943</post-id>	</item>
+		<item>
 		<title>Israel’s New Government Launches Airstrikes Deep into East Lebanon</title>
 		<link>https://news.antiwar.com/2026/12/15/israels-new-government-launches-airstrikes-deep-into-east-lebanon/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=israels-new-government-launches-airstrikes-deep-into-east-lebanon</link>
 					<comments>https://news.antiwar.com/2026/12/15/israels-new-government-launches-airstrikes-deep-into-east-lebanon/#comments</comments>
@@ -127,7 +146,7 @@
 					<description><![CDATA[A Saudi airstrike hit a hospital in Yemen&#8217;s Hodeidah province on Monday, according to the Health Ministry within the Sanaa-based Yemeni government, as the Saudi bombing campaign continues to inflict major civilian casualties. The Health Ministry said in a statement on Telegram that the strike on the Bajil Hospital killed at least seven people and [&#8230;]]]></description>
 		
 					<wfw:commentRss>https://news.antiwar.com/2026/12/14/saudi-airstrike-hits-hospital-in-yemens-hodeidah-killing-seven-health-ministry/feed/</wfw:commentRss>
-			<slash:comments>8</slash:comments>
+			<slash:comments>9</slash:comments>
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">177890</post-id>	</item>
@@ -189,23 +208,5 @@
 		<enclosure url="https://news.antiwar.com/wp-content/uploads/2026/12/ssstwitter.com_1797211674422.mp4" length="642769" type="video/mp4" />
 
 		<post-id xmlns="com-wordpress:feed-additions:1">177879</post-id>	</item>
-		<item>
-		<title>Trump Could Launch War With Cuba Before New Congress Is Sworn In: Report</title>
-		<link>https://news.antiwar.com/2026/12/13/trump-could-launch-war-with-cuba-before-new-congress-is-sworn-in-report/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=trump-could-launch-war-with-cuba-before-new-congress-is-sworn-in-report</link>
-					<comments>https://news.antiwar.com/2026/12/13/trump-could-launch-war-with-cuba-before-new-congress-is-sworn-in-report/#comments</comments>
-		
-		<dc:creator><![CDATA[Dave DeCamp]]></dc:creator>
-		<pubDate>Mon, 14 Dec 2026 01:14:09 +0000</pubDate>
-				<category><![CDATA[News]]></category>
-		<category><![CDATA[Cuba]]></category>
-		<guid isPermaLink="false">https://news.antiwar.com/?p=177874</guid>
-
-					<description><![CDATA[President Trump could launch an attack on Cuba as early as this month, before the new Democrat-controlled Congress is sworn in on January 3, The Atlantic reported on Friday. The report said that military plans aimed at regime change in Cuba have been drawn up and are awaiting the approval of Trump and US Secretary [&#8230;]]]></description>
-		
-					<wfw:commentRss>https://news.antiwar.com/2026/12/13/trump-could-launch-war-with-cuba-before-new-congress-is-sworn-in-report/feed/</wfw:commentRss>
-			<slash:comments>37</slash:comments>
-		
-		
-		<post-id xmlns="com-wordpress:feed-additions:1">177874</post-id>	</item>
 	</channel>
 </rss>
