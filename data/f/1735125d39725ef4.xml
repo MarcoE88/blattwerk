@@ -20,6 +20,26 @@
 	1	</sy:updateFrequency>
 	<generator>https://wordpress.org/?v=7.2</generator>
 <site xmlns="com-wordpress:feed-additions:1">63342337</site>	<item>
+		<title>US Military Executes Two in East Pacific Boat Strike</title>
+		<link>https://news.antiwar.com/2026/12/13/us-military-executes-two-in-east-pacific-boat-strike/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=us-military-executes-two-in-east-pacific-boat-strike</link>
+					<comments>https://news.antiwar.com/2026/12/13/us-military-executes-two-in-east-pacific-boat-strike/#comments</comments>
+		
+		<dc:creator><![CDATA[Dave DeCamp]]></dc:creator>
+		<pubDate>Mon, 14 Dec 2026 01:35:02 +0000</pubDate>
+				<category><![CDATA[News]]></category>
+		<category><![CDATA[Boat Strikes]]></category>
+		<category><![CDATA[Southcom]]></category>
+		<guid isPermaLink="false">https://news.antiwar.com/?p=177879</guid>
+
+					<description><![CDATA[US Southern Command said in a statement on Friday that its forces bombed another alleged drug-running boat in the Eastern Pacific Ocean and killed two people, as the Trump administration continues conducting extrajudicial executions at sea. &#8220;On December 11, under the direction of #SOUTHCOM, Joint Task Force Western Hemisphere executed a lethal, kinetic strike on [&#8230;]]]></description>
+		
+					<wfw:commentRss>https://news.antiwar.com/2026/12/13/us-military-executes-two-in-east-pacific-boat-strike/feed/</wfw:commentRss>
+			<slash:comments>13</slash:comments>
+		
+		<enclosure url="https://news.antiwar.com/wp-content/uploads/2026/12/ssstwitter.com_1797211674422.mp4" length="642769" type="video/mp4" />
+
+		<post-id xmlns="com-wordpress:feed-additions:1">177879</post-id>	</item>
+		<item>
 		<title>Trump Could Launch War With Cuba Before New Congress Is Sworn In: Report</title>
 		<link>https://news.antiwar.com/2026/12/13/trump-could-launch-war-with-cuba-before-new-congress-is-sworn-in-report/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=trump-could-launch-war-with-cuba-before-new-congress-is-sworn-in-report</link>
 					<comments>https://news.antiwar.com/2026/12/13/trump-could-launch-war-with-cuba-before-new-congress-is-sworn-in-report/#comments</comments>
@@ -187,23 +207,5 @@
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">177845</post-id>	</item>
-		<item>
-		<title>Eisenkot Sworn In as Israeli Prime Minister After Declaring Iran &#8216;Still Poses a Very Grave Threat&#8217;</title>
-		<link>https://news.antiwar.com/2026/12/10/eisenkot-sworn-in-as-israeli-prime-minister-after-declaring-iran-still-poses-a-very-grave-threat/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=eisenkot-sworn-in-as-israeli-prime-minister-after-declaring-iran-still-poses-a-very-grave-threat</link>
-					<comments>https://news.antiwar.com/2026/12/10/eisenkot-sworn-in-as-israeli-prime-minister-after-declaring-iran-still-poses-a-very-grave-threat/#comments</comments>
-		
-		<dc:creator><![CDATA[Dave DeCamp]]></dc:creator>
-		<pubDate>Thu, 10 Dec 2026 21:54:12 +0000</pubDate>
-				<category><![CDATA[News]]></category>
-		<category><![CDATA[Iran]]></category>
-		<guid isPermaLink="false">https://news.antiwar.com/?p=177843</guid>
-
-					<description><![CDATA[Gadi Eisenkot, a retired IDF general and the head of Israel&#8217;s Yashar party, was sworn in as the new Israeli prime minister on Thursday night, ousting Benjamin Netanyahu, who now leads the opposition. Ahead of the confidence vote, Eisenkot declared that Iran still &#8220;poses a very grave threat&#8221; to the state of Israel, a speech [&#8230;]]]></description>
-		
-					<wfw:commentRss>https://news.antiwar.com/2026/12/10/eisenkot-sworn-in-as-israeli-prime-minister-after-declaring-iran-still-poses-a-very-grave-threat/feed/</wfw:commentRss>
-			<slash:comments>183</slash:comments>
-		
-		
-		<post-id xmlns="com-wordpress:feed-additions:1">177843</post-id>	</item>
 	</channel>
 </rss>

@@ -12,7 +12,7 @@
 	<atom:link href="https://news.antiwar.com/feed/?paged=2" rel="self" type="application/rss+xml" />
 	<link>https://news.antiwar.com</link>
 	<description>Original and up-to-date news</description>
-	<lastBuildDate>Tue, 15 Dec 2026 18:19:14 +0000</lastBuildDate>
+	<lastBuildDate>Tue, 15 Dec 2026 18:20:13 +0000</lastBuildDate>
 	<language>en-US</language>
 	<sy:updatePeriod>
 	hourly	</sy:updatePeriod>
@@ -20,6 +20,26 @@
 	1	</sy:updateFrequency>
 	<generator>https://wordpress.org/?v=7.2</generator>
 <site xmlns="com-wordpress:feed-additions:1">63342337</site>	<item>
+		<title>US Initiative Envisions Direct Israel-Lebanon Military Coordination Against Hezbollah</title>
+		<link>https://news.antiwar.com/2026/12/15/us-initiative-envisions-direct-israel-lebanon-military-coordination-against-hezbollah/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=us-initiative-envisions-direct-israel-lebanon-military-coordination-against-hezbollah</link>
+					<comments>https://news.antiwar.com/2026/12/15/us-initiative-envisions-direct-israel-lebanon-military-coordination-against-hezbollah/#comments</comments>
+		
+		<dc:creator><![CDATA[Jason Ditz]]></dc:creator>
+		<pubDate>Tue, 15 Dec 2026 18:20:13 +0000</pubDate>
+				<category><![CDATA[News]]></category>
+		<category><![CDATA[Hezbollah]]></category>
+		<category><![CDATA[Israel]]></category>
+		<category><![CDATA[Lebanon]]></category>
+		<guid isPermaLink="false">https://news.antiwar.com/?p=177944</guid>
+
+					<description><![CDATA[A leaked version of the US government’s “Lebanese Sovereignty Initiative” is drawing considerable attention both because the US has been pushing it as a replacement for the UN peacekeepers’ presence in southern Lebanon and more recently because it appears to envision direct Lebanese Army and Israeli military coordination in a fight against Hezbollah. The main [&#8230;]]]></description>
+		
+					<wfw:commentRss>https://news.antiwar.com/2026/12/15/us-initiative-envisions-direct-israel-lebanon-military-coordination-against-hezbollah/feed/</wfw:commentRss>
+			<slash:comments>4</slash:comments>
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">177944</post-id>	</item>
+		<item>
 		<title>Saudi Airstrikes on Homes in Yemen&#8217;s Taiz Province Kill Three Children, Injure Others: Health Ministry</title>
 		<link>https://news.antiwar.com/2026/12/15/saudi-airstrikes-on-homes-in-yemens-taiz-province-kill-three-children-injure-others-health-ministry/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=saudi-airstrikes-on-homes-in-yemens-taiz-province-kill-three-children-injure-others-health-ministry</link>
 					<comments>https://news.antiwar.com/2026/12/15/saudi-airstrikes-on-homes-in-yemens-taiz-province-kill-three-children-injure-others-health-ministry/#comments</comments>
@@ -188,25 +208,5 @@
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">177894</post-id>	</item>
-		<item>
-		<title>US Military Executes Two in East Pacific Boat Strike</title>
-		<link>https://news.antiwar.com/2026/12/13/us-military-executes-two-in-east-pacific-boat-strike/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=us-military-executes-two-in-east-pacific-boat-strike</link>
-					<comments>https://news.antiwar.com/2026/12/13/us-military-executes-two-in-east-pacific-boat-strike/#comments</comments>
-		
-		<dc:creator><![CDATA[Dave DeCamp]]></dc:creator>
-		<pubDate>Mon, 14 Dec 2026 01:35:02 +0000</pubDate>
-				<category><![CDATA[News]]></category>
-		<category><![CDATA[Boat Strikes]]></category>
-		<category><![CDATA[Southcom]]></category>
-		<guid isPermaLink="false">https://news.antiwar.com/?p=177879</guid>
-
-					<description><![CDATA[US Southern Command said in a statement on Friday that its forces bombed another alleged drug-running boat in the Eastern Pacific Ocean and killed two people, as the Trump administration continues conducting extrajudicial executions at sea. &#8220;On December 11, under the direction of #SOUTHCOM, Joint Task Force Western Hemisphere executed a lethal, kinetic strike on [&#8230;]]]></description>
-		
-					<wfw:commentRss>https://news.antiwar.com/2026/12/13/us-military-executes-two-in-east-pacific-boat-strike/feed/</wfw:commentRss>
-			<slash:comments>13</slash:comments>
-		
-		<enclosure url="https://news.antiwar.com/wp-content/uploads/2026/12/ssstwitter.com_1797211674422.mp4" length="642769" type="video/mp4" />
-
-		<post-id xmlns="com-wordpress:feed-additions:1">177879</post-id>	</item>
 	</channel>
 </rss>
