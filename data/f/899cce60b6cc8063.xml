@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>urn:uuid:5b5c8d6d-a32f-4621-8f96-5caa114f82f7</id>
     <title/>
-    <updated>2026-12-17T11:45:00.000Z</updated>
+    <updated>2026-12-17T13:00:00.000Z</updated>
     <generator>Heise - Content</generator>
     <author>
         <name>Telepolis</name>
@@ -10,6 +10,15 @@
     </author>
     <link rel="alternate" href="https://www.telepolis.de/feed.xml"/>
     <rights>Copyright (c) Heise Medien</rights>
+    <entry>
+        <title type="html"><![CDATA[Trump legt Veto gegen Gesetz zur Freigabe weiterer Epstein-Akten ein]]></title>
+        <id>urn:bid:5221393</id>
+        <link href="https://www.telepolis.de/article/Trump-legt-Veto-gegen-Gesetz-zur-Freigabe-weiterer-Epstein-Akten-ein-11564226.html"/>
+        <updated>2026-12-17T13:00:00.000Z</updated>
+        <summary type="html"><![CDATA[Minuten vor Inkrafttreten stoppte der US-Präsident das Gesetz. Der Kongress will das Veto noch am Donnerstag überstimmen. Dabei fehlen wichtige Dokumente.]]></summary>
+        <content type="html"><![CDATA[<section><a href="https://www.telepolis.de/article/Trump-legt-Veto-gegen-Gesetz-zur-Freigabe-weiterer-Epstein-Akten-ein-11564226.html"><img src="https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/2/1/3/9/3/shutterstock_4261815071-24eb3b54f1b82985.jpeg?height=300&amp;org_if_sml=1&amp;q=75" alt="Rote Mütze mit &quot;Veto&quot;-Schriftzug, dahinter Donald Trump unscharf"/></a><p>Minuten vor Inkrafttreten stoppte der US-Präsident das Gesetz. Der Kongress will das Veto noch am Donnerstag überstimmen. Dabei fehlen wichtige Dokumente.</p></section>]]></content>
+        <published>2026-12-17T13:00:00.000Z</published>
+    </entry>
     <entry>
         <title type="html"><![CDATA[Kriegsdienstverweigerung: 18.189 Anträge – warum der Rekord trügt]]></title>
         <id>urn:bid:5221343</id>
@@ -900,14 +909,5 @@
         <summary type="html"><![CDATA[Ein Chefkonstrukteur von Lockheed und ein Zweifler der alten Schule: Ihre Wege kreuzen sich über 70 Jahre später. Warum letzterer vom Paradigmenwechsel spricht.]]></summary>
         <content type="html"><![CDATA[<section><a href="https://www.telepolis.de/article/Historische-US-UFO-Akte-erstaunt-selbst-Skeptiker-11547549.html"><img src="https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/1/2/9/4/1/shermer-7cc9e09bb7d198e5.jpeg?height=300&amp;org_if_sml=1&amp;q=75" alt="Mann hält sich Hände vor Kopf, Akten links im Bild"/></a><p>Ein Chefkonstrukteur von Lockheed und ein Zweifler der alten Schule: Ihre Wege kreuzen sich über 70 Jahre später. Warum letzterer vom Paradigmenwechsel spricht.</p></section>]]></content>
         <published>2026-12-03T23:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Gasspeicher: EU will 90-Prozent-Ziel beenden – wer sorgt dann vor?]]></title>
-        <id>urn:bid:5213437</id>
-        <link href="https://www.telepolis.de/article/Gasspeicher-EU-will-90-Prozent-Ziel-beenden-wer-sorgt-dann-vor-11548533.html"/>
-        <updated>2026-12-03T18:18:00.000Z</updated>
-        <summary type="html"><![CDATA[Brüssel will Versorger in die Pflicht nehmen. Diese Pflicht gibt es längst. Neu ist, dass viele Betriebe ihren Gas-Schutz verlieren könnten.]]></summary>
-        <content type="html"><![CDATA[<section><a href="https://www.telepolis.de/article/Gasspeicher-EU-will-90-Prozent-Ziel-beenden-wer-sorgt-dann-vor-11548533.html"><img src="https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/1/3/4/3/7/shutterstock_1978980128-21a6dc943637dd89.jpeg?height=300&amp;org_if_sml=1&amp;q=75" alt="Gasrohre"/></a><p>Brüssel will Versorger in die Pflicht nehmen. Diese Pflicht gibt es längst. Neu ist, dass viele Betriebe ihren Gas-Schutz verlieren könnten.</p></section>]]></content>
-        <published>2026-12-03T18:18:00.000Z</published>
     </entry>
 </feed>
