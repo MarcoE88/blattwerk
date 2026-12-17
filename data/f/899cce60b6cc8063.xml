@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>urn:uuid:5b5c8d6d-a32f-4621-8f96-5caa114f82f7</id>
     <title/>
-    <updated>2026-12-17T09:00:00.000Z</updated>
+    <updated>2026-12-17T11:45:00.000Z</updated>
     <generator>Heise - Content</generator>
     <author>
         <name>Telepolis</name>
@@ -10,6 +10,15 @@
     </author>
     <link rel="alternate" href="https://www.telepolis.de/feed.xml"/>
     <rights>Copyright (c) Heise Medien</rights>
+    <entry>
+        <title type="html"><![CDATA[Kriegsdienstverweigerung: 18.189 Anträge – warum der Rekord trügt]]></title>
+        <id>urn:bid:5221343</id>
+        <link href="https://www.telepolis.de/article/Kriegsdienstverweigerung-18-189-Antraege-warum-der-Rekord-truegt-11564126.html"/>
+        <updated>2026-12-17T11:45:00.000Z</updated>
+        <summary type="html"><![CDATA[Der Anstieg ist real, aber kleiner als gemeldet. Gleichzeitig bewerben sich so viele bei der Bundeswehr wie seit 2014 nicht – ein Widerspruch?]]></summary>
+        <content type="html"><![CDATA[<section><a href="https://www.telepolis.de/article/Kriegsdienstverweigerung-18-189-Antraege-warum-der-Rekord-truegt-11564126.html"><img src="https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/2/1/3/4/3/shutterstock_2709078501-8ed858742ed9af0a.jpeg?height=300&amp;org_if_sml=1&amp;q=75" alt="Ein Hinweisschild mit der Aufschrift Musterung und einem Pfeil nach rechts"/></a><p>Der Anstieg ist real, aber kleiner als gemeldet. Gleichzeitig bewerben sich so viele bei der Bundeswehr wie seit 2014 nicht – ein Widerspruch?</p></section>]]></content>
+        <published>2026-12-17T11:45:00.000Z</published>
+    </entry>
     <entry>
         <title type="html"><![CDATA[Trump und Xi vereinbaren Chip-Kooperation und Verlängerung der Zollpause]]></title>
         <id>urn:bid:5221292</id>
@@ -900,14 +909,5 @@
         <summary type="html"><![CDATA[Brüssel will Versorger in die Pflicht nehmen. Diese Pflicht gibt es längst. Neu ist, dass viele Betriebe ihren Gas-Schutz verlieren könnten.]]></summary>
         <content type="html"><![CDATA[<section><a href="https://www.telepolis.de/article/Gasspeicher-EU-will-90-Prozent-Ziel-beenden-wer-sorgt-dann-vor-11548533.html"><img src="https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/1/3/4/3/7/shutterstock_1978980128-21a6dc943637dd89.jpeg?height=300&amp;org_if_sml=1&amp;q=75" alt="Gasrohre"/></a><p>Brüssel will Versorger in die Pflicht nehmen. Diese Pflicht gibt es längst. Neu ist, dass viele Betriebe ihren Gas-Schutz verlieren könnten.</p></section>]]></content>
         <published>2026-12-03T18:18:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Chinas Weltraumwaffentest: Was bisher bekannt ist]]></title>
-        <id>urn:bid:5212892</id>
-        <link href="https://www.telepolis.de/article/Chinas-Weltraumwaffentest-Was-bisher-bekannt-ist-11547454.html"/>
-        <updated>2026-12-03T13:00:00.000Z</updated>
-        <summary type="html"><![CDATA[Das Pentagon bestätigt einen chinesischen Test einer Waffe im Erdorbit. Details bleiben dünn, doch der Vorfall zeigt, wie das All zunehmend zum Schauplatz wird.]]></summary>
-        <content type="html"><![CDATA[<section><a href="https://www.telepolis.de/article/Chinas-Weltraumwaffentest-Was-bisher-bekannt-ist-11547454.html"><img src="https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/1/2/8/9/2/shutterstock_2513687781-bf53722317adff0d.jpeg?height=300&amp;org_if_sml=1&amp;q=75" alt="Satellit schießt auf anderen Satelliten"/></a><p>Das Pentagon bestätigt einen chinesischen Test einer Waffe im Erdorbit. Details bleiben dünn, doch der Vorfall zeigt, wie das All zunehmend zum Schauplatz wird.</p></section>]]></content>
-        <published>2026-12-03T13:00:00.000Z</published>
     </entry>
 </feed>
