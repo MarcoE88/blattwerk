@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>urn:uuid:5b5c8d6d-a32f-4621-8f96-5caa114f82f7</id>
     <title/>
-    <updated>2026-12-17T13:00:00.000Z</updated>
+    <updated>2026-12-17T17:15:00.000Z</updated>
     <generator>Heise - Content</generator>
     <author>
         <name>Telepolis</name>
@@ -10,6 +10,15 @@
     </author>
     <link rel="alternate" href="https://www.telepolis.de/feed.xml"/>
     <rights>Copyright (c) Heise Medien</rights>
+    <entry>
+        <title type="html"><![CDATA[Staatsverschuldung in Deutschland: 230 Milliarden Defizit und kaum Wachstum]]></title>
+        <id>urn:bid:5221721</id>
+        <link href="https://www.telepolis.de/article/Staatsverschuldung-in-Deutschland-230-Milliarden-Defizit-und-kaum-Wachstum-11564879.html"/>
+        <updated>2026-12-17T17:15:00.000Z</updated>
+        <summary type="html"><![CDATA[Deutschlands Wirtschaftswachstum sinkt 2027 auf 0,9 Prozent. Trotz hoher Schulden gibt der Staat laut DIW nur 6,8 Milliarden Euro neuen Schub.]]></summary>
+        <content type="html"><![CDATA[<section><a href="https://www.telepolis.de/article/Staatsverschuldung-in-Deutschland-230-Milliarden-Defizit-und-kaum-Wachstum-11564879.html"><img src="https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/2/1/7/2/1/shutterstock_2336509029-9c8a796ac49e06ee.jpeg?height=300&amp;org_if_sml=1&amp;q=75" alt="Ein Diagramm mit Kerzenchart-Mustern auf blauem Hintergrund"/></a><p>Deutschlands Wirtschaftswachstum sinkt 2027 auf 0,9 Prozent. Trotz hoher Schulden gibt der Staat laut DIW nur 6,8 Milliarden Euro neuen Schub.</p></section>]]></content>
+        <published>2026-12-17T17:15:00.000Z</published>
+    </entry>
     <entry>
         <title type="html"><![CDATA[Trump legt Veto gegen Gesetz zur Freigabe weiterer Epstein-Akten ein]]></title>
         <id>urn:bid:5221393</id>
@@ -900,14 +909,5 @@
         <summary type="html"><![CDATA[Für den geplanten Rüstungsbetrieb müssen 1.800 VW-Beschäftigte intimste Fragen beantworten – das Sicherheitsüberprüfungsgesetz hebelt Arbeitsrechte aus.]]></summary>
         <content type="html"><![CDATA[<section><a href="https://www.telepolis.de/article/VW-Osnabrueck-Ruestungsjobs-nur-nach-Durchleuchtung-des-Privatlebens-11546169.html"><img src="https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/1/2/2/4/6/osnabru__ck-01-3187eb5652fd8fdf.gif?height=300&amp;org_if_sml=1&amp;q=75" alt="Arbeiter vor Cabrio und vor Panzer mit aufgeklapptem Kopf"/></a><p>Für den geplanten Rüstungsbetrieb müssen 1.800 VW-Beschäftigte intimste Fragen beantworten – das Sicherheitsüberprüfungsgesetz hebelt Arbeitsrechte aus.</p></section>]]></content>
         <published>2026-12-04T07:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Historische US-UFO-Akte erstaunt selbst Skeptiker]]></title>
-        <id>urn:bid:5212941</id>
-        <link href="https://www.telepolis.de/article/Historische-US-UFO-Akte-erstaunt-selbst-Skeptiker-11547549.html"/>
-        <updated>2026-12-03T23:00:00.000Z</updated>
-        <summary type="html"><![CDATA[Ein Chefkonstrukteur von Lockheed und ein Zweifler der alten Schule: Ihre Wege kreuzen sich über 70 Jahre später. Warum letzterer vom Paradigmenwechsel spricht.]]></summary>
-        <content type="html"><![CDATA[<section><a href="https://www.telepolis.de/article/Historische-US-UFO-Akte-erstaunt-selbst-Skeptiker-11547549.html"><img src="https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/1/2/9/4/1/shermer-7cc9e09bb7d198e5.jpeg?height=300&amp;org_if_sml=1&amp;q=75" alt="Mann hält sich Hände vor Kopf, Akten links im Bild"/></a><p>Ein Chefkonstrukteur von Lockheed und ein Zweifler der alten Schule: Ihre Wege kreuzen sich über 70 Jahre später. Warum letzterer vom Paradigmenwechsel spricht.</p></section>]]></content>
-        <published>2026-12-03T23:00:00.000Z</published>
     </entry>
 </feed>
