@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>urn:uuid:5b5c8d6d-a32f-4621-8f96-5caa114f82f7</id>
     <title/>
-    <updated>2026-12-16T14:00:00.000Z</updated>
+    <updated>2026-12-16T23:00:00.000Z</updated>
     <generator>Heise - Content</generator>
     <author>
         <name>Telepolis</name>
@@ -10,6 +10,15 @@
     </author>
     <link rel="alternate" href="https://www.telepolis.de/feed.xml"/>
     <rights>Copyright (c) Heise Medien</rights>
+    <entry>
+        <title type="html"><![CDATA[Wie Künstliche Intelligenz alkoholfreien Drinks den fehlenden Körper zurückgibt]]></title>
+        <id>urn:bid:5220871</id>
+        <link href="https://www.telepolis.de/article/Wie-Kuenstliche-Intelligenz-alkoholfreien-Drinks-den-fehlenden-Koerper-zurueckgibt-11563196.html"/>
+        <updated>2026-12-16T23:00:00.000Z</updated>
+        <summary type="html"><![CDATA[Forscher aus Leuven fanden per KI heraus, was Alkoholfreiem fehlt. Ein Gin Tonic ließ sich kaum noch vom Original unterscheiden. Doch warum scheitert das Bier?]]></summary>
+        <content type="html"><![CDATA[<section><a href="https://www.telepolis.de/article/Wie-Kuenstliche-Intelligenz-alkoholfreien-Drinks-den-fehlenden-Koerper-zurueckgibt-11563196.html"><img src="https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/2/0/8/7/1/shutterstock_2665355023-dceec6d128c8c3dc.jpeg?height=300&amp;org_if_sml=1&amp;q=75" alt="Cocktail mit Gurken"/></a><p>Forscher aus Leuven fanden per KI heraus, was Alkoholfreiem fehlt. Ein Gin Tonic ließ sich kaum noch vom Original unterscheiden. Doch warum scheitert das Bier?</p></section>]]></content>
+        <published>2026-12-16T23:00:00.000Z</published>
+    </entry>
     <entry>
         <title type="html"><![CDATA[Ukraine-Kredit: Deutschland drohen 480 bis 625 Millionen Euro Zinsen im Jahr]]></title>
         <id>urn:bid:5220855</id>
@@ -900,14 +909,5 @@
         <summary type="html"><![CDATA[Ein Entwurf des Pentagons verlangt von US-Verbündeten mehr Engagement in der Arktis. Deutschland wird nicht genannt, ist aber indirekt mitbetroffen.]]></summary>
         <content type="html"><![CDATA[<section><a href="https://www.telepolis.de/article/US-Arktisstrategie-Pentagon-will-Verbuendete-zu-hoeheren-Ausgaben-draengen-11547280.html"><img src="https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/1/2/8/0/3/shutterstock_2697022199-59c7289208139678.jpeg?height=300&amp;org_if_sml=1&amp;q=75" alt="US-Kampfjet in Eisiger Landschaft"/></a><p>Ein Entwurf des Pentagons verlangt von US-Verbündeten mehr Engagement in der Arktis. Deutschland wird nicht genannt, ist aber indirekt mitbetroffen.</p></section>]]></content>
         <published>2026-12-03T09:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Sexarbeit erst ab 21? Was die Reform für Freier bedeutet]]></title>
-        <id>urn:bid:5212643</id>
-        <link href="https://www.telepolis.de/article/Sexarbeit-erst-ab-21-Was-die-Reform-fuer-Freier-bedeutet-11546963.html"/>
-        <updated>2026-12-03T08:00:00.000Z</updated>
-        <summary type="html"><![CDATA[Eine Expertenkommission will Sexarbeiterinnen ohne Anmeldung künftig straffrei lassen. Kunden sollen dafür den Anmeldenachweis prüfen müssen.]]></summary>
-        <content type="html"><![CDATA[<section><a href="https://www.telepolis.de/article/Sexarbeit-erst-ab-21-Was-die-Reform-fuer-Freier-bedeutet-11546963.html"><img src="https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/1/2/6/4/3/master_Jehle-4248d94cf60f2e8e.jpeg?height=300&amp;org_if_sml=1&amp;q=75" alt="Werbung auf einem Balkon mit einer Puppe für Prostitution"/></a><p>Eine Expertenkommission will Sexarbeiterinnen ohne Anmeldung künftig straffrei lassen. Kunden sollen dafür den Anmeldenachweis prüfen müssen.</p></section>]]></content>
-        <published>2026-12-03T08:00:00.000Z</published>
     </entry>
 </feed>

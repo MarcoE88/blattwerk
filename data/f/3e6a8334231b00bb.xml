@@ -12,7 +12,7 @@
 	<atom:link href="https://news.antiwar.com/feed/" rel="self" type="application/rss+xml" />
 	<link>https://news.antiwar.com</link>
 	<description>Original and up-to-date news</description>
-	<lastBuildDate>Wed, 16 Dec 2026 23:13:31 +0000</lastBuildDate>
+	<lastBuildDate>Wed, 16 Dec 2026 23:45:09 +0000</lastBuildDate>
 	<language>en-US</language>
 	<sy:updatePeriod>
 	hourly	</sy:updatePeriod>
@@ -20,6 +20,25 @@
 	1	</sy:updateFrequency>
 	<generator>https://wordpress.org/?v=7.2</generator>
 <site xmlns="com-wordpress:feed-additions:1">63342337</site>	<item>
+		<title>Russia and Ukraine Exchange More Than 2,000 Prisoners in US-Brokered Swap</title>
+		<link>https://news.antiwar.com/2026/12/16/russia-and-ukraine-exchange-more-than-2000-prisoners-in-us-brokered-swap/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=russia-and-ukraine-exchange-more-than-2000-prisoners-in-us-brokered-swap</link>
+					<comments>https://news.antiwar.com/2026/12/16/russia-and-ukraine-exchange-more-than-2000-prisoners-in-us-brokered-swap/#respond</comments>
+		
+		<dc:creator><![CDATA[Dave DeCamp]]></dc:creator>
+		<pubDate>Wed, 16 Dec 2026 23:44:41 +0000</pubDate>
+				<category><![CDATA[News]]></category>
+		<category><![CDATA[Russia]]></category>
+		<category><![CDATA[Ukraine]]></category>
+		<guid isPermaLink="false">https://news.antiwar.com/?p=178011</guid>
+
+					<description><![CDATA[Russia and Ukraine have exchanged just over 2,000 prisoners in a two-day swap that was brokered by the US and took place in Belarus on its border with Ukraine. The two sides each released 500 prisoners on Tuesday and 502 on Wednesday, bringing the total number of freed prisoners to 2,004, the largest swap in [&#8230;]]]></description>
+		
+					<wfw:commentRss>https://news.antiwar.com/2026/12/16/russia-and-ukraine-exchange-more-than-2000-prisoners-in-us-brokered-swap/feed/</wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">178011</post-id>	</item>
+		<item>
 		<title>US Plans To Send Additional Troops To Guantanamo Bay for Exercises as It Threatens Cuba With War</title>
 		<link>https://news.antiwar.com/2026/12/16/us-plans-to-send-additional-troops-to-guantanamo-bay-for-exercises-as-it-threatens-cuba-with-war/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=us-plans-to-send-additional-troops-to-guantanamo-bay-for-exercises-as-it-threatens-cuba-with-war</link>
 					<comments>https://news.antiwar.com/2026/12/16/us-plans-to-send-additional-troops-to-guantanamo-bay-for-exercises-as-it-threatens-cuba-with-war/#respond</comments>
@@ -188,24 +207,5 @@
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">177953</post-id>	</item>
-		<item>
-		<title>Israeli Strike Kills Palestinian in Gaza as Hamas Urges Trump&#8217;s &#8216;Board of Peace&#8217; To Halt Israeli Attacks</title>
-		<link>https://news.antiwar.com/2026/12/15/israeli-strike-kills-palestinian-in-gaza-as-hamas-urges-trumps-board-of-peace-to-halt-israeli-attacks/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=israeli-strike-kills-palestinian-in-gaza-as-hamas-urges-trumps-board-of-peace-to-halt-israeli-attacks</link>
-					<comments>https://news.antiwar.com/2026/12/15/israeli-strike-kills-palestinian-in-gaza-as-hamas-urges-trumps-board-of-peace-to-halt-israeli-attacks/#comments</comments>
-		
-		<dc:creator><![CDATA[Dave DeCamp]]></dc:creator>
-		<pubDate>Tue, 15 Dec 2026 18:53:12 +0000</pubDate>
-				<category><![CDATA[News]]></category>
-		<category><![CDATA[Gaza]]></category>
-		<category><![CDATA[Israel]]></category>
-		<guid isPermaLink="false">https://news.antiwar.com/?p=177949</guid>
-
-					<description><![CDATA[An Israeli strike killed at least one Palestinian in Gaza on Tuesday, an attack that came as Hamas urged President Trump&#8217;s so-called &#8220;Board of Peace&#8221; to take action to halt Israel&#8217;s constant attacks. The Palestinian news agency WAFA reported that an Israeli drone struck near the al-Maghazi refugee camp in central Gaza, killing one person [&#8230;]]]></description>
-		
-					<wfw:commentRss>https://news.antiwar.com/2026/12/15/israeli-strike-kills-palestinian-in-gaza-as-hamas-urges-trumps-board-of-peace-to-halt-israeli-attacks/feed/</wfw:commentRss>
-			<slash:comments>41</slash:comments>
-		
-		
-		<post-id xmlns="com-wordpress:feed-additions:1">177949</post-id>	</item>
 	</channel>
 </rss>
