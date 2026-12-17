@@ -12,7 +12,7 @@
 	<atom:link href="https://news.antiwar.com/feed/?paged=2" rel="self" type="application/rss+xml" />
 	<link>https://news.antiwar.com</link>
 	<description>Original and up-to-date news</description>
-	<lastBuildDate>Wed, 16 Dec 2026 20:28:26 +0000</lastBuildDate>
+	<lastBuildDate>Thu, 17 Dec 2026 03:10:12 +0000</lastBuildDate>
 	<language>en-US</language>
 	<sy:updatePeriod>
 	hourly	</sy:updatePeriod>
@@ -20,6 +20,26 @@
 	1	</sy:updateFrequency>
 	<generator>https://wordpress.org/?v=7.2</generator>
 <site xmlns="com-wordpress:feed-additions:1">63342337</site>	<item>
+		<title>Israel Attacks UNDOF Post in Southwest Syria, Killing Four Peacekeepers</title>
+		<link>https://news.antiwar.com/2026/12/16/israel-attacks-undof-post-in-southwest-syria-killing-four-peacekeepers/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=israel-attacks-undof-post-in-southwest-syria-killing-four-peacekeepers</link>
+					<comments>https://news.antiwar.com/2026/12/16/israel-attacks-undof-post-in-southwest-syria-killing-four-peacekeepers/#comments</comments>
+		
+		<dc:creator><![CDATA[Jason Ditz]]></dc:creator>
+		<pubDate>Wed, 16 Dec 2026 18:17:44 +0000</pubDate>
+				<category><![CDATA[News]]></category>
+		<category><![CDATA[Israel]]></category>
+		<category><![CDATA[Syria]]></category>
+		<category><![CDATA[UNDOF]]></category>
+		<guid isPermaLink="false">https://news.antiwar.com/?p=177989</guid>
+
+					<description><![CDATA[In the course of firing artillery shells at southwestern Syria, something Israel routinely does lately, one of the shells “went off course,” according to the IDF, and slammed into a UN Disengagement Observer Force (UNDOF) outpost, killing four and wounding a number of others. The UNDOF personnel who were at the outpost in question were [&#8230;]]]></description>
+		
+					<wfw:commentRss>https://news.antiwar.com/2026/12/16/israel-attacks-undof-post-in-southwest-syria-killing-four-peacekeepers/feed/</wfw:commentRss>
+			<slash:comments>16</slash:comments>
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">177989</post-id>	</item>
+		<item>
 		<title>Israeli Attacks in Gaza Kill One Palestinian as IDF Continues Constant Ceasefire Violations</title>
 		<link>https://news.antiwar.com/2026/12/16/israeli-attacks-in-gaza-kill-one-palestinian-as-idf-continues-constant-ceasefire-violations/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=israeli-attacks-in-gaza-kill-one-palestinian-as-idf-continues-constant-ceasefire-violations</link>
 					<comments>https://news.antiwar.com/2026/12/16/israeli-attacks-in-gaza-kill-one-palestinian-as-idf-continues-constant-ceasefire-violations/#comments</comments>
@@ -35,7 +55,7 @@
 					<description><![CDATA[Israeli attacks in Gaza killed at least one Palestinian and injured several others on Wednesday as the Israeli military continues its constant violations of the US-backed ceasefire deal under new Israeli Prime Minister Gadi Eisenkot. The Palestinian news agency WAFA reported that one Palestinian was killed and others were injured by an Israeli strike on [&#8230;]]]></description>
 		
 					<wfw:commentRss>https://news.antiwar.com/2026/12/16/israeli-attacks-in-gaza-kill-one-palestinian-as-idf-continues-constant-ceasefire-violations/feed/</wfw:commentRss>
-			<slash:comments>13</slash:comments>
+			<slash:comments>15</slash:comments>
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">177984</post-id>	</item>
@@ -191,22 +211,5 @@
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">177939</post-id>	</item>
-		<item>
-		<title>US, Saudi Arabia Finalizing F-35 Deal as Saudi Airstrikes Massacre Civilians in Yemen</title>
-		<link>https://news.antiwar.com/2026/12/14/us-saudi-arabia-finalizing-f-35-deal-as-saudi-airstrikes-massacre-civilians-in-yemen/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=us-saudi-arabia-finalizing-f-35-deal-as-saudi-airstrikes-massacre-civilians-in-yemen</link>
-					<comments>https://news.antiwar.com/2026/12/14/us-saudi-arabia-finalizing-f-35-deal-as-saudi-airstrikes-massacre-civilians-in-yemen/#comments</comments>
-		
-		<dc:creator><![CDATA[Dave DeCamp]]></dc:creator>
-		<pubDate>Mon, 14 Dec 2026 22:38:49 +0000</pubDate>
-				<category><![CDATA[News]]></category>
-		<guid isPermaLink="false">https://news.antiwar.com/?p=177922</guid>
-
-					<description><![CDATA[The US and Saudi Arabia have taken another step toward finalizing a massive F-35 sale to the kingdom worth up to $24.3 billion, Bloomberg reported on Monday, news that comes as Saudi airstrikes are massacring civilians in Yemen. The report said Saudi officials recently signed a &#8220;letter of offer and acceptance&#8221; for the purchase of [&#8230;]]]></description>
-		
-					<wfw:commentRss>https://news.antiwar.com/2026/12/14/us-saudi-arabia-finalizing-f-35-deal-as-saudi-airstrikes-massacre-civilians-in-yemen/feed/</wfw:commentRss>
-			<slash:comments>16</slash:comments>
-		
-		
-		<post-id xmlns="com-wordpress:feed-additions:1">177922</post-id>	</item>
 	</channel>
 </rss>
