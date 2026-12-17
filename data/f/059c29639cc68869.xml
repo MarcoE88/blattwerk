@@ -56,6 +56,38 @@ xmlns:rawvoice="https://blubrry.com/developer/rawvoice-rss/"
 	<podcast:funding url="https://www.mediamonarchy.com/join">Join the Media Monarchy Community!</podcast:funding>
 	<podcast:podping usesPodping="true" />
 <site xmlns="com-wordpress:feed-additions:1">152532594</site>	<item>
+		<title>#MorningMonarchy: July 21, 2026</title>
+		<link>https://mediamonarchy.com/20260721morningmonarchy/</link>
+		
+		<dc:creator><![CDATA[James Evan Pilato]]></dc:creator>
+		<pubDate>Tue, 21 Jul 2026 17:48:28 +0000</pubDate>
+				<category><![CDATA[@MediaMonarchy]]></category>
+		<category><![CDATA[#CyberSpaceWar]]></category>
+		<category><![CDATA[#MorningMonarchy]]></category>
+		<category><![CDATA[Alternative News]]></category>
+		<category><![CDATA[Burchill]]></category>
+		<category><![CDATA[cyber space war]]></category>
+		<category><![CDATA[Jungle]]></category>
+		<category><![CDATA[Marlon Craft]]></category>
+		<category><![CDATA[Media Monarchy]]></category>
+		<category><![CDATA[Morning Monarchy]]></category>
+		<category><![CDATA[MP3]]></category>
+		<category><![CDATA[Podcast]]></category>
+		<category><![CDATA[Song Of The Day]]></category>
+		<category><![CDATA[This Day In History]]></category>
+		<category><![CDATA[Tricky]]></category>
+		<guid isPermaLink="false">https://mediamonarchy.com/?p=115059</guid>
+
+					<description><![CDATA[Non-disclosure agreement amendments, Morgantown man and 2% hack + this day in history w/connecting Hillary to Lucifer and our song of the day by Marlon Craft on your #MorningMonarchy for July 21, 2026.]]></description>
+		
+		
+				<enclosure url="https://mediamonarchy.com/wp-content/uploads/2026/07/20260721_MorningMonarchy.mp3" length="43952946" type="audio/mpeg" />
+
+				<itunes:episodeType>full</itunes:episodeType>
+		<itunes:explicit>false</itunes:explicit>
+		<itunes:duration>1:00:56</itunes:duration>
+<post-id xmlns="com-wordpress:feed-additions:1">115059</post-id>	</item>
+		<item>
 		<title>#MorningMonarchy: July 20, 2026</title>
 		<link>https://mediamonarchy.com/20260720morningmonarchy/</link>
 		
@@ -1504,35 +1536,5 @@ xmlns:rawvoice="https://blubrry.com/developer/rawvoice-rss/"
 		<itunes:explicit>false</itunes:explicit>
 		<itunes:duration>23:55</itunes:duration>
 <post-id xmlns="com-wordpress:feed-additions:1">114063</post-id>	</item>
-		<item>
-		<title>#MorningMonarchy: May 21, 2026</title>
-		<link>https://mediamonarchy.com/20260521morningmonarchy/</link>
-		
-		<dc:creator><![CDATA[James Evan Pilato]]></dc:creator>
-		<pubDate>Thu, 21 May 2026 17:44:15 +0000</pubDate>
-				<category><![CDATA[@MediaMonarchy]]></category>
-		<category><![CDATA[#HolyHexes]]></category>
-		<category><![CDATA[#MorningMonarchy]]></category>
-		<category><![CDATA[Alternative News]]></category>
-		<category><![CDATA[Holy Hexes]]></category>
-		<category><![CDATA[Media Monarchy]]></category>
-		<category><![CDATA[Morning Monarchy]]></category>
-		<category><![CDATA[MP3]]></category>
-		<category><![CDATA[Podcast]]></category>
-		<category><![CDATA[Song Of The Day]]></category>
-		<category><![CDATA[The Doomstompers]]></category>
-		<category><![CDATA[This Day In History]]></category>
-		<category><![CDATA[Zodiacal Zeitgeist]]></category>
-		<guid isPermaLink="false">https://mediamonarchy.com/?p=113927</guid>
-
-					<description><![CDATA[Sole survivor, planetary party poopers and Uncle Tim + this day in history w/Finkelstein flame wars and our song of the day by The Doomstompers on your #MorningMonarchy for May 21, 2026.]]></description>
-		
-		
-				<enclosure url="https://mediamonarchy.com/wp-content/uploads/2026/05/20260521_MorningMonarchy.mp3" length="50918352" type="audio/mpeg" />
-
-				<itunes:episodeType>full</itunes:episodeType>
-		<itunes:explicit>false</itunes:explicit>
-		<itunes:duration>1:10:32</itunes:duration>
-<post-id xmlns="com-wordpress:feed-additions:1">113927</post-id>	</item>
 	</channel>
 </rss>
