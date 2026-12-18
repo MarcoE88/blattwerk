@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>urn:uuid:5b5c8d6d-a32f-4621-8f96-5caa114f82f7</id>
     <title/>
-    <updated>2026-12-18T11:05:00.000Z</updated>
+    <updated>2026-12-18T13:00:00.000Z</updated>
     <generator>Heise - Content</generator>
     <author>
         <name>Telepolis</name>
@@ -10,6 +10,15 @@
     </author>
     <link rel="alternate" href="https://www.telepolis.de/feed.xml"/>
     <rights>Copyright (c) Heise Medien</rights>
+    <entry>
+        <title type="html"><![CDATA[Gen-Analyse: Hunderassen sind deutlich älter als gedacht]]></title>
+        <id>urn:bid:5221595</id>
+        <link href="https://www.telepolis.de/article/Gen-Analyse-Hunderassen-sind-deutlich-aelter-als-gedacht-11564630.html"/>
+        <updated>2026-12-18T13:00:00.000Z</updated>
+        <summary type="html"><![CDATA[Rassehunde gelten als Erfindung der Neuzeit, doch Erbgut aus alten Gräbern spricht dagegen. Die Linien trennten sich früher auf. Wie entstand der moderne Hund?]]></summary>
+        <content type="html"><![CDATA[<section><a href="https://www.telepolis.de/article/Gen-Analyse-Hunderassen-sind-deutlich-aelter-als-gedacht-11564630.html"><img src="https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/2/1/5/9/5/Hunting_Scene_MET_cdi57-97-1-4b1b1a2357eb0ef7.jpeg?height=300&amp;org_if_sml=1&amp;q=75" alt="Ein Mensch zu Pferde mit Waffe, davor mehrere Hunde"/></a><p>Rassehunde gelten als Erfindung der Neuzeit, doch Erbgut aus alten Gräbern spricht dagegen. Die Linien trennten sich früher auf. Wie entstand der moderne Hund?</p></section>]]></content>
+        <published>2026-12-18T13:00:00.000Z</published>
+    </entry>
     <entry>
         <title type="html"><![CDATA[Berlin will Wohnungen vergesellschaften – doch die Rechnung geht nicht auf]]></title>
         <id>urn:bid:5222119</id>
@@ -900,14 +909,5 @@
         <summary type="html"><![CDATA[Ohne Europa keine Sicherheit für Europa, sagt der Kreml. Verhandeln will er aber nur zu seinen Bedingungen – ein Fake liefert den Vorwand.]]></summary>
         <content type="html"><![CDATA[<section><a href="https://www.telepolis.de/article/Ukraine-Krieg-Wie-ein-gefaelschtes-Telefonat-Europa-ausbooten-soll-11550557.html"><img src="https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/1/4/4/6/5/isolation-negotiation-room-ru-us-ua-flags-0b929c9f6aee6fac.png?height=300&amp;org_if_sml=1&amp;q=75" alt="Eine redaktionelle Illustration eines leeren Verhandlungsraums. Im Hintergrund stehen die Flaggen Russlands, der USA und der Ukraine. Ein einzelner, leerer dunkler Holzstuhl steht im Zentrum am langen Tisch, beleuchtet von einem Spotlight. Auf dem Boden im Vordergrund liegt ein zerknittertes Papier. Die Szene wirkt nüchtern und ungelöst."/></a><p>Ohne Europa keine Sicherheit für Europa, sagt der Kreml. Verhandeln will er aber nur zu seinen Bedingungen – ein Fake liefert den Vorwand.</p></section>]]></content>
         <published>2026-12-04T22:15:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Schattenflotte: Nach nur 18 Zugriffen will Europa jetzt Kapitäne sanktionieren]]></title>
-        <id>urn:bid:5214275</id>
-        <link href="https://www.telepolis.de/article/Schattenflotte-Nach-nur-18-Zugriffen-will-Europa-jetzt-Kapitaene-sanktionieren-11550185.html"/>
-        <updated>2026-12-04T16:47:00.000Z</updated>
-        <summary type="html"><![CDATA[Rund 40 Staaten einigten sich in Paris, auch Kapitäne und Dienstleister zu bestrafen. Gelistet sind 673 Schiffe, Deutschland hat noch keines gestoppt.]]></summary>
-        <content type="html"><![CDATA[<section><a href="https://www.telepolis.de/article/Schattenflotte-Nach-nur-18-Zugriffen-will-Europa-jetzt-Kapitaene-sanktionieren-11550185.html"><img src="https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/1/4/2/7/5/shutterstock_2623655207-9065ac1d5cfb09ce.jpeg?height=300&amp;org_if_sml=1&amp;q=75" alt="Ein Öltanker"/></a><p>Rund 40 Staaten einigten sich in Paris, auch Kapitäne und Dienstleister zu bestrafen. Gelistet sind 673 Schiffe, Deutschland hat noch keines gestoppt.</p></section>]]></content>
-        <published>2026-12-04T16:47:00.000Z</published>
     </entry>
 </feed>
