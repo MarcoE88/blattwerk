@@ -13,7 +13,7 @@
 	<atom:link href="https://caitlinjohnstone.com.au/feed/?paged=3" rel="self" type="application/rss+xml" />
 	<link>https://caitlinjohnstone.com.au</link>
 	<description>Daily writings about the end of illusions.</description>
-	<lastBuildDate>Thu, 12 Nov 2026 02:17:46 +0000</lastBuildDate>
+	<lastBuildDate>Fri, 13 Nov 2026 12:58:22 +0000</lastBuildDate>
 	<language>en</language>
 	<sy:updatePeriod>
 	hourly	</sy:updatePeriod>
@@ -33,6 +33,72 @@
 <atom:link rel="search" type="application/opensearchdescription+xml" href="https://caitlinjohnstone.com.au/osd.xml" title="Caitlin Johnstone" />
 	<atom:link rel='hub' href='https://caitlinjohnstone.com.au/?pushpress=hub'/>
 	<item>
+		<title>Video Book Launch With Caitlin And Tim! Presenting Babyhead, Our New Graphic Novel</title>
+		<link>https://caitlinjohnstone.com.au/2026/11/13/video-book-launch-with-caitlin-and-tim-presenting-babyhead-our-new-graphic-novel/</link>
+		
+		<dc:creator><![CDATA[Caitlin Johnstone]]></dc:creator>
+		<pubDate>Fri, 13 Nov 2026 12:58:13 +0000</pubDate>
+				<category><![CDATA[Announcements]]></category>
+		<category><![CDATA[babyhead]]></category>
+		<category><![CDATA[book]]></category>
+		<category><![CDATA[caitlin johnstone]]></category>
+		<category><![CDATA[graphic novel]]></category>
+		<guid isPermaLink="false">http://caitlinjohnstone.com.au/?p=7434</guid>
+
+					<description><![CDATA[We made a book! It’s a graphic novel called Babyhead, entirely hand-drawn by Caitlin. Watch our video announcement: You can order a locally printed signed copy from Caitlin and Tim by clicking here, or you can order a cheaper unsigned copy from Amazon by clicking here. If you order now we can get it to [&#8230;]]]></description>
+										<content:encoded><![CDATA[
+<p class="wp-block-paragraph">We made a book! It’s a graphic novel called <a href="https://caitlin-johnstone.myshopify.com/products/babyhead-signed-copy" rel="noopener" target="_blank">Babyhead</a>, entirely hand-drawn by Caitlin. Watch our <a href="https://www.youtube.com/watch?v=vkx1uxk9QXo" rel="noopener" target="_blank">video announcement</a>:</p>
+
+
+
+<figure class="wp-block-embed is-type-video is-provider-youtube wp-block-embed-youtube wp-embed-aspect-16-9 wp-has-aspect-ratio"><div class="wp-block-embed__wrapper">
+<iframe class="youtube-player" title="YouTube video player" width="640" height="360" src="https://www.youtube.com/embed/vkx1uxk9QXo?version=3&#038;rel=1&#038;showsearch=0&#038;showinfo=1&#038;iv_load_policy=1&#038;fs=1&#038;hl=en&#038;autohide=2&#038;wmode=transparent" allowfullscreen="true" style="border:0;" sandbox="allow-scripts allow-same-origin allow-popups allow-presentation allow-popups-to-escape-sandbox"></iframe>
+</div></figure>
+
+
+
+<p class="wp-block-paragraph">You can order a locally printed signed copy from Caitlin and Tim by <a href="https://caitlin-johnstone.myshopify.com/products/babyhead-signed-copy" rel="noopener" target="_blank">clicking here</a>, or you can order a cheaper unsigned copy from Amazon by <a href="https://www.amazon.com/dp/1923372238" rel="noopener" target="_blank">clicking here</a>. If you order now we can get it to you before Christmas.</p>
+
+
+
+<figure class="wp-block-image"><img src="https://caitlinjohnstone.com.au/wp-content/uploads/2026/11/39501-1elt_fhfuezt1fqaw5yspxw.png" alt="" /></figure>
+
+
+
+<p class="wp-block-paragraph">We’re so, SO excited for you guys to see this one. We’ll be sharing more in the coming days, but we wanted to get this out there now so our readers can order early and be sure to get theirs before Christmas.</p>
+
+
+
+<p class="wp-block-paragraph">Big love,</p>
+
+
+
+<p class="wp-block-paragraph">Caitlin Johnstone and Tim Foley.</p>
+
+
+
+<p class="wp-block-paragraph">_________________</p>
+
+
+
+<p class="wp-block-paragraph"><em>My work is</em> <em>entirely reader-supported, so if you enjoyed this piece</em> <a href="https://www.caitlinjohnst.one/about" rel="noopener" target="_blank"><em>here are some options</em></a> <em>where you can toss some money into my tip jar if you feel inspired. All my work is</em> <em>free to bootleg and use</em> <em>in any way, shape or form; republish it, translate it, use it on merchandise; whatever you want. All works co-authored with my husband Tim Foley. No generative AI used in any works.</em></p>
+]]></content:encoded>
+					
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">7434</post-id>
+		<media:thumbnail url="https://caitlinjohnstone.com.au/wp-content/uploads/2026/11/photo-on-13-11-2026-at-12.04.jpg" />
+		<media:content url="https://caitlinjohnstone.com.au/wp-content/uploads/2026/11/photo-on-13-11-2026-at-12.04.jpg" medium="image">
+			<media:title type="html">Photo on 13-11-2026 at 12.04</media:title>
+		</media:content>
+
+		<media:content url="https://0.gravatar.com/avatar/91b152d4b915622ba5075d7e27e851eeb9f1bb1a30a3760e3af00a01940c8624?s=96&#38;d=identicon&#38;r=G" medium="image">
+			<media:title type="html">dissentersunite</media:title>
+		</media:content>
+
+		<media:content url="https://caitlinjohnstone.com.au/wp-content/uploads/2026/11/39501-1elt_fhfuezt1fqaw5yspxw.png" medium="image" />
+	</item>
+		<item>
 		<title>Eric Trump’s Humanoid Robots To Be Used In Gaza Genocide</title>
 		<link>https://caitlinjohnstone.com.au/2026/11/12/eric-trumps-humanoid-robots-to-be-used-in-gaza-genocide/</link>
 		
@@ -184,7 +250,7 @@
 
 
 <figure class="wp-block-embed is-type-video is-provider-youtube wp-block-embed-youtube wp-embed-aspect-16-9 wp-has-aspect-ratio"><div class="wp-block-embed__wrapper">
-<iframe class="youtube-player" title="YouTube video player" width="640" height="360" src="https://www.youtube.com/embed/QSkZOob8auM?version=3&#038;rel=1&#038;showsearch=0&#038;showinfo=1&#038;iv_load_policy=1&#038;fs=1&#038;hl=en&#038;autohide=2&#038;wmode=transparent" allowfullscreen="true" style="border:0;" sandbox="allow-scripts allow-same-origin allow-popups allow-presentation allow-popups-to-escape-sandbox"></iframe>
+<iframe loading="lazy" class="youtube-player" title="YouTube video player" width="640" height="360" src="https://www.youtube.com/embed/QSkZOob8auM?version=3&#038;rel=1&#038;showsearch=0&#038;showinfo=1&#038;iv_load_policy=1&#038;fs=1&#038;hl=en&#038;autohide=2&#038;wmode=transparent" allowfullscreen="true" style="border:0;" sandbox="allow-scripts allow-same-origin allow-popups allow-presentation allow-popups-to-escape-sandbox"></iframe>
 </div></figure>
 
 
@@ -1327,134 +1393,6 @@
 		<media:thumbnail url="https://caitlinjohnstone.com.au/wp-content/uploads/2026/11/screenshot-2026-11-03-at-23.09.19.png" />
 		<media:content url="https://caitlinjohnstone.com.au/wp-content/uploads/2026/11/screenshot-2026-11-03-at-23.09.19.png" medium="image">
 			<media:title type="html">Screenshot 2026-11-03 at 23.09.19</media:title>
-		</media:content>
-
-		<media:content url="https://0.gravatar.com/avatar/91b152d4b915622ba5075d7e27e851eeb9f1bb1a30a3760e3af00a01940c8624?s=96&#38;d=identicon&#38;r=G" medium="image">
-			<media:title type="html">dissentersunite</media:title>
-		</media:content>
-	</item>
-		<item>
-		<title>The Most Under-Discussed Political Reality Of Our Time</title>
-		<link>https://caitlinjohnstone.com.au/2026/11/02/the-most-under-discussed-political-reality-of-our-time/</link>
-		
-		<dc:creator><![CDATA[Caitlin Johnstone]]></dc:creator>
-		<pubDate>Mon, 02 Nov 2026 00:36:45 +0000</pubDate>
-				<category><![CDATA[Article]]></category>
-		<category><![CDATA[politics]]></category>
-		<category><![CDATA[revolution]]></category>
-		<guid isPermaLink="false">http://caitlinjohnstone.com.au/?p=7399</guid>
-
-					<description><![CDATA["There are a whole lot more of us than there are of them, and we can force revolutionary change whenever we want."]]></description>
-										<content:encoded><![CDATA[
-<p class="wp-block-paragraph"><a href="https://www.youtube.com/watch?v=FpdawsUul20" rel="noopener" target="_blank"><em>Video reading by Tim Foley</em></a>:</p>
-
-
-
-<figure class="wp-block-embed is-type-video is-provider-youtube wp-block-embed-youtube wp-embed-aspect-16-9 wp-has-aspect-ratio"><div class="wp-block-embed__wrapper">
-<iframe loading="lazy" class="youtube-player" title="YouTube video player" width="640" height="360" src="https://www.youtube.com/embed/FpdawsUul20?version=3&#038;rel=1&#038;showsearch=0&#038;showinfo=1&#038;iv_load_policy=1&#038;fs=1&#038;hl=en&#038;autohide=2&#038;wmode=transparent" allowfullscreen="true" style="border:0;" sandbox="allow-scripts allow-same-origin allow-popups allow-presentation allow-popups-to-escape-sandbox"></iframe>
-</div></figure>
-
-
-
-<p class="wp-block-paragraph">The most significant political reality of our time is also the most under-discussed political reality, and it can be summed up as follows:</p>
-
-
-
-<p class="wp-block-paragraph"><strong><em>There are a whole lot more of us than there are of them, and we can force revolutionary change whenever we want.</em></strong></p>
-
-
-
-<p class="wp-block-paragraph">That’s it. There are a whole lot more ordinary people suffering under the status quo system of capitalism, imperialism, militarism and authoritarianism than there are people benefiting from it, and we can use the power of our numbers to overthrow that system whenever we decide to.</p>
-
-
-
-<p class="wp-block-paragraph">It’s self-evident, and so simple that you can sum it up in a single sentence. But because our society is so deeply indoctrinated and mind-controlled, it simply doesn’t show up in the normal every day conversations people have about politics and the problems we face as a society today.</p>
-
-
-
-<p class="wp-block-paragraph">We are encouraged to discuss elections and party politics with great vigor. We are rewarded with amplification on large plutocrat-owned platforms if we fan the flames of divisive culture war wedge issues or mainstream partisan punditry. But what we are absolutely <strong><em>never</em></strong> rewarded for and <strong><em>never</em></strong> encouraged to discuss is the fact that the oligarchs and empire managers who rule our society would be completely powerless to stop a people’s revolution of sufficient scale.</p>
-
-
-
-<p class="wp-block-paragraph">We could all stop working and paying for things. We could barricade all the roads, railroads and infrastructure. We could demolish every bank, police station and government building. We could literally eat all the billionaires.</p>
-
-
-
-<p class="wp-block-paragraph">Just, you know, hypothetically.</p>
-
-
-
-<p class="wp-block-paragraph">We could do anything we wanted to do. No one could stop us.</p>
-
-
-
-<p class="wp-block-paragraph">All mainstream politics, media, and schooling is designed to direct our attention away from this political reality, while the people who rule over us never stop thinking about it. It haunts them. It consumes them. It keeps them up at night. They obsess over it.</p>
-
-
-
-<p class="wp-block-paragraph">That’s why they’re rushing to implement militarized robots, autonomous drones, and AI-driven mass surveillance.</p>
-
-
-
-<p class="wp-block-paragraph">That’s why they’re pushing for easily controlled digital currencies and digital IDs.</p>
-
-
-
-<p class="wp-block-paragraph">That’s why they’re working to re-centralize control of information to reverse the large-scale decentralization brought on by the internet.</p>
-
-
-
-<p class="wp-block-paragraph">That’s why they’ve been hammering us with mass media propaganda for generations, and have been developing increasingly sophisticated mass-scale psyops in the age of AI and smartphones.</p>
-
-
-
-<p class="wp-block-paragraph">That’s why we are actively herded into two mainstream political parties deadlocked in a perpetual tug-of-war to give us the illusion that we are engaging in meaningful political action.</p>
-
-
-
-<p class="wp-block-paragraph">That’s why we are trained from when we are schoolchildren to believe we live in free democracies where people control the actions of their government using their votes.</p>
-
-
-
-<p class="wp-block-paragraph">It’s because the rich and powerful are at all times acutely aware that the masses could turn on them at any instant, and must be kept in a perpetual state of manipulation and distraction in order to prevent this from happening.</p>
-
-
-
-<figure class="wp-block-embed is-type-video is-provider-youtube wp-block-embed-youtube wp-embed-aspect-16-9 wp-has-aspect-ratio"><div class="wp-block-embed__wrapper">
-<iframe loading="lazy" class="youtube-player" title="YouTube video player" width="640" height="360" src="https://www.youtube.com/embed/VLbWnJGlyMU?version=3&#038;rel=1&#038;showsearch=0&#038;showinfo=1&#038;iv_load_policy=1&#038;fs=1&#038;hl=en&#038;autohide=2&#038;wmode=transparent" allowfullscreen="true" style="border:0;" sandbox="allow-scripts allow-same-origin allow-popups allow-presentation allow-popups-to-escape-sandbox"></iframe>
-</div></figure>
-
-
-
-<p class="wp-block-paragraph">I dunno, man. Sounds kinda unsustainable if you ask me. Especially given how discontented people are becoming as the capitalist empire stumbles over its own contradictions and runs out of arguments for its continued existence.</p>
-
-
-
-<p class="wp-block-paragraph">We’re standing in a cage that isn’t even locked. The door’s not even closed. The only thing keeping us here is the recorded voice of the prison warden telling us “THERE IS NO ESCAPE” over and over again on repeat.</p>
-
-
-
-<p class="wp-block-paragraph">One day our gaze is going to turn to that door. And we will step out of it. And we will be free.</p>
-
-
-
-<p class="wp-block-paragraph">___________________</p>
-
-
-
-<p class="wp-block-paragraph"><em>My work is</em> <em>entirely reader-supported, so if you enjoyed this piece</em> <a href="https://www.caitlinjohnst.one/about" rel="noopener" target="_blank"><em>here are some options</em></a> <em>where you can toss some money into my tip jar if you feel inspired. All my work is</em> <em>free to bootleg and use</em> <em>in any way, shape or form; republish it, translate it, use it on merchandise; whatever you want. All works co-authored with my husband Tim Foley. No generative AI used in any works.</em></p>
-
-
-
-<p class="wp-block-paragraph">Feature image via Adobe Stock.</p>
-]]></content:encoded>
-					
-		
-		
-		<post-id xmlns="com-wordpress:feed-additions:1">7399</post-id>
-		<media:thumbnail url="https://caitlinjohnstone.com.au/wp-content/uploads/2026/11/adobestock_335078608.jpeg" />
-		<media:content url="https://caitlinjohnstone.com.au/wp-content/uploads/2026/11/adobestock_335078608.jpeg" medium="image">
-			<media:title type="html">a group of rising hand, abstract, idea, conceptual image</media:title>
 		</media:content>
 
 		<media:content url="https://0.gravatar.com/avatar/91b152d4b915622ba5075d7e27e851eeb9f1bb1a30a3760e3af00a01940c8624?s=96&#38;d=identicon&#38;r=G" medium="image">
