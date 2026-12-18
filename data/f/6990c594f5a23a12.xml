@@ -30,7 +30,7 @@
 <site xmlns="com-wordpress:feed-additions:1">161910464</site>	<item>
 		<title>Christmas Crossword &#8211; 2026 Edition</title>
 		<link>https://off-guardian.org/2026/12/18/christmas-crossword-2026-edition/</link>
-					<comments>https://off-guardian.org/2026/12/18/christmas-crossword-2026-edition/#respond</comments>
+					<comments>https://off-guardian.org/2026/12/18/christmas-crossword-2026-edition/#comments</comments>
 		
 		<dc:creator><![CDATA[ADMIN TEAM]]></dc:creator>
 		<pubDate>Fri, 18 Dec 2026 16:00:28 +0000</pubDate>
@@ -45,7 +45,7 @@
 					<description><![CDATA[Yes, after a gap of six years we have another crossword. Thoughtfully compiled by Rubbertramp, our second prize crossword for the holiday season is here! If you want to play, simply open editable form HERE and either digitally fill it out, or print a hard copy if you want to go old school. As in &#8230;]]></description>
 		
 					<wfw:commentRss>https://off-guardian.org/2026/12/18/christmas-crossword-2026-edition/feed/</wfw:commentRss>
-			<slash:comments>0</slash:comments>
+			<slash:comments>2</slash:comments>
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">104205</post-id>	</item>
@@ -69,7 +69,7 @@
 					<description><![CDATA[So I’m sitting here with my morning coffee, listening to the usual scrabble-rabble of crows in the branches at the front of the house. I don’t know what they’re discussing, but it sounds like a heated argument of some sort. I was idly wondering about the announcement of the Canadian government helping to save the &#8230;]]></description>
 		
 					<wfw:commentRss>https://off-guardian.org/2026/12/17/plundering-ants/feed/</wfw:commentRss>
-			<slash:comments>19</slash:comments>
+			<slash:comments>20</slash:comments>
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">104181</post-id>	</item>
@@ -250,5 +250,5 @@ Performance optimized by W3 Total Cache. Learn more: https://www.boldgrid.com/w3
 
 Page Caching using Disk: Enhanced (Response sets a cookie or cart token) 
 
-Served from: off-guardian.org @ 2026-12-18 21:10:20 by W3 Total Cache
+Served from: off-guardian.org @ 2026-12-18 22:05:25 by W3 Total Cache
 -->
