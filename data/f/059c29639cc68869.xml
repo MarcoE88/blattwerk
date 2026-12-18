@@ -56,6 +56,40 @@ xmlns:rawvoice="https://blubrry.com/developer/rawvoice-rss/"
 	<podcast:funding url="https://www.mediamonarchy.com/join">Join the Media Monarchy Community!</podcast:funding>
 	<podcast:podping usesPodping="true" />
 <site xmlns="com-wordpress:feed-additions:1">152532594</site>	<item>
+		<title>#MorningMonarchy: July 22, 2026</title>
+		<link>https://mediamonarchy.com/20260722morningmonarchy/</link>
+		
+		<dc:creator><![CDATA[James Evan Pilato]]></dc:creator>
+		<pubDate>Wed, 22 Jul 2026 17:46:39 +0000</pubDate>
+				<category><![CDATA[@MediaMonarchy]]></category>
+		<category><![CDATA[#FoodWorldOrder]]></category>
+		<category><![CDATA[#MorningMonarchy]]></category>
+		<category><![CDATA[Alternative News]]></category>
+		<category><![CDATA[Beachwood Sparks]]></category>
+		<category><![CDATA[cdc]]></category>
+		<category><![CDATA[Charley Crockett]]></category>
+		<category><![CDATA[Food World Order]]></category>
+		<category><![CDATA[george jones]]></category>
+		<category><![CDATA[Media Monarchy]]></category>
+		<category><![CDATA[Morning Monarchy]]></category>
+		<category><![CDATA[MP3]]></category>
+		<category><![CDATA[mRNA]]></category>
+		<category><![CDATA[Podcast]]></category>
+		<category><![CDATA[Song Of The Day]]></category>
+		<category><![CDATA[The Derby-Hatville]]></category>
+		<category><![CDATA[This Day In History]]></category>
+		<guid isPermaLink="false">https://mediamonarchy.com/?p=115060</guid>
+
+					<description><![CDATA[Ballot buffet, SNAP decisions and safety grilling + this day in history w/food bubbles and our song of the day by The Derby-Hatville on your #MorningMonarchy for July 22, 2026.]]></description>
+		
+		
+				<enclosure url="https://mediamonarchy.com/wp-content/uploads/2026/07/20260722_MorningMonarchy.mp3" length="45282533" type="audio/mpeg" />
+
+				<itunes:episodeType>full</itunes:episodeType>
+		<itunes:explicit>false</itunes:explicit>
+		<itunes:duration>1:02:42</itunes:duration>
+<post-id xmlns="com-wordpress:feed-additions:1">115060</post-id>	</item>
+		<item>
 		<title>#MorningMonarchy: July 21, 2026</title>
 		<link>https://mediamonarchy.com/20260721morningmonarchy/</link>
 		
@@ -1511,30 +1545,5 @@ xmlns:rawvoice="https://blubrry.com/developer/rawvoice-rss/"
 				<itunes:episodeType>full</itunes:episodeType>
 		<itunes:explicit>false</itunes:explicit>
 <post-id xmlns="com-wordpress:feed-additions:1">114011</post-id>	</item>
-		<item>
-		<title>#NewWorldNextWeek: Classy Massie, Stop Hiring Humans, Join The Guitarmy (Audio)</title>
-		<link>https://mediamonarchy.com/nwnw631-audio/</link>
-		
-		<dc:creator><![CDATA[James Evan Pilato]]></dc:creator>
-		<pubDate>Fri, 22 May 2026 00:17:00 +0000</pubDate>
-				<category><![CDATA[@MediaMonarchy]]></category>
-		<category><![CDATA[#NewWorldNextWeek]]></category>
-		<category><![CDATA[Alternative News]]></category>
-		<category><![CDATA[Corbett Report]]></category>
-		<category><![CDATA[Media Monarchy]]></category>
-		<category><![CDATA[MP3]]></category>
-		<category><![CDATA[New World Next Week]]></category>
-		<category><![CDATA[Podcast]]></category>
-		<guid isPermaLink="false">https://mediamonarchy.com/?p=114063</guid>
-
-					<description><![CDATA[Massie loses to Israel; AI firm tells people to stop hiring humans; and Fender commits brand suicide.]]></description>
-		
-		
-				<enclosure url="https://mediamonarchy.com/wp-content/uploads/2026/05/20260521_NewWorldNextWeek631.mp3" length="20550868" type="audio/mpeg" />
-
-				<itunes:episodeType>full</itunes:episodeType>
-		<itunes:explicit>false</itunes:explicit>
-		<itunes:duration>23:55</itunes:duration>
-<post-id xmlns="com-wordpress:feed-additions:1">114063</post-id>	</item>
 	</channel>
 </rss>
