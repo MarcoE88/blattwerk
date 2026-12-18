@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>urn:uuid:5b5c8d6d-a32f-4621-8f96-5caa114f82f7</id>
     <title/>
-    <updated>2026-12-18T08:00:00.000Z</updated>
+    <updated>2026-12-18T09:00:00.000Z</updated>
     <generator>Heise - Content</generator>
     <author>
         <name>Telepolis</name>
@@ -10,6 +10,15 @@
     </author>
     <link rel="alternate" href="https://www.telepolis.de/feed.xml"/>
     <rights>Copyright (c) Heise Medien</rights>
+    <entry>
+        <title type="html"><![CDATA[Wie Patente auf Saatgut die Landwirtschaft beeinträchtigen]]></title>
+        <id>urn:bid:5221477</id>
+        <link href="https://www.telepolis.de/article/Wie-Patente-auf-Saatgut-die-Landwirtschaft-beeintraechtigen-11564394.html"/>
+        <updated>2026-12-18T09:00:00.000Z</updated>
+        <summary type="html"><![CDATA[Eigentlich sind Patente auf konventionell gezüchtete Pflanzen in Europa verboten. Über natürliche Gene werden sie trotzdem erteilt – zulasten kleiner Züchter.]]></summary>
+        <content type="html"><![CDATA[<section><a href="https://www.telepolis.de/article/Wie-Patente-auf-Saatgut-die-Landwirtschaft-beeintraechtigen-11564394.html"><img src="https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/2/1/4/7/7/shutterstock_2632320145-3d6c715ce2274346.jpeg?height=300&amp;org_if_sml=1&amp;q=75" alt="Maisfeld, rechts ein Feldweg"/></a><p>Eigentlich sind Patente auf konventionell gezüchtete Pflanzen in Europa verboten. Über natürliche Gene werden sie trotzdem erteilt – zulasten kleiner Züchter.</p></section>]]></content>
+        <published>2026-12-18T09:00:00.000Z</published>
+    </entry>
     <entry>
         <title type="html"><![CDATA[Verschlüsselung geknackt? Was hinter der NSA-Warnung wirklich steckt]]></title>
         <id>urn:bid:5221960</id>
@@ -900,14 +909,5 @@
         <summary type="html"><![CDATA[Erstmals fließt Gleichstrom vom Rheinland nach Philippsburg. Die versprochene Kostenentlastung hängt aber an einer zweiten Leitung, die noch im Bau ist.]]></summary>
         <content type="html"><![CDATA[<section><a href="https://www.telepolis.de/article/Ultranet-340-Kilometer-Stromautobahn-sinken-damit-die-Netzkosten-11549724.html"><img src="https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/1/4/0/4/1/Ultranet_Gruppenbild_final-56d1524382b96682.jpeg?height=300&amp;org_if_sml=1&amp;q=75" alt="Ultranet wird eröffnet: Eine Gruppe von Männern steht um einen runden Tisch und drückt gemeinsam einen Schalter."/></a><p>Erstmals fließt Gleichstrom vom Rheinland nach Philippsburg. Die versprochene Kostenentlastung hängt aber an einer zweiten Leitung, die noch im Bau ist.</p></section>]]></content>
         <published>2026-12-04T14:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Spritpreisdeckel: Strengere Regeln, kaum Ersparnis für Autofahrer]]></title>
-        <id>urn:bid:5213766</id>
-        <link href="https://www.telepolis.de/article/Spritpreisdeckel-Strengere-Regeln-kaum-Ersparnis-fuer-Autofahrer-11549180.html"/>
-        <updated>2026-12-04T13:00:00.000Z</updated>
-        <summary type="html"><![CDATA[Ab 5. Januar soll ein Höchstpreis an allen Tankstellen gelten, auch an der Autobahn. Laut RWI brächte das nur 10 bis 15 Euro im Jahr. Die Branche warnt.]]></summary>
-        <content type="html"><![CDATA[<section><a href="https://www.telepolis.de/article/Spritpreisdeckel-Strengere-Regeln-kaum-Ersparnis-fuer-Autofahrer-11549180.html"><img src="https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/1/3/7/6/6/Tankdeckel-968be06930ab5cb3.jpeg?height=300&amp;org_if_sml=1&amp;q=75" alt="Offener Tank mit Bremsbacken um Eurozeichen auf dem Deckel"/></a><p>Ab 5. Januar soll ein Höchstpreis an allen Tankstellen gelten, auch an der Autobahn. Laut RWI brächte das nur 10 bis 15 Euro im Jahr. Die Branche warnt.</p></section>]]></content>
-        <published>2026-12-04T13:00:00.000Z</published>
     </entry>
 </feed>

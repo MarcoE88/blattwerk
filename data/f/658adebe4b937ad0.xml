@@ -19,7 +19,7 @@ xmlns:rawvoice="https://blubrry.com/developer/rawvoice-rss/"
 	<language>en-US</language>
 	<sy:updatePeriod>hourly</sy:updatePeriod>
 	<sy:updateFrequency>1</sy:updateFrequency>
-	<generator>Blubrry PowerPress/11.18.8</generator>
+	<generator>Blubrry PowerPress/11.19.0</generator>
 		<atom:link rel="hub" href="https://pubsubhubbub.appspot.com/" />
 	<itunes:author>Ryan Cristián</itunes:author>
 	<itunes:explicit>false</itunes:explicit>
