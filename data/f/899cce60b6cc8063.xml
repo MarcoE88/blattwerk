@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>urn:uuid:5b5c8d6d-a32f-4621-8f96-5caa114f82f7</id>
     <title/>
-    <updated>2026-12-18T09:00:00.000Z</updated>
+    <updated>2026-12-18T11:05:00.000Z</updated>
     <generator>Heise - Content</generator>
     <author>
         <name>Telepolis</name>
@@ -10,6 +10,15 @@
     </author>
     <link rel="alternate" href="https://www.telepolis.de/feed.xml"/>
     <rights>Copyright (c) Heise Medien</rights>
+    <entry>
+        <title type="html"><![CDATA[Berlin will Wohnungen vergesellschaften – doch die Rechnung geht nicht auf]]></title>
+        <id>urn:bid:5222119</id>
+        <link href="https://www.telepolis.de/article/Berlin-will-Wohnungen-vergesellschaften-doch-die-Rechnung-geht-nicht-auf-11565666.html"/>
+        <updated>2026-12-18T11:05:00.000Z</updated>
+        <summary type="html"><![CDATA[Linke, Grüne und SPD wollen 160.000 Wohnungen für 16 Milliarden Euro übernehmen. Das DIW zeigt: Die Mieten reichen nicht, um die Kosten zu decken.]]></summary>
+        <content type="html"><![CDATA[<section><a href="https://www.telepolis.de/article/Berlin-will-Wohnungen-vergesellschaften-doch-die-Rechnung-geht-nicht-auf-11565666.html"><img src="https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/2/2/1/1/9/shutterstock_330427724-083acf4b0af4190e.jpeg?height=300&amp;org_if_sml=1&amp;q=75" alt="Starke Untersicht auf den Turm des Roten Rathauses in Berlin mit ominösen Wolken am Himmel."/></a><p>Linke, Grüne und SPD wollen 160.000 Wohnungen für 16 Milliarden Euro übernehmen. Das DIW zeigt: Die Mieten reichen nicht, um die Kosten zu decken.</p></section>]]></content>
+        <published>2026-12-18T11:05:00.000Z</published>
+    </entry>
     <entry>
         <title type="html"><![CDATA[Wie Patente auf Saatgut die Landwirtschaft beeinträchtigen]]></title>
         <id>urn:bid:5221477</id>
@@ -900,14 +909,5 @@
         <summary type="html"><![CDATA[Rund 40 Staaten einigten sich in Paris, auch Kapitäne und Dienstleister zu bestrafen. Gelistet sind 673 Schiffe, Deutschland hat noch keines gestoppt.]]></summary>
         <content type="html"><![CDATA[<section><a href="https://www.telepolis.de/article/Schattenflotte-Nach-nur-18-Zugriffen-will-Europa-jetzt-Kapitaene-sanktionieren-11550185.html"><img src="https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/1/4/2/7/5/shutterstock_2623655207-9065ac1d5cfb09ce.jpeg?height=300&amp;org_if_sml=1&amp;q=75" alt="Ein Öltanker"/></a><p>Rund 40 Staaten einigten sich in Paris, auch Kapitäne und Dienstleister zu bestrafen. Gelistet sind 673 Schiffe, Deutschland hat noch keines gestoppt.</p></section>]]></content>
         <published>2026-12-04T16:47:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Ultranet: 340 Kilometer Stromautobahn – sinken damit die Netzkosten?]]></title>
-        <id>urn:bid:5214041</id>
-        <link href="https://www.telepolis.de/article/Ultranet-340-Kilometer-Stromautobahn-sinken-damit-die-Netzkosten-11549724.html"/>
-        <updated>2026-12-04T14:00:00.000Z</updated>
-        <summary type="html"><![CDATA[Erstmals fließt Gleichstrom vom Rheinland nach Philippsburg. Die versprochene Kostenentlastung hängt aber an einer zweiten Leitung, die noch im Bau ist.]]></summary>
-        <content type="html"><![CDATA[<section><a href="https://www.telepolis.de/article/Ultranet-340-Kilometer-Stromautobahn-sinken-damit-die-Netzkosten-11549724.html"><img src="https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/1/4/0/4/1/Ultranet_Gruppenbild_final-56d1524382b96682.jpeg?height=300&amp;org_if_sml=1&amp;q=75" alt="Ultranet wird eröffnet: Eine Gruppe von Männern steht um einen runden Tisch und drückt gemeinsam einen Schalter."/></a><p>Erstmals fließt Gleichstrom vom Rheinland nach Philippsburg. Die versprochene Kostenentlastung hängt aber an einer zweiten Leitung, die noch im Bau ist.</p></section>]]></content>
-        <published>2026-12-04T14:00:00.000Z</published>
     </entry>
 </feed>
