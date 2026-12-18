@@ -12,7 +12,7 @@
 	<atom:link href="https://off-guardian.org/feed/" rel="self" type="application/rss+xml" />
 	<link>https://off-guardian.org</link>
 	<description>because facts really should be sacred</description>
-	<lastBuildDate>Thu, 17 Dec 2026 16:14:17 +0000</lastBuildDate>
+	<lastBuildDate>Thu, 17 Dec 2026 22:01:15 +0000</lastBuildDate>
 	<language>en-US</language>
 	<sy:updatePeriod>
 	hourly	</sy:updatePeriod>
@@ -28,6 +28,28 @@
 	<height>32</height>
 </image> 
 <site xmlns="com-wordpress:feed-additions:1">161910464</site>	<item>
+		<title>Christmas Crossword &#8211; 2026 Edition</title>
+		<link>https://off-guardian.org/2026/12/18/christmas-crossword-2026-edition/</link>
+					<comments>https://off-guardian.org/2026/12/18/christmas-crossword-2026-edition/#respond</comments>
+		
+		<dc:creator><![CDATA[ADMIN TEAM]]></dc:creator>
+		<pubDate>Fri, 18 Dec 2026 16:00:28 +0000</pubDate>
+				<category><![CDATA[FP Top 2]]></category>
+		<category><![CDATA[latest]]></category>
+		<category><![CDATA[Christmas]]></category>
+		<category><![CDATA[crossword]]></category>
+		<category><![CDATA[puzzles]]></category>
+		<category><![CDATA[Rubbertramp]]></category>
+		<guid isPermaLink="false">https://off-guardian.org/?p=104205</guid>
+
+					<description><![CDATA[Yes, after a gap of six years we have another crossword. Thoughtfully compiled by Rubbertramp, our second prize crossword for the holiday season is here! If you want to play, simply open editable form HERE and either digitally fill it out, or print a hard copy if you want to go old school. As in &#8230;]]></description>
+		
+					<wfw:commentRss>https://off-guardian.org/2026/12/18/christmas-crossword-2026-edition/feed/</wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">104205</post-id>	</item>
+		<item>
 		<title>Plundering Ants</title>
 		<link>https://off-guardian.org/2026/12/17/plundering-ants/</link>
 					<comments>https://off-guardian.org/2026/12/17/plundering-ants/#comments</comments>
@@ -47,7 +69,7 @@
 					<description><![CDATA[So I’m sitting here with my morning coffee, listening to the usual scrabble-rabble of crows in the branches at the front of the house. I don’t know what they’re discussing, but it sounds like a heated argument of some sort. I was idly wondering about the announcement of the Canadian government helping to save the &#8230;]]></description>
 		
 					<wfw:commentRss>https://off-guardian.org/2026/12/17/plundering-ants/feed/</wfw:commentRss>
-			<slash:comments>17</slash:comments>
+			<slash:comments>18</slash:comments>
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">104181</post-id>	</item>
@@ -121,7 +143,7 @@
 					<description><![CDATA[“He sees you when you’re sleeping. He knows when you’re awake. He knows if you’ve been bad or good, So be good for goodness’ sake.” “Santa Claus Is Coming to Town” Move over, Santa Claus. The government has its own little helpers, and they’re making a list, checking it twice and figuring out who’s been &#8230;]]></description>
 		
 					<wfw:commentRss>https://off-guardian.org/2026/12/14/you-better-watch-out-the-governments-algorithmic-naughty-list/feed/</wfw:commentRss>
-			<slash:comments>40</slash:comments>
+			<slash:comments>41</slash:comments>
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">104120</post-id>	</item>
@@ -220,27 +242,6 @@
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">104128</post-id>	</item>
-		<item>
-		<title>WATCH: Cybergeddon, Everything Bubble, AI Gods, War, &#038; Fascism</title>
-		<link>https://off-guardian.org/2026/12/11/watch-cybergeddon-everything-bubble-ai-gods-war-fascism/</link>
-					<comments>https://off-guardian.org/2026/12/11/watch-cybergeddon-everything-bubble-ai-gods-war-fascism/#comments</comments>
-		
-		<dc:creator><![CDATA[ADMIN TEAM]]></dc:creator>
-		<pubDate>Fri, 11 Dec 2026 16:00:05 +0000</pubDate>
-				<category><![CDATA[latest]]></category>
-		<category><![CDATA[video]]></category>
-		<category><![CDATA[David Haggith]]></category>
-		<category><![CDATA[Geopolitics & empire]]></category>
-		<category><![CDATA[Hrvoje Moric]]></category>
-		<guid isPermaLink="false">https://off-guardian.org/?p=104135</guid>
-
-					<description><![CDATA[David Haggith of The Daily Doom analyzes the escalating frequency of major technological disruptions, which he terms “cybergeddon.” He argues that these recurring digital failures, ranging from compromised government agencies to strained banking systems, are not mere routine maintenance issues. The discussion highlights how influential figures like Bill Gates and organizations like WEF leverage these &#8230;]]></description>
-		
-					<wfw:commentRss>https://off-guardian.org/2026/12/11/watch-cybergeddon-everything-bubble-ai-gods-war-fascism/feed/</wfw:commentRss>
-			<slash:comments>23</slash:comments>
-		
-		
-		<post-id xmlns="com-wordpress:feed-additions:1">104135</post-id>	</item>
 	</channel>
 </rss>
 
@@ -249,5 +250,5 @@ Performance optimized by W3 Total Cache. Learn more: https://www.boldgrid.com/w3
 
 Page Caching using Disk: Enhanced (Response sets a cookie or cart token) 
 
-Served from: off-guardian.org @ 2026-12-18 15:38:04 by W3 Total Cache
+Served from: off-guardian.org @ 2026-12-18 16:36:55 by W3 Total Cache
 -->

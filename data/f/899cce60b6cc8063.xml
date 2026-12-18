@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>urn:uuid:5b5c8d6d-a32f-4621-8f96-5caa114f82f7</id>
     <title/>
-    <updated>2026-12-18T13:00:00.000Z</updated>
+    <updated>2026-12-18T14:00:00.000Z</updated>
     <generator>Heise - Content</generator>
     <author>
         <name>Telepolis</name>
@@ -10,6 +10,15 @@
     </author>
     <link rel="alternate" href="https://www.telepolis.de/feed.xml"/>
     <rights>Copyright (c) Heise Medien</rights>
+    <entry>
+        <title type="html"><![CDATA[Gasversorgung in Süddeutschland: Leitungen könnten bei Kältewelle nicht reichen]]></title>
+        <id>urn:bid:5222308</id>
+        <link href="https://www.telepolis.de/article/Gasversorgung-in-Sueddeutschland-Leitungen-koennten-bei-Kaeltewelle-nicht-reichen-11566053.html"/>
+        <updated>2026-12-18T14:00:00.000Z</updated>
+        <summary type="html"><![CDATA[Fraunhofer-Forscher zeigen: Das Transportnetz kann bei Kälte nicht genug Gas von Nord nach Süd bringen. Die Bundesnetzagentur sieht bisher keine Mangellage.]]></summary>
+        <content type="html"><![CDATA[<section><a href="https://www.telepolis.de/article/Gasversorgung-in-Sueddeutschland-Leitungen-koennten-bei-Kaeltewelle-nicht-reichen-11566053.html"><img src="https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/2/2/3/0/8/shutterstock_238898095-7e361537e56e9f1a.jpeg?height=300&amp;org_if_sml=1&amp;q=75" alt="Natural,Gas,Tank,-,Lng,Or,Liquefied,Natural,Industrial,Spherical"/></a><p>Fraunhofer-Forscher zeigen: Das Transportnetz kann bei Kälte nicht genug Gas von Nord nach Süd bringen. Die Bundesnetzagentur sieht bisher keine Mangellage.</p></section>]]></content>
+        <published>2026-12-18T14:00:00.000Z</published>
+    </entry>
     <entry>
         <title type="html"><![CDATA[Gen-Analyse: Hunderassen sind deutlich älter als gedacht]]></title>
         <id>urn:bid:5221595</id>
@@ -900,14 +909,5 @@
         <summary type="html"><![CDATA[Dakien galt als letztes freies Königreich vor Roms Toren. Decebalus schlug Domitians Heere und zwang den Kaiser zum Frieden. Doch dann kam Trajan (Teil 5/6).]]></summary>
         <content type="html"><![CDATA[<section><a href="https://www.telepolis.de/article/Kampf-gegen-Rom-Decebalus-haelt-Rom-stand-11547597.html"><img src="https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/1/2/9/6/5/Separation_of_the_two_Dacian_Wars_on_Trajan_s_Column-d2a794e2be39cf5e.jpeg?height=300&amp;org_if_sml=1&amp;q=75" alt="Darstellung der Dakerkriege auf der Siegessäule des Trajan"/></a><p>Dakien galt als letztes freies Königreich vor Roms Toren. Decebalus schlug Domitians Heere und zwang den Kaiser zum Frieden. Doch dann kam Trajan (Teil 5/6).</p></section>]]></content>
         <published>2026-12-05T07:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Ukraine-Krieg: Wie ein gefälschtes Telefonat Europa ausbooten soll]]></title>
-        <id>urn:bid:5214465</id>
-        <link href="https://www.telepolis.de/article/Ukraine-Krieg-Wie-ein-gefaelschtes-Telefonat-Europa-ausbooten-soll-11550557.html"/>
-        <updated>2026-12-04T22:15:00.000Z</updated>
-        <summary type="html"><![CDATA[Ohne Europa keine Sicherheit für Europa, sagt der Kreml. Verhandeln will er aber nur zu seinen Bedingungen – ein Fake liefert den Vorwand.]]></summary>
-        <content type="html"><![CDATA[<section><a href="https://www.telepolis.de/article/Ukraine-Krieg-Wie-ein-gefaelschtes-Telefonat-Europa-ausbooten-soll-11550557.html"><img src="https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/1/4/4/6/5/isolation-negotiation-room-ru-us-ua-flags-0b929c9f6aee6fac.png?height=300&amp;org_if_sml=1&amp;q=75" alt="Eine redaktionelle Illustration eines leeren Verhandlungsraums. Im Hintergrund stehen die Flaggen Russlands, der USA und der Ukraine. Ein einzelner, leerer dunkler Holzstuhl steht im Zentrum am langen Tisch, beleuchtet von einem Spotlight. Auf dem Boden im Vordergrund liegt ein zerknittertes Papier. Die Szene wirkt nüchtern und ungelöst."/></a><p>Ohne Europa keine Sicherheit für Europa, sagt der Kreml. Verhandeln will er aber nur zu seinen Bedingungen – ein Fake liefert den Vorwand.</p></section>]]></content>
-        <published>2026-12-04T22:15:00.000Z</published>
     </entry>
 </feed>
