@@ -12,7 +12,7 @@
 	<atom:link href="https://off-guardian.org/feed/" rel="self" type="application/rss+xml" />
 	<link>https://off-guardian.org</link>
 	<description>because facts really should be sacred</description>
-	<lastBuildDate>Thu, 17 Dec 2026 22:01:15 +0000</lastBuildDate>
+	<lastBuildDate>Sat, 19 Dec 2026 16:12:13 +0000</lastBuildDate>
 	<language>en-US</language>
 	<sy:updatePeriod>
 	hourly	</sy:updatePeriod>
@@ -28,6 +28,27 @@
 	<height>32</height>
 </image> 
 <site xmlns="com-wordpress:feed-additions:1">161910464</site>	<item>
+		<title>Death to AI 2.0!</title>
+		<link>https://off-guardian.org/2026/12/19/death-to-ai-2-0/</link>
+					<comments>https://off-guardian.org/2026/12/19/death-to-ai-2-0/#respond</comments>
+		
+		<dc:creator><![CDATA[ADMIN TEAM]]></dc:creator>
+		<pubDate>Sat, 19 Dec 2026 16:00:50 +0000</pubDate>
+				<category><![CDATA[latest]]></category>
+		<category><![CDATA[opinion]]></category>
+		<category><![CDATA[Todd Hayen]]></category>
+		<category><![CDATA[AI]]></category>
+		<category><![CDATA[digital id]]></category>
+		<guid isPermaLink="false">https://off-guardian.org/?p=104222</guid>
+
+					<description><![CDATA[I shudder as I hear the word “AI” uttered by terrified, innocent people on the internet, on the street, or in my neighbourhood. What could be more frightening these days than this dark, ominous figure hanging over us with glowing red eyes, sharp protruding teeth, and giant mechanical hands ready to crush our soft human &#8230;]]></description>
+		
+					<wfw:commentRss>https://off-guardian.org/2026/12/19/death-to-ai-2-0/feed/</wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">104222</post-id>	</item>
+		<item>
 		<title>Christmas Crossword &#8211; 2026 Edition</title>
 		<link>https://off-guardian.org/2026/12/18/christmas-crossword-2026-edition/</link>
 					<comments>https://off-guardian.org/2026/12/18/christmas-crossword-2026-edition/#comments</comments>
@@ -45,7 +66,7 @@
 					<description><![CDATA[Yes, after a gap of six years we have another crossword. Thoughtfully compiled by Rubbertramp, our second prize crossword for the holiday season is here! If you want to play, simply open editable form HERE and either digitally fill it out, or print a hard copy if you want to go old school. As in &#8230;]]></description>
 		
 					<wfw:commentRss>https://off-guardian.org/2026/12/18/christmas-crossword-2026-edition/feed/</wfw:commentRss>
-			<slash:comments>5</slash:comments>
+			<slash:comments>6</slash:comments>
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">104205</post-id>	</item>
@@ -93,7 +114,7 @@
 					<description><![CDATA[When Russia’s friendliest bank, Sber, launched “Pay with a Smile” in August 2023, I received a touching email from a despondent Duran subscriber. “What about the children?” he asked me. “There is no hope for the multipolar world if Russian children can’t use their smile as a cradle-to-grave ID.” “Please have patience. Putin needs time &#8230;]]></description>
 		
 					<wfw:commentRss>https://off-guardian.org/2026/12/16/a-cattle-tag-for-every-russian-schoolchild/feed/</wfw:commentRss>
-			<slash:comments>83</slash:comments>
+			<slash:comments>85</slash:comments>
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">104178</post-id>	</item>
@@ -219,29 +240,6 @@
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">104145</post-id>	</item>
-		<item>
-		<title>Too Sure</title>
-		<link>https://off-guardian.org/2026/12/12/too-sure/</link>
-					<comments>https://off-guardian.org/2026/12/12/too-sure/#comments</comments>
-		
-		<dc:creator><![CDATA[ADMIN TEAM]]></dc:creator>
-		<pubDate>Sat, 12 Dec 2026 04:00:50 +0000</pubDate>
-				<category><![CDATA[latest]]></category>
-		<category><![CDATA[opinion]]></category>
-		<category><![CDATA[Todd Hayen]]></category>
-		<category><![CDATA[Carl Jung]]></category>
-		<category><![CDATA[psychiatry]]></category>
-		<category><![CDATA[psychology]]></category>
-		<category><![CDATA[sociology]]></category>
-		<guid isPermaLink="false">https://off-guardian.org/?p=104128</guid>
-
-					<description><![CDATA[Here is something I’ve noticed over many years of sitting in a therapist’s chair: the people who are most adamant that they are right are very often the people who are unconsciously the most uncertain. Not consciously, of course. Consciously, they are rock solid. Try suggesting to someone in full flight that, deep down, they &#8230;]]></description>
-		
-					<wfw:commentRss>https://off-guardian.org/2026/12/12/too-sure/feed/</wfw:commentRss>
-			<slash:comments>67</slash:comments>
-		
-		
-		<post-id xmlns="com-wordpress:feed-additions:1">104128</post-id>	</item>
 	</channel>
 </rss>
 
@@ -250,5 +248,5 @@ Performance optimized by W3 Total Cache. Learn more: https://www.boldgrid.com/w3
 
 Page Caching using Disk: Enhanced (Response sets a cookie or cart token) 
 
-Served from: off-guardian.org @ 2026-12-19 16:01:23 by W3 Total Cache
+Served from: off-guardian.org @ 2026-12-19 16:35:42 by W3 Total Cache
 -->
