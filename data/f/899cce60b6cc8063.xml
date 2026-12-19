@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>urn:uuid:5b5c8d6d-a32f-4621-8f96-5caa114f82f7</id>
     <title/>
-    <updated>2026-12-19T11:00:00.000Z</updated>
+    <updated>2026-12-19T13:00:00.000Z</updated>
     <generator>Heise - Content</generator>
     <author>
         <name>Telepolis</name>
@@ -10,6 +10,15 @@
     </author>
     <link rel="alternate" href="https://www.telepolis.de/feed.xml"/>
     <rights>Copyright (c) Heise Medien</rights>
+    <entry>
+        <title type="html"><![CDATA[Deutschlands Griff nach der militärischen Führungsrolle]]></title>
+        <id>urn:bid:5222606</id>
+        <link href="https://www.telepolis.de/article/Deutschlands-Griff-nach-der-militaerischen-Fuehrungsrolle-11566644.html"/>
+        <updated>2026-12-19T13:00:00.000Z</updated>
+        <summary type="html"><![CDATA[Die Bundeswehr soll Europas stärkste konventionelle Armee werden. Die Grenzen zwischen Verteidigung und Angriff verschwimmen. Eine Analyse.]]></summary>
+        <content type="html"><![CDATA[<section><a href="https://www.telepolis.de/article/Deutschlands-Griff-nach-der-militaerischen-Fuehrungsrolle-11566644.html"><img src="https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/2/2/6/0/6/Master_Wagner-702e1ea7c95cf16d.jpeg?height=300&amp;org_if_sml=1&amp;q=75" alt="Panzer mit deutschen und mit Nato-Fahnen"/></a><p>Die Bundeswehr soll Europas stärkste konventionelle Armee werden. Die Grenzen zwischen Verteidigung und Angriff verschwimmen. Eine Analyse.</p></section>]]></content>
+        <published>2026-12-19T13:00:00.000Z</published>
+    </entry>
     <entry>
         <title type="html"><![CDATA[„Avengers: Doomsday“: Der Untergang der Superhelden]]></title>
         <id>urn:bid:5222679</id>
@@ -900,14 +909,5 @@
         <summary type="html"><![CDATA[Indiens Parlament hat ein Paket verabschiedet, das die Lok Sabha auf bis zu 850 Sitze vergrößern und die Frauenquote früher wirksam machen soll.]]></summary>
         <content type="html"><![CDATA[<section><a href="https://www.telepolis.de/article/Indien-Frauenquote-Modis-Umbau-der-Parlamente-und-die-Interessen-der-BJP-11549940.html"><img src="https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/1/4/1/5/1/Sumit_Saraswat__cropped_-eda25159ed30beb7.jpeg?height=300&amp;org_if_sml=1&amp;q=75" alt="Eine Grppe repräsentativ gekleideter indischer Männer auf einem Podium - siehe Bildunterschrift"/></a><p>Indiens Parlament hat ein Paket verabschiedet, das die Lok Sabha auf bis zu 850 Sitze vergrößern und die Frauenquote früher wirksam machen soll.</p></section>]]></content>
         <published>2026-12-05T15:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Covid-Impfung 2027: Was die Kasse zahlt – und was du selbst tragen musst]]></title>
-        <id>urn:bid:5212768</id>
-        <link href="https://www.telepolis.de/article/Covid-Impfung-2027-Was-die-Kasse-zahlt-und-was-du-selbst-tragen-musst-11547210.html"/>
-        <updated>2026-12-05T13:00:00.000Z</updated>
-        <summary type="html"><![CDATA[Seit Oktober 2026 ist die Impfung keine allgemeine Kassenleistung mehr. Nur Risikogruppen und Über-75-Jährige sind weiter abgedeckt.]]></summary>
-        <content type="html"><![CDATA[<section><a href="https://www.telepolis.de/article/Covid-Impfung-2027-Was-die-Kasse-zahlt-und-was-du-selbst-tragen-musst-11547210.html"><img src="https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/1/2/7/6/8/virus-cross-01-0f0cd18c0e3543c1.gif?height=300&amp;org_if_sml=1&amp;q=75" alt="Eurozeichen und Spritze kreuzen Virus aus"/></a><p>Seit Oktober 2026 ist die Impfung keine allgemeine Kassenleistung mehr. Nur Risikogruppen und Über-75-Jährige sind weiter abgedeckt.</p></section>]]></content>
-        <published>2026-12-05T13:00:00.000Z</published>
     </entry>
 </feed>
