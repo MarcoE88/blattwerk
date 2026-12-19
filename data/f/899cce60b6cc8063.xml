@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>urn:uuid:5b5c8d6d-a32f-4621-8f96-5caa114f82f7</id>
     <title/>
-    <updated>2026-12-19T07:00:00.000Z</updated>
+    <updated>2026-12-19T09:46:00.000Z</updated>
     <generator>Heise - Content</generator>
     <author>
         <name>Telepolis</name>
@@ -10,6 +10,15 @@
     </author>
     <link rel="alternate" href="https://www.telepolis.de/feed.xml"/>
     <rights>Copyright (c) Heise Medien</rights>
+    <entry>
+        <title type="html"><![CDATA[Das deutsche Dilemma und die Theorie der Nebenwirkungen]]></title>
+        <id>urn:bid:5222728</id>
+        <link href="https://www.telepolis.de/article/Das-deutsche-Dilemma-und-die-Theorie-der-Nebenwirkungen-11566888.html"/>
+        <updated>2026-12-19T09:46:00.000Z</updated>
+        <summary type="html"><![CDATA[Ein Essay über die ungewollten Folgen von Mauerbau und Einigungsvertrag und die Frage, wie die repräsentative Demokratie reformiert werden kann.]]></summary>
+        <content type="html"><![CDATA[<section><a href="https://www.telepolis.de/article/Das-deutsche-Dilemma-und-die-Theorie-der-Nebenwirkungen-11566888.html"><img src="https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/2/2/7/2/8/shutterstock_2763180757-74570a6e03e0c08c.jpeg?height=300&amp;org_if_sml=1&amp;q=75" alt="Ein Wandgemälde zeigt eine Umarmung und Kuss zweier Männer"/></a><p>Ein Essay über die ungewollten Folgen von Mauerbau und Einigungsvertrag und die Frage, wie die repräsentative Demokratie reformiert werden kann.</p></section>]]></content>
+        <published>2026-12-19T09:46:00.000Z</published>
+    </entry>
     <entry>
         <title type="html"><![CDATA[Der historische Herodes und die Matthäus-Erzählung]]></title>
         <id>urn:bid:5219849</id>
@@ -900,14 +909,5 @@
         <summary type="html"><![CDATA[„The Further Mis-Adventures of Cliff Booth“: Brad Pitt kehrt zurück. Quentin Tarantino schwelgt im alten Hollywood, David Fincher schaut hinter die Kulissen.]]></summary>
         <content type="html"><![CDATA[<section><a href="https://www.telepolis.de/article/Als-Hollywood-noch-laessig-war-Die-Kunst-der-muehelosen-Coolness-11550658.html"><img src="https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/1/4/5/1/7/Master_Kino_Cliff-58d56b99a8672be5.jpeg?height=300&amp;org_if_sml=1&amp;q=75" alt="Filmbild: Die Hauotdarsteller am Tennis-Court"/></a><p>„The Further Mis-Adventures of Cliff Booth“: Brad Pitt kehrt zurück. Quentin Tarantino schwelgt im alten Hollywood, David Fincher schaut hinter die Kulissen.</p></section>]]></content>
         <published>2026-12-05T11:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Due Diligence fürs Herz: Warum lernen wir Verhütung, aber nicht Partnerwahl?]]></title>
-        <id>urn:bid:5211220</id>
-        <link href="https://www.telepolis.de/article/Due-Diligence-fuers-Herz-Warum-lernen-wir-Verhuetung-aber-nicht-Partnerwahl-11544128.html"/>
-        <updated>2026-12-05T09:00:00.000Z</updated>
-        <summary type="html"><![CDATA[Erst prüfen, dann verlieben: Ein M&A-Experte will die Partnerwahl mit Kriterien und Selbsterkenntnis revolutionieren. Was bleibt von der Liebe?]]></summary>
-        <content type="html"><![CDATA[<section><a href="https://www.telepolis.de/article/Due-Diligence-fuers-Herz-Warum-lernen-wir-Verhuetung-aber-nicht-Partnerwahl-11544128.html"><img src="https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/1/1/2/2/0/profile-01-057de239cdd74f63.jpeg?height=300&amp;org_if_sml=1&amp;q=75" alt="Frauen- und Männerkopfsilhouette, dazwischen ein Herz mit maschinellem Innenleben"/></a><p>Erst prüfen, dann verlieben: Ein M&amp;A-Experte will die Partnerwahl mit Kriterien und Selbsterkenntnis revolutionieren. Was bleibt von der Liebe?</p></section>]]></content>
-        <published>2026-12-05T09:00:00.000Z</published>
     </entry>
 </feed>
