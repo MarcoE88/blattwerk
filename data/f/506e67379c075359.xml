@@ -14,7 +14,7 @@ xmlns:georss="http://www.georss.org/georss" xmlns:geo="http://www.w3.org/2003/01
 
 <channel>
 	<title>Page 2 &#8211; Global Research</title>
-	<atom:link href="https://www.globalresearch.ca/feed?doing_wp_cron=1797660460.6172819137573242187500&#038;paged=2" rel="self" type="application/rss+xml" />
+	<atom:link href="https://www.globalresearch.ca/feed?paged=2" rel="self" type="application/rss+xml" />
 	<link>https://www.globalresearch.ca</link>
 	<description></description>
 	<lastBuildDate>Fri, 18 Dec 2026 20:09:01 +0000</lastBuildDate>

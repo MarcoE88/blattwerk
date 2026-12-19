@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>urn:uuid:5b5c8d6d-a32f-4621-8f96-5caa114f82f7</id>
     <title/>
-    <updated>2026-12-18T14:00:00.000Z</updated>
+    <updated>2026-12-19T07:00:00.000Z</updated>
     <generator>Heise - Content</generator>
     <author>
         <name>Telepolis</name>
@@ -10,6 +10,15 @@
     </author>
     <link rel="alternate" href="https://www.telepolis.de/feed.xml"/>
     <rights>Copyright (c) Heise Medien</rights>
+    <entry>
+        <title type="html"><![CDATA[Der historische Herodes und die Matthäus-Erzählung]]></title>
+        <id>urn:bid:5219849</id>
+        <link href="https://www.telepolis.de/article/Der-historische-Herodes-und-die-Matthaeus-Erzaehlung-11561195.html"/>
+        <updated>2026-12-19T07:00:00.000Z</updated>
+        <summary type="html"><![CDATA[Er war Idumäer, Römerfreund und Bauherr von Weltrang. Sein Ruf ist ruiniert, doch war er wirklich ein Kindermörder? Die Antwort liegt bei einem Unbekannten.]]></summary>
+        <content type="html"><![CDATA[<section><a href="https://www.telepolis.de/article/Der-historische-Herodes-und-die-Matthaeus-Erzaehlung-11561195.html"><img src="https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/1/9/8/4/9/Herod_s_tomb_reconstruction_02-5548dd420c93bdd4.jpeg?height=300&amp;org_if_sml=1&amp;q=75" alt="Grab des Herodes, Rekonstruiert"/></a><p>Er war Idumäer, Römerfreund und Bauherr von Weltrang. Sein Ruf ist ruiniert, doch war er wirklich ein Kindermörder? Die Antwort liegt bei einem Unbekannten.</p></section>]]></content>
+        <published>2026-12-19T07:00:00.000Z</published>
+    </entry>
     <entry>
         <title type="html"><![CDATA[Gasversorgung in Süddeutschland: Leitungen könnten bei Kältewelle nicht reichen]]></title>
         <id>urn:bid:5222308</id>
@@ -900,14 +909,5 @@
         <summary type="html"><![CDATA[Erst prüfen, dann verlieben: Ein M&A-Experte will die Partnerwahl mit Kriterien und Selbsterkenntnis revolutionieren. Was bleibt von der Liebe?]]></summary>
         <content type="html"><![CDATA[<section><a href="https://www.telepolis.de/article/Due-Diligence-fuers-Herz-Warum-lernen-wir-Verhuetung-aber-nicht-Partnerwahl-11544128.html"><img src="https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/1/1/2/2/0/profile-01-057de239cdd74f63.jpeg?height=300&amp;org_if_sml=1&amp;q=75" alt="Frauen- und Männerkopfsilhouette, dazwischen ein Herz mit maschinellem Innenleben"/></a><p>Erst prüfen, dann verlieben: Ein M&amp;A-Experte will die Partnerwahl mit Kriterien und Selbsterkenntnis revolutionieren. Was bleibt von der Liebe?</p></section>]]></content>
         <published>2026-12-05T09:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Kampf gegen Rom: Decebalus hält Rom stand]]></title>
-        <id>urn:bid:5212965</id>
-        <link href="https://www.telepolis.de/article/Kampf-gegen-Rom-Decebalus-haelt-Rom-stand-11547597.html"/>
-        <updated>2026-12-05T07:00:00.000Z</updated>
-        <summary type="html"><![CDATA[Dakien galt als letztes freies Königreich vor Roms Toren. Decebalus schlug Domitians Heere und zwang den Kaiser zum Frieden. Doch dann kam Trajan (Teil 5/6).]]></summary>
-        <content type="html"><![CDATA[<section><a href="https://www.telepolis.de/article/Kampf-gegen-Rom-Decebalus-haelt-Rom-stand-11547597.html"><img src="https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/1/2/9/6/5/Separation_of_the_two_Dacian_Wars_on_Trajan_s_Column-d2a794e2be39cf5e.jpeg?height=300&amp;org_if_sml=1&amp;q=75" alt="Darstellung der Dakerkriege auf der Siegessäule des Trajan"/></a><p>Dakien galt als letztes freies Königreich vor Roms Toren. Decebalus schlug Domitians Heere und zwang den Kaiser zum Frieden. Doch dann kam Trajan (Teil 5/6).</p></section>]]></content>
-        <published>2026-12-05T07:00:00.000Z</published>
     </entry>
 </feed>
