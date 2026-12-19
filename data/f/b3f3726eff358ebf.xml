@@ -56,7 +56,7 @@ xmlns:rawvoice="https://blubrry.com/developer/rawvoice-rss/"
 <site xmlns="com-wordpress:feed-additions:1">107069710</site>	<item>
 		<title>The Invisible Prison</title>
 		<link>https://www.thelastamericanvagabond.com/invisible-prison/</link>
-					<comments>https://www.thelastamericanvagabond.com/invisible-prison/#respond</comments>
+					<comments>https://www.thelastamericanvagabond.com/invisible-prison/#comments</comments>
 		
 		<dc:creator><![CDATA[Ryan Cristián]]></dc:creator>
 		<pubDate>Sat, 19 Dec 2026 00:21:56 +0000</pubDate>
@@ -104,7 +104,7 @@ xmlns:rawvoice="https://blubrry.com/developer/rawvoice-rss/"
 ]]></description>
 		
 					<wfw:commentRss>https://www.thelastamericanvagabond.com/invisible-prison/feed/</wfw:commentRss>
-			<slash:comments>0</slash:comments>
+			<slash:comments>1</slash:comments>
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">75942</post-id>	</item>
