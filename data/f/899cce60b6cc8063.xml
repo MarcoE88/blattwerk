@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>urn:uuid:5b5c8d6d-a32f-4621-8f96-5caa114f82f7</id>
     <title/>
-    <updated>2026-12-19T09:46:00.000Z</updated>
+    <updated>2026-12-19T11:00:00.000Z</updated>
     <generator>Heise - Content</generator>
     <author>
         <name>Telepolis</name>
@@ -10,6 +10,15 @@
     </author>
     <link rel="alternate" href="https://www.telepolis.de/feed.xml"/>
     <rights>Copyright (c) Heise Medien</rights>
+    <entry>
+        <title type="html"><![CDATA[„Avengers: Doomsday“: Der Untergang der Superhelden]]></title>
+        <id>urn:bid:5222679</id>
+        <link href="https://www.telepolis.de/article/Avengers-Doomsday-Der-Untergang-der-Superhelden-11566790.html"/>
+        <updated>2026-12-19T11:00:00.000Z</updated>
+        <summary type="html"><![CDATA[Marvel versammelt seine größten Helden und macht sie dabei zu belanglosen Figuren. Ein obszön teures Spektakel über die Unfähigkeit, aufzuhören.]]></summary>
+        <content type="html"><![CDATA[<section><a href="https://www.telepolis.de/article/Avengers-Doomsday-Der-Untergang-der-Superhelden-11566790.html"><img src="https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/2/2/6/7/9/master_Ave-bcee00f3f4102616.jpeg?height=300&amp;org_if_sml=1&amp;q=75" alt="Filmbild: Eine Begrüßung mit einem Superhelden"/></a><p>Marvel versammelt seine größten Helden und macht sie dabei zu belanglosen Figuren. Ein obszön teures Spektakel über die Unfähigkeit, aufzuhören.</p></section>]]></content>
+        <published>2026-12-19T11:00:00.000Z</published>
+    </entry>
     <entry>
         <title type="html"><![CDATA[Das deutsche Dilemma und die Theorie der Nebenwirkungen]]></title>
         <id>urn:bid:5222728</id>
@@ -900,14 +909,5 @@
         <summary type="html"><![CDATA[Seit Oktober 2026 ist die Impfung keine allgemeine Kassenleistung mehr. Nur Risikogruppen und Über-75-Jährige sind weiter abgedeckt.]]></summary>
         <content type="html"><![CDATA[<section><a href="https://www.telepolis.de/article/Covid-Impfung-2027-Was-die-Kasse-zahlt-und-was-du-selbst-tragen-musst-11547210.html"><img src="https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/1/2/7/6/8/virus-cross-01-0f0cd18c0e3543c1.gif?height=300&amp;org_if_sml=1&amp;q=75" alt="Eurozeichen und Spritze kreuzen Virus aus"/></a><p>Seit Oktober 2026 ist die Impfung keine allgemeine Kassenleistung mehr. Nur Risikogruppen und Über-75-Jährige sind weiter abgedeckt.</p></section>]]></content>
         <published>2026-12-05T13:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Als Hollywood noch lässig war: Die Kunst der mühelosen Coolness]]></title>
-        <id>urn:bid:5214517</id>
-        <link href="https://www.telepolis.de/article/Als-Hollywood-noch-laessig-war-Die-Kunst-der-muehelosen-Coolness-11550658.html"/>
-        <updated>2026-12-05T11:00:00.000Z</updated>
-        <summary type="html"><![CDATA[„The Further Mis-Adventures of Cliff Booth“: Brad Pitt kehrt zurück. Quentin Tarantino schwelgt im alten Hollywood, David Fincher schaut hinter die Kulissen.]]></summary>
-        <content type="html"><![CDATA[<section><a href="https://www.telepolis.de/article/Als-Hollywood-noch-laessig-war-Die-Kunst-der-muehelosen-Coolness-11550658.html"><img src="https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/1/4/5/1/7/Master_Kino_Cliff-58d56b99a8672be5.jpeg?height=300&amp;org_if_sml=1&amp;q=75" alt="Filmbild: Die Hauotdarsteller am Tennis-Court"/></a><p>„The Further Mis-Adventures of Cliff Booth“: Brad Pitt kehrt zurück. Quentin Tarantino schwelgt im alten Hollywood, David Fincher schaut hinter die Kulissen.</p></section>]]></content>
-        <published>2026-12-05T11:00:00.000Z</published>
     </entry>
 </feed>
