@@ -15,7 +15,7 @@ xmlns:rawvoice="https://blubrry.com/developer/rawvoice-rss/"
 	<atom:link href="https://corbettreport.com/feed/" rel="self" type="application/rss+xml" />
 	<link>https://corbettreport.com</link>
 	<description>Open Source Intelligence News</description>
-	<lastBuildDate>Sun, 20 Dec 2026 00:47:21 +0000</lastBuildDate>
+	<lastBuildDate>Sun, 20 Dec 2026 05:17:53 +0000</lastBuildDate>
 	<language>en-US</language>
 	<sy:updatePeriod>
 	hourly	</sy:updatePeriod>
@@ -60,7 +60,7 @@ xmlns:rawvoice="https://blubrry.com/developer/rawvoice-rss/"
 					<description><![CDATA[So, what do you think? Was this the Year of the Storm?]]></description>
 		
 					<wfw:commentRss>https://corbettreport.com/2026-the-year-of-the-storm/feed/</wfw:commentRss>
-			<slash:comments>2</slash:comments>
+			<slash:comments>4</slash:comments>
 		
 		
 			</item>
@@ -170,7 +170,7 @@ xmlns:rawvoice="https://blubrry.com/developer/rawvoice-rss/"
 					<description><![CDATA[Guys, I'm in a pickle. I need a kick-ass eggnog recipe!]]></description>
 		
 					<wfw:commentRss>https://corbettreport.com/a-kick-ass-eggnog-recipe-and-december-open-thread/feed/</wfw:commentRss>
-			<slash:comments>125</slash:comments>
+			<slash:comments>126</slash:comments>
 		
 		
 			</item>
