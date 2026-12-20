@@ -48,6 +48,30 @@ xmlns:rawvoice="https://blubrry.com/developer/rawvoice-rss/"
 	</image>
 	<podcast:podping usesPodping="true" />
 	<item>
+		<title>Stopping the War Machine &#8211; #SolutionsWatch</title>
+		<link>https://corbettreport.com/stopping-the-war-machine-solutionswatch/</link>
+					<comments>https://corbettreport.com/stopping-the-war-machine-solutionswatch/#comments</comments>
+		
+		<dc:creator><![CDATA[Corbett]]></dc:creator>
+		<pubDate>Mon, 02 Nov 2026 09:09:17 +0000</pubDate>
+				<category><![CDATA[Solutions Watch]]></category>
+		<category><![CDATA[Videos]]></category>
+		<category><![CDATA[military-industrial complex]]></category>
+		<category><![CDATA[solutions]]></category>
+		<category><![CDATA[war]]></category>
+		<guid isPermaLink="false">https://corbettreport.com/?p=278160</guid>
+
+					<description><![CDATA[Today on #SolutionsWatch, James talks to Ken Schoolland and Michel Chossudovsky about what can be done to stop the war machine in its tracks.]]></description>
+		
+					<wfw:commentRss>https://corbettreport.com/stopping-the-war-machine-solutionswatch/feed/</wfw:commentRss>
+			<slash:comments>96</slash:comments>
+		
+				<enclosure url="https://www.corbettreport.com/mp3/solutionswatch-warmachine.mp3" length="23667613" type="audio/mpeg" />
+
+				<itunes:episodeType>full</itunes:episodeType>
+		<itunes:duration>27:34</itunes:duration>
+	</item>
+		<item>
 		<title>The Great Corbett Book-Off! (and November Open Thread)</title>
 		<link>https://corbettreport.com/the-great-corbett-book-off-and-november-open-thread/</link>
 					<comments>https://corbettreport.com/the-great-corbett-book-off-and-november-open-thread/#comments</comments>
@@ -246,24 +270,5 @@ xmlns:rawvoice="https://blubrry.com/developer/rawvoice-rss/"
 				<itunes:episodeType>full</itunes:episodeType>
 		<itunes:duration>41:11</itunes:duration>
 	</item>
-		<item>
-		<title>Israeli False Flags From Irgun to Flydubai</title>
-		<link>https://corbettreport.com/israeli-false-flags-from-irgun-to-flydubai/</link>
-					<comments>https://corbettreport.com/israeli-false-flags-from-irgun-to-flydubai/#comments</comments>
-		
-		<dc:creator><![CDATA[Corbett]]></dc:creator>
-		<pubDate>Sun, 11 Oct 2026 22:04:13 +0000</pubDate>
-				<category><![CDATA[Newsletter]]></category>
-		<category><![CDATA[false flag]]></category>
-		<category><![CDATA[israel]]></category>
-		<guid isPermaLink="false">https://corbettreport.com/?p=277205</guid>
-
-					<description><![CDATA[For the benefit of those just waking up to the reality of Israeli terror, today let's examine some of the foundational false flag terror events of Israeli history.]]></description>
-		
-					<wfw:commentRss>https://corbettreport.com/israeli-false-flags-from-irgun-to-flydubai/feed/</wfw:commentRss>
-			<slash:comments>14</slash:comments>
-		
-		
-			</item>
 	</channel>
 </rss>

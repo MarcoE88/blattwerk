@@ -15,7 +15,7 @@ xmlns:rawvoice="https://blubrry.com/developer/rawvoice-rss/"
 	<atom:link href="https://corbettreport.com/feed/?paged=2" rel="self" type="application/rss+xml" />
 	<link>https://corbettreport.com</link>
 	<description>Open Source Intelligence News</description>
-	<lastBuildDate>Sun, 22 Nov 2026 23:00:06 +0000</lastBuildDate>
+	<lastBuildDate>Wed, 25 Nov 2026 21:33:09 +0000</lastBuildDate>
 	<language>en-US</language>
 	<sy:updatePeriod>
 	hourly	</sy:updatePeriod>
@@ -48,6 +48,28 @@ xmlns:rawvoice="https://blubrry.com/developer/rawvoice-rss/"
 	</image>
 	<podcast:podping usesPodping="true" />
 	<item>
+		<title>Episode 512 &#8211; What is the West?</title>
+		<link>https://corbettreport.com/what-is-the-west/</link>
+					<comments>https://corbettreport.com/what-is-the-west/#comments</comments>
+		
+		<dc:creator><![CDATA[Corbett]]></dc:creator>
+		<pubDate>Tue, 24 Nov 2026 09:09:38 +0000</pubDate>
+				<category><![CDATA[Podcasts]]></category>
+		<category><![CDATA[Videos]]></category>
+		<category><![CDATA[political philosophy]]></category>
+		<guid isPermaLink="false">https://corbettreport.com/?p=278332</guid>
+
+					<description><![CDATA[What is the West? That's the question for today's deep dive exploration on The Corbett Report podcast.]]></description>
+		
+					<wfw:commentRss>https://corbettreport.com/what-is-the-west/feed/</wfw:commentRss>
+			<slash:comments>114</slash:comments>
+		
+				<enclosure url="https://www.corbettreport.com/mp3/episode512_the_west.mp3" length="48988453" type="audio/mpeg" />
+
+				<itunes:episodeType>full</itunes:episodeType>
+		<itunes:duration>56:19</itunes:duration>
+	</item>
+		<item>
 		<title>Yes, the Ukraine War is a Hoax, Too</title>
 		<link>https://corbettreport.com/yes-the-ukraine-war-is-a-hoax-too/</link>
 					<comments>https://corbettreport.com/yes-the-ukraine-war-is-a-hoax-too/#comments</comments>
@@ -241,30 +263,6 @@ xmlns:rawvoice="https://blubrry.com/developer/rawvoice-rss/"
 
 				<itunes:episodeType>full</itunes:episodeType>
 		<itunes:duration>10:17</itunes:duration>
-	</item>
-		<item>
-		<title>Stopping the War Machine &#8211; #SolutionsWatch</title>
-		<link>https://corbettreport.com/stopping-the-war-machine-solutionswatch/</link>
-					<comments>https://corbettreport.com/stopping-the-war-machine-solutionswatch/#comments</comments>
-		
-		<dc:creator><![CDATA[Corbett]]></dc:creator>
-		<pubDate>Mon, 02 Nov 2026 09:09:17 +0000</pubDate>
-				<category><![CDATA[Solutions Watch]]></category>
-		<category><![CDATA[Videos]]></category>
-		<category><![CDATA[military-industrial complex]]></category>
-		<category><![CDATA[solutions]]></category>
-		<category><![CDATA[war]]></category>
-		<guid isPermaLink="false">https://corbettreport.com/?p=278160</guid>
-
-					<description><![CDATA[Today on #SolutionsWatch, James talks to Ken Schoolland and Michel Chossudovsky about what can be done to stop the war machine in its tracks.]]></description>
-		
-					<wfw:commentRss>https://corbettreport.com/stopping-the-war-machine-solutionswatch/feed/</wfw:commentRss>
-			<slash:comments>96</slash:comments>
-		
-				<enclosure url="https://www.corbettreport.com/mp3/solutionswatch-warmachine.mp3" length="23667613" type="audio/mpeg" />
-
-				<itunes:episodeType>full</itunes:episodeType>
-		<itunes:duration>27:34</itunes:duration>
 	</item>
 	</channel>
 </rss>
