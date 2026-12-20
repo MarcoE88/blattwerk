@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>urn:uuid:5b5c8d6d-a32f-4621-8f96-5caa114f82f7</id>
     <title/>
-    <updated>2026-12-20T11:00:00.000Z</updated>
+    <updated>2026-12-20T13:00:00.000Z</updated>
     <generator>Heise - Content</generator>
     <author>
         <name>Telepolis</name>
@@ -10,6 +10,15 @@
     </author>
     <link rel="alternate" href="https://www.telepolis.de/feed.xml"/>
     <rights>Copyright (c) Heise Medien</rights>
+    <entry>
+        <title type="html"><![CDATA[CO2: Fossile Emissionen sinken – 2026 dennoch mit neuem globalem Rekord]]></title>
+        <id>urn:bid:5222508</id>
+        <link href="https://www.telepolis.de/article/CO2-Fossile-Emissionen-sinken-2026-dennoch-mit-neuem-globalem-Rekord-11566446.html"/>
+        <updated>2026-12-20T13:00:00.000Z</updated>
+        <summary type="html"><![CDATA[Die CO2-Emissionen aus den Fossilen sinken weltweit um 0,4 Prozent. Doch zunehmende Entwaldung und Torfbrände treiben den globalen CO2-Ausstoß auf neue Höhen.]]></summary>
+        <content type="html"><![CDATA[<section><a href="https://www.telepolis.de/article/CO2-Fossile-Emissionen-sinken-2026-dennoch-mit-neuem-globalem-Rekord-11566446.html"><img src="https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/2/2/5/0/8/ataurrahmanstudio__cropped_-bf7eecf0c307ceba.jpeg?height=300&amp;org_if_sml=1&amp;q=75" alt="Villensiedlung im Vordergrund, Rauchwolken am Horizont"/></a><p>Die CO2-Emissionen aus den Fossilen sinken weltweit um 0,4 Prozent. Doch zunehmende Entwaldung und Torfbrände treiben den globalen CO2-Ausstoß auf neue Höhen.</p></section>]]></content>
+        <published>2026-12-20T13:00:00.000Z</published>
+    </entry>
     <entry>
         <title type="html"><![CDATA[Warren Buffett oder die Kunst, sich Dummheiten zu leisten]]></title>
         <id>urn:bid:5222717</id>
@@ -900,14 +909,5 @@
         <summary type="html"><![CDATA[In London übte die Nato 20 Meter unterm Trafalgar Square. Finnland baut Bunkersysteme. Ohne sorgfältige Planung drohen Schutzräume zu Todesfallen zu werden.]]></summary>
         <content type="html"><![CDATA[<section><a href="https://www.telepolis.de/article/Nato-geht-unter-die-Erde-Bunker-werden-gegen-Russland-wieder-entscheidend-11545809.html"><img src="https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/1/2/0/6/5/bunker2-575d099b3ab97c92.jpeg?height=300&amp;org_if_sml=1&amp;q=75" alt="Nato-Flagge vor Treppen in den Untergrund und Bombe"/></a><p>In London übte die Nato 20 Meter unterm Trafalgar Square. Finnland baut Bunkersysteme. Ohne sorgfältige Planung drohen Schutzräume zu Todesfallen zu werden.</p></section>]]></content>
         <published>2026-12-06T13:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Hyperschallrakete: Indiens Scramjet brennt 20 Minuten, doch China ist weiter]]></title>
-        <id>urn:bid:5214623</id>
-        <link href="https://www.telepolis.de/article/Hyperschallwaffen-Indien-will-Chinas-Vorsprung-verkuerzen-11550870.html"/>
-        <updated>2026-12-06T11:00:00.000Z</updated>
-        <summary type="html"><![CDATA[Indien hat ein Scramjet-Triebwerk 20 Minuten lang befeuert. China hat Hyperschallraketen längst im Dienst. Was das für die Atom-Abschreckung heißt.]]></summary>
-        <content type="html"><![CDATA[<section><a href="https://www.telepolis.de/article/Hyperschallwaffen-Indien-will-Chinas-Vorsprung-verkuerzen-11550870.html"><img src="https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/1/4/6/2/3/Master_Lars_Lange-ce09317cb9abbc97.jpeg?height=300&amp;org_if_sml=1&amp;q=75" alt="Eine silberne Rakete mit goldgelber Flugspur schießt diagonal über die Silhouette Indiens, darüber fliegt ein zweiter, kleinerer Flugkörper."/></a><p>Indien hat ein Scramjet-Triebwerk 20 Minuten lang befeuert. China hat Hyperschallraketen längst im Dienst. Was das für die Atom-Abschreckung heißt.</p></section>]]></content>
-        <published>2026-12-06T11:00:00.000Z</published>
     </entry>
 </feed>
