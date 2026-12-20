@@ -12,7 +12,7 @@
 	<atom:link href="https://news.antiwar.com/feed/?paged=2" rel="self" type="application/rss+xml" />
 	<link>https://news.antiwar.com</link>
 	<description>Original and up-to-date news</description>
-	<lastBuildDate>Thu, 17 Dec 2026 18:56:15 +0000</lastBuildDate>
+	<lastBuildDate>Thu, 17 Dec 2026 20:13:48 +0000</lastBuildDate>
 	<language>en-US</language>
 	<sy:updatePeriod>
 	hourly	</sy:updatePeriod>
@@ -20,6 +20,25 @@
 	1	</sy:updateFrequency>
 	<generator>https://wordpress.org/?v=7.2</generator>
 <site xmlns="com-wordpress:feed-additions:1">63342337</site>	<item>
+		<title>CENTCOM Chief Meets With Israel&#8217;s New Defense Minister, Who Previously Suggested Nuking Iran</title>
+		<link>https://news.antiwar.com/2026/12/17/centcom-chief-meets-with-israels-new-defense-minister-who-previously-suggested-nuking-iran/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=centcom-chief-meets-with-israels-new-defense-minister-who-previously-suggested-nuking-iran</link>
+					<comments>https://news.antiwar.com/2026/12/17/centcom-chief-meets-with-israels-new-defense-minister-who-previously-suggested-nuking-iran/#comments</comments>
+		
+		<dc:creator><![CDATA[Dave DeCamp]]></dc:creator>
+		<pubDate>Thu, 17 Dec 2026 20:13:40 +0000</pubDate>
+				<category><![CDATA[News]]></category>
+		<category><![CDATA[Iran]]></category>
+		<category><![CDATA[Israel]]></category>
+		<guid isPermaLink="false">https://news.antiwar.com/?p=178035</guid>
+
+					<description><![CDATA[Adm. Brad Cooper, the head of US Central Command, visited Israel on Thursday and met with Israel&#8217;s new defense minister, Avigdor Lieberman, who has previously suggested that Israel should use nuclear weapons against Iran. Back in 2024, Lieberman said on Israeli TV that it was &#8220;not possible anymore to stop the Iranian nuclear program with [&#8230;]]]></description>
+		
+					<wfw:commentRss>https://news.antiwar.com/2026/12/17/centcom-chief-meets-with-israels-new-defense-minister-who-previously-suggested-nuking-iran/feed/</wfw:commentRss>
+			<slash:comments>62</slash:comments>
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">178035</post-id>	</item>
+		<item>
 		<title>Israeli Forces Raid Southwest Syria, Open Fire on Farmers</title>
 		<link>https://news.antiwar.com/2026/12/17/israeli-forces-raid-southwest-syria-open-fire-on-farmers/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=israeli-forces-raid-southwest-syria-open-fire-on-farmers</link>
 					<comments>https://news.antiwar.com/2026/12/17/israeli-forces-raid-southwest-syria-open-fire-on-farmers/#comments</comments>
@@ -189,24 +208,5 @@
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">177984</post-id>	</item>
-		<item>
-		<title>Saudi Airstrike on Bedouin Tents in Yemen Kills 15 Civilians, Including Nine Children: Health Ministry</title>
-		<link>https://news.antiwar.com/2026/12/16/saudi-airstrike-on-bedouin-tents-in-yemen-kills-15-civilians-including-nine-children-health-ministry/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=saudi-airstrike-on-bedouin-tents-in-yemen-kills-15-civilians-including-nine-children-health-ministry</link>
-					<comments>https://news.antiwar.com/2026/12/16/saudi-airstrike-on-bedouin-tents-in-yemen-kills-15-civilians-including-nine-children-health-ministry/#comments</comments>
-		
-		<dc:creator><![CDATA[Dave DeCamp]]></dc:creator>
-		<pubDate>Wed, 16 Dec 2026 16:56:06 +0000</pubDate>
-				<category><![CDATA[News]]></category>
-		<category><![CDATA[Saudi Arabia]]></category>
-		<category><![CDATA[Yemen]]></category>
-		<guid isPermaLink="false">https://news.antiwar.com/?p=177978</guid>
-
-					<description><![CDATA[A Saudi airstrike in south-central Yemen on Wednesday killed 15 civilians, including nine children and five women, according to the Sanaa-based Yemeni Health Ministry, as the US-backed bombing campaign continues to inflict massive civilian casualties. The Health Ministry said that the strike hit Bedouin tents in the Damt District of Yemen&#8217;s Al Dhale&#8217; province, near [&#8230;]]]></description>
-		
-					<wfw:commentRss>https://news.antiwar.com/2026/12/16/saudi-airstrike-on-bedouin-tents-in-yemen-kills-15-civilians-including-nine-children-health-ministry/feed/</wfw:commentRss>
-			<slash:comments>5</slash:comments>
-		
-		
-		<post-id xmlns="com-wordpress:feed-additions:1">177978</post-id>	</item>
 	</channel>
 </rss>

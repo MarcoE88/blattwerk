@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>urn:uuid:5b5c8d6d-a32f-4621-8f96-5caa114f82f7</id>
     <title/>
-    <updated>2026-12-20T15:00:00.000Z</updated>
+    <updated>2026-12-20T21:27:00.000Z</updated>
     <generator>Heise - Content</generator>
     <author>
         <name>Telepolis</name>
@@ -10,6 +10,15 @@
     </author>
     <link rel="alternate" href="https://www.telepolis.de/feed.xml"/>
     <rights>Copyright (c) Heise Medien</rights>
+    <entry>
+        <title type="html"><![CDATA[Sprengstofffabrik Barič: US-Dienste vermuten Russland hinter Explosion]]></title>
+        <id>urn:bid:5222984</id>
+        <link href="https://www.telepolis.de/article/Sprengstofffabrik-Bari-US-Dienste-vermuten-Russland-hinter-Explosion-11567400.html"/>
+        <updated>2026-12-20T21:27:00.000Z</updated>
+        <summary type="html"><![CDATA[US-Medien nennen den russischen Militärgeheimdienst als Verdächtigen. Serbiens Ermittler prüfen auch Sabotage und Lagerfehler.]]></summary>
+        <content type="html"><![CDATA[<section><a href="https://www.telepolis.de/article/Sprengstofffabrik-Bari-US-Dienste-vermuten-Russland-hinter-Explosion-11567400.html"><img src="https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/2/2/9/8/4/shutterstock_4267034333-f1a3bc999e81949d.jpeg?height=300&amp;org_if_sml=1&amp;q=75" alt="BELGRAD, SERBIEN - DEZEMBER 13, 2026, Die Folgen einer Explosion im Prva Iskra Industriekomplex in Baric, in der Nähe von Obrenovac, Serbien. Beschädigte Fabrikgebäude und die Umgebung nach dem Vorfall. Dezember 2026"/></a><p>US-Medien nennen den russischen Militärgeheimdienst als Verdächtigen. Serbiens Ermittler prüfen auch Sabotage und Lagerfehler.</p></section>]]></content>
+        <published>2026-12-20T21:27:00.000Z</published>
+    </entry>
     <entry>
         <title type="html"><![CDATA[Analoge Datenspeicherung: Langzeitarchivierung ohne Bedrohung durch Hacker]]></title>
         <id>urn:bid:5222266</id>
@@ -900,14 +909,5 @@
         <summary type="html"><![CDATA[Die 100 größten Rüstungskonzerne setzten 2025 so viel um wie nie, Europa wächst schneller als die USA. Wer das bezahlt, verrät SIPRI nicht.]]></summary>
         <content type="html"><![CDATA[<section><a href="https://www.telepolis.de/article/SIPRI-Liste-Ruestungsindustrie-mit-Rekordumsatz-Europa-waechst-am-schnellsten-11551128.html"><img src="https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/1/4/7/5/2/shutterstock_2841032369-9d1e854f0c5f5216.jpeg?height=300&amp;org_if_sml=1&amp;q=75" alt="Eine Person bedient eine Fernsteuerung einer Drohne mit Display"/></a><p>Die 100 größten Rüstungskonzerne setzten 2025 so viel um wie nie, Europa wächst schneller als die USA. Wer das bezahlt, verrät SIPRI nicht.</p></section>]]></content>
         <published>2026-12-07T07:32:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Blutwäsche gegen Metastasen? Ein Tierversuch macht etwas Hoffnung]]></title>
-        <id>urn:bid:5214539</id>
-        <link href="https://www.telepolis.de/article/Blutwaesche-gegen-Metastasen-Ein-Tierversuch-macht-etwas-Hoffnung-11550702.html"/>
-        <updated>2026-12-06T15:00:00.000Z</updated>
-        <summary type="html"><![CDATA[Ein Forschungsteam der Shanghai Jiao Tong University filtert im Tierversuch abgelöste freigesetze Tumorzellen aus dem Blut von Mäusen.]]></summary>
-        <content type="html"><![CDATA[<section><a href="https://www.telepolis.de/article/Blutwaesche-gegen-Metastasen-Ein-Tierversuch-macht-etwas-Hoffnung-11550702.html"><img src="https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/1/4/5/3/9/killa1__cropped_-afcfe263199be292.jpeg?height=300&amp;org_if_sml=1&amp;q=75" alt="Eine Krankenschwester in einer Klinik bedient eine hochkomplexe Maschine."/></a><p>Ein Forschungsteam der Shanghai Jiao Tong University filtert im Tierversuch abgelöste freigesetze Tumorzellen aus dem Blut von Mäusen.</p></section>]]></content>
-        <published>2026-12-06T15:00:00.000Z</published>
     </entry>
 </feed>

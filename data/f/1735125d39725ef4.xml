@@ -12,7 +12,7 @@
 	<atom:link href="https://news.antiwar.com/feed/?paged=3" rel="self" type="application/rss+xml" />
 	<link>https://news.antiwar.com</link>
 	<description>Original and up-to-date news</description>
-	<lastBuildDate>Wed, 16 Dec 2026 00:49:36 +0000</lastBuildDate>
+	<lastBuildDate>Wed, 16 Dec 2026 20:28:09 +0000</lastBuildDate>
 	<language>en-US</language>
 	<sy:updatePeriod>
 	hourly	</sy:updatePeriod>
@@ -20,6 +20,25 @@
 	1	</sy:updateFrequency>
 	<generator>https://wordpress.org/?v=7.2</generator>
 <site xmlns="com-wordpress:feed-additions:1">63342337</site>	<item>
+		<title>Saudi Airstrike on Bedouin Tents in Yemen Kills 15 Civilians, Including Nine Children: Health Ministry</title>
+		<link>https://news.antiwar.com/2026/12/16/saudi-airstrike-on-bedouin-tents-in-yemen-kills-15-civilians-including-nine-children-health-ministry/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=saudi-airstrike-on-bedouin-tents-in-yemen-kills-15-civilians-including-nine-children-health-ministry</link>
+					<comments>https://news.antiwar.com/2026/12/16/saudi-airstrike-on-bedouin-tents-in-yemen-kills-15-civilians-including-nine-children-health-ministry/#comments</comments>
+		
+		<dc:creator><![CDATA[Dave DeCamp]]></dc:creator>
+		<pubDate>Wed, 16 Dec 2026 16:56:06 +0000</pubDate>
+				<category><![CDATA[News]]></category>
+		<category><![CDATA[Saudi Arabia]]></category>
+		<category><![CDATA[Yemen]]></category>
+		<guid isPermaLink="false">https://news.antiwar.com/?p=177978</guid>
+
+					<description><![CDATA[A Saudi airstrike in south-central Yemen on Wednesday killed 15 civilians, including nine children and five women, according to the Sanaa-based Yemeni Health Ministry, as the US-backed bombing campaign continues to inflict massive civilian casualties. The Health Ministry said that the strike hit Bedouin tents in the Damt District of Yemen&#8217;s Al Dhale&#8217; province, near [&#8230;]]]></description>
+		
+					<wfw:commentRss>https://news.antiwar.com/2026/12/16/saudi-airstrike-on-bedouin-tents-in-yemen-kills-15-civilians-including-nine-children-health-ministry/feed/</wfw:commentRss>
+			<slash:comments>9</slash:comments>
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">177978</post-id>	</item>
+		<item>
 		<title>House Again Blocks Advancement of $1.15 Trillion NDAA</title>
 		<link>https://news.antiwar.com/2026/12/15/house-again-blocks-advancement-of-1-15-trillion-ndaa/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=house-again-blocks-advancement-of-1-15-trillion-ndaa</link>
 					<comments>https://news.antiwar.com/2026/12/15/house-again-blocks-advancement-of-1-15-trillion-ndaa/#comments</comments>
@@ -187,24 +206,5 @@
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">177918</post-id>	</item>
-		<item>
-		<title>Israeli Strikes Kill at Least Two Palestinians in Gaza as Eisenkot Continues Attacks</title>
-		<link>https://news.antiwar.com/2026/12/14/israeli-strikes-kill-at-least-two-palestinians-in-gaza-as-eisenkot-continues-attacks/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=israeli-strikes-kill-at-least-two-palestinians-in-gaza-as-eisenkot-continues-attacks</link>
-					<comments>https://news.antiwar.com/2026/12/14/israeli-strikes-kill-at-least-two-palestinians-in-gaza-as-eisenkot-continues-attacks/#comments</comments>
-		
-		<dc:creator><![CDATA[Dave DeCamp]]></dc:creator>
-		<pubDate>Mon, 14 Dec 2026 20:58:17 +0000</pubDate>
-				<category><![CDATA[News]]></category>
-		<category><![CDATA[Gaza]]></category>
-		<category><![CDATA[Israel]]></category>
-		<guid isPermaLink="false">https://news.antiwar.com/?p=177913</guid>
-
-					<description><![CDATA[Israeli strikes in Gaza killed at least two Palestinians on Monday as the Israeli military continues its constant ceasefire violations under the new Israeli government of Prime Minister Gadi Eisenkot. The Palestinian news agency WAFA reported that an Israeli airstrike hit the al-Mawasi tent camp near Rafah, southern Gaza, killing at least one person, identified [&#8230;]]]></description>
-		
-					<wfw:commentRss>https://news.antiwar.com/2026/12/14/israeli-strikes-kill-at-least-two-palestinians-in-gaza-as-eisenkot-continues-attacks/feed/</wfw:commentRss>
-			<slash:comments>14</slash:comments>
-		
-		
-		<post-id xmlns="com-wordpress:feed-additions:1">177913</post-id>	</item>
 	</channel>
 </rss>
