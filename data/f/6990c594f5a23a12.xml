@@ -28,6 +28,30 @@
 	<height>32</height>
 </image> 
 <site xmlns="com-wordpress:feed-additions:1">161910464</site>	<item>
+		<title>REVIEW: Understanding Special Operations, Interview with L. Fletcher Prouty</title>
+		<link>https://off-guardian.org/2026/12/20/review-understanding-special-operations-interview-with-l-fletcher-prouty/</link>
+					<comments>https://off-guardian.org/2026/12/20/review-understanding-special-operations-interview-with-l-fletcher-prouty/#respond</comments>
+		
+		<dc:creator><![CDATA[ADMIN TEAM]]></dc:creator>
+		<pubDate>Sun, 20 Dec 2026 04:00:30 +0000</pubDate>
+				<category><![CDATA[book reviews]]></category>
+		<category><![CDATA[Edward Curtin]]></category>
+		<category><![CDATA[latest]]></category>
+		<category><![CDATA[Allen Dulles]]></category>
+		<category><![CDATA[CIA]]></category>
+		<category><![CDATA[David Ratcliffe]]></category>
+		<category><![CDATA[Fletcher Prouty]]></category>
+		<category><![CDATA[JFK]]></category>
+		<guid isPermaLink="false">https://off-guardian.org/?p=104214</guid>
+
+					<description><![CDATA[Here is a book that few have probably heard of but which should be required reading for anyone interested in understanding the history and methods of the secret teams that control the United States government. As should be apparent, there are front and back stage operators who manage the entire political and economic apparatus. The &#8230;]]></description>
+		
+					<wfw:commentRss>https://off-guardian.org/2026/12/20/review-understanding-special-operations-interview-with-l-fletcher-prouty/feed/</wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">104214</post-id>	</item>
+		<item>
 		<title>Death to AI 2.0!</title>
 		<link>https://off-guardian.org/2026/12/19/death-to-ai-2-0/</link>
 					<comments>https://off-guardian.org/2026/12/19/death-to-ai-2-0/#comments</comments>
@@ -44,7 +68,7 @@
 					<description><![CDATA[I shudder as I hear the word “AI” uttered by terrified, innocent people on the internet, on the street, or in my neighbourhood. What could be more frightening these days than this dark, ominous figure hanging over us with glowing red eyes, sharp protruding teeth, and giant mechanical hands ready to crush our soft human &#8230;]]></description>
 		
 					<wfw:commentRss>https://off-guardian.org/2026/12/19/death-to-ai-2-0/feed/</wfw:commentRss>
-			<slash:comments>17</slash:comments>
+			<slash:comments>18</slash:comments>
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">104222</post-id>	</item>
@@ -220,26 +244,6 @@
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">104144</post-id>	</item>
-		<item>
-		<title>OffG Funding update</title>
-		<link>https://off-guardian.org/2026/12/12/offg-funding-update/</link>
-					<comments>https://off-guardian.org/2026/12/12/offg-funding-update/#comments</comments>
-		
-		<dc:creator><![CDATA[Elvira - Admin]]></dc:creator>
-		<pubDate>Sat, 12 Dec 2026 16:00:55 +0000</pubDate>
-				<category><![CDATA[Admin Post]]></category>
-		<category><![CDATA[FP Top 1]]></category>
-		<category><![CDATA[latest]]></category>
-		<category><![CDATA[OffG]]></category>
-		<guid isPermaLink="false">https://off-guardian.org/?p=104145</guid>
-
-					<description><![CDATA[Hi all. As promised here is an update on our progress in avoiding a paywall next year. The response has been amazing  and right now I can say that if every month was as good as the last few weeks (since Nov 29) we&#8217;d have no need for a paywall. Of course that&#8217;s a big &#8230;]]></description>
-		
-					<wfw:commentRss>https://off-guardian.org/2026/12/12/offg-funding-update/feed/</wfw:commentRss>
-			<slash:comments>9</slash:comments>
-		
-		
-		<post-id xmlns="com-wordpress:feed-additions:1">104145</post-id>	</item>
 	</channel>
 </rss>
 
@@ -248,5 +252,5 @@ Performance optimized by W3 Total Cache. Learn more: https://www.boldgrid.com/w3
 
 Page Caching using Disk: Enhanced (Response sets a cookie or cart token) 
 
-Served from: off-guardian.org @ 2026-12-20 03:39:39 by W3 Total Cache
+Served from: off-guardian.org @ 2026-12-20 04:39:19 by W3 Total Cache
 -->

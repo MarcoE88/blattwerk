@@ -12,7 +12,7 @@
 	<atom:link href="https://off-guardian.org/feed/?paged=2" rel="self" type="application/rss+xml" />
 	<link>https://off-guardian.org</link>
 	<description>because facts really should be sacred</description>
-	<lastBuildDate>Fri, 11 Dec 2026 14:48:32 +0000</lastBuildDate>
+	<lastBuildDate>Sat, 12 Dec 2026 16:17:32 +0000</lastBuildDate>
 	<language>en-US</language>
 	<sy:updatePeriod>
 	hourly	</sy:updatePeriod>
@@ -28,6 +28,26 @@
 	<height>32</height>
 </image> 
 <site xmlns="com-wordpress:feed-additions:1">161910464</site>	<item>
+		<title>OffG Funding update</title>
+		<link>https://off-guardian.org/2026/12/12/offg-funding-update/</link>
+					<comments>https://off-guardian.org/2026/12/12/offg-funding-update/#comments</comments>
+		
+		<dc:creator><![CDATA[Elvira - Admin]]></dc:creator>
+		<pubDate>Sat, 12 Dec 2026 16:00:55 +0000</pubDate>
+				<category><![CDATA[Admin Post]]></category>
+		<category><![CDATA[FP Top 1]]></category>
+		<category><![CDATA[latest]]></category>
+		<category><![CDATA[OffG]]></category>
+		<guid isPermaLink="false">https://off-guardian.org/?p=104145</guid>
+
+					<description><![CDATA[Hi all. As promised here is an update on our progress in avoiding a paywall next year. The response has been amazing  and right now I can say that if every month was as good as the last few weeks (since Nov 29) we&#8217;d have no need for a paywall. Of course that&#8217;s a big &#8230;]]></description>
+		
+					<wfw:commentRss>https://off-guardian.org/2026/12/12/offg-funding-update/feed/</wfw:commentRss>
+			<slash:comments>9</slash:comments>
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">104145</post-id>	</item>
+		<item>
 		<title>Too Sure</title>
 		<link>https://off-guardian.org/2026/12/12/too-sure/</link>
 					<comments>https://off-guardian.org/2026/12/12/too-sure/#comments</comments>
@@ -215,32 +235,6 @@
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">104026</post-id>	</item>
-		<item>
-		<title>The Pequod Sails Again</title>
-		<link>https://off-guardian.org/2026/12/06/the-pequod-sails-again/</link>
-					<comments>https://off-guardian.org/2026/12/06/the-pequod-sails-again/#comments</comments>
-		
-		<dc:creator><![CDATA[ADMIN TEAM]]></dc:creator>
-		<pubDate>Sun, 06 Dec 2026 04:00:28 +0000</pubDate>
-				<category><![CDATA[Arts & Entertainment]]></category>
-		<category><![CDATA[book reviews]]></category>
-		<category><![CDATA[Edward Curtin]]></category>
-		<category><![CDATA[latest]]></category>
-		<category><![CDATA[United States]]></category>
-		<category><![CDATA[Herman Melville]]></category>
-		<category><![CDATA[history]]></category>
-		<category><![CDATA[literature]]></category>
-		<category><![CDATA[Moby Dick]]></category>
-		<category><![CDATA[William James]]></category>
-		<guid isPermaLink="false">https://off-guardian.org/?p=104005</guid>
-
-					<description><![CDATA[“O Nature, and O soul of man! How far beyond all utterances are your linked analogies! Not the smallest atom stirs or lives on matter, but has its cunning duplicate in mind.” Ahab, Moby Dick A few weeks ago, I was looking for another book in my bookcase when I saw Moby Dick and pulled &#8230;]]></description>
-		
-					<wfw:commentRss>https://off-guardian.org/2026/12/06/the-pequod-sails-again/feed/</wfw:commentRss>
-			<slash:comments>30</slash:comments>
-		
-		
-		<post-id xmlns="com-wordpress:feed-additions:1">104005</post-id>	</item>
 	</channel>
 </rss>
 
@@ -249,5 +243,5 @@ Performance optimized by W3 Total Cache. Learn more: https://www.boldgrid.com/w3
 
 Page Caching using Disk: Enhanced (Requested URI contains query) 
 
-Served from: off-guardian.org @ 2026-12-20 03:39:43 by W3 Total Cache
+Served from: off-guardian.org @ 2026-12-20 04:39:23 by W3 Total Cache
 -->
