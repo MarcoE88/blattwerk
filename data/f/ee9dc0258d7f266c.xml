@@ -15,7 +15,7 @@ xmlns:rawvoice="https://blubrry.com/developer/rawvoice-rss/"
 	<atom:link href="https://libertarianinstitute.org/feed/" rel="self" type="application/rss+xml" />
 	<link>https://libertarianinstitute.org</link>
 	<description>Whatever it is, we&#039;re against it.</description>
-	<lastBuildDate>Sun, 20 Dec 2026 20:26:36 +0000</lastBuildDate>
+	<lastBuildDate>Sun, 20 Dec 2026 22:58:45 +0000</lastBuildDate>
 	<language>en-US</language>
 	<sy:updatePeriod>
 	hourly	</sy:updatePeriod>
@@ -54,6 +54,81 @@ xmlns:rawvoice="https://blubrry.com/developer/rawvoice-rss/"
 	<itunes:category text="News" />
 	<podcast:podping usesPodping="true" />
 	<item>
+		<title>Congress Approves FISA Extension Without Warrant Requirement</title>
+		<link>https://libertarianinstitute.org/news/congress-approves-fisa-extension-without-warrant-requirement/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=congress-approves-fisa-extension-without-warrant-requirement</link>
+		
+		<dc:creator><![CDATA[Veronika Kyrylenko]]></dc:creator>
+		<pubDate>Sun, 20 Dec 2026 22:58:45 +0000</pubDate>
+				<category><![CDATA[News]]></category>
+		<guid isPermaLink="false">https://libertarianinstitute.org/?p=309408</guid>
+
+					<description><![CDATA[The U.S. Senate voted early Sunday to revive one of Washington’s most controversial surveillance authorities without imposing a general warrant requirement for searches of Americans’ private communications. The Senate approved the measure by a vote of 73 to 25, following Wednesday’s bipartisan House vote of 333 to 88. The legislation now heads to President Donald [&#8230;]]]></description>
+										<content:encoded><![CDATA[<p><span style="font-weight: 400;">The U.S. Senate voted early Sunday to revive one of Washington’s most controversial surveillance authorities without imposing a general warrant requirement for searches of Americans’ private communications.</span></p>
+<p><span style="font-weight: 400;">The Senate </span><a href="https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00339.htm"><span style="font-weight: 400;">approved</span></a><span style="font-weight: 400;"> the measure by a vote of 73 to 25, following Wednesday’s bipartisan </span><a href="https://clerk.house.gov/votes/2026365"><span style="font-weight: 400;">House vote</span></a><span style="font-weight: 400;"> of 333 to 88. The legislation now heads to President Donald Trump for his signature. </span></p>
+<p><span style="font-weight: 400;">If enacted and its conditions are met, </span><a href="https://docs.house.gov/billsthisweek/20261214/S1353_SUS_xml.pdf"><span style="font-weight: 400;">the bill</span></a><span style="font-weight: 400;"> would renew Section 702 of the Foreign Intelligence Surveillance Act (FISA) through June 17, 2027.</span></p>
+<p><b>A Conditional Extension</b></p>
+<p><span style="font-weight: 400;">Section 702 formally expired on June 12 after Congress failed to agree on its reauthorization. Intelligence collection nevertheless continued under existing court certifications valid until March 17, 2027.</span></p>
+<p><span style="font-weight: 400;">Despite pressure from the Trump administration to secure a longer renewal before Republicans relinquish control of Congress, lawmakers agreed to extend the authority for just three months beyond that date.</span></p>
+<p><span style="font-weight: 400;">Under Section 2 of the bill, the administration must fulfill two disclosure requirements within 45 days of enactment for the surveillance extension to take effect.</span></p>
+<p><span style="font-weight: 400;">First, the director of national intelligence must conduct a declassification review and release a March 17, 2026, Foreign Intelligence Surveillance Court (FISC) opinion reportedly documenting surveillance abuses.</span></p>
+<p><span style="font-weight: 400;">During Wednesday’s House debate, Representative Pramila Jayapal (D-WA) </span><a href="https://www.govinfo.gov/content/pkg/CREC-2026-12-16/html/CREC-2026-12-16-pt1-PgH7500.htm"><span style="font-weight: 400;">said</span></a><span style="font-weight: 400;"> the opinion criticized the government for “major compliance violations involving how agencies search and process Americans’ data.” </span></p>
+<p><span style="font-weight: 400;">Second, the Treasury Department must provide congressional committees with a full, unredacted accounting of the Judgment Fund, which pays settlements and judgments against the federal government. Democrats have challenged the administration’s use of the fund to compensate Trump allies.</span></p>
+<p><span style="font-weight: 400;">The director of national intelligence must also certify compliance with these conditions before the extension takes effect.</span></p>
+<p><span style="font-weight: 400;">Significantly, the bill prevents intelligence agencies from relying on existing court certifications to continue collecting information under Section 702 beyond June 17 without further congressional action. </span></p>
+<p><b>Fourth Amendment Protections Deferred</b></p>
+<p><span style="font-weight: 400;">Both support for warrantless surveillance and opposition to it cut across party lines. Republican Senators Rand Paul (R-KY), Mike Lee (R-UT), and Cynthia Lummis (R-WY) joined Senator Ron Wyden (D-OR) and other lawmakers in </span><a href="https://www.senate.gov/legislative/LIS/roll_call_votes/vote1192/vote_119_2_00339.htm"><span style="font-weight: 400;">voting against</span></a><span style="font-weight: 400;"> Sunday’s extension.</span></p>
+<p><span style="font-weight: 400;">Earlier this month, 46 representatives signed a </span><a href="https://jayapal.house.gov/2026/12/07/jayapal-biggs-lofgren-davidson-urge-leadership-against-last-minute-fisa-authorization/"><span style="font-weight: 400;">bipartisan letter</span></a><span style="font-weight: 400;"> opposing the reauthorization of Section 702 through must-pass legislation without meaningful safeguards.</span></p>
+<p><span style="font-weight: 400;">The lawmakers noted that the surveillance authority had been exploited “to spy on American journalists, protesters, politicians, and members of Congress.”</span></p>
+<p><span style="font-weight: 400;">Yet the congressional majority once again declined to impose a general warrant requirement.</span></p>
+<p><span style="font-weight: 400;">House Speaker-designate Hakeem Jeffries (D-NY) and incoming Judiciary and Intelligence Committee chairs Jamie Raskin (D-MD) and Jim Himes (D-CT) </span><a href="https://democrats-intelligence.house.gov/news/documentsingle.aspx?DocumentID=1533"><span style="font-weight: 400;">pledged</span></a><span style="font-weight: 400;"> Wednesday to pursue “significant and long overdue structural reforms” next year. However, their own voting records give ample reason for skepticism.  In April 2024, all three Democrats </span><a href="https://clerk.house.gov/Votes/2024114"><span style="font-weight: 400;">voted against</span></a><span style="font-weight: 400;"> an amendment establishing a general warrant requirement before </span><a href="https://clerk.house.gov/Votes/2024119"><span style="font-weight: 400;">voting to reauthorize</span></a><span style="font-weight: 400;"> Section 702.</span></p>
+<p><span style="font-weight: 400;">While the release of the classified court opinion may expose further abuses, Congress already has ample evidence of the dangers of warrantless surveillance. Still, the debate remains focused on regulating an authority that the government should never have possessed. Rather than dismantling the surveillance apparatus, lawmakers continue to legitimize its existence through promises of reform.</span></p>
+]]></content:encoded>
+					
+		
+		
+			</item>
+		<item>
+		<title>Oklahoma Sues DOJ for Epstein Files, Launches Criminal Investigation</title>
+		<link>https://libertarianinstitute.org/news/oklahoma-sues-doj-for-epstein-files-launches-criminal-investigation/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=oklahoma-sues-doj-for-epstein-files-launches-criminal-investigation</link>
+		
+		<dc:creator><![CDATA[Veronika Kyrylenko]]></dc:creator>
+		<pubDate>Sun, 20 Dec 2026 22:46:29 +0000</pubDate>
+				<category><![CDATA[News]]></category>
+		<guid isPermaLink="false">https://libertarianinstitute.org/?p=309405</guid>
+
+					<description><![CDATA[Oklahoma has become the first state to sue the Department of Justice (DOJ) under the newly enacted Epstein Files Transparency Act II. On Friday, Republican Attorney General Gentner Drummond filed a federal lawsuit seeking the release of unlawfully withheld records and announced a criminal investigation into alleged Epstein-related crimes against Oklahoma women, including a possible [&#8230;]]]></description>
+										<content:encoded><![CDATA[<p><span style="font-weight: 400;">Oklahoma has become the first state to sue the Department of Justice (DOJ) under the newly enacted </span><a href="https://www.congress.gov/bill/119th-congress/house-bill/9694/text/ih"><span style="font-weight: 400;">Epstein Files Transparency Act II</span></a><span style="font-weight: 400;">. On Friday, Republican Attorney General Gentner Drummond filed a federal lawsuit seeking the release of unlawfully withheld records and announced a criminal investigation into alleged Epstein-related crimes against Oklahoma women, including a possible murder. </span></p>
+<p><span style="font-weight: 400;">The lawsuit came a day after Congress overwhelmingly overrode President Donald Trump’s veto of the legislation, which empowers state prosecutors and Epstein survivors to challenge the DOJ’s withholding of records in federal court.</span></p>
+<p><b>Allegations of Rape and Murder</b></p>
+<p><a href="https://oklahoma.gov/content/dam/ok/en/oag/news-documents/2026/december/Drummond%20v%20Blanche%20-%20Complaint_filed.pdf"><span style="font-weight: 400;">The 18-page complaint</span></a><span style="font-weight: 400;">, filed in the US District Court for the Northern District of Oklahoma, identifies several investigative leads contained in previously released Epstein records.</span></p>
+<p><span style="font-weight: 400;">One concerns a tip the FBI received on October 27, 2020. The caller reported that a woman had told him in December 1999 that Jeffrey Epstein and another individual had raped her. While the complaint does not name the second individual, the underlying FBI document (</span><a href="https://htv-prod-media.s3.amazonaws.com/files/fbi-file-that-mentions-oklahoma-694b2b157f7e4.pdf"><span style="font-weight: 400;">EFTA00020517</span></a><span style="font-weight: 400;">) explicitly records the allegation that “Donald J. Trump had raped her along with Jeffrey Epstein.”</span></p>
+<p><span style="font-weight: 400;">When the caller encouraged the woman to contact police, she allegedly responded, “I can’t they will kill me.” On Christmas Day, however, she told him that she had reported the assault. </span></p>
+<p><span style="font-weight: 400;">On January 10, 2000, the caller learned that the woman had been found dead of a gunshot wound in Kiefer, Oklahoma. Per the complaint, “He reported that officers on the scene stated that the death could not have been a suicide and that the death was nonetheless ruled a suicide. He reported his belief that the death was a murder connected to Ghislaine Maxwell.”</span></p>
+<p><span style="font-weight: 400;">The DOJ redacted the identities of the woman, the caller, and another potential witness. When it published the document last December, the department </span><a href="https://x.com/TheJusticeDept/status/2003442658643988641"><span style="font-weight: 400;">dismissed</span></a><span style="font-weight: 400;"> allegations against Trump as “unfounded and false.” </span></p>
+<p><span style="font-weight: 400;">Oklahoma does not assert the veracity of the allegations. Rather, it argues that federal authorities are depriving state investigators of the information necessary to independently establish the facts. Oklahoma has no statute of limitations for murder.</span></p>
+<p><span style="font-weight: 400;">The complaint also references a 2019 FBI report concerning a woman allegedly recruited from Oklahoma under the pretense of a modeling job and subsequently auctioned at a party in the Hamptons attended by Epstein. Another FBI report concerns an Oklahoma City resident who alleged that Epstein raped her when she was 19. </span></p>
+<p><span style="font-weight: 400;">“Oklahoma cannot corroborate or refute any of these reports without the records the Department is withholding,” reads the lawsuit.</span></p>
+<p><b>Compelling Disclosure</b></p>
+<p><span style="font-weight: 400;">The original Epstein Files Transparency Act required the DOJ to release covered records by December 19, 2025.</span></p>
+<p><span style="font-weight: 400;">In a </span><a href="https://www.justice.gov/opa/media/1426091/dl"><span style="font-weight: 400;">January 30 letter</span></a><span style="font-weight: 400;"> to Congress, the department declared that its latest release “marks the Department’s compliance with its production obligations under the Act.”</span></p>
+<p><span style="font-weight: 400;">Yet, of more than six million pages identified as potentially responsive, the DOJ had released nearly 3.5 million by January 30. Besides excluding records it deemed duplicative, the department acknowledged that “approximately 200,000 pages have been redacted or withheld based on various privileges.”</span></p>
+<p><span style="font-weight: 400;">The newly enacted legislation expressly restricts the invocation of such privileges. Oklahoma also challenges the exclusion of duplicate records, arguing that “the Act contains no such exception.”</span></p>
+<p><span style="font-weight: 400;">The state is asking the court to declare the DOJ in violation of federal law, require it to identify withheld or redacted records within 14 days, and compel the release of all unlawfully withheld material within 30 days.</span></p>
+<p><span style="font-weight: 400;">Separately, Drummond has requested unredacted records concerning Oklahoma and its residents, seeking a response by December 31.</span></p>
+<p><b>Federal Resistance</b></p>
+<p><span style="font-weight: 400;">As the Libertarian Institute previously </span><a href="https://libertarianinstitute.org/news/trump-vetoes-epstein-transparency-bill-calls-it-unconstitutional/"><span style="font-weight: 400;">reported</span></a><span style="font-weight: 400;">, Trump argued that the legislation unconstitutionally empowered state prosecutors and diverted federal resources from fighting crime.</span></p>
+<p><span style="font-weight: 400;">Oklahoma’s lawsuit illustrates the perverse nature of the latter argument. Federal secrecy may itself be obstructing criminal investigations.</span></p>
+<p><span style="font-weight: 400;">In August, New Mexico Attorney General Raúl Torrez </span><a href="https://nmdoj.gov/press-release/new-mexico-sues-doj-for-blocking-access-to-unredacted-epstein-investigative-files-in-zorro-ranch-criminal-probe/"><span style="font-weight: 400;">filed</span></a><span style="font-weight: 400;"> a similar lawsuit seeking unredacted records for his investigation into alleged crimes at Epstein’s Zorro Ranch.</span></p>
+<p><span style="font-weight: 400;">“Their delay is actively hurting our criminal investigation and delaying justice Epstein survivors deserve,” Torrez said.</span></p>
+<p><span style="font-weight: 400;">Drummond told </span><a href="https://www.reuters.com/legal/government/republican-led-state-becomes-first-sue-doj-over-epstein-after-trump-veto-2026-12-18/"><span style="font-weight: 400;">Reuters</span></a><span style="font-weight: 400;"> on Friday that he hoped other state attorneys general would follow his example.</span></p>
+<p><span style="font-weight: 400;">“There are almost certainly very powerful men that have been protected by the failure to release documents,” he said.</span></p>
+<p><span style="font-weight: 400;">Independent state investigations could break Washington’s monopoly over the Epstein records and expose not only Epstein’s accomplices but also government officials who may have enabled or protected them.</span></p>
+]]></content:encoded>
+					
+		
+		
+			</item>
+		<item>
 		<title>Trump Expects to Meet with Kim in 2027</title>
 		<link>https://libertarianinstitute.org/news/trump-expects-to-meet-with-kim-in-2027/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=trump-expects-to-meet-with-kim-in-2027</link>
 		
@@ -2970,51 +3045,6 @@ xmlns:rawvoice="https://blubrry.com/developer/rawvoice-rss/"
 <p><span style="font-weight: 400;">The Israeli Prime Minister’s office </span><a href="https://www.axios.com/2026/11/29/israel-approves-deployment-gaza-international-force"><span style="font-weight: 400;">said</span></a><span style="font-weight: 400;"> on Sunday that it would allow the initial group of ISF soldiers to deploy to Gaza. Israel agreed to allow the creation of the ISF and its deployment in an October 2025 ceasefire deal brokered by President Donald Trump. The agreement also created the Board of Peace.</span></p>
 <p><span style="font-weight: 400;">Under the truce, Hamas agreed to release all Israeli hostages, living and deceased, a process the group completed. Israel agreed to gradually withdraw from Gaza and allow a minimum amount of aid to enter the Strip. Israel has failed to live up to its commitments by restricting aid deliveries and expanding its control over Gaza. </span></p>
 <p><span style="font-weight: 400;">Axios reports that Israel decided to allow the initial ISF deployment into Gaza after significant pressure from the US. The Israeli security cabinet approved the ISF deployment in July, but it was quickly suspended. The security cabinet voted to approve the ISF deployment again on Sunday. </span></p>
-]]></content:encoded>
-					
-		
-		
-			</item>
-		<item>
-		<title>Iran Says It Seized Starlink Systems that Were Sent to Dissidents</title>
-		<link>https://libertarianinstitute.org/news/iran-says-it-seized-starlink-systems-that-were-sent-to-dissidents/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=iran-says-it-seized-starlink-systems-that-were-sent-to-dissidents</link>
-		
-		<dc:creator><![CDATA[Kyle Anzalone]]></dc:creator>
-		<pubDate>Tue, 01 Dec 2026 20:06:37 +0000</pubDate>
-				<category><![CDATA[News]]></category>
-		<guid isPermaLink="false">https://libertarianinstitute.org/?p=309038</guid>
-
-					<description><![CDATA[An Iranian spokesman said that Iran seized Starlink terminals that the US provided to Iranians in opposition to the government. The remarks were made in response to a report that Tehran used Starlink terminals as part of its military operations to attack US forces.  “The initial objective behind sending the equipment was to foment sedition; [&#8230;]]]></description>
-										<content:encoded><![CDATA[<p><span style="font-weight: 400;">An Iranian spokesman said that Iran seized Starlink terminals that the US provided to Iranians in opposition to the government. The remarks were made in response to a report that Tehran used Starlink terminals as part of its military operations to attack US forces. </span></p>
-<p><span style="font-weight: 400;">“The initial objective behind sending the equipment was to foment sedition; however, it ended up as legitimate spoils,” Foreign Ministry spokesman Esmaeil Baqaei </span><a href="https://archive.is/vIuDW"><span style="font-weight: 400;">said on Monday</span></a><span style="font-weight: 400;"> when he was asked about the Washington Post report. On Sunday, the Post reported speaking with Four SpaceX officials who said Iran had used Starlink systems to conduct attacks on US troops in the region. </span></p>
-<p><span style="font-weight: 400;">Prior to the start of the ongoing US-Israeli war against Iran, the Islamic Republic was experiencing large-scale protests. The US and Israel backed the protesters. In February, the Wall Street Journal </span><a href="https://www.wsj.com/world/middle-east/u-s-smuggled-thousands-of-starlink-terminals-into-iran-after-protest-crackdown-69a8c74f"><span style="font-weight: 400;">reported</span></a><span style="font-weight: 400;"> that the US had smuggled as many as 6,000 Starlink terminals to the Iranian protesters. Some of the protests turned into riots with widespread arson and killing of security forces. </span></p>
-<p><span style="font-weight: 400;">The Iranian spokesman added that Iran can do whatever it wants with the Starlink terminals, but stopped short of confirming the Washington Post’s reporting. “As for how you will use your lawful spoils … it is up to the one who acquired them to decide how to benefit from them,” Baqaei said. </span></p>
-<p><span style="font-weight: 400;">SpaceX responded to the Washington Post’s reporting by calling it “patently false.” “To be clear, we have no evidence either internally or from the Pentagon that Starlink was used by Iranian forces. Because it never happened,” the company led by Elon Musk said. The Pentagon also said it had no knowledge of Iran using Starlink. </span></p>
-<p><span style="font-weight: 400;">However, President Donald Trump was open to the possibility that Iran did use Starlink on its drones. “It’s possible that they would, yeah,” he said on Sunday.</span></p>
-]]></content:encoded>
-					
-		
-		
-			</item>
-		<item>
-		<title>Trump: US Not Seeking Agreement With Iran in ‘Any Way, Shape, or Form’</title>
-		<link>https://libertarianinstitute.org/news/trump-us-not-seeking-agreement-with-iran-in-any-way-shape-or-form/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=trump-us-not-seeking-agreement-with-iran-in-any-way-shape-or-form</link>
-		
-		<dc:creator><![CDATA[Kyle Anzalone]]></dc:creator>
-		<pubDate>Tue, 01 Dec 2026 19:56:40 +0000</pubDate>
-				<category><![CDATA[News]]></category>
-		<guid isPermaLink="false">https://libertarianinstitute.org/?p=309035</guid>
-
-					<description><![CDATA[President Donald Trump says he is no longer seeking a negotiated settlement with Iran to end the war. Talks between Tehran and Washington have stalled since Trump declared the Memorandum of Understanding (MOU) “dead” in July.  &#8220;We don&#8217;t think we need an agreement any longer. If ​they haven&#8217;t lived up to what ​they were supposed [&#8230;]]]></description>
-										<content:encoded><![CDATA[<p><span style="font-weight: 400;">President Donald Trump says he is no longer seeking a negotiated settlement with Iran to end the war. Talks between Tehran and Washington have stalled since Trump declared the Memorandum of Understanding (MOU) “dead” in July. </span></p>
-<p><span style="font-weight: 400;">&#8220;We don&#8217;t think we need an agreement any longer. If ​they haven&#8217;t lived up to what ​they were supposed to be doing, so ⁠I, I was, I&#8217;m very cognizant of ​them. I know them well. We&#8217;re not looking ​for an agreement in any way, shape, or form,&#8221; </span><a href="https://www.reuters.com/markets/commodities/trump-says-us-is-not-looking-an-agreement-with-iran-2026-12-01/"><span style="font-weight: 400;">Trump said on</span></a><span style="font-weight: 400;"> Tuesday. The statement comes as the war against Iran enters its tenth month. </span></p>
-<p><span style="font-weight: 400;">Trump made the statement while speaking alongside Azerbaijani President Ilham Aliyev, who called for a negotiated settlement to the war. Azerbaijan borders Iran to the north, and ethnic Azeris make up about a fifth of the Iranian population. </span></p>
-<p><span style="font-weight: 400;">The war started in February with a surprise attack by the US and Israel as Washington and Tehran were involved in negotiations to establish a new nuclear agreement. Trump has offered myriad reasons for the war, including Tehran’s alleged nuclear weapons program, Iran’s crackdown on dissidents, regime change, and forcing the Islamic Republic to cut ties with its allies in the region. </span></p>
-<p><span style="font-weight: 400;">In his remarks on Tuesday, Trump said that regime change was no longer a goal of the war, but he also did not oppose a change in Iranian leadership. </span></p>
-<p><span style="font-weight: 400;">Last month, Trump announced he was no longer seeking an agreement with Iran and was pulling Vice President JD Vance off the diplomatic team. In June, Vance led the American delegation in the negotiations that led to the MOU. </span></p>
-<p><span style="font-weight: 400;">The MOU provided a pathway to reopen the Strait of Hormuz, end the war, and allow for the US and Iran to negotiate a new nuclear agreement. However, a key condition of the MOU was for the US to force Israel to extend the ceasefire to Lebanon, which Tel Aviv has refused. </span></p>
-<p><span style="font-weight: 400;">While Qatar and Pakistan continue to relay messages between the US and Iran, the exchanges do not appear to be producing any progress toward an agreement. On Sunday, Iranian Foreign Minister Abbas Araghchi said there have been no new developments in negotiations. </span></p>
-<p><span style="font-weight: 400;">Rather than negotiating a settlement to the war, Trump is hoping that the blockade and sanctions will cause intense economic suffering in Iran that will force Tehran to capitulate to his demands. </span></p>
 ]]></content:encoded>
 					
 		
