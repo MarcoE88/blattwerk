@@ -12,7 +12,7 @@
 	<atom:link href="https://off-guardian.org/feed/" rel="self" type="application/rss+xml" />
 	<link>https://off-guardian.org</link>
 	<description>because facts really should be sacred</description>
-	<lastBuildDate>Sat, 19 Dec 2026 16:12:13 +0000</lastBuildDate>
+	<lastBuildDate>Sun, 20 Dec 2026 09:26:13 +0000</lastBuildDate>
 	<language>en-US</language>
 	<sy:updatePeriod>
 	hourly	</sy:updatePeriod>
@@ -58,7 +58,8 @@
 		
 		<dc:creator><![CDATA[ADMIN TEAM]]></dc:creator>
 		<pubDate>Sat, 19 Dec 2026 16:00:50 +0000</pubDate>
-				<category><![CDATA[latest]]></category>
+				<category><![CDATA[FP Top 2]]></category>
+		<category><![CDATA[latest]]></category>
 		<category><![CDATA[opinion]]></category>
 		<category><![CDATA[Todd Hayen]]></category>
 		<category><![CDATA[AI]]></category>
@@ -68,7 +69,7 @@
 					<description><![CDATA[I shudder as I hear the word “AI” uttered by terrified, innocent people on the internet, on the street, or in my neighbourhood. What could be more frightening these days than this dark, ominous figure hanging over us with glowing red eyes, sharp protruding teeth, and giant mechanical hands ready to crush our soft human &#8230;]]></description>
 		
 					<wfw:commentRss>https://off-guardian.org/2026/12/19/death-to-ai-2-0/feed/</wfw:commentRss>
-			<slash:comments>25</slash:comments>
+			<slash:comments>28</slash:comments>
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">104222</post-id>	</item>
@@ -252,5 +253,5 @@ Performance optimized by W3 Total Cache. Learn more: https://www.boldgrid.com/w3
 
 Page Caching using Disk: Enhanced (Response sets a cookie or cart token) 
 
-Served from: off-guardian.org @ 2026-12-20 08:41:27 by W3 Total Cache
+Served from: off-guardian.org @ 2026-12-20 09:34:44 by W3 Total Cache
 -->
