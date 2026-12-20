@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>urn:uuid:5b5c8d6d-a32f-4621-8f96-5caa114f82f7</id>
     <title/>
-    <updated>2026-12-20T13:00:00.000Z</updated>
+    <updated>2026-12-20T15:00:00.000Z</updated>
     <generator>Heise - Content</generator>
     <author>
         <name>Telepolis</name>
@@ -10,6 +10,15 @@
     </author>
     <link rel="alternate" href="https://www.telepolis.de/feed.xml"/>
     <rights>Copyright (c) Heise Medien</rights>
+    <entry>
+        <title type="html"><![CDATA[Analoge Datenspeicherung: Langzeitarchivierung ohne Bedrohung durch Hacker]]></title>
+        <id>urn:bid:5222266</id>
+        <link href="https://www.telepolis.de/article/Analoge-Datenspeicherung-Langzeitarchivierung-ohne-Bedrohung-durch-Hacker-11565970.html"/>
+        <updated>2026-12-20T15:00:00.000Z</updated>
+        <summary type="html"><![CDATA[Immer mehr digitale Speichermedien werden für KI benötigt und Hacker gefährden die Langzeit-Datensicherung. Kommt jetzt die Rückkehr des Mikrofilms?]]></summary>
+        <content type="html"><![CDATA[<section><a href="https://www.telepolis.de/article/Analoge-Datenspeicherung-Langzeitarchivierung-ohne-Bedrohung-durch-Hacker-11565970.html"><img src="https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/2/2/2/6/6/Barbarastollen_jm02803_cropped_-326a9e4a97cc7318.jpeg?height=300&amp;org_if_sml=1&amp;q=75" alt="Bergwerksstollen, an dessen Ende eine modernes Archiv zu erkennen ist."/></a><p>Immer mehr digitale Speichermedien werden für KI benötigt und Hacker gefährden die Langzeit-Datensicherung. Kommt jetzt die Rückkehr des Mikrofilms?</p></section>]]></content>
+        <published>2026-12-20T15:00:00.000Z</published>
+    </entry>
     <entry>
         <title type="html"><![CDATA[CO2: Fossile Emissionen sinken – 2026 dennoch mit neuem globalem Rekord]]></title>
         <id>urn:bid:5222508</id>
@@ -900,14 +909,5 @@
         <summary type="html"><![CDATA[Ein Forschungsteam der Shanghai Jiao Tong University filtert im Tierversuch abgelöste freigesetze Tumorzellen aus dem Blut von Mäusen.]]></summary>
         <content type="html"><![CDATA[<section><a href="https://www.telepolis.de/article/Blutwaesche-gegen-Metastasen-Ein-Tierversuch-macht-etwas-Hoffnung-11550702.html"><img src="https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/1/4/5/3/9/killa1__cropped_-afcfe263199be292.jpeg?height=300&amp;org_if_sml=1&amp;q=75" alt="Eine Krankenschwester in einer Klinik bedient eine hochkomplexe Maschine."/></a><p>Ein Forschungsteam der Shanghai Jiao Tong University filtert im Tierversuch abgelöste freigesetze Tumorzellen aus dem Blut von Mäusen.</p></section>]]></content>
         <published>2026-12-06T15:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Nato geht unter die Erde: Bunker werden gegen Russland wieder entscheidend]]></title>
-        <id>urn:bid:5212065</id>
-        <link href="https://www.telepolis.de/article/Nato-geht-unter-die-Erde-Bunker-werden-gegen-Russland-wieder-entscheidend-11545809.html"/>
-        <updated>2026-12-06T13:00:00.000Z</updated>
-        <summary type="html"><![CDATA[In London übte die Nato 20 Meter unterm Trafalgar Square. Finnland baut Bunkersysteme. Ohne sorgfältige Planung drohen Schutzräume zu Todesfallen zu werden.]]></summary>
-        <content type="html"><![CDATA[<section><a href="https://www.telepolis.de/article/Nato-geht-unter-die-Erde-Bunker-werden-gegen-Russland-wieder-entscheidend-11545809.html"><img src="https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/1/2/0/6/5/bunker2-575d099b3ab97c92.jpeg?height=300&amp;org_if_sml=1&amp;q=75" alt="Nato-Flagge vor Treppen in den Untergrund und Bombe"/></a><p>In London übte die Nato 20 Meter unterm Trafalgar Square. Finnland baut Bunkersysteme. Ohne sorgfältige Planung drohen Schutzräume zu Todesfallen zu werden.</p></section>]]></content>
-        <published>2026-12-06T13:00:00.000Z</published>
     </entry>
 </feed>
