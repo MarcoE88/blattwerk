@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>urn:uuid:5b5c8d6d-a32f-4621-8f96-5caa114f82f7</id>
     <title/>
-    <updated>2026-12-20T07:00:00.000Z</updated>
+    <updated>2026-12-20T11:00:00.000Z</updated>
     <generator>Heise - Content</generator>
     <author>
         <name>Telepolis</name>
@@ -10,6 +10,24 @@
     </author>
     <link rel="alternate" href="https://www.telepolis.de/feed.xml"/>
     <rights>Copyright (c) Heise Medien</rights>
+    <entry>
+        <title type="html"><![CDATA[Warren Buffett oder die Kunst, sich Dummheiten zu leisten]]></title>
+        <id>urn:bid:5222717</id>
+        <link href="https://www.telepolis.de/article/Warren-Buffett-oder-die-Kunst-sich-Dummheiten-zu-leisten-11566866.html"/>
+        <updated>2026-12-20T11:00:00.000Z</updated>
+        <summary type="html"><![CDATA[Die Milliardäre Warren Buffett und Charlie Munger hinterlassen einen Schatz an Lebensweisheiten. Manche davon muss man sich allerdings leisten können.]]></summary>
+        <content type="html"><![CDATA[<section><a href="https://www.telepolis.de/article/Warren-Buffett-oder-die-Kunst-sich-Dummheiten-zu-leisten-11566866.html"><img src="https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/2/2/7/1/7/Master_rathmann2-ab59ce9aa2b8242d.jpeg?height=300&amp;org_if_sml=1&amp;q=75" alt="Warren Buffett und Charlie Munger mit Shakespeare-Büste und Büchern zur Lebenskunst."/></a><p>Die Milliardäre Warren Buffett und Charlie Munger hinterlassen einen Schatz an Lebensweisheiten. Manche davon muss man sich allerdings leisten können.</p></section>]]></content>
+        <published>2026-12-20T11:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Qualfleisch im Festtagsbraten? Vom Leid der Puten in deutschen Mastställen]]></title>
+        <id>urn:bid:5222864</id>
+        <link href="https://www.telepolis.de/article/Qualfleisch-im-Festtagsbraten-Vom-Leid-der-Puten-in-deutschen-Maststaellen-11567160.html"/>
+        <updated>2026-12-20T10:28:00.000Z</updated>
+        <summary type="html"><![CDATA[Das Aus der Käfighaltung für Legehennen rückt näher, doch das Leid der Mastputen geht weiter. Was beim Kauf des Weihnachtsbratens zu beachten ist.]]></summary>
+        <content type="html"><![CDATA[<section><a href="https://www.telepolis.de/article/Qualfleisch-im-Festtagsbraten-Vom-Leid-der-Puten-in-deutschen-Maststaellen-11567160.html"><img src="https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/2/2/8/6/4/shutterstock_2843003105-c3c064b0f09b08f5.jpeg?height=300&amp;org_if_sml=1&amp;q=75" alt="Ein gebratenes Geflügel auf einem Teller mit Kräutern und Weintrauben."/></a><p>Das Aus der Käfighaltung für Legehennen rückt näher, doch das Leid der Mastputen geht weiter. Was beim Kauf des Weihnachtsbratens zu beachten ist.</p></section>]]></content>
+        <published>2026-12-20T10:28:00.000Z</published>
+    </entry>
     <entry>
         <title type="html"><![CDATA[Teurer Speicher: Chinas Smartphone-Markt erlebt herben Einbruch]]></title>
         <id>urn:bid:5219941</id>
@@ -891,23 +909,5 @@
         <summary type="html"><![CDATA[Indien hat ein Scramjet-Triebwerk 20 Minuten lang befeuert. China hat Hyperschallraketen längst im Dienst. Was das für die Atom-Abschreckung heißt.]]></summary>
         <content type="html"><![CDATA[<section><a href="https://www.telepolis.de/article/Hyperschallwaffen-Indien-will-Chinas-Vorsprung-verkuerzen-11550870.html"><img src="https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/1/4/6/2/3/Master_Lars_Lange-ce09317cb9abbc97.jpeg?height=300&amp;org_if_sml=1&amp;q=75" alt="Eine silberne Rakete mit goldgelber Flugspur schießt diagonal über die Silhouette Indiens, darüber fliegt ein zweiter, kleinerer Flugkörper."/></a><p>Indien hat ein Scramjet-Triebwerk 20 Minuten lang befeuert. China hat Hyperschallraketen längst im Dienst. Was das für die Atom-Abschreckung heißt.</p></section>]]></content>
         <published>2026-12-06T11:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Schweinemäster: 70 Euro Verlust pro Tier – warum das System nicht mehr trägt]]></title>
-        <id>urn:bid:5213251</id>
-        <link href="https://www.telepolis.de/article/Schweinemaester-70-Euro-Verlust-pro-Tier-warum-das-System-nicht-mehr-traegt-11548162.html"/>
-        <updated>2026-12-06T09:00:00.000Z</updated>
-        <summary type="html"><![CDATA[Billigfleisch aus Spanien, Exportstopps in China und kaum Marktmacht gegen Schlachthöfe: Warum deutsche Schweinehalter in einer Systemkrise stecken.]]></summary>
-        <content type="html"><![CDATA[<section><a href="https://www.telepolis.de/article/Schweinemaester-70-Euro-Verlust-pro-Tier-warum-das-System-nicht-mehr-traegt-11548162.html"><img src="https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/1/3/2/5/1/meatpig-sparsau-01-3a516768849a03af.jpeg?height=300&amp;org_if_sml=1&amp;q=75" alt="Sparschwein mit Linien für die Schweinefleisch Teilstücke. Euro und Euro mit rotem Segment"/></a><p>Billigfleisch aus Spanien, Exportstopps in China und kaum Marktmacht gegen Schlachthöfe: Warum deutsche Schweinehalter in einer Systemkrise stecken.</p></section>]]></content>
-        <published>2026-12-06T09:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Seltener Fund bei der Terrakotta-Armee: Rüstung aus Stahl entdeckt]]></title>
-        <id>urn:bid:5212377</id>
-        <link href="https://www.telepolis.de/article/Seltener-Fund-bei-der-Terrakotta-Armee-Ruestung-aus-Stahl-entdeckt-11546433.html"/>
-        <updated>2026-12-06T07:00:00.000Z</updated>
-        <summary type="html"><![CDATA[Im Mausoleum des ersten Kaisers von China dominieren Ton und Bronze. Doch in einem Nebengrab fanden Forscher nun einen Schuppenpanzer aus weichem Stahl.]]></summary>
-        <content type="html"><![CDATA[<section><a href="https://www.telepolis.de/article/Seltener-Fund-bei-der-Terrakotta-Armee-Ruestung-aus-Stahl-entdeckt-11546433.html"><img src="https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/1/2/3/7/7/shutterstock_2608302245-8c0d6acc6133c10d.jpeg?height=300&amp;org_if_sml=1&amp;q=75" alt="Terakotta-Krieger"/></a><p>Im Mausoleum des ersten Kaisers von China dominieren Ton und Bronze. Doch in einem Nebengrab fanden Forscher nun einen Schuppenpanzer aus weichem Stahl.</p></section>]]></content>
-        <published>2026-12-06T07:00:00.000Z</published>
     </entry>
 </feed>
