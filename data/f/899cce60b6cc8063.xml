@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>urn:uuid:5b5c8d6d-a32f-4621-8f96-5caa114f82f7</id>
     <title/>
-    <updated>2026-12-21T11:00:00.000Z</updated>
+    <updated>2026-12-21T13:00:00.000Z</updated>
     <generator>Heise - Content</generator>
     <author>
         <name>Telepolis</name>
@@ -10,6 +10,15 @@
     </author>
     <link rel="alternate" href="https://www.telepolis.de/feed.xml"/>
     <rights>Copyright (c) Heise Medien</rights>
+    <entry>
+        <title type="html"><![CDATA[Angriff auf Kuba? Warum eine US-Militäroperation unwahrscheinlich ist]]></title>
+        <id>urn:bid:5223335</id>
+        <link href="https://www.telepolis.de/article/Angriff-auf-Kuba-Warum-eine-US-Militaeroperation-unwahrscheinlich-ist-11568092.html"/>
+        <updated>2026-12-21T13:00:00.000Z</updated>
+        <summary type="html"><![CDATA[Berichte über Angriffspläne und Exilangebote an Havannas Führung häufen sich. Bei näherem Hinsehen spricht jedoch vieles gegen eine Militäraktion. Eine Analyse.]]></summary>
+        <content type="html"><![CDATA[<section><a href="https://www.telepolis.de/article/Angriff-auf-Kuba-Warum-eine-US-Militaeroperation-unwahrscheinlich-ist-11568092.html"><img src="https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/2/3/3/3/5/shutterstock_2767161427-ebaff32922031e8c.jpeg?height=300&amp;org_if_sml=1&amp;q=75" alt="Donald Trump unscharf im Hintergrund, davor eine Karte von Kuba"/></a><p>Berichte über Angriffspläne und Exilangebote an Havannas Führung häufen sich. Bei näherem Hinsehen spricht jedoch vieles gegen eine Militäraktion. Eine Analyse.</p></section>]]></content>
+        <published>2026-12-21T13:00:00.000Z</published>
+    </entry>
     <entry>
         <title type="html"><![CDATA[Hypergamie in Indien: Warum Bauern in Maharashtra keine Frau finden]]></title>
         <id>urn:bid:5222987</id>
@@ -900,14 +909,5 @@
         <summary type="html"><![CDATA[Das Publikum hat wenig Mitsprache. Eine Finanzierung aus Steuern könnte Raum für die Frage schaffen, welche Angebote wir brauchen. Ein Kommentar.]]></summary>
         <content type="html"><![CDATA[<section><a href="https://www.telepolis.de/article/ARD-und-ZDF-aus-Steuern-finanzieren-und-ueber-ihren-Auftrag-streiten-11552518.html"><img src="https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/1/5/4/6/2/coin-ard-zdf_ho-43ba8b9c191dc447.jpeg?height=300&amp;org_if_sml=1&amp;q=75" alt="Zwei Münzen mit der Aufschrift ARD und ZDF"/></a><p>Das Publikum hat wenig Mitsprache. Eine Finanzierung aus Steuern könnte Raum für die Frage schaffen, welche Angebote wir brauchen. Ein Kommentar.</p></section>]]></content>
         <published>2026-12-08T08:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Deutschland Kriegspartei? Wie der BND Zielkoordinaten für Russland liefern soll]]></title>
-        <id>urn:bid:5215069</id>
-        <link href="https://www.telepolis.de/article/Deutschland-Kriegspartei-Wie-der-BND-Zielkoordinaten-fuer-Russland-liefern-soll-11551747.html"/>
-        <updated>2026-12-07T23:00:00.000Z</updated>
-        <summary type="html"><![CDATA[Der BND bereitet offenbar vor, der Ukraine Zielkoordinaten für Angriffe auf russischem Boden zu liefern. Ein Bundestagsmandat wäre womöglich nicht nötig.]]></summary>
-        <content type="html"><![CDATA[<section><a href="https://www.telepolis.de/article/Deutschland-Kriegspartei-Wie-der-BND-Zielkoordinaten-fuer-Russland-liefern-soll-11551747.html"><img src="https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/1/5/0/6/9/shutterstock_2554088235-2e0598c35d0818d9.jpeg?height=300&amp;org_if_sml=1&amp;q=75" alt="BND-Gebäude mit Werbeplakat davor"/></a><p>Der BND bereitet offenbar vor, der Ukraine Zielkoordinaten für Angriffe auf russischem Boden zu liefern. Ein Bundestagsmandat wäre womöglich nicht nötig.</p></section>]]></content>
-        <published>2026-12-07T23:00:00.000Z</published>
     </entry>
 </feed>
