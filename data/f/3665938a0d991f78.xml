@@ -15,7 +15,7 @@ xmlns:rawvoice="https://blubrry.com/developer/rawvoice-rss/"
 	<atom:link href="https://libertarianinstitute.org/feed/?paged=2" rel="self" type="application/rss+xml" />
 	<link>https://libertarianinstitute.org</link>
 	<description>Whatever it is, we&#039;re against it.</description>
-	<lastBuildDate>Tue, 01 Dec 2026 20:06:37 +0000</lastBuildDate>
+	<lastBuildDate>Tue, 01 Dec 2026 20:16:19 +0000</lastBuildDate>
 	<language>en-US</language>
 	<sy:updatePeriod>
 	hourly	</sy:updatePeriod>
@@ -54,6 +54,29 @@ xmlns:rawvoice="https://blubrry.com/developer/rawvoice-rss/"
 	<itunes:category text="News" />
 	<podcast:podping usesPodping="true" />
 	<item>
+		<title>Report: ISF Initial Deployment to Gaza Will Seize Arms From Hamas</title>
+		<link>https://libertarianinstitute.org/news/report-isf-initial-deployment-to-gaza-will-seize-arms-from-hamas/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=report-isf-initial-deployment-to-gaza-will-seize-arms-from-hamas</link>
+		
+		<dc:creator><![CDATA[Kyle Anzalone]]></dc:creator>
+		<pubDate>Tue, 01 Dec 2026 20:16:19 +0000</pubDate>
+				<category><![CDATA[News]]></category>
+		<guid isPermaLink="false">https://libertarianinstitute.org/?p=309041</guid>
+
+					<description><![CDATA[Sources say the initial deployment of the International Stabilization Force (ISF) will focus on disarming Hamas.  Reuters reported on Monday that two sources familiar with the Board of Peace’s discussions said that the ISF troops that received approval from Israel to enter Gaza are expected to begin collecting arms from Hamas. The Board of Peace [&#8230;]]]></description>
+										<content:encoded><![CDATA[<p><span style="font-weight: 400;">Sources say the initial deployment of the International Stabilization Force (ISF) will focus on disarming Hamas. </span></p>
+<p><a href="https://www.reuters.com/world/middle-east/foreign-peacekeepers-expected-enter-gaza-soon-january-sources-say-2026-11-30/"><span style="font-weight: 400;">Reuters reported</span></a><span style="font-weight: 400;"> on Monday that two sources familiar with the Board of Peace’s discussions said that the ISF troops that received approval from Israel to enter Gaza are expected to begin collecting arms from Hamas. The Board of Peace described the ISF’s initial mission as involving security responsibilities and preparing to disarm Hamas. </span></p>
+<p><span style="font-weight: 400;">However, one of the sources said that the Board of Peace has not yet finalized the details of the mission or which countries will send troops to conduct the operation. Two Israeli sources told the outlet that soldiers from Morocco, Uganda, Burundi, Kosovo and Albania were expected to deploy into Gaza. </span></p>
+<p><span style="font-weight: 400;">Morocco, Kosovo and Albania have finalized agreements to send their troops to Gaza, while negotiations with Kazakhstan, Uganda, Burundi and other countries are still ongoing. </span></p>
+<p><span style="font-weight: 400;">The ISF could face immediate problems. While Hamas has expressed willingness to disarm, the Palestinian group has conditioned handing over its weapons on Israel abiding by the commitments it made under the ceasefire agreement reached last year. Additionally, Hamas is asking for Israel to agree to a two-week ceasefire before weapons collections begin, a condition Israel has refused to implement. </span></p>
+<p><span style="font-weight: 400;">The Israeli Prime Minister’s office </span><a href="https://www.axios.com/2026/11/29/israel-approves-deployment-gaza-international-force"><span style="font-weight: 400;">said</span></a><span style="font-weight: 400;"> on Sunday that it would allow the initial group of ISF soldiers to deploy to Gaza. Israel agreed to allow the creation of the ISF and its deployment in an October 2025 ceasefire deal brokered by President Donald Trump. The agreement also created the Board of Peace.</span></p>
+<p><span style="font-weight: 400;">Under the truce, Hamas agreed to release all Israeli hostages, living and deceased, a process the group completed. Israel agreed to gradually withdraw from Gaza and allow a minimum amount of aid to enter the Strip. Israel has failed to live up to its commitments by restricting aid deliveries and expanding its control over Gaza. </span></p>
+<p><span style="font-weight: 400;">Axios reports that Israel decided to allow the initial ISF deployment into Gaza after significant pressure from the US. The Israeli security cabinet approved the ISF deployment in July, but it was quickly suspended. The security cabinet voted to approve the ISF deployment again on Sunday. </span></p>
+]]></content:encoded>
+					
+		
+		
+			</item>
+		<item>
 		<title>Iran Says It Seized Starlink Systems that Were Sent to Dissidents</title>
 		<link>https://libertarianinstitute.org/news/iran-says-it-seized-starlink-systems-that-were-sent-to-dissidents/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=iran-says-it-seized-starlink-systems-that-were-sent-to-dissidents</link>
 		
@@ -3095,29 +3118,5 @@ We then shift to the latest Ukraine peace talks and why public statements from K
 		
 		
 			</item>
-		<item>
-		<title>They Still Hate You!!</title>
-		<link>https://libertarianinstitute.org/blog/they-still-hate-you/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=they-still-hate-you</link>
-		
-		<dc:creator><![CDATA[Tommy Salmons]]></dc:creator>
-		<pubDate>Sun, 08 Nov 2026 23:00:29 +0000</pubDate>
-				<category><![CDATA[Blog]]></category>
-		<category><![CDATA[Year Zero]]></category>
-		<category><![CDATA[Iran]]></category>
-		<category><![CDATA[midterms]]></category>
-		<category><![CDATA[Trump]]></category>
-		<guid isPermaLink="false">https://libertarianinstitute.org/?p=308645</guid>
-
-					<description><![CDATA[The Democrats destroyed the Republicans in the midterms, and finally, for the first time since Netanyahu convinced Trump to start a war with Iran, politics are funny again!]]></description>
-										<content:encoded><![CDATA[<p>The Democrats destroyed the Republicans in the midterms, and finally, for the first time since Netanyahu convinced Trump to start a war with Iran, politics are funny again!</p>
-]]></content:encoded>
-					
-		
-				<enclosure url="https://dts.podtrac.com/redirect.mp3/traffic.libsyn.com/strangerencounterspodcast/video1057158618.mp4" length="281244865" type="video/mp4" />
-
-				<itunes:episodeType>full</itunes:episodeType>
-		<itunes:explicit>false</itunes:explicit>
-		<itunes:duration>1:08:01</itunes:duration>
-	</item>
 	</channel>
 </rss>

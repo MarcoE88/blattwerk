@@ -15,7 +15,7 @@ xmlns:rawvoice="https://blubrry.com/developer/rawvoice-rss/"
 	<atom:link href="https://libertarianinstitute.org/feed/?paged=3" rel="self" type="application/rss+xml" />
 	<link>https://libertarianinstitute.org</link>
 	<description>Whatever it is, we&#039;re against it.</description>
-	<lastBuildDate>Sun, 08 Nov 2026 21:30:09 +0000</lastBuildDate>
+	<lastBuildDate>Sun, 08 Nov 2026 23:00:29 +0000</lastBuildDate>
 	<language>en-US</language>
 	<sy:updatePeriod>
 	hourly	</sy:updatePeriod>
@@ -54,6 +54,30 @@ xmlns:rawvoice="https://blubrry.com/developer/rawvoice-rss/"
 	<itunes:category text="News" />
 	<podcast:podping usesPodping="true" />
 	<item>
+		<title>They Still Hate You!!</title>
+		<link>https://libertarianinstitute.org/blog/they-still-hate-you/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=they-still-hate-you</link>
+		
+		<dc:creator><![CDATA[Tommy Salmons]]></dc:creator>
+		<pubDate>Sun, 08 Nov 2026 23:00:29 +0000</pubDate>
+				<category><![CDATA[Blog]]></category>
+		<category><![CDATA[Year Zero]]></category>
+		<category><![CDATA[Iran]]></category>
+		<category><![CDATA[midterms]]></category>
+		<category><![CDATA[Trump]]></category>
+		<guid isPermaLink="false">https://libertarianinstitute.org/?p=308645</guid>
+
+					<description><![CDATA[The Democrats destroyed the Republicans in the midterms, and finally, for the first time since Netanyahu convinced Trump to start a war with Iran, politics are funny again!]]></description>
+										<content:encoded><![CDATA[<p>The Democrats destroyed the Republicans in the midterms, and finally, for the first time since Netanyahu convinced Trump to start a war with Iran, politics are funny again!</p>
+]]></content:encoded>
+					
+		
+				<enclosure url="https://dts.podtrac.com/redirect.mp3/traffic.libsyn.com/strangerencounterspodcast/video1057158618.mp4" length="281244865" type="video/mp4" />
+
+				<itunes:episodeType>full</itunes:episodeType>
+		<itunes:explicit>false</itunes:explicit>
+		<itunes:duration>1:08:01</itunes:duration>
+	</item>
+		<item>
 		<title>Axios: Trump Told Netanyahu to Implement Steps in Gaza Peace Deal</title>
 		<link>https://libertarianinstitute.org/news/axios-trump-told-netanyahu-to-implement-steps-in-gaza-peace-deal/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=axios-trump-told-netanyahu-to-implement-steps-in-gaza-peace-deal</link>
 		
@@ -3096,28 +3120,6 @@ Character is unimportant now. It’s the anti-character age. It is a period of p
 
 				<itunes:episodeType>full</itunes:episodeType>
 		<itunes:explicit>false</itunes:explicit>
-	</item>
-		<item>
-		<title>Sandra Birchmore and Fishing Pleasure Island at Dawn</title>
-		<link>https://libertarianinstitute.org/blog/sandra-birchmore-and-fishing-pleasure-island-at-dawn/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=sandra-birchmore-and-fishing-pleasure-island-at-dawn</link>
-		
-		<dc:creator><![CDATA[Tommy Salmons]]></dc:creator>
-		<pubDate>Thu, 15 Oct 2026 20:40:07 +0000</pubDate>
-				<category><![CDATA[Blog]]></category>
-		<category><![CDATA[Year Zero]]></category>
-		<category><![CDATA[sandra birchmore]]></category>
-		<guid isPermaLink="false">https://libertarianinstitute.org/?p=308224</guid>
-
-					<description><![CDATA[I went fishing, and many of y’all had suggested I livestream while fishing. During the stream I discuss Sandra Birchmore.]]></description>
-										<content:encoded><![CDATA[<p>I went fishing, and many of y’all had suggested I livestream while fishing. During the stream I discuss Sandra Birchmore.</p>
-]]></content:encoded>
-					
-		
-				<enclosure url="https://traffic.libsyn.com/strangerencounterspodcast/GMT20261015-112543_Recording_640x360.mp4" length="258926168" type="video/mp4" />
-
-				<itunes:episodeType>full</itunes:episodeType>
-		<itunes:explicit>false</itunes:explicit>
-		<itunes:duration>2:47:57</itunes:duration>
 	</item>
 	</channel>
 </rss>
