@@ -12,7 +12,7 @@
 	<atom:link href="https://news.antiwar.com/feed/" rel="self" type="application/rss+xml" />
 	<link>https://news.antiwar.com</link>
 	<description>Original and up-to-date news</description>
-	<lastBuildDate>Mon, 21 Dec 2026 20:47:38 +0000</lastBuildDate>
+	<lastBuildDate>Mon, 21 Dec 2026 21:47:37 +0000</lastBuildDate>
 	<language>en-US</language>
 	<sy:updatePeriod>
 	hourly	</sy:updatePeriod>
@@ -20,6 +20,25 @@
 	1	</sy:updateFrequency>
 	<generator>https://wordpress.org/?v=7.2</generator>
 <site xmlns="com-wordpress:feed-additions:1">63342337</site>	<item>
+		<title>Report: Trump&#8217;s &#8216;Board of Peace&#8217; Backs Israel&#8217;s Continued Strikes in Gaza</title>
+		<link>https://news.antiwar.com/2026/12/21/report-trumps-board-of-peace-backs-israels-continued-strikes-in-gaza/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=report-trumps-board-of-peace-backs-israels-continued-strikes-in-gaza</link>
+					<comments>https://news.antiwar.com/2026/12/21/report-trumps-board-of-peace-backs-israels-continued-strikes-in-gaza/#respond</comments>
+		
+		<dc:creator><![CDATA[Dave DeCamp]]></dc:creator>
+		<pubDate>Mon, 21 Dec 2026 21:47:28 +0000</pubDate>
+				<category><![CDATA[News]]></category>
+		<category><![CDATA[Gaza]]></category>
+		<category><![CDATA[Israel]]></category>
+		<guid isPermaLink="false">https://news.antiwar.com/?p=178129</guid>
+
+					<description><![CDATA[President Trump&#8217;s so-called &#8220;Board of Peace&#8221; dropped its call for Israel to halt strikes in Gaza in a statement that it released after meeting with members of Israel&#8217;s new government, The Times of Israel has reported. A source told the Times that the Board of Peace hopes Israel&#8217;s continued strikes in Gaza, which frequently kill [&#8230;]]]></description>
+		
+					<wfw:commentRss>https://news.antiwar.com/2026/12/21/report-trumps-board-of-peace-backs-israels-continued-strikes-in-gaza/feed/</wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">178129</post-id>	</item>
+		<item>
 		<title>US Drone Strike in Iraq Kills Three Iranian Nationals, Iraqi Militia Commander: Reports</title>
 		<link>https://news.antiwar.com/2026/12/21/us-airstrike-in-iraq-kills-three-iranian-nationals-and-an-iraqi-militia-commander-reports/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=us-airstrike-in-iraq-kills-three-iranian-nationals-and-an-iraqi-militia-commander-reports</link>
 					<comments>https://news.antiwar.com/2026/12/21/us-airstrike-in-iraq-kills-three-iranian-nationals-and-an-iraqi-militia-commander-reports/#comments</comments>
@@ -148,7 +167,7 @@
 					<description><![CDATA[US Secretary of State Marco Rubio has said that the US will do everything it can to &#8220;accelerate&#8221; regime change in Cuba, comments that come as the US has been ramping up the economic embargo and military planning for a potential attack on the country. &#8220;What I want to remind everybody is, we&#8217;re going on [&#8230;]]]></description>
 		
 					<wfw:commentRss>https://news.antiwar.com/2026/12/20/rubio-says-us-will-do-everything-it-can-to-accelerate-regime-change-in-cuba/feed/</wfw:commentRss>
-			<slash:comments>24</slash:comments>
+			<slash:comments>29</slash:comments>
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">178097</post-id>	</item>
@@ -188,23 +207,5 @@
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">178089</post-id>	</item>
-		<item>
-		<title>Trump Administration Bypasses Congress To Advance $7 Billion Arms Package to Israel</title>
-		<link>https://news.antiwar.com/2026/12/20/trump-administration-bypasses-congress-to-advance-7-billion-arms-package-to-israel/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=trump-administration-bypasses-congress-to-advance-7-billion-arms-package-to-israel</link>
-					<comments>https://news.antiwar.com/2026/12/20/trump-administration-bypasses-congress-to-advance-7-billion-arms-package-to-israel/#comments</comments>
-		
-		<dc:creator><![CDATA[Dave DeCamp]]></dc:creator>
-		<pubDate>Sun, 20 Dec 2026 21:23:28 +0000</pubDate>
-				<category><![CDATA[News]]></category>
-		<category><![CDATA[Israel]]></category>
-		<guid isPermaLink="false">https://news.antiwar.com/?p=178084</guid>
-
-					<description><![CDATA[The Trump administration has once again bypassed Congress to advance a major weapons package to Israel in a move that appears timed to push the arms deal through before the new Democrat-controlled Congress is sworn in. The New York Times reported that on Friday, the State Department formally notified Congress of its plans to transfer [&#8230;]]]></description>
-		
-					<wfw:commentRss>https://news.antiwar.com/2026/12/20/trump-administration-bypasses-congress-to-advance-7-billion-arms-package-to-israel/feed/</wfw:commentRss>
-			<slash:comments>31</slash:comments>
-		
-		
-		<post-id xmlns="com-wordpress:feed-additions:1">178084</post-id>	</item>
 	</channel>
 </rss>
