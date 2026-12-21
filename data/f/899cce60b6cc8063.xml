@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>urn:uuid:5b5c8d6d-a32f-4621-8f96-5caa114f82f7</id>
     <title/>
-    <updated>2026-12-21T13:00:00.000Z</updated>
+    <updated>2026-12-21T14:00:00.000Z</updated>
     <generator>Heise - Content</generator>
     <author>
         <name>Telepolis</name>
@@ -10,6 +10,15 @@
     </author>
     <link rel="alternate" href="https://www.telepolis.de/feed.xml"/>
     <rights>Copyright (c) Heise Medien</rights>
+    <entry>
+        <title type="html"><![CDATA[USA: Wenn die Bevölkerungsuhr rückwärts läuft]]></title>
+        <id>urn:bid:5223400</id>
+        <link href="https://www.telepolis.de/article/USA-Wenn-die-Bevoelkerungsuhr-rueckwaerts-laeuft-11568213.html"/>
+        <updated>2026-12-21T14:00:00.000Z</updated>
+        <summary type="html"><![CDATA[Erstmals seit 72 Jahren verlassen mehr Menschen das Land, als einwandern. Die USA nähern sich einem demografischen Zustand, den Europa längst kennt.]]></summary>
+        <content type="html"><![CDATA[<section><a href="https://www.telepolis.de/article/USA-Wenn-die-Bevoelkerungsuhr-rueckwaerts-laeuft-11568213.html"><img src="https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/2/3/4/0/0/Master_USA-77753541ff17cee2.jpeg?height=300&amp;org_if_sml=1&amp;q=75" alt="Freiheitsstatue mit US-Flagge vom Rücken her gesehen"/></a><p>Erstmals seit 72 Jahren verlassen mehr Menschen das Land, als einwandern. Die USA nähern sich einem demografischen Zustand, den Europa längst kennt.</p></section>]]></content>
+        <published>2026-12-21T14:00:00.000Z</published>
+    </entry>
     <entry>
         <title type="html"><![CDATA[Angriff auf Kuba? Warum eine US-Militäroperation unwahrscheinlich ist]]></title>
         <id>urn:bid:5223335</id>
@@ -900,14 +909,5 @@
         <summary type="html"><![CDATA[Brüssel will mit Moskau über Europas Sicherheit reden, auch ohne Waffenruhe. Der Kreml lässt sich Zeit. Berlin wartet auf den US-Backstop.]]></summary>
         <content type="html"><![CDATA[<section><a href="https://www.telepolis.de/article/Ukraine-Gespraeche-Kallas-wollte-erst-Waffenruhe-Bruessel-jetzt-nicht-mehr-11552508.html"><img src="https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/1/5/4/5/7/shutterstock_2388718891-75f9c8155f4c5453.jpeg?height=300&amp;org_if_sml=1&amp;q=75" alt="Porträt von Kaja Kallas"/></a><p>Brüssel will mit Moskau über Europas Sicherheit reden, auch ohne Waffenruhe. Der Kreml lässt sich Zeit. Berlin wartet auf den US-Backstop.</p></section>]]></content>
         <published>2026-12-08T09:30:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[ARD und ZDF aus Steuern finanzieren – und über ihren Auftrag streiten]]></title>
-        <id>urn:bid:5215462</id>
-        <link href="https://www.telepolis.de/article/ARD-und-ZDF-aus-Steuern-finanzieren-und-ueber-ihren-Auftrag-streiten-11552518.html"/>
-        <updated>2026-12-08T08:00:00.000Z</updated>
-        <summary type="html"><![CDATA[Das Publikum hat wenig Mitsprache. Eine Finanzierung aus Steuern könnte Raum für die Frage schaffen, welche Angebote wir brauchen. Ein Kommentar.]]></summary>
-        <content type="html"><![CDATA[<section><a href="https://www.telepolis.de/article/ARD-und-ZDF-aus-Steuern-finanzieren-und-ueber-ihren-Auftrag-streiten-11552518.html"><img src="https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/1/5/4/6/2/coin-ard-zdf_ho-43ba8b9c191dc447.jpeg?height=300&amp;org_if_sml=1&amp;q=75" alt="Zwei Münzen mit der Aufschrift ARD und ZDF"/></a><p>Das Publikum hat wenig Mitsprache. Eine Finanzierung aus Steuern könnte Raum für die Frage schaffen, welche Angebote wir brauchen. Ein Kommentar.</p></section>]]></content>
-        <published>2026-12-08T08:00:00.000Z</published>
     </entry>
 </feed>

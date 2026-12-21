@@ -12,7 +12,7 @@
 	<atom:link href="https://overton-magazin.de/feed/" rel="self" type="application/rss+xml" />
 	<link>https://overton-magazin.de/</link>
 	<description></description>
-	<lastBuildDate>Mon, 21 Dec 2026 10:42:45 +0000</lastBuildDate>
+	<lastBuildDate>Mon, 21 Dec 2026 13:38:13 +0000</lastBuildDate>
 	<language>de</language>
 	<sy:updatePeriod>
 	hourly	</sy:updatePeriod>
@@ -30,7 +30,7 @@
 	<item>
 		<title>Das war 2026: So war es im Februar &#8230;</title>
 		<link>https://overton-magazin.de/allgemein/jahresrueckblick-februar-2026/?pk_campaign=feed&#038;pk_kwd=jahresrueckblick-februar-2026</link>
-					<comments>https://overton-magazin.de/allgemein/jahresrueckblick-februar-2026/?pk_campaign=feed&#038;pk_kwd=jahresrueckblick-februar-2026#respond</comments>
+					<comments>https://overton-magazin.de/allgemein/jahresrueckblick-februar-2026/?pk_campaign=feed&#038;pk_kwd=jahresrueckblick-februar-2026#comments</comments>
 		
 		<dc:creator><![CDATA[Redaktion]]></dc:creator>
 		<pubDate>Mon, 21 Dec 2026 12:37:33 +0000</pubDate>
@@ -49,7 +49,7 @@
 ]]></description>
 		
 					<wfw:commentRss>https://overton-magazin.de/allgemein/jahresrueckblick-februar-2026/?pk_campaign=feed&#038;pk_kwd=jahresrueckblick-februar-2026/feed/</wfw:commentRss>
-			<slash:comments>0</slash:comments>
+			<slash:comments>2</slash:comments>
 		
 		
 			</item>
@@ -75,7 +75,7 @@
 ]]></description>
 		
 					<wfw:commentRss>https://overton-magazin.de/kommentar/gesellschaft-kommentar/linker-antisemitismus-politisches-kampfwort-israelkritik/?pk_campaign=feed&#038;pk_kwd=linker-antisemitismus-politisches-kampfwort-israelkritik/feed/</wfw:commentRss>
-			<slash:comments>13</slash:comments>
+			<slash:comments>15</slash:comments>
 		
 		
 			</item>
@@ -101,7 +101,7 @@
 ]]></description>
 		
 					<wfw:commentRss>https://overton-magazin.de/hintergrund/politik/friedrich-merz-ukrainekrieg-nato-aufruestung/?pk_campaign=feed&#038;pk_kwd=friedrich-merz-ukrainekrieg-nato-aufruestung/feed/</wfw:commentRss>
-			<slash:comments>26</slash:comments>
+			<slash:comments>41</slash:comments>
 		
 		
 			</item>
@@ -152,7 +152,7 @@
 ]]></description>
 		
 					<wfw:commentRss>https://overton-magazin.de/dialog/im-gespraech/israel-nach-netanjahu-moshe-zuckermann-interview/?pk_campaign=feed&#038;pk_kwd=israel-nach-netanjahu-moshe-zuckermann-interview/feed/</wfw:commentRss>
-			<slash:comments>11</slash:comments>
+			<slash:comments>12</slash:comments>
 		
 		
 			</item>
@@ -442,7 +442,7 @@
 ]]></description>
 		
 					<wfw:commentRss>https://overton-magazin.de/hintergrund/gesellschaft/organspende-hirntod-finanzielle-anreize-widerspruchsregelung/?pk_campaign=feed&#038;pk_kwd=organspende-hirntod-finanzielle-anreize-widerspruchsregelung/feed/</wfw:commentRss>
-			<slash:comments>50</slash:comments>
+			<slash:comments>52</slash:comments>
 		
 		
 			</item>
