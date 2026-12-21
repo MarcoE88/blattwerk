@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>urn:uuid:5b5c8d6d-a32f-4621-8f96-5caa114f82f7</id>
     <title/>
-    <updated>2026-12-20T23:00:00.000Z</updated>
+    <updated>2026-12-21T07:00:00.000Z</updated>
     <generator>Heise - Content</generator>
     <author>
         <name>Telepolis</name>
@@ -10,6 +10,15 @@
     </author>
     <link rel="alternate" href="https://www.telepolis.de/feed.xml"/>
     <rights>Copyright (c) Heise Medien</rights>
+    <entry>
+        <title type="html"><![CDATA[Militär-Schengen 2.0: Vorrang für Militärtransporte auch außerhalb der EU]]></title>
+        <id>urn:bid:5222389</id>
+        <link href="https://www.telepolis.de/article/Militaer-Schengen-2-0-Vorrang-fuer-Militaertransporte-auch-ausserhalb-der-EU-11566213.html"/>
+        <updated>2026-12-21T07:00:00.000Z</updated>
+        <summary type="html"><![CDATA[Um die EU gegen Russland in Stellung zu bringen, sollen militärische Transporte Vorrang bekommen. Auch in der Ukraine, die nicht Teil von EU und Nato ist.]]></summary>
+        <content type="html"><![CDATA[<section><a href="https://www.telepolis.de/article/Militaer-Schengen-2-0-Vorrang-fuer-Militaertransporte-auch-ausserhalb-der-EU-11566213.html"><img src="https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/2/2/3/8/9/shutterstock_2757657681-799438682b984077.jpeg?height=300&amp;org_if_sml=1&amp;q=75" alt="Panzer auf speziellen Eisenbahnwaggons"/></a><p>Um die EU gegen Russland in Stellung zu bringen, sollen militärische Transporte Vorrang bekommen. Auch in der Ukraine, die nicht Teil von EU und Nato ist.</p></section>]]></content>
+        <published>2026-12-21T07:00:00.000Z</published>
+    </entry>
     <entry>
         <title type="html"><![CDATA[Mythische Helden: Warum Ödipus, Arthus und Maui einander ähneln]]></title>
         <id>urn:bid:5220911</id>
@@ -900,14 +909,5 @@
         <summary type="html"><![CDATA[US-Exportkontrollen verteuern Nvidias B300-Server in China. Washington schließt Schlupflöcher, chinesische Konzerne setzen indes verstärkt auf heimische Chips.]]></summary>
         <content type="html"><![CDATA[<section><a href="https://www.telepolis.de/article/Nvidia-Server-erzielen-auf-Chinas-Graumarkt-Rekordpreise-11546601.html"><img src="https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/1/2/4/6/2/shutterstock_2776509995-8f3ff20959fa6e30.jpeg?height=300&amp;org_if_sml=1&amp;q=75" alt="Nvidia-Grafikkarten in einem Server nebeneinander"/></a><p>US-Exportkontrollen verteuern Nvidias B300-Server in China. Washington schließt Schlupflöcher, chinesische Konzerne setzen indes verstärkt auf heimische Chips.</p></section>]]></content>
         <published>2026-12-07T09:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Wehrhafte Demokraten: Wer könnte der AfD in Magdeburg zur Macht verhelfen?]]></title>
-        <id>urn:bid:5214772</id>
-        <link href="https://www.telepolis.de/article/Wehrhafte-Demokraten-Wer-koennte-der-AfD-in-Magdeburg-zur-Macht-verhelfen-11551168.html"/>
-        <updated>2026-12-07T08:00:00.000Z</updated>
-        <summary type="html"><![CDATA[Vier Szenarien: Stimmen anderer Fraktionen oder Enthaltungen könnten Ulrich Siegmund ins Amt bringen. Das wäre eine Zäsur für die Republik. Ein Kommentar.]]></summary>
-        <content type="html"><![CDATA[<section><a href="https://www.telepolis.de/article/Wehrhafte-Demokraten-Wer-koennte-der-AfD-in-Magdeburg-zur-Macht-verhelfen-11551168.html"><img src="https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/1/4/7/7/2/Master_Ruediger-09b3800c4e1268a4.jpeg?height=300&amp;org_if_sml=1&amp;q=75" alt="AfD-Wahlplakat an einer Laterne, im Hintergrund ein Wohngebäude"/></a><p>Vier Szenarien: Stimmen anderer Fraktionen oder Enthaltungen könnten Ulrich Siegmund ins Amt bringen. Das wäre eine Zäsur für die Republik. Ein Kommentar.</p></section>]]></content>
-        <published>2026-12-07T08:00:00.000Z</published>
     </entry>
 </feed>
