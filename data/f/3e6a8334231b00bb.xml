@@ -12,7 +12,7 @@
 	<atom:link href="https://news.antiwar.com/feed/" rel="self" type="application/rss+xml" />
 	<link>https://news.antiwar.com</link>
 	<description>Original and up-to-date news</description>
-	<lastBuildDate>Mon, 21 Dec 2026 19:57:16 +0000</lastBuildDate>
+	<lastBuildDate>Mon, 21 Dec 2026 20:47:38 +0000</lastBuildDate>
 	<language>en-US</language>
 	<sy:updatePeriod>
 	hourly	</sy:updatePeriod>
@@ -22,7 +22,7 @@
 <site xmlns="com-wordpress:feed-additions:1">63342337</site>	<item>
 		<title>US Drone Strike in Iraq Kills Three Iranian Nationals, Iraqi Militia Commander: Reports</title>
 		<link>https://news.antiwar.com/2026/12/21/us-airstrike-in-iraq-kills-three-iranian-nationals-and-an-iraqi-militia-commander-reports/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=us-airstrike-in-iraq-kills-three-iranian-nationals-and-an-iraqi-militia-commander-reports</link>
-					<comments>https://news.antiwar.com/2026/12/21/us-airstrike-in-iraq-kills-three-iranian-nationals-and-an-iraqi-militia-commander-reports/#respond</comments>
+					<comments>https://news.antiwar.com/2026/12/21/us-airstrike-in-iraq-kills-three-iranian-nationals-and-an-iraqi-militia-commander-reports/#comments</comments>
 		
 		<dc:creator><![CDATA[Dave DeCamp]]></dc:creator>
 		<pubDate>Mon, 21 Dec 2026 19:55:51 +0000</pubDate>
@@ -34,7 +34,7 @@
 					<description><![CDATA[US officials told media outlets on Monday that a US drone strike hit a vehicle in the city of Nasiriyah in the southern Dhi Qar province, a blast that the Iranian consulate in Basra said killed three Iranian nationals. Iraqi media reports also said that the strike killed a commander from Iraq&#8217;s Popular Mobilization Forces [&#8230;]]]></description>
 		
 					<wfw:commentRss>https://news.antiwar.com/2026/12/21/us-airstrike-in-iraq-kills-three-iranian-nationals-and-an-iraqi-militia-commander-reports/feed/</wfw:commentRss>
-			<slash:comments>0</slash:comments>
+			<slash:comments>1</slash:comments>
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">178120</post-id>	</item>
@@ -96,7 +96,7 @@
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">178113</post-id>	</item>
 		<item>
-		<title>Israeli Attacks Across Gaza Kill Seven Palestinians, Including a Five-Year-Old Boy</title>
+		<title>Israeli Strike on UNRWA Building in Gaza Kills Three, Including Five-Year-Old Boy</title>
 		<link>https://news.antiwar.com/2026/12/21/israeli-attacks-across-gaza-kill-seven-palestinians-including-a-five-year-old-boy/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=israeli-attacks-across-gaza-kill-seven-palestinians-including-a-five-year-old-boy</link>
 					<comments>https://news.antiwar.com/2026/12/21/israeli-attacks-across-gaza-kill-seven-palestinians-including-a-five-year-old-boy/#respond</comments>
 		
@@ -107,7 +107,7 @@
 		<category><![CDATA[Israel]]></category>
 		<guid isPermaLink="false">https://news.antiwar.com/?p=178110</guid>
 
-					<description><![CDATA[Israeli attacks across Gaza on Monday killed at least seven Palestinians as the Israeli military continues its constant violations of the US-backed ceasefire deal under new Israeli Prime Minister Gadi Eisenkot. One Israeli strike hit a warehouse in Gaza City that belongs to the UN&#8217;s Palestinian relief agency, UNRWA, and has been turned into a [&#8230;]]]></description>
+					<description><![CDATA[An Israeli strike on Monday hit a warehouse in Gaza City that belongs to the UN&#8217;s Palestinian relief agency, UNRWA, killing at least three people, including a five-year-old boy, as the Israeli military continues its constant violations of the US-backed ceasefire deal under Prime Minister Gadi Eisenkot. According to Reuters, Gaza&#8217;s Civil Defense said it [&#8230;]]]></description>
 		
 					<wfw:commentRss>https://news.antiwar.com/2026/12/21/israeli-attacks-across-gaza-kill-seven-palestinians-including-a-five-year-old-boy/feed/</wfw:commentRss>
 			<slash:comments>0</slash:comments>
@@ -148,7 +148,7 @@
 					<description><![CDATA[US Secretary of State Marco Rubio has said that the US will do everything it can to &#8220;accelerate&#8221; regime change in Cuba, comments that come as the US has been ramping up the economic embargo and military planning for a potential attack on the country. &#8220;What I want to remind everybody is, we&#8217;re going on [&#8230;]]]></description>
 		
 					<wfw:commentRss>https://news.antiwar.com/2026/12/20/rubio-says-us-will-do-everything-it-can-to-accelerate-regime-change-in-cuba/feed/</wfw:commentRss>
-			<slash:comments>17</slash:comments>
+			<slash:comments>24</slash:comments>
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">178097</post-id>	</item>
