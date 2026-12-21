@@ -12,7 +12,7 @@
 	<atom:link href="https://news.antiwar.com/feed/?paged=3" rel="self" type="application/rss+xml" />
 	<link>https://news.antiwar.com</link>
 	<description>Original and up-to-date news</description>
-	<lastBuildDate>Thu, 17 Dec 2026 18:51:35 +0000</lastBuildDate>
+	<lastBuildDate>Thu, 17 Dec 2026 18:56:15 +0000</lastBuildDate>
 	<language>en-US</language>
 	<sy:updatePeriod>
 	hourly	</sy:updatePeriod>
@@ -20,6 +20,26 @@
 	1	</sy:updateFrequency>
 	<generator>https://wordpress.org/?v=7.2</generator>
 <site xmlns="com-wordpress:feed-additions:1">63342337</site>	<item>
+		<title>Israeli Forces Raid Southwest Syria, Open Fire on Farmers</title>
+		<link>https://news.antiwar.com/2026/12/17/israeli-forces-raid-southwest-syria-open-fire-on-farmers/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=israeli-forces-raid-southwest-syria-open-fire-on-farmers</link>
+					<comments>https://news.antiwar.com/2026/12/17/israeli-forces-raid-southwest-syria-open-fire-on-farmers/#comments</comments>
+		
+		<dc:creator><![CDATA[Jason Ditz]]></dc:creator>
+		<pubDate>Thu, 17 Dec 2026 18:56:15 +0000</pubDate>
+				<category><![CDATA[News]]></category>
+		<category><![CDATA[Israel]]></category>
+		<category><![CDATA[Quneitra]]></category>
+		<category><![CDATA[Syria]]></category>
+		<guid isPermaLink="false">https://news.antiwar.com/?p=178029</guid>
+
+					<description><![CDATA[Israeli ground troops launched multiple incursions into southwest Syria overnight and into Thursday, with reports of IDF forces opening fire on farmers in Quneitra and spraying machine gun fire at farmland in the Daraa Governorate. The Daraa incident happened overnight in the Yarmouk River Basin, where troops fired on farmland in the Ma’ariyah and Jamleh [&#8230;]]]></description>
+		
+					<wfw:commentRss>https://news.antiwar.com/2026/12/17/israeli-forces-raid-southwest-syria-open-fire-on-farmers/feed/</wfw:commentRss>
+			<slash:comments>2</slash:comments>
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">178029</post-id>	</item>
+		<item>
 		<title>Latin Patriarch of Jerusalem Visits Flooded Tent Camp in Gaza City</title>
 		<link>https://news.antiwar.com/2026/12/17/latin-patriarch-of-jerusalem-visits-flooded-tent-camp-in-gaza-city/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=latin-patriarch-of-jerusalem-visits-flooded-tent-camp-in-gaza-city</link>
 					<comments>https://news.antiwar.com/2026/12/17/latin-patriarch-of-jerusalem-visits-flooded-tent-camp-in-gaza-city/#comments</comments>
@@ -188,23 +208,5 @@
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">177978</post-id>	</item>
-		<item>
-		<title>House Again Blocks Advancement of $1.15 Trillion NDAA</title>
-		<link>https://news.antiwar.com/2026/12/15/house-again-blocks-advancement-of-1-15-trillion-ndaa/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=house-again-blocks-advancement-of-1-15-trillion-ndaa</link>
-					<comments>https://news.antiwar.com/2026/12/15/house-again-blocks-advancement-of-1-15-trillion-ndaa/#comments</comments>
-		
-		<dc:creator><![CDATA[Dave DeCamp]]></dc:creator>
-		<pubDate>Wed, 16 Dec 2026 00:48:10 +0000</pubDate>
-				<category><![CDATA[News]]></category>
-		<category><![CDATA[ndaa]]></category>
-		<guid isPermaLink="false">https://news.antiwar.com/?p=177968</guid>
-
-					<description><![CDATA[The House on Tuesday night voted to block the advancement of the mammoth $1.15 trillion 2027 National Defense Authorization Act (NDAA) for the second time within one week. The House voted 212-216 on a procedural rule to push forward the NDAA, with four Republicans &#8212; Reps. Tim Burchett (R-TN), Warren Davidson (R-OH), Thomas Massie (R-KY), [&#8230;]]]></description>
-		
-					<wfw:commentRss>https://news.antiwar.com/2026/12/15/house-again-blocks-advancement-of-1-15-trillion-ndaa/feed/</wfw:commentRss>
-			<slash:comments>4</slash:comments>
-		
-		
-		<post-id xmlns="com-wordpress:feed-additions:1">177968</post-id>	</item>
 	</channel>
 </rss>

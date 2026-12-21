@@ -12,7 +12,7 @@
 	<atom:link href="https://news.antiwar.com/feed/" rel="self" type="application/rss+xml" />
 	<link>https://news.antiwar.com</link>
 	<description>Original and up-to-date news</description>
-	<lastBuildDate>Mon, 21 Dec 2026 19:15:10 +0000</lastBuildDate>
+	<lastBuildDate>Mon, 21 Dec 2026 19:57:16 +0000</lastBuildDate>
 	<language>en-US</language>
 	<sy:updatePeriod>
 	hourly	</sy:updatePeriod>
@@ -20,6 +20,25 @@
 	1	</sy:updateFrequency>
 	<generator>https://wordpress.org/?v=7.2</generator>
 <site xmlns="com-wordpress:feed-additions:1">63342337</site>	<item>
+		<title>US Drone Strike in Iraq Kills Three Iranian Nationals, Iraqi Militia Commander: Reports</title>
+		<link>https://news.antiwar.com/2026/12/21/us-airstrike-in-iraq-kills-three-iranian-nationals-and-an-iraqi-militia-commander-reports/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=us-airstrike-in-iraq-kills-three-iranian-nationals-and-an-iraqi-militia-commander-reports</link>
+					<comments>https://news.antiwar.com/2026/12/21/us-airstrike-in-iraq-kills-three-iranian-nationals-and-an-iraqi-militia-commander-reports/#respond</comments>
+		
+		<dc:creator><![CDATA[Dave DeCamp]]></dc:creator>
+		<pubDate>Mon, 21 Dec 2026 19:55:51 +0000</pubDate>
+				<category><![CDATA[News]]></category>
+		<category><![CDATA[Iran]]></category>
+		<category><![CDATA[Iraq]]></category>
+		<guid isPermaLink="false">https://news.antiwar.com/?p=178120</guid>
+
+					<description><![CDATA[US officials told media outlets on Monday that a US drone strike hit a vehicle in the city of Nasiriyah in the southern Dhi Qar province, a blast that the Iranian consulate in Basra said killed three Iranian nationals. Iraqi media reports also said that the strike killed a commander from Iraq&#8217;s Popular Mobilization Forces [&#8230;]]]></description>
+		
+					<wfw:commentRss>https://news.antiwar.com/2026/12/21/us-airstrike-in-iraq-kills-three-iranian-nationals-and-an-iraqi-militia-commander-reports/feed/</wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">178120</post-id>	</item>
+		<item>
 		<title>Hezbollah Sees Huge Sunday Rallies as Affirmation of Resistance in Lebanon</title>
 		<link>https://news.antiwar.com/2026/12/21/hezbollah-sees-huge-sunday-rallies-as-affirmation-of-resistance-in-lebanon/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=hezbollah-sees-huge-sunday-rallies-as-affirmation-of-resistance-in-lebanon</link>
 					<comments>https://news.antiwar.com/2026/12/21/hezbollah-sees-huge-sunday-rallies-as-affirmation-of-resistance-in-lebanon/#respond</comments>
@@ -61,7 +80,7 @@
 		<item>
 		<title>Trump-Eisenkot Meeting To Focus on Iran: Eisenkot&#8217;s Office</title>
 		<link>https://news.antiwar.com/2026/12/21/trump-eisenkot-meeting-to-focus-on-iran-eisenkots-office/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=trump-eisenkot-meeting-to-focus-on-iran-eisenkots-office</link>
-					<comments>https://news.antiwar.com/2026/12/21/trump-eisenkot-meeting-to-focus-on-iran-eisenkots-office/#respond</comments>
+					<comments>https://news.antiwar.com/2026/12/21/trump-eisenkot-meeting-to-focus-on-iran-eisenkots-office/#comments</comments>
 		
 		<dc:creator><![CDATA[Dave DeCamp]]></dc:creator>
 		<pubDate>Mon, 21 Dec 2026 18:55:17 +0000</pubDate>
@@ -72,7 +91,7 @@
 					<description><![CDATA[The meeting between President Trump and Israeli Prime Minister Gadi Eisenkot that&#8217;s scheduled to take place on Tuesday will focus on Iran and potential attack options, an official in Eisenkot&#8217;s office has told The Times of Israel. &#8220;Our intention is to delve deeper into the issue &#8230; both in the context of the nuclear program, [&#8230;]]]></description>
 		
 					<wfw:commentRss>https://news.antiwar.com/2026/12/21/trump-eisenkot-meeting-to-focus-on-iran-eisenkots-office/feed/</wfw:commentRss>
-			<slash:comments>0</slash:comments>
+			<slash:comments>2</slash:comments>
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">178113</post-id>	</item>
@@ -110,7 +129,7 @@
 					<description><![CDATA[US Southern Command carried out strikes against alleged drug-running boats in the waters of Latin America three days in a row that killed at least seven people, marking an escalation of the Trump administration&#8217;s extrajudicial executions at sea. US Southern Command said in a statement on Saturday, December 19, that its forces bombed a boat [&#8230;]]]></description>
 		
 					<wfw:commentRss>https://news.antiwar.com/2026/12/20/us-executes-seven-people-in-three-days-of-boat-strikes/feed/</wfw:commentRss>
-			<slash:comments>5</slash:comments>
+			<slash:comments>9</slash:comments>
 		
 		<enclosure url="https://news.antiwar.com/wp-content/uploads/2026/12/ssstwitter.com_1797815527297.mp4" length="710542" type="video/mp4" />
 
@@ -129,7 +148,7 @@
 					<description><![CDATA[US Secretary of State Marco Rubio has said that the US will do everything it can to &#8220;accelerate&#8221; regime change in Cuba, comments that come as the US has been ramping up the economic embargo and military planning for a potential attack on the country. &#8220;What I want to remind everybody is, we&#8217;re going on [&#8230;]]]></description>
 		
 					<wfw:commentRss>https://news.antiwar.com/2026/12/20/rubio-says-us-will-do-everything-it-can-to-accelerate-regime-change-in-cuba/feed/</wfw:commentRss>
-			<slash:comments>15</slash:comments>
+			<slash:comments>17</slash:comments>
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">178097</post-id>	</item>
@@ -148,7 +167,7 @@
 					<description><![CDATA[Early Sunday morning, the Senate voted to extend Section 702 of the Foreign Intelligence Surveillance Act (FISA) and failed to advance the 2027 National Defense Authorization Act (NDAA) before adjourning for its holiday recess. The extension of Section 702 of FISA, which gives the federal government the power to conduct warrantless surveillance of Americans, previously [&#8230;]]]></description>
 		
 					<wfw:commentRss>https://news.antiwar.com/2026/12/20/senate-passes-fisa-section-702-extension-fails-to-advance-ndaa/feed/</wfw:commentRss>
-			<slash:comments>1</slash:comments>
+			<slash:comments>3</slash:comments>
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">178094</post-id>	</item>
@@ -183,28 +202,9 @@
 					<description><![CDATA[The Trump administration has once again bypassed Congress to advance a major weapons package to Israel in a move that appears timed to push the arms deal through before the new Democrat-controlled Congress is sworn in. The New York Times reported that on Friday, the State Department formally notified Congress of its plans to transfer [&#8230;]]]></description>
 		
 					<wfw:commentRss>https://news.antiwar.com/2026/12/20/trump-administration-bypasses-congress-to-advance-7-billion-arms-package-to-israel/feed/</wfw:commentRss>
-			<slash:comments>30</slash:comments>
+			<slash:comments>31</slash:comments>
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">178084</post-id>	</item>
-		<item>
-		<title>Mass Hezbollah Rallies Growing in Beirut, Two Killed in Shooting</title>
-		<link>https://news.antiwar.com/2026/12/20/mass-hezbollah-rallies-growing-in-beirut-two-killed-in-shooting/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=mass-hezbollah-rallies-growing-in-beirut-two-killed-in-shooting</link>
-					<comments>https://news.antiwar.com/2026/12/20/mass-hezbollah-rallies-growing-in-beirut-two-killed-in-shooting/#respond</comments>
-		
-		<dc:creator><![CDATA[Jason Ditz]]></dc:creator>
-		<pubDate>Sun, 20 Dec 2026 19:41:10 +0000</pubDate>
-				<category><![CDATA[News]]></category>
-		<category><![CDATA[Hezbollah]]></category>
-		<category><![CDATA[Lebanon]]></category>
-		<guid isPermaLink="false">https://news.antiwar.com/?p=178082</guid>
-
-					<description><![CDATA[It’s been multiple weeks since the Hezbollah protests against the Lebanese government began, and the rallies are only getting bigger and bigger, with the crowd reaching 200,000 this weekend according to reports, as Hezbollah leader Naim Qassem addressed the crowd. Qassem said there would be no limits to Hezbollah’s action until the government stopped its [&#8230;]]]></description>
-		
-					<wfw:commentRss>https://news.antiwar.com/2026/12/20/mass-hezbollah-rallies-growing-in-beirut-two-killed-in-shooting/feed/</wfw:commentRss>
-			<slash:comments>0</slash:comments>
-		
-		
-		<post-id xmlns="com-wordpress:feed-additions:1">178082</post-id>	</item>
 	</channel>
 </rss>

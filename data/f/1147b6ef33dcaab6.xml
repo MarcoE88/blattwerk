@@ -12,7 +12,7 @@
 	<atom:link href="https://news.antiwar.com/feed/?paged=2" rel="self" type="application/rss+xml" />
 	<link>https://news.antiwar.com</link>
 	<description>Original and up-to-date news</description>
-	<lastBuildDate>Sun, 20 Dec 2026 18:51:23 +0000</lastBuildDate>
+	<lastBuildDate>Sun, 20 Dec 2026 19:41:10 +0000</lastBuildDate>
 	<language>en-US</language>
 	<sy:updatePeriod>
 	hourly	</sy:updatePeriod>
@@ -20,6 +20,25 @@
 	1	</sy:updateFrequency>
 	<generator>https://wordpress.org/?v=7.2</generator>
 <site xmlns="com-wordpress:feed-additions:1">63342337</site>	<item>
+		<title>Mass Hezbollah Rallies Growing in Beirut, Two Killed in Shooting</title>
+		<link>https://news.antiwar.com/2026/12/20/mass-hezbollah-rallies-growing-in-beirut-two-killed-in-shooting/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=mass-hezbollah-rallies-growing-in-beirut-two-killed-in-shooting</link>
+					<comments>https://news.antiwar.com/2026/12/20/mass-hezbollah-rallies-growing-in-beirut-two-killed-in-shooting/#respond</comments>
+		
+		<dc:creator><![CDATA[Jason Ditz]]></dc:creator>
+		<pubDate>Sun, 20 Dec 2026 19:41:10 +0000</pubDate>
+				<category><![CDATA[News]]></category>
+		<category><![CDATA[Hezbollah]]></category>
+		<category><![CDATA[Lebanon]]></category>
+		<guid isPermaLink="false">https://news.antiwar.com/?p=178082</guid>
+
+					<description><![CDATA[It’s been multiple weeks since the Hezbollah protests against the Lebanese government began, and the rallies are only getting bigger and bigger, with the crowd reaching 200,000 this weekend according to reports, as Hezbollah leader Naim Qassem addressed the crowd. Qassem said there would be no limits to Hezbollah’s action until the government stopped its [&#8230;]]]></description>
+		
+					<wfw:commentRss>https://news.antiwar.com/2026/12/20/mass-hezbollah-rallies-growing-in-beirut-two-killed-in-shooting/feed/</wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">178082</post-id>	</item>
+		<item>
 		<title>Saudi Airstrikes on Yemen&#8217;s Sanaa and Hodeidah Kill at Least 16 Civilians Over Two Days</title>
 		<link>https://news.antiwar.com/2026/12/20/saudi-airstrikes-on-yemens-sanaa-and-hodeidah-kill-at-least-16-civilians-over-two-days/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=saudi-airstrikes-on-yemens-sanaa-and-hodeidah-kill-at-least-16-civilians-over-two-days</link>
 					<comments>https://news.antiwar.com/2026/12/20/saudi-airstrikes-on-yemens-sanaa-and-hodeidah-kill-at-least-16-civilians-over-two-days/#respond</comments>
@@ -52,7 +71,7 @@
 					<description><![CDATA[Israeli Prime Minister Gadi Eisenkot visited Israel&#8217;s border with Gaza on Friday and said that Israeli troops will remain in the Palestinian territory for a &#8220;very long time.&#8221; The IDF currently controls nearly 70% of Gaza&#8217;s territory while Palestinian civilians are packed into the other 30%, living in tent camps and bombed-out buildings. &#8220;This is [&#8230;]]]></description>
 		
 					<wfw:commentRss>https://news.antiwar.com/2026/12/20/eisenkot-says-israelis-troops-to-remain-in-gaza-for-a-very-long-time/feed/</wfw:commentRss>
-			<slash:comments>7</slash:comments>
+			<slash:comments>8</slash:comments>
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">178072</post-id>	</item>
@@ -188,25 +207,5 @@
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">178035</post-id>	</item>
-		<item>
-		<title>Israeli Forces Raid Southwest Syria, Open Fire on Farmers</title>
-		<link>https://news.antiwar.com/2026/12/17/israeli-forces-raid-southwest-syria-open-fire-on-farmers/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=israeli-forces-raid-southwest-syria-open-fire-on-farmers</link>
-					<comments>https://news.antiwar.com/2026/12/17/israeli-forces-raid-southwest-syria-open-fire-on-farmers/#comments</comments>
-		
-		<dc:creator><![CDATA[Jason Ditz]]></dc:creator>
-		<pubDate>Thu, 17 Dec 2026 18:56:15 +0000</pubDate>
-				<category><![CDATA[News]]></category>
-		<category><![CDATA[Israel]]></category>
-		<category><![CDATA[Quneitra]]></category>
-		<category><![CDATA[Syria]]></category>
-		<guid isPermaLink="false">https://news.antiwar.com/?p=178029</guid>
-
-					<description><![CDATA[Israeli ground troops launched multiple incursions into southwest Syria overnight and into Thursday, with reports of IDF forces opening fire on farmers in Quneitra and spraying machine gun fire at farmland in the Daraa Governorate. The Daraa incident happened overnight in the Yarmouk River Basin, where troops fired on farmland in the Ma’ariyah and Jamleh [&#8230;]]]></description>
-		
-					<wfw:commentRss>https://news.antiwar.com/2026/12/17/israeli-forces-raid-southwest-syria-open-fire-on-farmers/feed/</wfw:commentRss>
-			<slash:comments>2</slash:comments>
-		
-		
-		<post-id xmlns="com-wordpress:feed-additions:1">178029</post-id>	</item>
 	</channel>
 </rss>
