@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>urn:uuid:5b5c8d6d-a32f-4621-8f96-5caa114f82f7</id>
     <title/>
-    <updated>2026-12-21T10:00:00.000Z</updated>
+    <updated>2026-12-21T11:00:00.000Z</updated>
     <generator>Heise - Content</generator>
     <author>
         <name>Telepolis</name>
@@ -10,6 +10,15 @@
     </author>
     <link rel="alternate" href="https://www.telepolis.de/feed.xml"/>
     <rights>Copyright (c) Heise Medien</rights>
+    <entry>
+        <title type="html"><![CDATA[Hypergamie in Indien: Warum Bauern in Maharashtra keine Frau finden]]></title>
+        <id>urn:bid:5222987</id>
+        <link href="https://www.telepolis.de/article/Hypergamie-in-Indien-Warum-Bauern-in-Maharashtra-keine-Frau-finden-11567406.html"/>
+        <updated>2026-12-21T11:00:00.000Z</updated>
+        <summary type="html"><![CDATA[Im Dorf heißt es: Wir wollen keinen Bauern als Mann. Schuld seien junge Frauen. Ein Forscher sieht eher Väter und Brüder am Zug. (Teil 3 und Schluss)]]></summary>
+        <content type="html"><![CDATA[<section><a href="https://www.telepolis.de/article/Hypergamie-in-Indien-Warum-Bauern-in-Maharashtra-keine-Frau-finden-11567406.html"><img src="https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/2/2/9/8/7/shutterstock_2828052133-f1c8cf132700ba10.jpeg?height=300&amp;org_if_sml=1&amp;q=75" alt="Braut und Bräutigam, die während einer traditionellen indischen Hochzeitszeremonie Hand halten und Ehe, Engagement, Liebe und kulturelle Tradition repräsentieren."/></a><p>Im Dorf heißt es: Wir wollen keinen Bauern als Mann. Schuld seien junge Frauen. Ein Forscher sieht eher Väter und Brüder am Zug. (Teil 3 und Schluss)</p></section>]]></content>
+        <published>2026-12-21T11:00:00.000Z</published>
+    </entry>
     <entry>
         <title type="html"><![CDATA[Indonesiens multipolarer Kurs: Waffen aus China und Partnerschaft mit Moskau]]></title>
         <id>urn:bid:5222765</id>
@@ -900,14 +909,5 @@
         <summary type="html"><![CDATA[Der BND bereitet offenbar vor, der Ukraine Zielkoordinaten für Angriffe auf russischem Boden zu liefern. Ein Bundestagsmandat wäre womöglich nicht nötig.]]></summary>
         <content type="html"><![CDATA[<section><a href="https://www.telepolis.de/article/Deutschland-Kriegspartei-Wie-der-BND-Zielkoordinaten-fuer-Russland-liefern-soll-11551747.html"><img src="https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/1/5/0/6/9/shutterstock_2554088235-2e0598c35d0818d9.jpeg?height=300&amp;org_if_sml=1&amp;q=75" alt="BND-Gebäude mit Werbeplakat davor"/></a><p>Der BND bereitet offenbar vor, der Ukraine Zielkoordinaten für Angriffe auf russischem Boden zu liefern. Ein Bundestagsmandat wäre womöglich nicht nötig.</p></section>]]></content>
         <published>2026-12-07T23:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Zerfall der Sowjetunion: Was Russland und die Ukraine 1991 unterschrieben]]></title>
-        <id>urn:bid:5215225</id>
-        <link href="https://www.telepolis.de/article/Zerfall-der-Sowjetunion-Was-Russland-und-die-Ukraine-1991-unterschrieben-11552054.html"/>
-        <updated>2026-12-07T16:10:00.000Z</updated>
-        <summary type="html"><![CDATA[Am 8. Dezember 1991 versprachen sich Russland und die Ukraine, ihre Grenzen zu achten. Ausgetreten ist Kiew aus dem Abkommen nie.]]></summary>
-        <content type="html"><![CDATA[<section><a href="https://www.telepolis.de/article/Zerfall-der-Sowjetunion-Was-Russland-und-die-Ukraine-1991-unterschrieben-11552054.html"><img src="https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/1/5/2/2/5/Screenshot_2026-12-07_170304-c1eb96bb0ddf45e9.png?height=300&amp;org_if_sml=1&amp;q=75" alt="Ein Screenshot des Abkommens zwischen Belarus, Ukraine und Russland, das das Ende der Sowjetunion besiegelte."/></a><p>Am 8. Dezember 1991 versprachen sich Russland und die Ukraine, ihre Grenzen zu achten. Ausgetreten ist Kiew aus dem Abkommen nie.</p></section>]]></content>
-        <published>2026-12-07T16:10:00.000Z</published>
     </entry>
 </feed>
