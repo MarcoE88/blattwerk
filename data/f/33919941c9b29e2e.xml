@@ -15,7 +15,7 @@ xmlns:rawvoice="https://blubrry.com/developer/rawvoice-rss/"
 	<atom:link href="https://corbettreport.com/feed/?paged=2" rel="self" type="application/rss+xml" />
 	<link>https://corbettreport.com</link>
 	<description>Open Source Intelligence News</description>
-	<lastBuildDate>Wed, 25 Nov 2026 21:33:09 +0000</lastBuildDate>
+	<lastBuildDate>Tue, 01 Dec 2026 07:25:48 +0000</lastBuildDate>
 	<language>en-US</language>
 	<sy:updatePeriod>
 	hourly	</sy:updatePeriod>
@@ -48,6 +48,29 @@ xmlns:rawvoice="https://blubrry.com/developer/rawvoice-rss/"
 	</image>
 	<podcast:podping usesPodping="true" />
 	<item>
+		<title>Interview 2046 &#8211; Sunday(?) Update Covers Nvidia&#8217;s Huang</title>
+		<link>https://corbettreport.com/sundayupdate6/</link>
+					<comments>https://corbettreport.com/sundayupdate6/#comments</comments>
+		
+		<dc:creator><![CDATA[Corbett]]></dc:creator>
+		<pubDate>Fri, 27 Nov 2026 11:10:29 +0000</pubDate>
+				<category><![CDATA[Interviews]]></category>
+		<category><![CDATA[Videos]]></category>
+		<category><![CDATA[ai]]></category>
+		<category><![CDATA[climate change]]></category>
+		<guid isPermaLink="false">https://corbettreport.com/?p=278474</guid>
+
+					<description><![CDATA[This week on Sunday(?) Update: the Huang is back...but the bubble is deflating. And the COP has indeed flopped as Gore vents and Leo parties.]]></description>
+		
+					<wfw:commentRss>https://corbettreport.com/sundayupdate6/feed/</wfw:commentRss>
+			<slash:comments>35</slash:comments>
+		
+				<enclosure url="https://www.corbettreport.com/mp3/2026-11-27_Sunday_Update.mp3" length="8743722" type="audio/mpeg" />
+
+				<itunes:episodeType>full</itunes:episodeType>
+		<itunes:duration>9:52</itunes:duration>
+	</item>
+		<item>
 		<title>Episode 512 &#8211; What is the West?</title>
 		<link>https://corbettreport.com/what-is-the-west/</link>
 					<comments>https://corbettreport.com/what-is-the-west/#comments</comments>
@@ -242,27 +265,6 @@ xmlns:rawvoice="https://blubrry.com/developer/rawvoice-rss/"
 
 				<itunes:episodeType>full</itunes:episodeType>
 		<itunes:duration>1:30:52</itunes:duration>
-	</item>
-		<item>
-		<title>Interview 2043 &#8211; Sunday(?) Update Covers EMERGENCY Warnings Around the World</title>
-		<link>https://corbettreport.com/sundayupdate4/</link>
-					<comments>https://corbettreport.com/sundayupdate4/#comments</comments>
-		
-		<dc:creator><![CDATA[Corbett]]></dc:creator>
-		<pubDate>Wed, 04 Nov 2026 09:30:20 +0000</pubDate>
-				<category><![CDATA[Interviews]]></category>
-		<category><![CDATA[Videos]]></category>
-		<guid isPermaLink="false">https://corbettreport.com/?p=278217</guid>
-
-					<description><![CDATA[This week on Sunday(?) Update: government terrorists terrorize the public; more global warming fake data uncovered; and the strange, meaningless voting ritual.]]></description>
-		
-					<wfw:commentRss>https://corbettreport.com/sundayupdate4/feed/</wfw:commentRss>
-			<slash:comments>29</slash:comments>
-		
-				<enclosure url="https://www.corbettreport.com/mp3/2026-11-04_Sunday_Update.mp3" length="9327321" type="audio/mpeg" />
-
-				<itunes:episodeType>full</itunes:episodeType>
-		<itunes:duration>10:17</itunes:duration>
 	</item>
 	</channel>
 </rss>

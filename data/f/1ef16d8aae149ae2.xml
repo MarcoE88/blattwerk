@@ -15,7 +15,7 @@ xmlns:rawvoice="https://blubrry.com/developer/rawvoice-rss/"
 	<atom:link href="https://corbettreport.com/feed/" rel="self" type="application/rss+xml" />
 	<link>https://corbettreport.com</link>
 	<description>Open Source Intelligence News</description>
-	<lastBuildDate>Sun, 20 Dec 2026 05:17:53 +0000</lastBuildDate>
+	<lastBuildDate>Tue, 22 Dec 2026 06:23:39 +0000</lastBuildDate>
 	<language>en-US</language>
 	<sy:updatePeriod>
 	hourly	</sy:updatePeriod>
@@ -48,6 +48,29 @@ xmlns:rawvoice="https://blubrry.com/developer/rawvoice-rss/"
 	</image>
 	<podcast:podping usesPodping="true" />
 	<item>
+		<title>Interview 2048 &#8211; New World Next Year 2027</title>
+		<link>https://corbettreport.com/nwny2027/</link>
+					<comments>https://corbettreport.com/nwny2027/#respond</comments>
+		
+		<dc:creator><![CDATA[Corbett]]></dc:creator>
+		<pubDate>Tue, 22 Dec 2026 06:20:54 +0000</pubDate>
+				<category><![CDATA[Interviews]]></category>
+		<category><![CDATA[NWNW]]></category>
+		<category><![CDATA[Videos]]></category>
+		<category><![CDATA[predictions]]></category>
+		<guid isPermaLink="false">https://corbettreport.com/?p=278621</guid>
+
+					<description><![CDATA[On this edition of New World Next Year, James and James go through their picks for story of the year and make their predictions for 2027!]]></description>
+		
+					<wfw:commentRss>https://corbettreport.com/nwny2027/feed/</wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+				<enclosure url="https://www.corbettreport.com/mp3/2026-12-22_James_Evan_Pilato.mp3" length="30785448" type="audio/mpeg" />
+
+				<itunes:episodeType>full</itunes:episodeType>
+		<itunes:duration>35:36</itunes:duration>
+	</item>
+		<item>
 		<title>2026: The Year of the Storm</title>
 		<link>https://corbettreport.com/2026-the-year-of-the-storm/</link>
 					<comments>https://corbettreport.com/2026-the-year-of-the-storm/#comments</comments>
@@ -60,7 +83,7 @@ xmlns:rawvoice="https://blubrry.com/developer/rawvoice-rss/"
 					<description><![CDATA[So, what do you think? Was this the Year of the Storm?]]></description>
 		
 					<wfw:commentRss>https://corbettreport.com/2026-the-year-of-the-storm/feed/</wfw:commentRss>
-			<slash:comments>44</slash:comments>
+			<slash:comments>45</slash:comments>
 		
 		
 			</item>
@@ -239,28 +262,5 @@ xmlns:rawvoice="https://blubrry.com/developer/rawvoice-rss/"
 		
 		
 			</item>
-		<item>
-		<title>Interview 2046 &#8211; Sunday(?) Update Covers Nvidia&#8217;s Huang</title>
-		<link>https://corbettreport.com/sundayupdate6/</link>
-					<comments>https://corbettreport.com/sundayupdate6/#comments</comments>
-		
-		<dc:creator><![CDATA[Corbett]]></dc:creator>
-		<pubDate>Fri, 27 Nov 2026 11:10:29 +0000</pubDate>
-				<category><![CDATA[Interviews]]></category>
-		<category><![CDATA[Videos]]></category>
-		<category><![CDATA[ai]]></category>
-		<category><![CDATA[climate change]]></category>
-		<guid isPermaLink="false">https://corbettreport.com/?p=278474</guid>
-
-					<description><![CDATA[This week on Sunday(?) Update: the Huang is back...but the bubble is deflating. And the COP has indeed flopped as Gore vents and Leo parties.]]></description>
-		
-					<wfw:commentRss>https://corbettreport.com/sundayupdate6/feed/</wfw:commentRss>
-			<slash:comments>35</slash:comments>
-		
-				<enclosure url="https://www.corbettreport.com/mp3/2026-11-27_Sunday_Update.mp3" length="8743722" type="audio/mpeg" />
-
-				<itunes:episodeType>full</itunes:episodeType>
-		<itunes:duration>9:52</itunes:duration>
-	</item>
 	</channel>
 </rss>

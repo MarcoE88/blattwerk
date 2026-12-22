@@ -48,6 +48,27 @@ xmlns:rawvoice="https://blubrry.com/developer/rawvoice-rss/"
 	</image>
 	<podcast:podping usesPodping="true" />
 	<item>
+		<title>Interview 2043 &#8211; Sunday(?) Update Covers EMERGENCY Warnings Around the World</title>
+		<link>https://corbettreport.com/sundayupdate4/</link>
+					<comments>https://corbettreport.com/sundayupdate4/#comments</comments>
+		
+		<dc:creator><![CDATA[Corbett]]></dc:creator>
+		<pubDate>Wed, 04 Nov 2026 09:30:20 +0000</pubDate>
+				<category><![CDATA[Interviews]]></category>
+		<category><![CDATA[Videos]]></category>
+		<guid isPermaLink="false">https://corbettreport.com/?p=278217</guid>
+
+					<description><![CDATA[This week on Sunday(?) Update: government terrorists terrorize the public; more global warming fake data uncovered; and the strange, meaningless voting ritual.]]></description>
+		
+					<wfw:commentRss>https://corbettreport.com/sundayupdate4/feed/</wfw:commentRss>
+			<slash:comments>29</slash:comments>
+		
+				<enclosure url="https://www.corbettreport.com/mp3/2026-11-04_Sunday_Update.mp3" length="9327321" type="audio/mpeg" />
+
+				<itunes:episodeType>full</itunes:episodeType>
+		<itunes:duration>10:17</itunes:duration>
+	</item>
+		<item>
 		<title>Stopping the War Machine &#8211; #SolutionsWatch</title>
 		<link>https://corbettreport.com/stopping-the-war-machine-solutionswatch/</link>
 					<comments>https://corbettreport.com/stopping-the-war-machine-solutionswatch/#comments</comments>
@@ -247,28 +268,6 @@ xmlns:rawvoice="https://blubrry.com/developer/rawvoice-rss/"
 
 				<itunes:episodeType>full</itunes:episodeType>
 		<itunes:duration>9:40</itunes:duration>
-	</item>
-		<item>
-		<title>A Digital Bill of Rights? &#8211; Questions For Corbett</title>
-		<link>https://corbettreport.com/a-digital-bill-of-rights-questions-for-corbett/</link>
-					<comments>https://corbettreport.com/a-digital-bill-of-rights-questions-for-corbett/#comments</comments>
-		
-		<dc:creator><![CDATA[Corbett]]></dc:creator>
-		<pubDate>Tue, 13 Oct 2026 08:20:34 +0000</pubDate>
-				<category><![CDATA[Questions For Corbett]]></category>
-		<category><![CDATA[Videos]]></category>
-		<category><![CDATA[id cards]]></category>
-		<guid isPermaLink="false">https://corbettreport.com/?p=277996</guid>
-
-					<description><![CDATA[Today on Questions For Corbett, James answers your questions on Japanese residence cards, online research tips, a digital bill of rights, trash reading and what happened to NWNW.]]></description>
-		
-					<wfw:commentRss>https://corbettreport.com/a-digital-bill-of-rights-questions-for-corbett/feed/</wfw:commentRss>
-			<slash:comments>81</slash:comments>
-		
-				<enclosure url="https://www.corbettreport.com/mp3/qfc-digitalbor.mp3" length="37393133" type="audio/mpeg" />
-
-				<itunes:episodeType>full</itunes:episodeType>
-		<itunes:duration>41:11</itunes:duration>
 	</item>
 	</channel>
 </rss>

@@ -19,6 +19,23 @@ xmlns:content="http://purl.org/rss/1.0/modules/content/">
 	<atom:link href="https://www.corbettreport.com/newinterviewrss.xml" rel="self" type="application/rss+xml" />
 
 	<item>
+		<title>Interview 2048 - New World Next Year 2027</title>
+		<podcast:transcript url="https://www.corbettreport.com/vtt/nwny2027.vtt" type="text/vtt" />
+		<description>On this edition of New World Next Year, James and James go through their picks for story of the year and make their predictions for 2027!</description>
+		<link>https://corbettreport.com/nwny2027/</link>
+		<enclosure
+			length="30785448"		
+			type="audio/mpeg"
+ 			url="https://www.corbettreport.com/mp3/2026-12-22_James_Evan_Pilato.mp3"  
+		/>
+		<guid>https://www.corbettreport.com/mp3/2026-12-22_James_Evan_Pilato.mp3</guid>
+		<pubDate>Tue, 22 Dec 2026 15:25:01 +0900</pubDate>
+		<itunes:duration>35:36</itunes:duration>
+		<itunes:image href="https://corbettreport.com/images/nwny2027.jpg" />
+		<itunes:explicit>false</itunes:explicit>
+	</item>
+
+	<item>
 		<title>Interview 2047 - Ozempic Blindness for Everyone! (NWNW #645)</title>
 		<podcast:transcript url="https://www.corbettreport.com/vtt/nwnw645.vtt" type="text/vtt" />
 		<description>This week on New World Next week: 12% of UK adults would refuse vaccinations; drones are transforming the world of warfare; and weird pharma weight loss wonder drugs are turning everyone blind!</description>
@@ -63,7 +80,7 @@ xmlns:content="http://purl.org/rss/1.0/modules/content/">
  			url="https://www.corbettreport.com/mp3/2026-11-19_James_Evan_Pilato.mp3"  
 		/>
 		<guid>https://www.corbettreport.com/mp3/2026-11-19_James_Evan_Pilato.mp3</guid>
-		<pubDate>Wed, 11 Nov 2026 18:50:01 +0900</pubDate>
+		<pubDate>Fri, 20 Nov 2026 06:50:01 +0900</pubDate>
 		<itunes:duration>22:07</itunes:duration>
 		<itunes:image href="https://corbettreport.com/images/nwnw644.jpg" />
 		<itunes:explicit>false</itunes:explicit>
