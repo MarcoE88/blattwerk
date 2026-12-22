@@ -12,7 +12,7 @@
 	<atom:link href="https://news.antiwar.com/feed/" rel="self" type="application/rss+xml" />
 	<link>https://news.antiwar.com</link>
 	<description>Original and up-to-date news</description>
-	<lastBuildDate>Tue, 22 Dec 2026 01:02:44 +0000</lastBuildDate>
+	<lastBuildDate>Tue, 22 Dec 2026 02:28:05 +0000</lastBuildDate>
 	<language>en-US</language>
 	<sy:updatePeriod>
 	hourly	</sy:updatePeriod>
@@ -69,7 +69,7 @@
 		<category><![CDATA[Iraq]]></category>
 		<guid isPermaLink="false">https://news.antiwar.com/?p=178120</guid>
 
-					<description><![CDATA[US officials told media outlets on Monday that a US drone strike hit a vehicle in the city of Nasiriyah in the southern Dhi Qar province, a blast that the Iranian consulate in Basra said killed three Iranian nationals. Iraqi media reports also said that the strike killed a commander from Iraq&#8217;s Popular Mobilization Forces [&#8230;]]]></description>
+					<description><![CDATA[US officials told media outlets on Monday that a US drone strike hit a vehicle in the Iraqi city of Nasiriyah in the southern Dhi Qar province, a blast that the Iranian consulate in Basra said killed three Iranian nationals. Iraqi media reports also said that the strike killed a commander from Iraq&#8217;s Popular Mobilization [&#8230;]]]></description>
 		
 					<wfw:commentRss>https://news.antiwar.com/2026/12/21/us-airstrike-in-iraq-kills-three-iranian-nationals-and-an-iraqi-militia-commander-reports/feed/</wfw:commentRss>
 			<slash:comments>2</slash:comments>
@@ -186,7 +186,7 @@
 					<description><![CDATA[US Secretary of State Marco Rubio has said that the US will do everything it can to &#8220;accelerate&#8221; regime change in Cuba, comments that come as the US has been ramping up the economic embargo and military planning for a potential attack on the country. &#8220;What I want to remind everybody is, we&#8217;re going on [&#8230;]]]></description>
 		
 					<wfw:commentRss>https://news.antiwar.com/2026/12/20/rubio-says-us-will-do-everything-it-can-to-accelerate-regime-change-in-cuba/feed/</wfw:commentRss>
-			<slash:comments>31</slash:comments>
+			<slash:comments>36</slash:comments>
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">178097</post-id>	</item>
