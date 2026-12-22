@@ -12,7 +12,7 @@
 	<atom:link href="https://news.antiwar.com/feed/?paged=3" rel="self" type="application/rss+xml" />
 	<link>https://news.antiwar.com</link>
 	<description>Original and up-to-date news</description>
-	<lastBuildDate>Sun, 20 Dec 2026 17:48:49 +0000</lastBuildDate>
+	<lastBuildDate>Sun, 20 Dec 2026 18:49:35 +0000</lastBuildDate>
 	<language>en-US</language>
 	<sy:updatePeriod>
 	hourly	</sy:updatePeriod>
@@ -20,6 +20,25 @@
 	1	</sy:updateFrequency>
 	<generator>https://wordpress.org/?v=7.2</generator>
 <site xmlns="com-wordpress:feed-additions:1">63342337</site>	<item>
+		<title>Eisenkot Says Israeli Troops To Remain in Gaza &#8216;For a Very Long Time&#8217;</title>
+		<link>https://news.antiwar.com/2026/12/20/eisenkot-says-israelis-troops-to-remain-in-gaza-for-a-very-long-time/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=eisenkot-says-israelis-troops-to-remain-in-gaza-for-a-very-long-time</link>
+					<comments>https://news.antiwar.com/2026/12/20/eisenkot-says-israelis-troops-to-remain-in-gaza-for-a-very-long-time/#comments</comments>
+		
+		<dc:creator><![CDATA[Dave DeCamp]]></dc:creator>
+		<pubDate>Sun, 20 Dec 2026 18:25:56 +0000</pubDate>
+				<category><![CDATA[News]]></category>
+		<category><![CDATA[Gaza]]></category>
+		<category><![CDATA[Israel]]></category>
+		<guid isPermaLink="false">https://news.antiwar.com/?p=178072</guid>
+
+					<description><![CDATA[Israeli Prime Minister Gadi Eisenkot visited Israel&#8217;s border with Gaza on Friday and said that Israeli troops will remain in the Palestinian territory for a &#8220;very long time.&#8221; The IDF currently controls nearly 70% of Gaza&#8217;s territory while Palestinian civilians are packed into the other 30%, living in tent camps and bombed-out buildings. &#8220;This is [&#8230;]]]></description>
+		
+					<wfw:commentRss>https://news.antiwar.com/2026/12/20/eisenkot-says-israelis-troops-to-remain-in-gaza-for-a-very-long-time/feed/</wfw:commentRss>
+			<slash:comments>12</slash:comments>
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">178072</post-id>	</item>
+		<item>
 		<title>Israeli Drone Attacks Car, Kills Two in Southern Lebanon</title>
 		<link>https://news.antiwar.com/2026/12/20/israeli-drone-attacks-car-kills-two-in-southern-lebanon/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=israeli-drone-attacks-car-kills-two-in-southern-lebanon</link>
 					<comments>https://news.antiwar.com/2026/12/20/israeli-drone-attacks-car-kills-two-in-southern-lebanon/#respond</comments>
@@ -190,22 +209,5 @@
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">178024</post-id>	</item>
-		<item>
-		<title>Iran Hits Eight Oil Tankers in 24 Hours, the Most Strikes in a Single Day Since War Began</title>
-		<link>https://news.antiwar.com/2026/12/17/iran-hits-eight-oil-tankers-in-24-hours-the-most-strikes-in-a-single-day-since-war-began/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=iran-hits-eight-oil-tankers-in-24-hours-the-most-strikes-in-a-single-day-since-war-began</link>
-					<comments>https://news.antiwar.com/2026/12/17/iran-hits-eight-oil-tankers-in-24-hours-the-most-strikes-in-a-single-day-since-war-began/#comments</comments>
-		
-		<dc:creator><![CDATA[Dave DeCamp]]></dc:creator>
-		<pubDate>Thu, 17 Dec 2026 17:22:49 +0000</pubDate>
-				<category><![CDATA[News]]></category>
-		<guid isPermaLink="false">https://news.antiwar.com/?p=178019</guid>
-
-					<description><![CDATA[Iranian forces struck at least eight tankers over the past 24 hours, Reuters reported on Thursday, citing maritime security sources, marking the most attacks on shipping in a single day since the war began. The escalation in attacks comes as Iranian officials have said they&#8217;re beginning to take new measures aimed at breaking the US [&#8230;]]]></description>
-		
-					<wfw:commentRss>https://news.antiwar.com/2026/12/17/iran-hits-eight-oil-tankers-in-24-hours-the-most-strikes-in-a-single-day-since-war-began/feed/</wfw:commentRss>
-			<slash:comments>15</slash:comments>
-		
-		
-		<post-id xmlns="com-wordpress:feed-additions:1">178019</post-id>	</item>
 	</channel>
 </rss>

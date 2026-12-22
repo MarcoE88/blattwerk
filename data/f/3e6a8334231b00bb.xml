@@ -12,7 +12,7 @@
 	<atom:link href="https://news.antiwar.com/feed/" rel="self" type="application/rss+xml" />
 	<link>https://news.antiwar.com</link>
 	<description>Original and up-to-date news</description>
-	<lastBuildDate>Tue, 22 Dec 2026 19:56:13 +0000</lastBuildDate>
+	<lastBuildDate>Tue, 22 Dec 2026 22:26:55 +0000</lastBuildDate>
 	<language>en-US</language>
 	<sy:updatePeriod>
 	hourly	</sy:updatePeriod>
@@ -20,6 +20,25 @@
 	1	</sy:updateFrequency>
 	<generator>https://wordpress.org/?v=7.2</generator>
 <site xmlns="com-wordpress:feed-additions:1">63342337</site>	<item>
+		<title>US Bombs Commercial Ship in the Gulf of Oman</title>
+		<link>https://news.antiwar.com/2026/12/22/us-bombs-commercial-ship-in-the-gulf-of-oman/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=us-bombs-commercial-ship-in-the-gulf-of-oman</link>
+					<comments>https://news.antiwar.com/2026/12/22/us-bombs-commercial-ship-in-the-gulf-of-oman/#respond</comments>
+		
+		<dc:creator><![CDATA[Dave DeCamp]]></dc:creator>
+		<pubDate>Tue, 22 Dec 2026 22:26:46 +0000</pubDate>
+				<category><![CDATA[News]]></category>
+		<category><![CDATA[Iran]]></category>
+		<guid isPermaLink="false">https://news.antiwar.com/?p=178168</guid>
+
+					<description><![CDATA[US Central Command announced on Tuesday that its forces bombed another ship near Iran as the US continues to enforce a blockade of Iranian ports. CENTCOM accused the vessel, the M/V Ken G, a Panamanian-flagged bulk carrier, of attempting to violate the blockade. &#8220;US forces disabled a commercial vessel in the Gulf of Oman, Dec. [&#8230;]]]></description>
+		
+					<wfw:commentRss>https://news.antiwar.com/2026/12/22/us-bombs-commercial-ship-in-the-gulf-of-oman/feed/</wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		<enclosure url="https://news.antiwar.com/wp-content/uploads/2026/12/ssstwitter.com_1797977008007.mp4" length="485969" type="video/mp4" />
+
+		<post-id xmlns="com-wordpress:feed-additions:1">178168</post-id>	</item>
+		<item>
 		<title>US Carrying Out Military Exercises Near Cuba as It Ramps Up Threats of War</title>
 		<link>https://news.antiwar.com/2026/12/22/us-carrying-out-military-exercises-near-cuba-as-it-ramps-up-threats-of-war/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=us-carrying-out-military-exercises-near-cuba-as-it-ramps-up-threats-of-war</link>
 					<comments>https://news.antiwar.com/2026/12/22/us-carrying-out-military-exercises-near-cuba-as-it-ramps-up-threats-of-war/#comments</comments>
@@ -111,7 +130,7 @@
 					<description><![CDATA[Mohsen Rezaei, the head of Iran&#8217;s Supreme National Security Council, vowed on Tuesday that there would be &#8220;painful revenge&#8221; for recent &#8220;assassinations,&#8221; a warning that comes a day after a US drone strike in Iraq killed three Iranians and an Iraqi militia commander. &#8220;The enemies of the great Iranian nation, who have suffered a crushing [&#8230;]]]></description>
 		
 					<wfw:commentRss>https://news.antiwar.com/2026/12/22/iran-vows-painful-revenge-for-assassinations-after-us-drone-strike-kills-three-iranians-in-iraq/feed/</wfw:commentRss>
-			<slash:comments>9</slash:comments>
+			<slash:comments>10</slash:comments>
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">178143</post-id>	</item>
@@ -191,25 +210,5 @@
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">178114</post-id>	</item>
-		<item>
-		<title>Families of Syrians Abducted by the IDF Protest Outside Recently-Attacked UNDOF Post</title>
-		<link>https://news.antiwar.com/2026/12/21/families-of-syrians-abducted-by-the-idf-protest-outside-recently-attacked-undof-post/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=families-of-syrians-abducted-by-the-idf-protest-outside-recently-attacked-undof-post</link>
-					<comments>https://news.antiwar.com/2026/12/21/families-of-syrians-abducted-by-the-idf-protest-outside-recently-attacked-undof-post/#comments</comments>
-		
-		<dc:creator><![CDATA[Jason Ditz]]></dc:creator>
-		<pubDate>Mon, 21 Dec 2026 19:14:36 +0000</pubDate>
-				<category><![CDATA[News]]></category>
-		<category><![CDATA[Israel]]></category>
-		<category><![CDATA[Quneitra]]></category>
-		<category><![CDATA[Syria]]></category>
-		<guid isPermaLink="false">https://news.antiwar.com/?p=178118</guid>
-
-					<description><![CDATA[On Sunday, as Nepalese officials visited the UNDOF outpost in Naba al-Fawwar, a number of Syrian protesters demonstrated outside. They are family members of the disappeared, locals who have been detained by the Israeli military on various pretexts and taken to an unknown location, and an unknown fate. Naba al-Fawwar’s UNDOF post gained international attention [&#8230;]]]></description>
-		
-					<wfw:commentRss>https://news.antiwar.com/2026/12/21/families-of-syrians-abducted-by-the-idf-protest-outside-recently-attacked-undof-post/feed/</wfw:commentRss>
-			<slash:comments>3</slash:comments>
-		
-		
-		<post-id xmlns="com-wordpress:feed-additions:1">178118</post-id>	</item>
 	</channel>
 </rss>
