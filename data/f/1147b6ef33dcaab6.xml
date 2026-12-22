@@ -20,6 +20,24 @@
 	1	</sy:updateFrequency>
 	<generator>https://wordpress.org/?v=7.2</generator>
 <site xmlns="com-wordpress:feed-additions:1">63342337</site>	<item>
+		<title>Trump-Eisenkot Meeting To Focus on Iran: Eisenkot&#8217;s Office</title>
+		<link>https://news.antiwar.com/2026/12/21/trump-eisenkot-meeting-to-focus-on-iran-eisenkots-office/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=trump-eisenkot-meeting-to-focus-on-iran-eisenkots-office</link>
+					<comments>https://news.antiwar.com/2026/12/21/trump-eisenkot-meeting-to-focus-on-iran-eisenkots-office/#comments</comments>
+		
+		<dc:creator><![CDATA[Dave DeCamp]]></dc:creator>
+		<pubDate>Mon, 21 Dec 2026 18:55:17 +0000</pubDate>
+				<category><![CDATA[News]]></category>
+		<category><![CDATA[Iran]]></category>
+		<guid isPermaLink="false">https://news.antiwar.com/?p=178113</guid>
+
+					<description><![CDATA[The meeting between President Trump and Israeli Prime Minister Gadi Eisenkot that&#8217;s scheduled to take place on Tuesday will focus on Iran and potential attack options, an official in Eisenkot&#8217;s office has told The Times of Israel. &#8220;Our intention is to delve deeper into the issue &#8230; both in the context of the nuclear program, [&#8230;]]]></description>
+		
+					<wfw:commentRss>https://news.antiwar.com/2026/12/21/trump-eisenkot-meeting-to-focus-on-iran-eisenkots-office/feed/</wfw:commentRss>
+			<slash:comments>10</slash:comments>
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">178113</post-id>	</item>
+		<item>
 		<title>Israeli Strike on UNRWA Building in Gaza Kills Three, Including Five-Year-Old Boy</title>
 		<link>https://news.antiwar.com/2026/12/21/israeli-attacks-across-gaza-kill-seven-palestinians-including-a-five-year-old-boy/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=israeli-attacks-across-gaza-kill-seven-palestinians-including-a-five-year-old-boy</link>
 					<comments>https://news.antiwar.com/2026/12/21/israeli-attacks-across-gaza-kill-seven-palestinians-including-a-five-year-old-boy/#comments</comments>
@@ -53,7 +71,7 @@
 					<description><![CDATA[US Southern Command carried out strikes against alleged drug-running boats in the waters of Latin America three days in a row that killed at least seven people, marking an escalation of the Trump administration&#8217;s extrajudicial executions at sea. US Southern Command said in a statement on Saturday, December 19, that its forces bombed a boat [&#8230;]]]></description>
 		
 					<wfw:commentRss>https://news.antiwar.com/2026/12/20/us-executes-seven-people-in-three-days-of-boat-strikes/feed/</wfw:commentRss>
-			<slash:comments>29</slash:comments>
+			<slash:comments>30</slash:comments>
 		
 		<enclosure url="https://news.antiwar.com/wp-content/uploads/2026/12/ssstwitter.com_1797815527297.mp4" length="710542" type="video/mp4" />
 
@@ -186,25 +204,5 @@
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">178072</post-id>	</item>
-		<item>
-		<title>Israeli Drone Attacks Car, Kills Two in Southern Lebanon</title>
-		<link>https://news.antiwar.com/2026/12/20/israeli-drone-attacks-car-kills-two-in-southern-lebanon/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=israeli-drone-attacks-car-kills-two-in-southern-lebanon</link>
-					<comments>https://news.antiwar.com/2026/12/20/israeli-drone-attacks-car-kills-two-in-southern-lebanon/#respond</comments>
-		
-		<dc:creator><![CDATA[Jason Ditz]]></dc:creator>
-		<pubDate>Sun, 20 Dec 2026 17:48:24 +0000</pubDate>
-				<category><![CDATA[News]]></category>
-		<category><![CDATA[Hezbollah]]></category>
-		<category><![CDATA[Israel]]></category>
-		<category><![CDATA[Lebanon]]></category>
-		<guid isPermaLink="false">https://news.antiwar.com/?p=178066</guid>
-
-					<description><![CDATA[An Israeli drone strike late Friday on the road near Jarmaq in the Nabatieh District destroyed a vehicle and killed at least two people. That’s the extent of the story that everyone seems to agree upon, but the details are where things get messy. The IDF claims that it attacked and killed two “Hezbollah terrorists” [&#8230;]]]></description>
-		
-					<wfw:commentRss>https://news.antiwar.com/2026/12/20/israeli-drone-attacks-car-kills-two-in-southern-lebanon/feed/</wfw:commentRss>
-			<slash:comments>0</slash:comments>
-		
-		
-		<post-id xmlns="com-wordpress:feed-additions:1">178066</post-id>	</item>
 	</channel>
 </rss>

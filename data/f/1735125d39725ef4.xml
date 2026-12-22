@@ -12,7 +12,7 @@
 	<atom:link href="https://news.antiwar.com/feed/?paged=3" rel="self" type="application/rss+xml" />
 	<link>https://news.antiwar.com</link>
 	<description>Original and up-to-date news</description>
-	<lastBuildDate>Sun, 20 Dec 2026 17:48:21 +0000</lastBuildDate>
+	<lastBuildDate>Sun, 20 Dec 2026 17:48:49 +0000</lastBuildDate>
 	<language>en-US</language>
 	<sy:updatePeriod>
 	hourly	</sy:updatePeriod>
@@ -20,6 +20,26 @@
 	1	</sy:updateFrequency>
 	<generator>https://wordpress.org/?v=7.2</generator>
 <site xmlns="com-wordpress:feed-additions:1">63342337</site>	<item>
+		<title>Israeli Drone Attacks Car, Kills Two in Southern Lebanon</title>
+		<link>https://news.antiwar.com/2026/12/20/israeli-drone-attacks-car-kills-two-in-southern-lebanon/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=israeli-drone-attacks-car-kills-two-in-southern-lebanon</link>
+					<comments>https://news.antiwar.com/2026/12/20/israeli-drone-attacks-car-kills-two-in-southern-lebanon/#respond</comments>
+		
+		<dc:creator><![CDATA[Jason Ditz]]></dc:creator>
+		<pubDate>Sun, 20 Dec 2026 17:48:24 +0000</pubDate>
+				<category><![CDATA[News]]></category>
+		<category><![CDATA[Hezbollah]]></category>
+		<category><![CDATA[Israel]]></category>
+		<category><![CDATA[Lebanon]]></category>
+		<guid isPermaLink="false">https://news.antiwar.com/?p=178066</guid>
+
+					<description><![CDATA[An Israeli drone strike late Friday on the road near Jarmaq in the Nabatieh District destroyed a vehicle and killed at least two people. That’s the extent of the story that everyone seems to agree upon, but the details are where things get messy. The IDF claims that it attacked and killed two “Hezbollah terrorists” [&#8230;]]]></description>
+		
+					<wfw:commentRss>https://news.antiwar.com/2026/12/20/israeli-drone-attacks-car-kills-two-in-southern-lebanon/feed/</wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">178066</post-id>	</item>
+		<item>
 		<title>Israeli Forces Kill 17 Palestinians in Gaza Over Three Days</title>
 		<link>https://news.antiwar.com/2026/12/20/israeli-forces-kill-17-palestinians-in-gaza-over-three-days/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=israeli-forces-kill-17-palestinians-in-gaza-over-three-days</link>
 					<comments>https://news.antiwar.com/2026/12/20/israeli-forces-kill-17-palestinians-in-gaza-over-three-days/#comments</comments>
@@ -187,24 +207,5 @@
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">178019</post-id>	</item>
-		<item>
-		<title>Russia and Ukraine Exchange More Than 2,000 Prisoners in US-Brokered Swap</title>
-		<link>https://news.antiwar.com/2026/12/16/russia-and-ukraine-exchange-more-than-2000-prisoners-in-us-brokered-swap/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=russia-and-ukraine-exchange-more-than-2000-prisoners-in-us-brokered-swap</link>
-					<comments>https://news.antiwar.com/2026/12/16/russia-and-ukraine-exchange-more-than-2000-prisoners-in-us-brokered-swap/#comments</comments>
-		
-		<dc:creator><![CDATA[Dave DeCamp]]></dc:creator>
-		<pubDate>Wed, 16 Dec 2026 23:44:41 +0000</pubDate>
-				<category><![CDATA[News]]></category>
-		<category><![CDATA[Russia]]></category>
-		<category><![CDATA[Ukraine]]></category>
-		<guid isPermaLink="false">https://news.antiwar.com/?p=178011</guid>
-
-					<description><![CDATA[Russia and Ukraine have exchanged just over 2,000 prisoners in a two-day swap that was brokered by the US and took place in Belarus on its border with Ukraine. The two sides each released 500 prisoners on Tuesday and 502 on Wednesday, bringing the total number of freed prisoners to 2,004, the largest swap in [&#8230;]]]></description>
-		
-					<wfw:commentRss>https://news.antiwar.com/2026/12/16/russia-and-ukraine-exchange-more-than-2000-prisoners-in-us-brokered-swap/feed/</wfw:commentRss>
-			<slash:comments>13</slash:comments>
-		
-		
-		<post-id xmlns="com-wordpress:feed-additions:1">178011</post-id>	</item>
 	</channel>
 </rss>
