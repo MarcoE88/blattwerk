@@ -12,7 +12,7 @@
 	<atom:link href="https://off-guardian.org/feed/" rel="self" type="application/rss+xml" />
 	<link>https://off-guardian.org</link>
 	<description>because facts really should be sacred</description>
-	<lastBuildDate>Sun, 20 Dec 2026 09:26:13 +0000</lastBuildDate>
+	<lastBuildDate>Sun, 20 Dec 2026 10:52:32 +0000</lastBuildDate>
 	<language>en-US</language>
 	<sy:updatePeriod>
 	hourly	</sy:updatePeriod>
@@ -28,6 +28,30 @@
 	<height>32</height>
 </image> 
 <site xmlns="com-wordpress:feed-additions:1">161910464</site>	<item>
+		<title>The Ethno-Nationalist Follies</title>
+		<link>https://off-guardian.org/2026/12/22/the-ethno-nationalist-follies/</link>
+					<comments>https://off-guardian.org/2026/12/22/the-ethno-nationalist-follies/#respond</comments>
+		
+		<dc:creator><![CDATA[ADMIN TEAM]]></dc:creator>
+		<pubDate>Tue, 22 Dec 2026 04:00:09 +0000</pubDate>
+				<category><![CDATA[CJ Hopkins]]></category>
+		<category><![CDATA[Germany]]></category>
+		<category><![CDATA[latest]]></category>
+		<category><![CDATA[AfD]]></category>
+		<category><![CDATA[ethnonationalists]]></category>
+		<category><![CDATA[G20]]></category>
+		<category><![CDATA[Neo-nazis]]></category>
+		<category><![CDATA[opinion]]></category>
+		<guid isPermaLink="false">https://off-guardian.org/?p=104229</guid>
+
+					<description><![CDATA[Okay, that’s enough of 2026 for me. In addition to all my personal travails—extended illness, major surgery, a conviction for anti-totalitarian tweeting, a new criminal indictment for publishing a book, etc.—now I have to sit here and watch as the German ethno-nationalists reenact the ethno-nationalist extravaganza that MAGA has staged for the past two years. &#8230;]]></description>
+		
+					<wfw:commentRss>https://off-guardian.org/2026/12/22/the-ethno-nationalist-follies/feed/</wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">104229</post-id>	</item>
+		<item>
 		<title>REVIEW: Understanding Special Operations, Interview with L. Fletcher Prouty</title>
 		<link>https://off-guardian.org/2026/12/20/review-understanding-special-operations-interview-with-l-fletcher-prouty/</link>
 					<comments>https://off-guardian.org/2026/12/20/review-understanding-special-operations-interview-with-l-fletcher-prouty/#comments</comments>
@@ -47,7 +71,7 @@
 					<description><![CDATA[Here is a book that few have probably heard of but which should be required reading for anyone interested in understanding the history and methods of the secret teams that control the United States government. As should be apparent, there are front and back stage operators who manage the entire political and economic apparatus. The &#8230;]]></description>
 		
 					<wfw:commentRss>https://off-guardian.org/2026/12/20/review-understanding-special-operations-interview-with-l-fletcher-prouty/feed/</wfw:commentRss>
-			<slash:comments>41</slash:comments>
+			<slash:comments>43</slash:comments>
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">104214</post-id>	</item>
@@ -215,36 +239,6 @@
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">104156</post-id>	</item>
-		<item>
-		<title>Wild Horse Nine and Heads</title>
-		<link>https://off-guardian.org/2026/12/13/wild-horse-nine-and-heads/</link>
-					<comments>https://off-guardian.org/2026/12/13/wild-horse-nine-and-heads/#comments</comments>
-		
-		<dc:creator><![CDATA[ADMIN TEAM]]></dc:creator>
-		<pubDate>Sun, 13 Dec 2026 04:00:07 +0000</pubDate>
-				<category><![CDATA[Arts & Entertainment]]></category>
-		<category><![CDATA[Film & Television]]></category>
-		<category><![CDATA[FP Top 2]]></category>
-		<category><![CDATA[JFK]]></category>
-		<category><![CDATA[latest]]></category>
-		<category><![CDATA[Reviews]]></category>
-		<category><![CDATA[film and television]]></category>
-		<category><![CDATA[John Malkovich]]></category>
-		<category><![CDATA[Martin McDonaugh]]></category>
-		<category><![CDATA[New York Times]]></category>
-		<category><![CDATA[reviews]]></category>
-		<category><![CDATA[Sam Rockwell]]></category>
-		<category><![CDATA[Tim Wiener]]></category>
-		<category><![CDATA[Wild Horse Nine]]></category>
-		<guid isPermaLink="false">https://off-guardian.org/?p=104144</guid>
-
-					<description><![CDATA[Martin McDonagh’s fascinating and important new film, Wild Horse Nine, is widely called a “dark or black comedy.” It is not that. It is comedic tragedy. It is the story of two CIA agents on assignment in Santiago, Chile in 1973, played brilliantly by John Malkovich (Chris) and Sam Rockwell (Lee) – such resonant names! &#8230;]]></description>
-		
-					<wfw:commentRss>https://off-guardian.org/2026/12/13/wild-horse-nine-and-heads/feed/</wfw:commentRss>
-			<slash:comments>26</slash:comments>
-		
-		
-		<post-id xmlns="com-wordpress:feed-additions:1">104144</post-id>	</item>
 	</channel>
 </rss>
 
@@ -253,5 +247,5 @@ Performance optimized by W3 Total Cache. Learn more: https://www.boldgrid.com/w3
 
 Page Caching using Disk: Enhanced (Response sets a cookie or cart token) 
 
-Served from: off-guardian.org @ 2026-12-22 03:49:46 by W3 Total Cache
+Served from: off-guardian.org @ 2026-12-22 04:50:43 by W3 Total Cache
 -->

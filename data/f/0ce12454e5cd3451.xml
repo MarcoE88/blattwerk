@@ -12,7 +12,7 @@
 	<atom:link href="https://off-guardian.org/feed/?paged=2" rel="self" type="application/rss+xml" />
 	<link>https://off-guardian.org</link>
 	<description>because facts really should be sacred</description>
-	<lastBuildDate>Sat, 12 Dec 2026 16:17:32 +0000</lastBuildDate>
+	<lastBuildDate>Sun, 13 Dec 2026 09:27:04 +0000</lastBuildDate>
 	<language>en-US</language>
 	<sy:updatePeriod>
 	hourly	</sy:updatePeriod>
@@ -28,6 +28,36 @@
 	<height>32</height>
 </image> 
 <site xmlns="com-wordpress:feed-additions:1">161910464</site>	<item>
+		<title>Wild Horse Nine and Heads</title>
+		<link>https://off-guardian.org/2026/12/13/wild-horse-nine-and-heads/</link>
+					<comments>https://off-guardian.org/2026/12/13/wild-horse-nine-and-heads/#comments</comments>
+		
+		<dc:creator><![CDATA[ADMIN TEAM]]></dc:creator>
+		<pubDate>Sun, 13 Dec 2026 04:00:07 +0000</pubDate>
+				<category><![CDATA[Arts & Entertainment]]></category>
+		<category><![CDATA[Film & Television]]></category>
+		<category><![CDATA[FP Top 2]]></category>
+		<category><![CDATA[JFK]]></category>
+		<category><![CDATA[latest]]></category>
+		<category><![CDATA[Reviews]]></category>
+		<category><![CDATA[film and television]]></category>
+		<category><![CDATA[John Malkovich]]></category>
+		<category><![CDATA[Martin McDonaugh]]></category>
+		<category><![CDATA[New York Times]]></category>
+		<category><![CDATA[reviews]]></category>
+		<category><![CDATA[Sam Rockwell]]></category>
+		<category><![CDATA[Tim Wiener]]></category>
+		<category><![CDATA[Wild Horse Nine]]></category>
+		<guid isPermaLink="false">https://off-guardian.org/?p=104144</guid>
+
+					<description><![CDATA[Martin McDonagh’s fascinating and important new film, Wild Horse Nine, is widely called a “dark or black comedy.” It is not that. It is comedic tragedy. It is the story of two CIA agents on assignment in Santiago, Chile in 1973, played brilliantly by John Malkovich (Chris) and Sam Rockwell (Lee) – such resonant names! &#8230;]]></description>
+		
+					<wfw:commentRss>https://off-guardian.org/2026/12/13/wild-horse-nine-and-heads/feed/</wfw:commentRss>
+			<slash:comments>26</slash:comments>
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">104144</post-id>	</item>
+		<item>
 		<title>OffG Funding update</title>
 		<link>https://off-guardian.org/2026/12/12/offg-funding-update/</link>
 					<comments>https://off-guardian.org/2026/12/12/offg-funding-update/#comments</comments>
@@ -209,32 +239,6 @@
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">104060</post-id>	</item>
-		<item>
-		<title>No, The Lord of the Rings Has Not Become “Tough to Watch”</title>
-		<link>https://off-guardian.org/2026/12/06/no-the-lord-of-the-rings-has-not-become-tough-to-watch/</link>
-					<comments>https://off-guardian.org/2026/12/06/no-the-lord-of-the-rings-has-not-become-tough-to-watch/#comments</comments>
-		
-		<dc:creator><![CDATA[ADMIN TEAM]]></dc:creator>
-		<pubDate>Sun, 06 Dec 2026 16:00:26 +0000</pubDate>
-				<category><![CDATA[Film & Television]]></category>
-		<category><![CDATA[FP Top 2]]></category>
-		<category><![CDATA[latest]]></category>
-		<category><![CDATA[arts and culture]]></category>
-		<category><![CDATA[films and television]]></category>
-		<category><![CDATA[JR Leach]]></category>
-		<category><![CDATA[JRR Tolkien]]></category>
-		<category><![CDATA[literature]]></category>
-		<category><![CDATA[Lord of the Rings]]></category>
-		<category><![CDATA[The Rings of Power]]></category>
-		<guid isPermaLink="false">https://off-guardian.org/?p=104026</guid>
-
-					<description><![CDATA[Every so often, some poor soul in online culture journalism staggers into the presence of a masterpiece and, finding himself unable to improve upon it, decides instead to diagnose it. Thus we are told that Peter Jackson’s The Lord of the Rings trilogy is now “tough to watch”, as though the films had somehow withered &#8230;]]></description>
-		
-					<wfw:commentRss>https://off-guardian.org/2026/12/06/no-the-lord-of-the-rings-has-not-become-tough-to-watch/feed/</wfw:commentRss>
-			<slash:comments>66</slash:comments>
-		
-		
-		<post-id xmlns="com-wordpress:feed-additions:1">104026</post-id>	</item>
 	</channel>
 </rss>
 
@@ -243,5 +247,5 @@ Performance optimized by W3 Total Cache. Learn more: https://www.boldgrid.com/w3
 
 Page Caching using Disk: Enhanced (Requested URI contains query) 
 
-Served from: off-guardian.org @ 2026-12-22 03:49:50 by W3 Total Cache
+Served from: off-guardian.org @ 2026-12-22 04:50:43 by W3 Total Cache
 -->
