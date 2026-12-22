@@ -12,7 +12,7 @@
 	<atom:link href="https://news.antiwar.com/feed/?paged=2" rel="self" type="application/rss+xml" />
 	<link>https://news.antiwar.com</link>
 	<description>Original and up-to-date news</description>
-	<lastBuildDate>Mon, 21 Dec 2026 01:34:16 +0000</lastBuildDate>
+	<lastBuildDate>Mon, 21 Dec 2026 20:47:38 +0000</lastBuildDate>
 	<language>en-US</language>
 	<sy:updatePeriod>
 	hourly	</sy:updatePeriod>
@@ -20,6 +20,25 @@
 	1	</sy:updateFrequency>
 	<generator>https://wordpress.org/?v=7.2</generator>
 <site xmlns="com-wordpress:feed-additions:1">63342337</site>	<item>
+		<title>Israeli Strike on UNRWA Building in Gaza Kills Three, Including Five-Year-Old Boy</title>
+		<link>https://news.antiwar.com/2026/12/21/israeli-attacks-across-gaza-kill-seven-palestinians-including-a-five-year-old-boy/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=israeli-attacks-across-gaza-kill-seven-palestinians-including-a-five-year-old-boy</link>
+					<comments>https://news.antiwar.com/2026/12/21/israeli-attacks-across-gaza-kill-seven-palestinians-including-a-five-year-old-boy/#comments</comments>
+		
+		<dc:creator><![CDATA[Dave DeCamp]]></dc:creator>
+		<pubDate>Mon, 21 Dec 2026 17:22:41 +0000</pubDate>
+				<category><![CDATA[News]]></category>
+		<category><![CDATA[Gaza]]></category>
+		<category><![CDATA[Israel]]></category>
+		<guid isPermaLink="false">https://news.antiwar.com/?p=178110</guid>
+
+					<description><![CDATA[An Israeli strike on Monday hit a warehouse in Gaza City that belongs to the UN&#8217;s Palestinian relief agency, UNRWA, killing at least three people, including a five-year-old boy, as the Israeli military continues its constant violations of the US-backed ceasefire deal under Prime Minister Gadi Eisenkot. According to Reuters, Gaza&#8217;s Civil Defense said it [&#8230;]]]></description>
+		
+					<wfw:commentRss>https://news.antiwar.com/2026/12/21/israeli-attacks-across-gaza-kill-seven-palestinians-including-a-five-year-old-boy/feed/</wfw:commentRss>
+			<slash:comments>1</slash:comments>
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">178110</post-id>	</item>
+		<item>
 		<title>US Executes Seven People in Three Days of Boat Strikes</title>
 		<link>https://news.antiwar.com/2026/12/20/us-executes-seven-people-in-three-days-of-boat-strikes/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=us-executes-seven-people-in-three-days-of-boat-strikes</link>
 					<comments>https://news.antiwar.com/2026/12/20/us-executes-seven-people-in-three-days-of-boat-strikes/#comments</comments>
@@ -34,7 +53,7 @@
 					<description><![CDATA[US Southern Command carried out strikes against alleged drug-running boats in the waters of Latin America three days in a row that killed at least seven people, marking an escalation of the Trump administration&#8217;s extrajudicial executions at sea. US Southern Command said in a statement on Saturday, December 19, that its forces bombed a boat [&#8230;]]]></description>
 		
 					<wfw:commentRss>https://news.antiwar.com/2026/12/20/us-executes-seven-people-in-three-days-of-boat-strikes/feed/</wfw:commentRss>
-			<slash:comments>28</slash:comments>
+			<slash:comments>29</slash:comments>
 		
 		<enclosure url="https://news.antiwar.com/wp-content/uploads/2026/12/ssstwitter.com_1797815527297.mp4" length="710542" type="video/mp4" />
 
@@ -187,25 +206,5 @@
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">178066</post-id>	</item>
-		<item>
-		<title>Israeli Forces Kill 17 Palestinians in Gaza Over Three Days</title>
-		<link>https://news.antiwar.com/2026/12/20/israeli-forces-kill-17-palestinians-in-gaza-over-three-days/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=israeli-forces-kill-17-palestinians-in-gaza-over-three-days</link>
-					<comments>https://news.antiwar.com/2026/12/20/israeli-forces-kill-17-palestinians-in-gaza-over-three-days/#comments</comments>
-		
-		<dc:creator><![CDATA[Dave DeCamp]]></dc:creator>
-		<pubDate>Sun, 20 Dec 2026 17:43:58 +0000</pubDate>
-				<category><![CDATA[News]]></category>
-		<category><![CDATA[Gaza]]></category>
-		<category><![CDATA[Israel]]></category>
-		<category><![CDATA[Palestine]]></category>
-		<guid isPermaLink="false">https://news.antiwar.com/?p=178062</guid>
-
-					<description><![CDATA[Israeli forces killed at least 17 Palestinians over the past three days, according to numbers from Gaza&#8217;s Health Ministry, as the IDF continues its constant violations of the US-backed ceasefire deal under new Prime Minister Gadi Eisenkot. Gaza&#8217;s Health Ministry said on Saturday that over the past 48 hours, Israeli strikes killed at least four [&#8230;]]]></description>
-		
-					<wfw:commentRss>https://news.antiwar.com/2026/12/20/israeli-forces-kill-17-palestinians-in-gaza-over-three-days/feed/</wfw:commentRss>
-			<slash:comments>3</slash:comments>
-		
-		
-		<post-id xmlns="com-wordpress:feed-additions:1">178062</post-id>	</item>
 	</channel>
 </rss>

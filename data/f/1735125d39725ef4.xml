@@ -12,7 +12,7 @@
 	<atom:link href="https://news.antiwar.com/feed/?paged=3" rel="self" type="application/rss+xml" />
 	<link>https://news.antiwar.com</link>
 	<description>Original and up-to-date news</description>
-	<lastBuildDate>Fri, 18 Dec 2026 02:08:47 +0000</lastBuildDate>
+	<lastBuildDate>Sun, 20 Dec 2026 17:48:21 +0000</lastBuildDate>
 	<language>en-US</language>
 	<sy:updatePeriod>
 	hourly	</sy:updatePeriod>
@@ -20,6 +20,26 @@
 	1	</sy:updateFrequency>
 	<generator>https://wordpress.org/?v=7.2</generator>
 <site xmlns="com-wordpress:feed-additions:1">63342337</site>	<item>
+		<title>Israeli Forces Kill 17 Palestinians in Gaza Over Three Days</title>
+		<link>https://news.antiwar.com/2026/12/20/israeli-forces-kill-17-palestinians-in-gaza-over-three-days/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=israeli-forces-kill-17-palestinians-in-gaza-over-three-days</link>
+					<comments>https://news.antiwar.com/2026/12/20/israeli-forces-kill-17-palestinians-in-gaza-over-three-days/#comments</comments>
+		
+		<dc:creator><![CDATA[Dave DeCamp]]></dc:creator>
+		<pubDate>Sun, 20 Dec 2026 17:43:58 +0000</pubDate>
+				<category><![CDATA[News]]></category>
+		<category><![CDATA[Gaza]]></category>
+		<category><![CDATA[Israel]]></category>
+		<category><![CDATA[Palestine]]></category>
+		<guid isPermaLink="false">https://news.antiwar.com/?p=178062</guid>
+
+					<description><![CDATA[Israeli forces killed at least 17 Palestinians over the past three days, according to numbers from Gaza&#8217;s Health Ministry, as the IDF continues its constant violations of the US-backed ceasefire deal under new Prime Minister Gadi Eisenkot. Gaza&#8217;s Health Ministry said on Saturday that over the past 48 hours, Israeli strikes killed at least four [&#8230;]]]></description>
+		
+					<wfw:commentRss>https://news.antiwar.com/2026/12/20/israeli-forces-kill-17-palestinians-in-gaza-over-three-days/feed/</wfw:commentRss>
+			<slash:comments>3</slash:comments>
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">178062</post-id>	</item>
+		<item>
 		<title>Israel Diverts Water From Southern Lebanon, Raising Sovereignty Concerns</title>
 		<link>https://news.antiwar.com/2026/12/17/israel-diverts-water-from-southern-lebanon-raising-sovereignty-concerns/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=israel-diverts-water-from-southern-lebanon-raising-sovereignty-concerns</link>
 					<comments>https://news.antiwar.com/2026/12/17/israel-diverts-water-from-southern-lebanon-raising-sovereignty-concerns/#comments</comments>
@@ -186,23 +206,5 @@
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">178011</post-id>	</item>
-		<item>
-		<title>US Plans To Send Additional Troops To Guantanamo Bay for Exercises as It Threatens Cuba With War</title>
-		<link>https://news.antiwar.com/2026/12/16/us-plans-to-send-additional-troops-to-guantanamo-bay-for-exercises-as-it-threatens-cuba-with-war/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=us-plans-to-send-additional-troops-to-guantanamo-bay-for-exercises-as-it-threatens-cuba-with-war</link>
-					<comments>https://news.antiwar.com/2026/12/16/us-plans-to-send-additional-troops-to-guantanamo-bay-for-exercises-as-it-threatens-cuba-with-war/#comments</comments>
-		
-		<dc:creator><![CDATA[Dave DeCamp]]></dc:creator>
-		<pubDate>Wed, 16 Dec 2026 21:29:44 +0000</pubDate>
-				<category><![CDATA[News]]></category>
-		<category><![CDATA[Cuba]]></category>
-		<guid isPermaLink="false">https://news.antiwar.com/?p=178005</guid>
-
-					<description><![CDATA[The US is planning to potentially move hundreds of additional troops to its base in Guantanamo Bay, Cuba, as the Trump administration is threatening Cuban leaders with war if they don&#8217;t agree to live in exile, NBC News reported on Tuesday. US officials told NBC that no military operation against Cuba has been ordered but [&#8230;]]]></description>
-		
-					<wfw:commentRss>https://news.antiwar.com/2026/12/16/us-plans-to-send-additional-troops-to-guantanamo-bay-for-exercises-as-it-threatens-cuba-with-war/feed/</wfw:commentRss>
-			<slash:comments>73</slash:comments>
-		
-		
-		<post-id xmlns="com-wordpress:feed-additions:1">178005</post-id>	</item>
 	</channel>
 </rss>
