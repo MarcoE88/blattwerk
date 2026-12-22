@@ -12,7 +12,7 @@
 	<atom:link href="https://www.mintpressnews.com/feed/" rel="self" type="application/rss+xml" />
 	<link>https://ar.mintpressnews.com/</link>
 	<description>Fierce, Adversarial Journalism</description>
-	<lastBuildDate>Mon, 21 Dec 2026 16:24:14 +0000</lastBuildDate>
+	<lastBuildDate>Tue, 22 Dec 2026 16:03:58 +0000</lastBuildDate>
 	<language>en-US</language>
 	<sy:updatePeriod>
 	hourly	</sy:updatePeriod>
@@ -30,7 +30,7 @@
 	<item>
 		<title>Exclusive: Official Govt Docs Reveal State Department’s Attempts to Smear &#038; Disappear MintPress</title>
 		<link>https://www.mintpressnews.com/exclusive-official-govt-docs-reveal-state-departments-attempts-to-smear-disappear-mintpress/291365/</link>
-					<comments>https://www.mintpressnews.com/exclusive-official-govt-docs-reveal-state-departments-attempts-to-smear-disappear-mintpress/291365/#respond</comments>
+					<comments>https://www.mintpressnews.com/exclusive-official-govt-docs-reveal-state-departments-attempts-to-smear-disappear-mintpress/291365/#comments</comments>
 		
 		<dc:creator><![CDATA[Alan Macleod]]></dc:creator>
 		<pubDate>Mon, 21 Dec 2026 16:21:15 +0000</pubDate>
@@ -173,7 +173,7 @@
 ]]></content:encoded>
 					
 					<wfw:commentRss>https://www.mintpressnews.com/exclusive-official-govt-docs-reveal-state-departments-attempts-to-smear-disappear-mintpress/291365/feed/</wfw:commentRss>
-			<slash:comments>0</slash:comments>
+			<slash:comments>1</slash:comments>
 		
 		
 			</item>

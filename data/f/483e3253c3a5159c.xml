@@ -15,7 +15,7 @@ xmlns:rawvoice="https://blubrry.com/developer/rawvoice-rss/"
 	<atom:link href="https://www.nachdenkseiten.de/?feed=rss2" rel="self" type="application/rss+xml" />
 	<link>https://www.nachdenkseiten.de</link>
 	<description>NachDenkSeiten - Die kritische Website</description>
-	<lastBuildDate>Tue, 22 Dec 2026 09:08:13 +0000</lastBuildDate>
+	<lastBuildDate>Tue, 22 Dec 2026 16:36:10 +0000</lastBuildDate>
 	<language>de</language>
 	<sy:updatePeriod>
 	hourly	</sy:updatePeriod>
@@ -154,8 +154,7 @@ xmlns:rawvoice="https://blubrry.com/developer/rawvoice-rss/"
 		
 		<dc:creator><![CDATA[Redaktion]]></dc:creator>
 		<pubDate>Tue, 22 Dec 2026 06:55:06 +0000</pubDate>
-				<category><![CDATA[Das kritische Tagebuch]]></category>
-		<category><![CDATA[Hinweise des Tages]]></category>
+				<category><![CDATA[Hinweise des Tages]]></category>
 		<guid isPermaLink="false">https://www.nachdenkseiten.de/?p=160520</guid>
 
 					<description><![CDATA[<p>Hier finden Sie einen Überblick über interessante Beiträge aus anderen Medien und Veröffentlichungen. Wenn Sie auf “weiterlesen” klicken, öffnet sich das Angebot und Sie können sich aussuchen, was Sie lesen wollen. (AT)<br /> <span id="more-160520"></span><br /> Bitte beachten Sie: Wir weisen in den Hinweisen des Tages ausschließlich auf kostenlose Artikel hin. Es kann im weiteren Verlauf trotzdem</p><div class="readMore"><a class="moretag" href="https://www.nachdenkseiten.de/?p=160520">Weiterlesen</a></div>]]></description>
