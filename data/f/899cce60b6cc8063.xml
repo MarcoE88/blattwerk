@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>urn:uuid:5b5c8d6d-a32f-4621-8f96-5caa114f82f7</id>
     <title/>
-    <updated>2026-12-22T09:30:00.000Z</updated>
+    <updated>2026-12-22T10:00:00.000Z</updated>
     <generator>Heise - Content</generator>
     <author>
         <name>Telepolis</name>
@@ -10,6 +10,15 @@
     </author>
     <link rel="alternate" href="https://www.telepolis.de/feed.xml"/>
     <rights>Copyright (c) Heise Medien</rights>
+    <entry>
+        <title type="html"><![CDATA[Steuern runter, Beiträge rauf: Was 2027 wirklich auf dem Konto ankommt]]></title>
+        <id>urn:bid:5223262</id>
+        <link href="https://www.telepolis.de/article/Steuern-runter-Beitraege-rauf-Was-2027-wirklich-auf-dem-Konto-ankommt-11567948.html"/>
+        <updated>2026-12-22T10:00:00.000Z</updated>
+        <summary type="html"><![CDATA[Die Steuerreform verspricht 10 Milliarden Entlastung. Doch wer keine Kinder hat und gut verdient, verliert durch höhere Beiträge bis zu 709 Euro im Jahr.]]></summary>
+        <content type="html"><![CDATA[<section><a href="https://www.telepolis.de/article/Steuern-runter-Beitraege-rauf-Was-2027-wirklich-auf-dem-Konto-ankommt-11567948.html"><img src="https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/2/3/2/6/2/shutterstock_4220220381-fb32039cf7fb8c99.jpeg?height=300&amp;org_if_sml=1&amp;q=75" alt="Rechner mit Darstellung des Jahres 2027 mit Euro - Banknoten für die jährliche Finanzplanung"/></a><p>Die Steuerreform verspricht 10 Milliarden Entlastung. Doch wer keine Kinder hat und gut verdient, verliert durch höhere Beiträge bis zu 709 Euro im Jahr.</p></section>]]></content>
+        <published>2026-12-22T10:00:00.000Z</published>
+    </entry>
     <entry>
         <title type="html"><![CDATA[Chip-Exportkontrollen: Wer entscheidet über den Zugang zur KI-Technologie?]]></title>
         <id>urn:bid:5223892</id>
@@ -900,14 +909,5 @@
         <summary type="html"><![CDATA[Erstmals in der Geschichte der Bundesrepublik stellt die rechtsextreme AfD den Ministerpräsidenten eines Bundeslandes. Er muss eine Minderheitsregierung führen.]]></summary>
         <content type="html"><![CDATA[<section><a href="https://www.telepolis.de/article/Sachsen-Anhalt-Ulrich-Siegmund-zum-Ministerpraesidenten-gewaehlt-11553149.html"><img src="https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/1/5/7/8/7/socular-4b4eedffd01ae039.jpeg?height=300&amp;org_if_sml=1&amp;q=75" alt="Siegmund vor Mikrophonen"/></a><p>Erstmals in der Geschichte der Bundesrepublik stellt die rechtsextreme AfD den Ministerpräsidenten eines Bundeslandes. Er muss eine Minderheitsregierung führen.</p></section>]]></content>
         <published>2026-12-08T12:30:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Rundfunk-Ausstieg: Siegmunds Eile passt nicht zu allen Verträgen]]></title>
-        <id>urn:bid:5215795</id>
-        <link href="https://www.telepolis.de/article/Rundfunk-Ausstieg-Siegmunds-Eile-passt-nicht-zu-allen-Vertraegen-11553165.html"/>
-        <updated>2026-12-08T12:03:00.000Z</updated>
-        <summary type="html"><![CDATA[Der neu gewählte Ministerpräsident will noch 2026 kündigen. Beim Medienstaatsvertrag drängt aber nichts, und für den Ausstieg braucht er den Landtag.]]></summary>
-        <content type="html"><![CDATA[<section><a href="https://www.telepolis.de/article/Rundfunk-Ausstieg-Siegmunds-Eile-passt-nicht-zu-allen-Vertraegen-11553165.html"><img src="https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/1/5/7/9/5/master_siegmund_afd-6e4f7d953d86741e.jpeg?height=300&amp;org_if_sml=1&amp;q=75" alt="Porträt Ulrich Siegmund, AfD, im Wahlkampf"/></a><p>Der neu gewählte Ministerpräsident will noch 2026 kündigen. Beim Medienstaatsvertrag drängt aber nichts, und für den Ausstieg braucht er den Landtag.</p></section>]]></content>
-        <published>2026-12-08T12:03:00.000Z</published>
     </entry>
 </feed>
