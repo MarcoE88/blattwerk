@@ -12,7 +12,7 @@
 	<atom:link href="https://news.antiwar.com/feed/?paged=2" rel="self" type="application/rss+xml" />
 	<link>https://news.antiwar.com</link>
 	<description>Original and up-to-date news</description>
-	<lastBuildDate>Sun, 20 Dec 2026 21:24:27 +0000</lastBuildDate>
+	<lastBuildDate>Sun, 20 Dec 2026 22:03:11 +0000</lastBuildDate>
 	<language>en-US</language>
 	<sy:updatePeriod>
 	hourly	</sy:updatePeriod>
@@ -20,6 +20,23 @@
 	1	</sy:updateFrequency>
 	<generator>https://wordpress.org/?v=7.2</generator>
 <site xmlns="com-wordpress:feed-additions:1">63342337</site>	<item>
+		<title>Two People Killed in Suspected Assassination in Iran</title>
+		<link>https://news.antiwar.com/2026/12/20/two-people-killed-in-suspected-assassination-in-iran/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=two-people-killed-in-suspected-assassination-in-iran</link>
+					<comments>https://news.antiwar.com/2026/12/20/two-people-killed-in-suspected-assassination-in-iran/#comments</comments>
+		
+		<dc:creator><![CDATA[Dave DeCamp]]></dc:creator>
+		<pubDate>Sun, 20 Dec 2026 22:03:02 +0000</pubDate>
+				<category><![CDATA[News]]></category>
+		<guid isPermaLink="false">https://news.antiwar.com/?p=178089</guid>
+
+					<description><![CDATA[Iranian media reported on Sunday that at least two people were killed in a car bombing in Malard County in Iran&#8217;s central Tehran province, an attack that&#8217;s been described as a &#8220;targeted assassination.&#8221; At least one of the victims was described by Iranian media as some sort of technology specialist. PressTV said the blast killed [&#8230;]]]></description>
+		
+					<wfw:commentRss>https://news.antiwar.com/2026/12/20/two-people-killed-in-suspected-assassination-in-iran/feed/</wfw:commentRss>
+			<slash:comments>16</slash:comments>
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">178089</post-id>	</item>
+		<item>
 		<title>Trump Administration Bypasses Congress To Advance $7 Billion Arms Package to Israel</title>
 		<link>https://news.antiwar.com/2026/12/20/trump-administration-bypasses-congress-to-advance-7-billion-arms-package-to-israel/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=trump-administration-bypasses-congress-to-advance-7-billion-arms-package-to-israel</link>
 					<comments>https://news.antiwar.com/2026/12/20/trump-administration-bypasses-congress-to-advance-7-billion-arms-package-to-israel/#comments</comments>
@@ -33,7 +50,7 @@
 					<description><![CDATA[The Trump administration has once again bypassed Congress to advance a major weapons package to Israel in a move that appears timed to push the arms deal through before the new Democrat-controlled Congress is sworn in. The New York Times reported that on Friday, the State Department formally notified Congress of its plans to transfer [&#8230;]]]></description>
 		
 					<wfw:commentRss>https://news.antiwar.com/2026/12/20/trump-administration-bypasses-congress-to-advance-7-billion-arms-package-to-israel/feed/</wfw:commentRss>
-			<slash:comments>32</slash:comments>
+			<slash:comments>36</slash:comments>
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">178084</post-id>	</item>
@@ -89,7 +106,7 @@
 					<description><![CDATA[Israeli Prime Minister Gadi Eisenkot visited Israel&#8217;s border with Gaza on Friday and said that Israeli troops will remain in the Palestinian territory for a &#8220;very long time.&#8221; The IDF currently controls nearly 70% of Gaza&#8217;s territory while Palestinian civilians are packed into the other 30%, living in tent camps and bombed-out buildings. &#8220;This is [&#8230;]]]></description>
 		
 					<wfw:commentRss>https://news.antiwar.com/2026/12/20/eisenkot-says-israelis-troops-to-remain-in-gaza-for-a-very-long-time/feed/</wfw:commentRss>
-			<slash:comments>8</slash:comments>
+			<slash:comments>10</slash:comments>
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">178072</post-id>	</item>
@@ -187,24 +204,5 @@
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">178046</post-id>	</item>
-		<item>
-		<title>House Passes Extension of Warrantless Surveillance Powers</title>
-		<link>https://news.antiwar.com/2026/12/17/house-passes-extension-of-warrantless-surveillance-powers/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=house-passes-extension-of-warrantless-surveillance-powers</link>
-					<comments>https://news.antiwar.com/2026/12/17/house-passes-extension-of-warrantless-surveillance-powers/#comments</comments>
-		
-		<dc:creator><![CDATA[Dave DeCamp]]></dc:creator>
-		<pubDate>Thu, 17 Dec 2026 21:32:12 +0000</pubDate>
-				<category><![CDATA[News]]></category>
-		<category><![CDATA[FISA]]></category>
-		<category><![CDATA[Section 702]]></category>
-		<guid isPermaLink="false">https://news.antiwar.com/?p=178042</guid>
-
-					<description><![CDATA[The House on Wednesday passed a bill to extend Section 702 of the Foreign Intelligence Surveillance Act (FISA), which gives the federal government the power to conduct warrantless surveillance of Americans, until June 17, 2027. Section 702 of FISA technically expired in June 2026, but US intelligence agencies have continued to use the spying power [&#8230;]]]></description>
-		
-					<wfw:commentRss>https://news.antiwar.com/2026/12/17/house-passes-extension-of-warrantless-surveillance-powers/feed/</wfw:commentRss>
-			<slash:comments>16</slash:comments>
-		
-		
-		<post-id xmlns="com-wordpress:feed-additions:1">178042</post-id>	</item>
 	</channel>
 </rss>
