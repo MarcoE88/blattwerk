@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>urn:uuid:5b5c8d6d-a32f-4621-8f96-5caa114f82f7</id>
     <title/>
-    <updated>2026-12-21T23:00:00.000Z</updated>
+    <updated>2026-12-22T08:00:00.000Z</updated>
     <generator>Heise - Content</generator>
     <author>
         <name>Telepolis</name>
@@ -10,6 +10,24 @@
     </author>
     <link rel="alternate" href="https://www.telepolis.de/feed.xml"/>
     <rights>Copyright (c) Heise Medien</rights>
+    <entry>
+        <title type="html"><![CDATA[Markus Lanz: Dafür lohnen sich die Fernseh-Gebühren]]></title>
+        <id>urn:bid:5223804</id>
+        <link href="https://www.telepolis.de/article/Markus-Lanz-Dafuer-lohnen-sich-die-Fernseh-Gebuehren-11569010.html"/>
+        <updated>2026-12-22T08:00:00.000Z</updated>
+        <summary type="html"><![CDATA[Zum Jahresabschluss gelingt dem Moderator etwas Bemerkenswertes: Er lässt kontroverse Debatten über Europas Zukunft und den Ukraine-Krieg zu. Eine Kritik.]]></summary>
+        <content type="html"><![CDATA[<section><a href="https://www.telepolis.de/article/Markus-Lanz-Dafuer-lohnen-sich-die-Fernseh-Gebuehren-11569010.html"><img src="https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/2/3/8/0/4/Master_2_Lanz-58ab08fec109a52c.jpeg?height=300&amp;org_if_sml=1&amp;q=75" alt="Szenenbild der Sendung Markus Lanz vom 17.Dezember 2026: Gäste in der Diskussion."/></a><p>Zum Jahresabschluss gelingt dem Moderator etwas Bemerkenswertes: Er lässt kontroverse Debatten über Europas Zukunft und den Ukraine-Krieg zu. Eine Kritik.</p></section>]]></content>
+        <published>2026-12-22T08:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Wildbret zum Festmahl – unbedenklich oder gesundheitsgefährdend?]]></title>
+        <id>urn:bid:5223126</id>
+        <link href="https://www.telepolis.de/article/Wildbret-zum-Festmahl-unbedenklich-oder-gesundheitsgefaehrdend-11567684.html"/>
+        <updated>2026-12-22T07:00:00.000Z</updated>
+        <summary type="html"><![CDATA[Fleisch von Wildtieren gilt als gesund, doch es kann auch mit Keimen und Giften belastet sein. Worauf beim Kauf und bei der Verarbeitung zu achten ist.]]></summary>
+        <content type="html"><![CDATA[<section><a href="https://www.telepolis.de/article/Wildbret-zum-Festmahl-unbedenklich-oder-gesundheitsgefaehrdend-11567684.html"><img src="https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/2/3/1/2/6/wild2_Zeichenfla__che_1-e0470365567aa685.jpeg?height=300&amp;org_if_sml=1&amp;q=75" alt="Fleisch auf Teller mit Signet aus Geweih und Radioaktivität"/></a><p>Fleisch von Wildtieren gilt als gesund, doch es kann auch mit Keimen und Giften belastet sein. Worauf beim Kauf und bei der Verarbeitung zu achten ist.</p></section>]]></content>
+        <published>2026-12-22T07:00:00.000Z</published>
+    </entry>
     <entry>
         <title type="html"><![CDATA[Modell Mélenchon: Rezept gegen Rechts oder riskante Medizin?]]></title>
         <id>urn:bid:5223431</id>
@@ -891,23 +909,5 @@
         <summary type="html"><![CDATA[Gewerkschaften diskutieren Streik gegen Sozialkürzungen. Anwalt Hopmann: Verbot nicht im Grundgesetz verankert, sondern ein Erbe von NS-Jurist Nipperdey.]]></summary>
         <content type="html"><![CDATA[<section><a href="https://www.telepolis.de/article/Politischer-Streik-Anwalt-nennt-Verbot-ein-Erbe-der-NS-Zeit-11551246.html"><img src="https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/1/4/8/1/3/bt-flag-6d232f8f3d8646c4.jpeg?height=300&amp;org_if_sml=1&amp;q=75" alt="Rote Flaggen vor dem Reichstag"/></a><p>Gewerkschaften diskutieren Streik gegen Sozialkürzungen. Anwalt Hopmann: Verbot nicht im Grundgesetz verankert, sondern ein Erbe von NS-Jurist Nipperdey.</p></section>]]></content>
         <published>2026-12-08T10:30:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Chatkontrolle: 664 Forscher warnen vor dem Scannen privater Nachrichten]]></title>
-        <id>urn:bid:5215573</id>
-        <link href="https://www.telepolis.de/article/Chatkontrolle-664-Forscher-warnen-vor-dem-Scannen-privater-Nachrichten-11552734.html"/>
-        <updated>2026-12-08T10:16:00.000Z</updated>
-        <summary type="html"><![CDATA[Aus der Übergangslösung für Messenger-Kontrollen soll ein Dauerzustand werden. Juristen und Forscher schlagen Alarm. Fällt der Schutz der Verschlüsselung?]]></summary>
-        <content type="html"><![CDATA[<section><a href="https://www.telepolis.de/article/Chatkontrolle-664-Forscher-warnen-vor-dem-Scannen-privater-Nachrichten-11552734.html"><img src="https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/1/5/5/7/3/shutterstock_2382540013-1188f92f7390db24.jpeg?height=300&amp;org_if_sml=1&amp;q=75" alt="Roboterhand mit EU-Flagge tippt auf Tastatur"/></a><p>Aus der Übergangslösung für Messenger-Kontrollen soll ein Dauerzustand werden. Juristen und Forscher schlagen Alarm. Fällt der Schutz der Verschlüsselung?</p></section>]]></content>
-        <published>2026-12-08T10:16:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Seltene Erden: Flüsse vergiftet, Thailand stoppt Chemikalien-Export]]></title>
-        <id>urn:bid:5215046</id>
-        <link href="https://www.telepolis.de/article/Seltene-Erden-Fluesse-vergiftet-Thailand-stoppt-Chemikalien-Export-11551703.html"/>
-        <updated>2026-12-08T10:00:00.000Z</updated>
-        <summary type="html"><![CDATA[Thailands Regierung verhängt Exportverbot für Bergbauchemikalien nach Myanmar. Arsenverseuchung durch Seltene-Erden-Abbau vergiftet Flüsse. China will helfen.]]></summary>
-        <content type="html"><![CDATA[<section><a href="https://www.telepolis.de/article/Seltene-Erden-Fluesse-vergiftet-Thailand-stoppt-Chemikalien-Export-11551703.html"><img src="https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/1/5/0/4/6/Kevnmh__cropped_-3fbcbc8507e4ae9c.jpeg?height=300&amp;org_if_sml=1&amp;q=75" alt="Blick auf einen gerodeten hang mit Wasserbecken zu Behandlung der Erze"/></a><p>Thailands Regierung verhängt Exportverbot für Bergbauchemikalien nach Myanmar. Arsenverseuchung durch Seltene-Erden-Abbau vergiftet Flüsse. China will helfen.</p></section>]]></content>
-        <published>2026-12-08T10:00:00.000Z</published>
     </entry>
 </feed>
