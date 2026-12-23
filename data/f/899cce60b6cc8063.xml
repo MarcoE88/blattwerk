@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>urn:uuid:5b5c8d6d-a32f-4621-8f96-5caa114f82f7</id>
     <title>Telepolis</title>
-    <updated>2026-12-23T08:00:00.000Z</updated>
+    <updated>2026-12-23T09:15:00.000Z</updated>
     <generator>Heise - Content</generator>
     <author>
         <name>Telepolis</name>
@@ -10,6 +10,15 @@
     </author>
     <link rel="alternate" href="https://www.telepolis.de/feed.xml"/>
     <rights>Copyright (c) Heise Medien</rights>
+    <entry>
+        <title type="html"><![CDATA[Ein Nachdenker weniger]]></title>
+        <id>urn:bid:5224491</id>
+        <link href="https://www.telepolis.de/article/Ein-Nachdenker-weniger-11570413.html"/>
+        <updated>2026-12-23T09:15:00.000Z</updated>
+        <summary type="html"><![CDATA[Kritischer Journalist und Publizist: Jens Berger ist am 13. Dezember im Alter von 54 Jahren verstorben. Ein Nachruf.]]></summary>
+        <content type="html"><![CDATA[<section><a href="https://www.telepolis.de/article/Ein-Nachdenker-weniger-11570413.html"><img src="https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/2/4/4/9/1/Mus__e_Rodin_1__1__ausschnitt-8b8ab57ff4fa0d67.jpeg?height=300&amp;org_if_sml=1&amp;q=75" alt="Skulptur eines Mannes der Nachdenkt"/></a><p>Kritischer Journalist und Publizist: Jens Berger ist am 13. Dezember im Alter von 54 Jahren verstorben. Ein Nachruf.</p></section>]]></content>
+        <published>2026-12-23T09:15:00.000Z</published>
+    </entry>
     <entry>
         <title type="html"><![CDATA[Medienjahr 2026: Die Konzerne wachsen, der Tag hat weiter 24 Stunden]]></title>
         <id>urn:bid:5224064</id>
@@ -900,14 +909,5 @@
         <summary type="html"><![CDATA[Kim fährt im Panzerzug nach Peking und wird mit allen Ehren empfangen. Hinter dem Protokoll steckt ein Machtspiel um Einfluss. Wer kontrolliert hier wen?]]></summary>
         <content type="html"><![CDATA[<section><a href="https://www.telepolis.de/article/Pjoengjang-gewinnt-zwischen-Peking-und-Moskau-an-Spielraum-11554397.html"><img src="https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/1/6/4/2/4/shutterstock_2550143013-e6b31e3b51ef77bb.jpeg?height=300&amp;org_if_sml=1&amp;q=75" alt="Platz in Pjängjang mit Nordkorea-Fahne"/></a><p>Kim fährt im Panzerzug nach Peking und wird mit allen Ehren empfangen. Hinter dem Protokoll steckt ein Machtspiel um Einfluss. Wer kontrolliert hier wen?</p></section>]]></content>
         <published>2026-12-09T10:30:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Vogelsterben in Deutschland: Was die großen Zahlen kaschieren]]></title>
-        <id>urn:bid:5215850</id>
-        <link href="https://www.telepolis.de/article/Vogelsterben-in-Deutschland-Was-die-grossen-Zahlen-kaschieren-11553273.html"/>
-        <updated>2026-12-09T10:00:00.000Z</updated>
-        <summary type="html"><![CDATA[Rund 200 Millionen Vögel sterben angeblich jedes Jahr in Deutschland – durch Glaskollision, Katzen, Stromschlag, Krankheiten und andere Gefahren.]]></summary>
-        <content type="html"><![CDATA[<section><a href="https://www.telepolis.de/article/Vogelsterben-in-Deutschland-Was-die-grossen-Zahlen-kaschieren-11553273.html"><img src="https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/1/5/8/5/0/Zwischenablage-1-6e6afec8e9cc0308.jpeg?height=300&amp;org_if_sml=1&amp;q=75" alt="ein fast schwarzer Singvogel mit gelbem Schnabel und gelbem Ring um die Augen steht im Grünen "/></a><p>Rund 200 Millionen Vögel sterben angeblich jedes Jahr in Deutschland – durch Glaskollision, Katzen, Stromschlag, Krankheiten und andere Gefahren.</p></section>]]></content>
-        <published>2026-12-09T10:00:00.000Z</published>
     </entry>
 </feed>
