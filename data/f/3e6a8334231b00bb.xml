@@ -12,7 +12,7 @@
 	<atom:link href="https://news.antiwar.com/feed/" rel="self" type="application/rss+xml" />
 	<link>https://news.antiwar.com</link>
 	<description>Original and up-to-date news</description>
-	<lastBuildDate>Tue, 22 Dec 2026 22:26:55 +0000</lastBuildDate>
+	<lastBuildDate>Wed, 23 Dec 2026 01:30:57 +0000</lastBuildDate>
 	<language>en-US</language>
 	<sy:updatePeriod>
 	hourly	</sy:updatePeriod>
@@ -20,6 +20,25 @@
 	1	</sy:updateFrequency>
 	<generator>https://wordpress.org/?v=7.2</generator>
 <site xmlns="com-wordpress:feed-additions:1">63342337</site>	<item>
+		<title>After Meeting Eisenkot, Trump Signals Support for Expanded Israeli Military Operations in Gaza</title>
+		<link>https://news.antiwar.com/2026/12/22/after-meeting-eisenkot-trump-signals-support-for-expanded-israeli-military-operations-in-gaza/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=after-meeting-eisenkot-trump-signals-support-for-expanded-israeli-military-operations-in-gaza</link>
+					<comments>https://news.antiwar.com/2026/12/22/after-meeting-eisenkot-trump-signals-support-for-expanded-israeli-military-operations-in-gaza/#respond</comments>
+		
+		<dc:creator><![CDATA[Dave DeCamp]]></dc:creator>
+		<pubDate>Wed, 23 Dec 2026 01:30:46 +0000</pubDate>
+				<category><![CDATA[News]]></category>
+		<category><![CDATA[Gaza]]></category>
+		<category><![CDATA[Israel]]></category>
+		<guid isPermaLink="false">https://news.antiwar.com/?p=178172</guid>
+
+					<description><![CDATA[Speaking to reporters alongside Israeli Prime Minister Gadi Eisenkot at the Mar-a-Lago resort in Florida on Tuesday, President Trump signaled that he would support a new Israeli military offensive in Gaza, saying the issue of Hamas was &#8220;up to the prime minister.&#8221; The US president was asked about comments from Israeli Defense Minister Avigdor Lieberman, [&#8230;]]]></description>
+		
+					<wfw:commentRss>https://news.antiwar.com/2026/12/22/after-meeting-eisenkot-trump-signals-support-for-expanded-israeli-military-operations-in-gaza/feed/</wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">178172</post-id>	</item>
+		<item>
 		<title>US Bombs Commercial Ship in the Gulf of Oman</title>
 		<link>https://news.antiwar.com/2026/12/22/us-bombs-commercial-ship-in-the-gulf-of-oman/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=us-bombs-commercial-ship-in-the-gulf-of-oman</link>
 					<comments>https://news.antiwar.com/2026/12/22/us-bombs-commercial-ship-in-the-gulf-of-oman/#comments</comments>
@@ -130,7 +149,7 @@
 					<description><![CDATA[Mohsen Rezaei, the head of Iran&#8217;s Supreme National Security Council, vowed on Tuesday that there would be &#8220;painful revenge&#8221; for recent &#8220;assassinations,&#8221; a warning that comes a day after a US drone strike in Iraq killed three Iranians and an Iraqi militia commander. &#8220;The enemies of the great Iranian nation, who have suffered a crushing [&#8230;]]]></description>
 		
 					<wfw:commentRss>https://news.antiwar.com/2026/12/22/iran-vows-painful-revenge-for-assassinations-after-us-drone-strike-kills-three-iranians-in-iraq/feed/</wfw:commentRss>
-			<slash:comments>12</slash:comments>
+			<slash:comments>13</slash:comments>
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">178143</post-id>	</item>
@@ -191,24 +210,5 @@
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">178120</post-id>	</item>
-		<item>
-		<title>Hezbollah Sees Huge Sunday Rallies as Affirmation of Resistance in Lebanon</title>
-		<link>https://news.antiwar.com/2026/12/21/hezbollah-sees-huge-sunday-rallies-as-affirmation-of-resistance-in-lebanon/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=hezbollah-sees-huge-sunday-rallies-as-affirmation-of-resistance-in-lebanon</link>
-					<comments>https://news.antiwar.com/2026/12/21/hezbollah-sees-huge-sunday-rallies-as-affirmation-of-resistance-in-lebanon/#comments</comments>
-		
-		<dc:creator><![CDATA[Jason Ditz]]></dc:creator>
-		<pubDate>Mon, 21 Dec 2026 19:15:10 +0000</pubDate>
-				<category><![CDATA[News]]></category>
-		<category><![CDATA[Hezbollah]]></category>
-		<category><![CDATA[Lebanon]]></category>
-		<guid isPermaLink="false">https://news.antiwar.com/?p=178114</guid>
-
-					<description><![CDATA[Hezbollah has issued a statement today thanking its crowds of supporters for turning out in force in Sunday’s Beirut rallies, declaring that the turnout (in excess of 200,000 by most reports) showed unity behind the resistance movement and support for Lebanese sovereignty. They likewise presented this as a rejection of the “hollow decisions” made by [&#8230;]]]></description>
-		
-					<wfw:commentRss>https://news.antiwar.com/2026/12/21/hezbollah-sees-huge-sunday-rallies-as-affirmation-of-resistance-in-lebanon/feed/</wfw:commentRss>
-			<slash:comments>1</slash:comments>
-		
-		
-		<post-id xmlns="com-wordpress:feed-additions:1">178114</post-id>	</item>
 	</channel>
 </rss>
