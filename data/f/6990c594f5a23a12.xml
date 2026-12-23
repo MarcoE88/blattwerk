@@ -12,7 +12,7 @@
 	<atom:link href="https://off-guardian.org/feed/" rel="self" type="application/rss+xml" />
 	<link>https://off-guardian.org</link>
 	<description>because facts really should be sacred</description>
-	<lastBuildDate>Wed, 23 Dec 2026 19:37:59 +0000</lastBuildDate>
+	<lastBuildDate>Wed, 23 Dec 2026 22:36:09 +0000</lastBuildDate>
 	<language>en-US</language>
 	<sy:updatePeriod>
 	hourly	</sy:updatePeriod>
@@ -35,6 +35,7 @@
 		<dc:creator><![CDATA[ADMIN TEAM]]></dc:creator>
 		<pubDate>Wed, 23 Dec 2026 20:00:37 +0000</pubDate>
 				<category><![CDATA[Christmas]]></category>
+		<category><![CDATA[FP Top 2]]></category>
 		<category><![CDATA[John Whitehead]]></category>
 		<category><![CDATA[latest]]></category>
 		<category><![CDATA[opinion]]></category>
@@ -46,7 +47,7 @@
 					<description><![CDATA[“We have become a great nation, but at what cost? Ask the red man, the black man, the immigrant, the elderly, the ill. We have built a railroad across the states, and bridges across rivers, but there is no bridge of brotherhood. Why? Because there is no profit in that bridge. Ask the captains of &#8230;]]></description>
 		
 					<wfw:commentRss>https://off-guardian.org/2026/12/23/its-a-wonderful-life-or-is-it-wealth-power-and-the-american-dream/feed/</wfw:commentRss>
-			<slash:comments>1</slash:comments>
+			<slash:comments>3</slash:comments>
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">104240</post-id>	</item>
@@ -71,7 +72,7 @@
 					<description><![CDATA[Okay, that’s enough of 2026 for me. In addition to all my personal travails—extended illness, major surgery, a conviction for anti-totalitarian tweeting, a new criminal indictment for publishing a book, etc.—now I have to sit here and watch as the German ethno-nationalists reenact the ethno-nationalist extravaganza that MAGA has staged for the past two years. &#8230;]]></description>
 		
 					<wfw:commentRss>https://off-guardian.org/2026/12/22/the-ethno-nationalist-follies/feed/</wfw:commentRss>
-			<slash:comments>65</slash:comments>
+			<slash:comments>68</slash:comments>
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">104229</post-id>	</item>
@@ -249,5 +250,5 @@ Performance optimized by W3 Total Cache. Learn more: https://www.boldgrid.com/w3
 
 Page Caching using Disk: Enhanced (Response sets a cookie or cart token) 
 
-Served from: off-guardian.org @ 2026-12-23 21:38:09 by W3 Total Cache
+Served from: off-guardian.org @ 2026-12-23 22:39:32 by W3 Total Cache
 -->
