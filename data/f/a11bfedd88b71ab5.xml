@@ -12,7 +12,7 @@
 	<atom:link href="https://thegrayzone.com/feed/?paged=3" rel="self" type="application/rss+xml" />
 	<link>https://thegrayzone.com</link>
 	<description>News and investigative journalism on empire</description>
-	<lastBuildDate>Thu, 13 Aug 2026 06:43:13 +0000</lastBuildDate>
+	<lastBuildDate>Thu, 13 Aug 2026 23:28:13 +0000</lastBuildDate>
 	<language>en-US</language>
 	<sy:updatePeriod>
 	hourly	</sy:updatePeriod>
@@ -28,6 +28,29 @@
 	<height>32</height>
 </image> 
 <site xmlns="com-wordpress:feed-additions:1">144556534</site>	<item>
+		<title>Iran &#8216;human rights activist&#8217; Masih Alinejad takes credit for ICE abduction of US legal residents</title>
+		<link>https://thegrayzone.com/2026/08/13/iran-activist-masih-alinejad-ice-abduction-legal/</link>
+		
+		<dc:creator><![CDATA[Michelle Witte]]></dc:creator>
+		<pubDate>Thu, 13 Aug 2026 23:28:13 +0000</pubDate>
+				<category><![CDATA[Uncategorized]]></category>
+		<category><![CDATA[Eissa Hashemi]]></category>
+		<category><![CDATA[ICE]]></category>
+		<category><![CDATA[immigration]]></category>
+		<category><![CDATA[Iran]]></category>
+		<category><![CDATA[Maryam Tahmasebi]]></category>
+		<category><![CDATA[Masih Alinejad]]></category>
+		<category><![CDATA[Trump]]></category>
+		<category><![CDATA[World Liberty Congress]]></category>
+		<guid isPermaLink="false">https://thegrayzone.com/?p=143124</guid>
+
+					<description><![CDATA[<p>A family of Iranian legal permanent residents was abducted and confined to an ICE prison after US government-backed regime change activist Masih Alinejad campaigned for their deportation. The family committed no crime, and was only targeted by Alinejad for their bloodline. A family of Iranian legal permanent residents of the United States has delivered a harrowing story of persecution at the hands of the Trump administration to the Nation Magazine, explaining how they were detained by Immigration and Customs Enforcement [&#8230;]</p>
+<p>The post <a href="https://thegrayzone.com/2026/08/13/iran-activist-masih-alinejad-ice-abduction-legal/">Iran ‘human rights activist’ Masih Alinejad takes credit for ICE abduction of US legal residents</a> first appeared on <a href="https://thegrayzone.com">The Grayzone</a>.</p>]]></description>
+		
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">143124</post-id>	</item>
+		<item>
 		<title>Meet the media and militiamen funded by ‘Lebanese AIPAC Guy’ pushing Beirut into Israel&#8217;s hands</title>
 		<link>https://thegrayzone.com/2026/08/12/media-militiamen-lebanese-aipac-beirut-normalize-israel/</link>
 		
@@ -316,31 +339,5 @@
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">142435</post-id>	</item>
-		<item>
-		<title>Mysterious pay-for-play antisemitism attacks now targeting Canada. Who benefits?</title>
-		<link>https://thegrayzone.com/2026/06/22/mysterious-antisemitism-attacks-targeting-canada/</link>
-		
-		<dc:creator><![CDATA[Michelle Witte]]></dc:creator>
-		<pubDate>Mon, 22 Jun 2026 18:01:28 +0000</pubDate>
-				<category><![CDATA[Canada]]></category>
-		<category><![CDATA[Iran]]></category>
-		<category><![CDATA[Israel-Palestine]]></category>
-		<category><![CDATA[Uncategorized]]></category>
-		<category><![CDATA[antisemitism]]></category>
-		<category><![CDATA[Australia]]></category>
-		<category><![CDATA[Harakat Ashab al-Yamin al-Islamia]]></category>
-		<category><![CDATA[HAYI]]></category>
-		<category><![CDATA[Isaac Herzog]]></category>
-		<category><![CDATA[Israel]]></category>
-		<category><![CDATA[Mike Burgess]]></category>
-		<category><![CDATA[UK]]></category>
-		<guid isPermaLink="false">https://thegrayzone.com/?p=142417</guid>
-
-					<description><![CDATA[<p>A wave of strange property attacks targeting Jewish sites in Canada is attributed to apolitical youth paid in crypto. The violence follows the same playbook seen in Australia and the UK. While Iran and Palestine solidarity campaigners are blamed, Israel exploits the tension. Canada is the latest in a string of nations to attribute a wave of high-profile but mostly low-consequence attacks to a mysterious online &#8220;gun-for-hire&#8221; plot. If Canada follows the pattern set in Australia, Europe and the UK, [&#8230;]</p>
-<p>The post <a href="https://thegrayzone.com/2026/06/22/mysterious-antisemitism-attacks-targeting-canada/">Mysterious pay-for-play antisemitism attacks now targeting Canada. Who benefits?</a> first appeared on <a href="https://thegrayzone.com">The Grayzone</a>.</p>]]></description>
-		
-		
-		
-		<post-id xmlns="com-wordpress:feed-additions:1">142417</post-id>	</item>
 	</channel>
 </rss>

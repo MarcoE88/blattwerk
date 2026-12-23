@@ -12,7 +12,7 @@
 	<atom:link href="https://thegrayzone.com/feed/" rel="self" type="application/rss+xml" />
 	<link>https://thegrayzone.com</link>
 	<description>News and investigative journalism on empire</description>
-	<lastBuildDate>Fri, 18 Dec 2026 20:37:22 +0000</lastBuildDate>
+	<lastBuildDate>Wed, 23 Dec 2026 21:15:52 +0000</lastBuildDate>
 	<language>en-US</language>
 	<sy:updatePeriod>
 	hourly	</sy:updatePeriod>
@@ -28,6 +28,32 @@
 	<height>32</height>
 </image> 
 <site xmlns="com-wordpress:feed-additions:1">144556534</site>	<item>
+		<title>New Douma whistleblower says OPCW blocked visit to key location and endangered inspectors</title>
+		<link>https://thegrayzone.com/2026/12/23/douma-whistleblower-opcw-engangered-inspectors/</link>
+		
+		<dc:creator><![CDATA[Aaron Maté]]></dc:creator>
+		<pubDate>Wed, 23 Dec 2026 20:52:35 +0000</pubDate>
+				<category><![CDATA[OPCW Douma]]></category>
+		<category><![CDATA[Syria]]></category>
+		<category><![CDATA[Ahmad Al-Sharaa]]></category>
+		<category><![CDATA[Bashar al-Assad]]></category>
+		<category><![CDATA[Brendan Whelan]]></category>
+		<category><![CDATA[Douma]]></category>
+		<category><![CDATA[Fernando Arias]]></category>
+		<category><![CDATA[Ian Henderson]]></category>
+		<category><![CDATA[OPCW]]></category>
+		<category><![CDATA[Organization for the Prohibition of Chemical Weapons]]></category>
+		<category><![CDATA[The Hague]]></category>
+		<category><![CDATA[White Helmets]]></category>
+		<guid isPermaLink="false">https://thegrayzone.com/?p=144560</guid>
+
+					<description><![CDATA[<p>Speaking for the first time, an OPCW inspector who deployed to Syria says senior officials overruled chemical weapons investigators and put them in danger. Internal documents support his account. He is the third inspector to blow the whistle on the Douma investigation. A third member of the OPCW team that investigated an alleged April 2018 chemical attack in Douma, Syria, has come forward to accuse the organization’s leadership of compromising the probe and endangering its own inspectors. Inspector C, who [&#8230;]</p>
+<p>The post <a href="https://thegrayzone.com/2026/12/23/douma-whistleblower-opcw-engangered-inspectors/">New Douma whistleblower says OPCW blocked visit to key location and endangered inspectors</a> first appeared on <a href="https://thegrayzone.com">The Grayzone</a>.</p>]]></description>
+		
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">144560</post-id>	</item>
+		<item>
 		<title>What I saw at Fort Hood shooter Nidal Hasan’s hidden trial</title>
 		<link>https://thegrayzone.com/2026/12/18/fort-hood-shooter-nidal-hasans-hidden-trial/</link>
 		
@@ -311,29 +337,5 @@
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">143918</post-id>	</item>
-		<item>
-		<title>US corporate media portrays violent Nicaraguan coup plotter as &#8216;political prisoner&#8217;</title>
-		<link>https://thegrayzone.com/2026/10/14/us-corporate-media-nicaraguan-coup-political-prisoner/</link>
-		
-		<dc:creator><![CDATA[John Perry]]></dc:creator>
-		<pubDate>Wed, 14 Oct 2026 18:52:02 +0000</pubDate>
-				<category><![CDATA[Nicaragua]]></category>
-		<category><![CDATA[corporate media]]></category>
-		<category><![CDATA[coup]]></category>
-		<category><![CDATA[Daniel Ortega]]></category>
-		<category><![CDATA[ICE]]></category>
-		<category><![CDATA[Jefrey Jarquin]]></category>
-		<category><![CDATA[National Endowment for Democracy]]></category>
-		<category><![CDATA[Sandinistas]]></category>
-		<category><![CDATA[UNAN]]></category>
-		<guid isPermaLink="false">https://thegrayzone.com/?p=143872</guid>
-
-					<description><![CDATA[<p>US media and the human rights industry are portraying Jeffrey Jarquin as a heroic freedom fighter tortured and wrongly imprisoned by Nicaragua&#8217;s government. It turns out he was an opposition hooligan who destroyed a public university during the violent US-backed 2018 coup attempt. On 1 October 2026, Jeffrey Isaac Jarquin, a 35-year-old Nicaraguan man, was deported from the United States by ICE and, on arrival in Managua, was immediately sent to prison by Nicaraguan authorities. Reports described him as a [&#8230;]</p>
-<p>The post <a href="https://thegrayzone.com/2026/10/14/us-corporate-media-nicaraguan-coup-political-prisoner/">US corporate media portrays violent Nicaraguan coup plotter as ‘political prisoner’</a> first appeared on <a href="https://thegrayzone.com">The Grayzone</a>.</p>]]></description>
-		
-		
-		
-		<post-id xmlns="com-wordpress:feed-additions:1">143872</post-id>		<dc:creator><![CDATA[Becca Renk Foster]]></dc:creator>
-	</item>
 	</channel>
 </rss>
