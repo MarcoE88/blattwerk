@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>urn:uuid:5b5c8d6d-a32f-4621-8f96-5caa114f82f7</id>
     <title>Telepolis</title>
-    <updated>2026-12-22T23:00:00.000Z</updated>
+    <updated>2026-12-23T07:00:00.000Z</updated>
     <generator>Heise - Content</generator>
     <author>
         <name>Telepolis</name>
@@ -10,6 +10,15 @@
     </author>
     <link rel="alternate" href="https://www.telepolis.de/feed.xml"/>
     <rights>Copyright (c) Heise Medien</rights>
+    <entry>
+        <title type="html"><![CDATA[BMV-Reform: Autonome Busse und Lkw sollen schneller auf die Straße]]></title>
+        <id>urn:bid:5223090</id>
+        <link href="https://www.telepolis.de/article/BMV-Reform-Autonome-Busse-und-Lkw-sollen-schneller-auf-die-Strasse-11567612.html"/>
+        <updated>2026-12-23T07:00:00.000Z</updated>
+        <summary type="html"><![CDATA[Noch nicht vollautonom, aber schon im Einsatz: Das BMV will autonome Fahrzeuge im ÖPNV und in der Logistik per Eckpunktepapier beschleunigen.]]></summary>
+        <content type="html"><![CDATA[<section><a href="https://www.telepolis.de/article/BMV-Reform-Autonome-Busse-und-Lkw-sollen-schneller-auf-die-Strasse-11567612.html"><img src="https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/2/3/0/9/0/LKW-Front-autonom_Zeichenfla__che_1-53d40a49766f6e3a.gif?height=300&amp;org_if_sml=1&amp;q=75" alt="ÖPNV-Bus mit Signet mit durchgestrichenem Fahrer"/></a><p>Noch nicht vollautonom, aber schon im Einsatz: Das BMV will autonome Fahrzeuge im ÖPNV und in der Logistik per Eckpunktepapier beschleunigen.</p></section>]]></content>
+        <published>2026-12-23T07:00:00.000Z</published>
+    </entry>
     <entry>
         <title type="html"><![CDATA[Marxistische Theorie neu gelesen: Ingar Soltys 36-Bände-Projekt]]></title>
         <id>urn:bid:5223479</id>
@@ -900,14 +909,5 @@
         <summary type="html"><![CDATA[So einen Film gibt es viel zu selten. Sechs Nachwuchsspielerinnen kämpfen um einen einzigen Startplatz. Der Horror.]]></summary>
         <content type="html"><![CDATA[<section><a href="https://www.telepolis.de/article/Bloody-Tennis-Wimbledon-oder-untergehen-11554183.html"><img src="https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/1/6/3/1/6/Master_Suchsland-b79baf22876530c8.jpeg?height=300&amp;org_if_sml=1&amp;q=75" alt="Filmbild: Frau mit Loch im Rücken. Darin sieht man ihre Gegenspielerin auf dem Tennisplatz."/></a><p>So einen Film gibt es viel zu selten. Sechs Nachwuchsspielerinnen kämpfen um einen einzigen Startplatz. Der Horror.</p></section>]]></content>
         <published>2026-12-09T08:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[CO2-Preis fürs Heizen erst 2028 – und die Mehrheit will ihn gar nicht]]></title>
-        <id>urn:bid:5214829</id>
-        <link href="https://www.telepolis.de/article/CO2-Preis-fuers-Heizen-erst-2028-und-die-Mehrheit-will-ihn-gar-nicht-11551278.html"/>
-        <updated>2026-12-09T07:00:00.000Z</updated>
-        <summary type="html"><![CDATA[Erst von 2027 auf 2028 verschoben, dazu in der Bevölkerung unbeliebt: Der neue EU-Emissionshandel für Heizen und Tanken hat einen schweren Stand.]]></summary>
-        <content type="html"><![CDATA[<section><a href="https://www.telepolis.de/article/CO2-Preis-fuers-Heizen-erst-2028-und-die-Mehrheit-will-ihn-gar-nicht-11551278.html"><img src="https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/1/4/8/2/9/klimastreifen1-263eb962e248c179.png?height=300&amp;org_if_sml=1&amp;q=75" alt="Mann mit Augenbinde läuft auf Klimastreifen von Ed Hawkins"/></a><p>Erst von 2027 auf 2028 verschoben, dazu in der Bevölkerung unbeliebt: Der neue EU-Emissionshandel für Heizen und Tanken hat einen schweren Stand.</p></section>]]></content>
-        <published>2026-12-09T07:00:00.000Z</published>
     </entry>
 </feed>
