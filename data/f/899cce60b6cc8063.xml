@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>urn:uuid:5b5c8d6d-a32f-4621-8f96-5caa114f82f7</id>
     <title>Telepolis</title>
-    <updated>2026-12-23T10:41:00.000Z</updated>
+    <updated>2026-12-23T13:10:00.000Z</updated>
     <generator>Heise - Content</generator>
     <author>
         <name>Telepolis</name>
@@ -10,6 +10,15 @@
     </author>
     <link rel="alternate" href="https://www.telepolis.de/feed.xml"/>
     <rights>Copyright (c) Heise Medien</rights>
+    <entry>
+        <title type="html"><![CDATA[MDR-Ausstieg: Siegmund braucht noch einmal eine Mehrheit]]></title>
+        <id>urn:bid:5224689</id>
+        <link href="https://www.telepolis.de/article/MDR-Ausstieg-Siegmund-braucht-noch-einmal-eine-Mehrheit-11570805.html"/>
+        <updated>2026-12-23T13:10:00.000Z</updated>
+        <summary type="html"><![CDATA[Sachsen-Anhalt will die Kündigung per Gesetz absichern. Das BSW hat dem ersten Anlauf zugestimmt. Der MDR kündigt rechtliche Schritte an.]]></summary>
+        <content type="html"><![CDATA[<section><a href="https://www.telepolis.de/article/MDR-Ausstieg-Siegmund-braucht-noch-einmal-eine-Mehrheit-11570805.html"><img src="https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/2/4/6/8/9/Master_Siegmund-fa08837b5f10afbb.jpeg?height=300&amp;org_if_sml=1&amp;q=75" alt="Ulrich Siegmund im Wahlkampf im Sommer 2026"/></a><p>Sachsen-Anhalt will die Kündigung per Gesetz absichern. Das BSW hat dem ersten Anlauf zugestimmt. Der MDR kündigt rechtliche Schritte an.</p></section>]]></content>
+        <published>2026-12-23T13:10:00.000Z</published>
+    </entry>
     <entry>
         <title type="html"><![CDATA[EU gibt der Ukraine Milliarden – und halbiert ihre Stahlquoten]]></title>
         <id>urn:bid:5224378</id>
@@ -900,14 +909,5 @@
         <summary type="html"><![CDATA[Viele Befragte mit Wurzeln in der arabischen Welt fühlen sich als Ausländer gesehen. Gerade unter denen ohne deutschen Pass ist die Wehrbereitschaft hoch.]]></summary>
         <content type="html"><![CDATA[<section><a href="https://www.telepolis.de/article/Integrationsbarometer-Wer-wuerde-Deutschland-mit-der-Waffe-verteidigen-11554879.html"><img src="https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/1/6/6/6/9/master_d-b1a75d32a96d9005.jpeg?height=300&amp;org_if_sml=1&amp;q=75" alt="Menschen vor dem Brandenburger Tor"/></a><p>Viele Befragte mit Wurzeln in der arabischen Welt fühlen sich als Ausländer gesehen. Gerade unter denen ohne deutschen Pass ist die Wehrbereitschaft hoch.</p></section>]]></content>
         <published>2026-12-09T14:02:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Koalition will 12-Uhr-Regel für Tankstellen zum Jahreswechsel abschaffen]]></title>
-        <id>urn:bid:5216519</id>
-        <link href="https://www.telepolis.de/article/Koalition-will-12-Uhr-Regel-fuer-Tankstellen-zum-Jahreswechsel-abschaffen-11554587.html"/>
-        <updated>2026-12-09T13:00:00.000Z</updated>
-        <summary type="html"><![CDATA[Die im April eingeführte Vorgabe, Spritpreise nur mittags zu erhöhen, soll Ende 2026 auslaufen. Die Koalition verweist auf Kontrollaufwand und fehlende Wirkung.]]></summary>
-        <content type="html"><![CDATA[<section><a href="https://www.telepolis.de/article/Koalition-will-12-Uhr-Regel-fuer-Tankstellen-zum-Jahreswechsel-abschaffen-11554587.html"><img src="https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/1/6/5/1/9/shutterstock_2753004233-9c2afdd1228651b3.jpeg?height=300&amp;org_if_sml=1&amp;q=75" alt="Auto an Zapfsäule"/></a><p>Die im April eingeführte Vorgabe, Spritpreise nur mittags zu erhöhen, soll Ende 2026 auslaufen. Die Koalition verweist auf Kontrollaufwand und fehlende Wirkung.</p></section>]]></content>
-        <published>2026-12-09T13:00:00.000Z</published>
     </entry>
 </feed>
