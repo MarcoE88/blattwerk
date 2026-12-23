@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>urn:uuid:5b5c8d6d-a32f-4621-8f96-5caa114f82f7</id>
     <title>Telepolis</title>
-    <updated>2026-12-23T09:15:00.000Z</updated>
+    <updated>2026-12-23T10:41:00.000Z</updated>
     <generator>Heise - Content</generator>
     <author>
         <name>Telepolis</name>
@@ -10,6 +10,15 @@
     </author>
     <link rel="alternate" href="https://www.telepolis.de/feed.xml"/>
     <rights>Copyright (c) Heise Medien</rights>
+    <entry>
+        <title type="html"><![CDATA[EU gibt der Ukraine Milliarden – und halbiert ihre Stahlquoten]]></title>
+        <id>urn:bid:5224378</id>
+        <link href="https://www.telepolis.de/article/EU-gibt-der-Ukraine-Milliarden-und-halbiert-ihre-Stahlquoten-11570143.html"/>
+        <updated>2026-12-23T10:41:00.000Z</updated>
+        <summary type="html"><![CDATA[Brüssel verspricht Kiew Vorrang beim Stahlhandel. Mehr Kontingente bekommen ab Januar aber Japan und Vietnam – die Ukraine geht leer aus.]]></summary>
+        <content type="html"><![CDATA[<section><a href="https://www.telepolis.de/article/EU-gibt-der-Ukraine-Milliarden-und-halbiert-ihre-Stahlquoten-11570143.html"><img src="https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/2/4/3/7/8/Stahlwerk-e204af4497668a2f.jpeg?height=300&amp;org_if_sml=1&amp;q=75"/></a><p>Brüssel verspricht Kiew Vorrang beim Stahlhandel. Mehr Kontingente bekommen ab Januar aber Japan und Vietnam – die Ukraine geht leer aus.</p></section>]]></content>
+        <published>2026-12-23T10:41:00.000Z</published>
+    </entry>
     <entry>
         <title type="html"><![CDATA[Ein Nachdenker weniger]]></title>
         <id>urn:bid:5224491</id>
@@ -900,14 +909,5 @@
         <summary type="html"><![CDATA[Die im April eingeführte Vorgabe, Spritpreise nur mittags zu erhöhen, soll Ende 2026 auslaufen. Die Koalition verweist auf Kontrollaufwand und fehlende Wirkung.]]></summary>
         <content type="html"><![CDATA[<section><a href="https://www.telepolis.de/article/Koalition-will-12-Uhr-Regel-fuer-Tankstellen-zum-Jahreswechsel-abschaffen-11554587.html"><img src="https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/1/6/5/1/9/shutterstock_2753004233-9c2afdd1228651b3.jpeg?height=300&amp;org_if_sml=1&amp;q=75" alt="Auto an Zapfsäule"/></a><p>Die im April eingeführte Vorgabe, Spritpreise nur mittags zu erhöhen, soll Ende 2026 auslaufen. Die Koalition verweist auf Kontrollaufwand und fehlende Wirkung.</p></section>]]></content>
         <published>2026-12-09T13:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Pjöngjang gewinnt zwischen Peking und Moskau an Spielraum]]></title>
-        <id>urn:bid:5216424</id>
-        <link href="https://www.telepolis.de/article/Pjoengjang-gewinnt-zwischen-Peking-und-Moskau-an-Spielraum-11554397.html"/>
-        <updated>2026-12-09T10:30:00.000Z</updated>
-        <summary type="html"><![CDATA[Kim fährt im Panzerzug nach Peking und wird mit allen Ehren empfangen. Hinter dem Protokoll steckt ein Machtspiel um Einfluss. Wer kontrolliert hier wen?]]></summary>
-        <content type="html"><![CDATA[<section><a href="https://www.telepolis.de/article/Pjoengjang-gewinnt-zwischen-Peking-und-Moskau-an-Spielraum-11554397.html"><img src="https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/1/6/4/2/4/shutterstock_2550143013-e6b31e3b51ef77bb.jpeg?height=300&amp;org_if_sml=1&amp;q=75" alt="Platz in Pjängjang mit Nordkorea-Fahne"/></a><p>Kim fährt im Panzerzug nach Peking und wird mit allen Ehren empfangen. Hinter dem Protokoll steckt ein Machtspiel um Einfluss. Wer kontrolliert hier wen?</p></section>]]></content>
-        <published>2026-12-09T10:30:00.000Z</published>
     </entry>
 </feed>
