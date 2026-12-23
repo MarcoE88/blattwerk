@@ -15,7 +15,7 @@ xmlns:rawvoice="https://blubrry.com/developer/rawvoice-rss/"
 	<atom:link href="https://libertarianinstitute.org/feed/" rel="self" type="application/rss+xml" />
 	<link>https://libertarianinstitute.org</link>
 	<description>Whatever it is, we&#039;re against it.</description>
-	<lastBuildDate>Wed, 23 Dec 2026 06:10:00 +0000</lastBuildDate>
+	<lastBuildDate>Wed, 23 Dec 2026 14:52:31 +0000</lastBuildDate>
 	<language>en-US</language>
 	<sy:updatePeriod>
 	hourly	</sy:updatePeriod>
@@ -54,6 +54,40 @@ xmlns:rawvoice="https://blubrry.com/developer/rawvoice-rss/"
 	<itunes:category text="News" />
 	<podcast:podping usesPodping="true" />
 	<item>
+		<title>ICE Arrested More Than 6,800 U.S. Citizens Under Trump</title>
+		<link>https://libertarianinstitute.org/news/ice-arrested-more-than-6800-u-s-citizens-under-trump/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=ice-arrested-more-than-6800-u-s-citizens-under-trump</link>
+		
+		<dc:creator><![CDATA[Veronika Kyrylenko]]></dc:creator>
+		<pubDate>Wed, 23 Dec 2026 14:52:31 +0000</pubDate>
+				<category><![CDATA[News]]></category>
+		<guid isPermaLink="false">https://libertarianinstitute.org/?p=309480</guid>
+
+					<description><![CDATA[U.S. Immigration and Customs Enforcement (ICE) recorded 6,835 arrests of American citizens during roughly the first 18 months of President Donald Trump’s second term, according to previously undisclosed government records. The actual extent of immigration officers’ detention of American citizens remains unknown. The Department of Homeland Security (DHS) disclosed the figure in November 16 correspondence [&#8230;]]]></description>
+										<content:encoded><![CDATA[<p>U.S. Immigration and Customs Enforcement (ICE) recorded 6,835 arrests of American citizens during roughly the first 18 months of President Donald Trump’s second term, according to previously undisclosed government records. The actual extent of immigration officers’ detention of American citizens remains unknown.</p>
+<p>The Department of Homeland Security (DHS) disclosed the figure in November 16 correspondence with congressional lawmakers, reviewed by congressional news outlet <a href="https://rollcall.com/2026/12/18/ice-arrests-prompt-hill-concerns-and-promise-of-probes"><em>Roll Call</em></a> last week. Meanwhile, ICE’s public database lists just six arrests of U.S. citizens for fiscal year 2026.</p>
+<p>In June, DHS reported that ICE had arrested 2,638 citizens between January 20, 2025, and May 3, 2026, for allegedly assaulting, obstructing, or impeding federal officers.</p>
+<p><em>Roll Call</em> quoted Representative Lou Correa (D-CA), who suggested that ICE was using obstruction charges “to really violate the rights of American citizens when it comes to their freedom of speech in a public place.”</p>
+<p>ICE has not clarified the circumstances of the newly disclosed arrests.</p>
+<p><strong>Unaccounted Detentions and Deportations</strong></p>
+<p>A parallel concern is the government’s failure to account for Americans temporarily detained without being formally arrested.</p>
+<p>In written <a href="https://www.govinfo.gov/content/pkg/CHRG-119hhrg63777/html/CHRG-119hhrg63777.htm">responses</a> to congressional questions, ICE acknowledged in February that its “system of record only tracks book-ins to custody, not ‘investigative stops’ that do not result in an arrest.”</p>
+<p>An October <a href="https://projects.propublica.org/american-citizens-detained-dhs-civil-rights/">investigation</a> by <em>ProPublica</em> documented 519 Americans detained by immigration agents under the current administration, including 63 detained while filming officers, 36 held for at least 24 hours without contact with their families or attorneys, and at least 70 children. The outlet also documented the deportation of approximately a dozen citizens, most of them children.</p>
+<p>The problem predates Trump’s current presidency. A 2021 Government Accountability Office (GAO) <a href="https://www.gao.gov/products/gao-21-487">report</a> found that “ICE arrested 674, detained 121, and removed 70 potential U.S. citizens from fiscal year 2015 through the second quarter of fiscal year 2020 (March 2020),” while lacking reliable data on such enforcement actions.</p>
+<p>Trump himself has voiced the idea of forcibly sending American citizens abroad for imprisonment. During an April 14, 2025, meeting with Salvadoran President Nayib Bukele, Trump <a href="https://www.youtube.com/watch?v=mQcJN7rUDv8">said</a>, “Homegrown criminals are next. I said homegrowns are next,” urging Bukele to expand his country’s prison capacity.</p>
+<p><strong>Warrantless Arrests</strong></p>
+<p>While ICE cannot lawfully arrest American citizens for civil immigration violations, federal law grants immigration officers considerable discretion to arrest people without warrants.</p>
+<p>Under <a href="https://www.law.cornell.edu/uscode/text/8/1357">8 USC § 1357(a)(2)</a>, immigration officers may make warrantless arrests in the interior of the United States only if they have “reason to believe” that an individual is both unlawfully present in the country and likely to flee before a warrant can be obtained.</p>
+<p>Even such warrants are administrative documents issued by immigration officials themselves rather than independent judges.</p>
+<p>As U.S. District Judge Brendan Hurson <a href="https://law.justia.com/cases/federal/district-courts/maryland/mddce/1%3A2026cv03579/613124/66/">observed</a>, an administrative warrant “bears little resemblance to its homonymous cousin in the Bill of Rights.”</p>
+<p>On December 2, Hurson <a href="https://nipnlg.org/sites/default/files/2026-12/Guzman_Order.pdf">issued</a> a preliminary injunction restricting warrantless immigration arrests in Maryland.</p>
+<p>Last Friday, the <a href="https://www.sfchronicle.com/politics/article/ice-arrest-warrants-22586834.php"><em>San Francisco Chronicle</em></a> reported that ICE agents continued making arrests before obtaining warrants despite agency officials testifying under oath that the practice had ceased.</p>
+<p>The revelations underscore the danger of expanding federal police powers while weakening procedural safeguards. The constitutional liberties sacrificed in the name of immigration enforcement were never the government’s to selectively dispense.</p>
+]]></content:encoded>
+					
+		
+		
+			</item>
+		<item>
 		<title>DEI, Natural Rights, and the Erosion of Individual Liberty</title>
 		<link>https://libertarianinstitute.org/articles/dei-natural-rights-and-the-erosion-of-individual-liberty/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=dei-natural-rights-and-the-erosion-of-individual-liberty</link>
 		
@@ -3088,30 +3122,6 @@ https://t.co/NcnOZsx99F</p>
 <p><span style="font-weight: 400;">The Kremlin </span><a href="https://tass.com/politics/2229183"><span style="font-weight: 400;">slammed the proposal</span></a><span style="font-weight: 400;">. &#8220;We can say unequivocally that this would be a very confrontational step, a confrontational decision. That would, of course, force Russia to respond in kind,&#8221; Russian Presidential Spokesman Dmitry Peskov said on Thursday when asked about the proposal. </span></p>
 <p><span style="font-weight: 400;">The Polish proposal is also facing pushback from within the alliance. NATO Secretary General Mark Rutte </span><a href="https://www.dw.com/en/nato-no-consensus-on-shooting-down-russian-missiles-over-ukraine/live-80113178"><span style="font-weight: 400;">said</span></a><span style="font-weight: 400;">, &#8220;When it comes to the specific issue you mentioned: At the moment there is no consensus on that.&#8221;</span></p>
 <p><span style="font-weight: 400;">At a NATO meeting, Greek Foreign Minister Giorgos Gerapetritis </span><a href="https://wisevoter.com/world/2026/12/03/greece-urges-caution-downing-russian-missiles-nato"><span style="font-weight: 400;">urged caution</span></a><span style="font-weight: 400;"> on downing Russian missiles over Ukraine. </span></p>
-]]></content:encoded>
-					
-		
-		
-			</item>
-		<item>
-		<title>Syrian Navy Chief Killed By Ansar Allah Missile in Saudi Arabia</title>
-		<link>https://libertarianinstitute.org/news/syrian-navy-chief-killed-by-ansar-allah-missile-in-saudi-arabia/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=syrian-navy-chief-killed-by-ansar-allah-missile-in-saudi-arabia</link>
-		
-		<dc:creator><![CDATA[Kyle Anzalone]]></dc:creator>
-		<pubDate>Thu, 03 Dec 2026 19:41:43 +0000</pubDate>
-				<category><![CDATA[News]]></category>
-		<guid isPermaLink="false">https://libertarianinstitute.org/?p=309097</guid>
-
-					<description><![CDATA[The commander of the Syrian Navy was among four people killed by an Ansar Allah missile strike on a base in Saudi Arabia.  On Thursday, Syrian Defense Minister Murhaf Abu Qasra said in a statement that Navy Commander Mohammad al-Saud and three other officers were killed “while performing their duty during a joint training exercise [&#8230;]]]></description>
-										<content:encoded><![CDATA[<p><span style="font-weight: 400;">The commander of the Syrian Navy was among four people killed by an Ansar Allah missile strike on a base in Saudi Arabia. </span></p>
-<p><a href="https://apnews.com/article/saudi-arabia-syrians-killed-houthi-f7861e3c2e78eb3b8a1dabe79d6b2937"><span style="font-weight: 400;">On Thursday</span></a><span style="font-weight: 400;">, Syrian Defense Minister Murhaf Abu Qasra said in a statement that Navy Commander Mohammad al-Saud and three other officers were killed “while performing their duty during a joint training exercise in the Kingdom of Saudi Arabia.”</span></p>
-<p><span style="font-weight: 400;">The Associated Press, citing three sources, said that Ansar Allah killed Saud. Ansar Allah, or the Houthis, rules most populated regions of Yemen, including the capital Sanaa. Saudi Arabia and the UAE back opposition forces. </span></p>
-<p><span style="font-weight: 400;">While Ansar Allah has not commented on the death of the Syrian commander, a Houthi spokesman, Brigadier General Yahya Saree, said that a “large number” of Saudi officers and soldiers were killed or wounded by missile strikes on two military bases in the kingdom. </span></p>
-<p><span style="font-weight: 400;">In July, Saudi Arabia attacked the Sanaa airport, breaking a four-year truce with Ansar Allah. The Houthis responded with a major offensive, capturing a significant amount of territory from Saudi-backed Yemeni forces.</span></p>
-<p><span style="font-weight: 400;">Saudi Arabia has conducted airstrikes in Yemen, and Ansar Allah has fired missiles and drones at the kingdom’s military and energy infrastructure. </span></p>
-<p><span style="font-weight: 400;">Riyadh has called on allies to provide additional support. Syria and Pakistan have agreed to send troops to Saudi Arabia. Damascus says it recently secured a $400 million loan from Riyadh. </span></p>
-<p><span style="font-weight: 400;">Before becoming head of the Syrian Navy, Saud was a member of Hayat Tahrir al-Sham (HTS), the successor organization to al-Qaeda&#8217;s Syrian affiliate. The US designated HTS as a terrorist organization before the Trump administration revoked the designation in July 2025.</span></p>
-<p><span style="font-weight: 400;">According to the Syrian outlet</span><a href="https://www.verify-sy.com/ar/factcheck/mohammad-al-saud-nationality"><span style="font-weight: 400;"> Verify-Sy</span></a><span style="font-weight: 400;">, Saud held a “position of responsibility” within HTS&#8217;s elite Red Bands formation. Earlier in the Syrian civil war, Saud fought with Liwa al-Haq, one of HTS&#8217;s founding factions.</span></p>
 ]]></content:encoded>
 					
 		
