@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>urn:uuid:5b5c8d6d-a32f-4621-8f96-5caa114f82f7</id>
     <title>Telepolis</title>
-    <updated>2026-12-23T14:00:00.000Z</updated>
+    <updated>2026-12-23T17:35:00.000Z</updated>
     <generator>Heise - Content</generator>
     <author>
         <name>Telepolis</name>
@@ -10,6 +10,15 @@
     </author>
     <link rel="alternate" href="https://www.telepolis.de/feed.xml"/>
     <rights>Copyright (c) Heise Medien</rights>
+    <entry>
+        <title type="html"><![CDATA[Robotaxis: Hamburg spricht mit Tesla, Berlin peilt Ende 2027 an]]></title>
+        <id>urn:bid:5224852</id>
+        <link href="https://www.telepolis.de/article/Robotaxis-Hamburg-spricht-mit-Tesla-Berlin-peilt-Ende-2027-an-11571137.html"/>
+        <updated>2026-12-23T17:35:00.000Z</updated>
+        <summary type="html"><![CDATA[Noch hat kein autonomes Auto in Deutschland eine Genehmigung für den Regelbetrieb. Verkehrsminister Bilger will eine Zwischenstufe mit Aufpasser.]]></summary>
+        <content type="html"><![CDATA[<section><a href="https://www.telepolis.de/article/Robotaxis-Hamburg-spricht-mit-Tesla-Berlin-peilt-Ende-2027-an-11571137.html"><img src="https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/2/4/8/5/2/shutterstock_2711322679-3ca05ffb6c9a58e9.jpeg?height=300&amp;org_if_sml=1&amp;q=75" alt="Los Angeles, CA, USA - 7. Dezember 2025: Waymo, ein selbstfahrender Hagelwagen, fährt am Tesla Diner auf dem Boulevard Santa Monica in Los Angeles, CA."/></a><p>Noch hat kein autonomes Auto in Deutschland eine Genehmigung für den Regelbetrieb. Verkehrsminister Bilger will eine Zwischenstufe mit Aufpasser.</p></section>]]></content>
+        <published>2026-12-23T17:35:00.000Z</published>
+    </entry>
     <entry>
         <title type="html"><![CDATA[Rechte Raumnahme]]></title>
         <id>urn:bid:5224504</id>
@@ -900,14 +909,5 @@
         <summary type="html"><![CDATA[In Luxemburg sitzt eine Behörde, die Subventionsbetrügern das Leben schwer macht. Ihre Verurteilungsquote liegt bei rund 95 Prozent. Wen trifft es als Nächstes?]]></summary>
         <content type="html"><![CDATA[<section><a href="https://www.telepolis.de/article/67-Milliarden-Euro-Die-Bilanz-der-EU-Staatsanwaltschaft-11551699.html"><img src="https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/1/5/0/4/4/a-a67216db5fb029e2.jpeg?height=300&amp;org_if_sml=1&amp;q=75" alt="Euro rollt vonWagenheber mit EU-Kurbel Richtung Sack mit Ganoven-Signet"/></a><p>In Luxemburg sitzt eine Behörde, die Subventionsbetrügern das Leben schwer macht. Ihre Verurteilungsquote liegt bei rund 95 Prozent. Wen trifft es als Nächstes?</p></section>]]></content>
         <published>2026-12-10T07:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Chinesische Sonde entnimmt erstmals Proben von einem Asteroiden]]></title>
-        <id>urn:bid:5216568</id>
-        <link href="https://www.telepolis.de/article/Chinesische-Sonde-entnimmt-erstmals-Proben-von-einem-Asteroiden-11554683.html"/>
-        <updated>2026-12-09T23:00:00.000Z</updated>
-        <summary type="html"><![CDATA[Tianwen-2 hat auf dem Asteroiden Kamoʻoalewa Material eingesammelt. Damit ist China das dritte Land, dem das gelingt. Offen ist, woher der Brocken stammt.]]></summary>
-        <content type="html"><![CDATA[<section><a href="https://www.telepolis.de/article/Chinesische-Sonde-entnimmt-erstmals-Proben-von-einem-Asteroiden-11554683.html"><img src="https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/1/6/5/6/8/Tianwen-2_Image_of_Kamo__oalewa_from_300_meters-d931bf6dac04bc56.png?height=300&amp;org_if_sml=1&amp;q=75" alt="Komet vor Kosmos"/></a><p>Tianwen-2 hat auf dem Asteroiden Kamoʻoalewa Material eingesammelt. Damit ist China das dritte Land, dem das gelingt. Offen ist, woher der Brocken stammt.</p></section>]]></content>
-        <published>2026-12-09T23:00:00.000Z</published>
     </entry>
 </feed>
