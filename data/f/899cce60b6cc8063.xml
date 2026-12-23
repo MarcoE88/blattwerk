@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>urn:uuid:5b5c8d6d-a32f-4621-8f96-5caa114f82f7</id>
     <title>Telepolis</title>
-    <updated>2026-12-23T13:10:00.000Z</updated>
+    <updated>2026-12-23T14:00:00.000Z</updated>
     <generator>Heise - Content</generator>
     <author>
         <name>Telepolis</name>
@@ -10,6 +10,15 @@
     </author>
     <link rel="alternate" href="https://www.telepolis.de/feed.xml"/>
     <rights>Copyright (c) Heise Medien</rights>
+    <entry>
+        <title type="html"><![CDATA[Rechte Raumnahme]]></title>
+        <id>urn:bid:5224504</id>
+        <link href="https://www.telepolis.de/article/Rechte-Raumnahme-11570439.html"/>
+        <updated>2026-12-23T14:00:00.000Z</updated>
+        <summary type="html"><![CDATA[Verlage und Vorfeld: Wie die extreme Rechte nach der kulturellen Hegemonie greift, und warum die „Mitte“ ihr mit den Boden bereitet. Eine Analyse.]]></summary>
+        <content type="html"><![CDATA[<section><a href="https://www.telepolis.de/article/Rechte-Raumnahme-11570439.html"><img src="https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/2/4/5/0/4/sender2_ho-5b297e5e13542459.png?height=300&amp;org_if_sml=1&amp;q=75" alt="Antenne mit Blitzen"/></a><p>Verlage und Vorfeld: Wie die extreme Rechte nach der kulturellen Hegemonie greift, und warum die „Mitte“ ihr mit den Boden bereitet. Eine Analyse.</p></section>]]></content>
+        <published>2026-12-23T14:00:00.000Z</published>
+    </entry>
     <entry>
         <title type="html"><![CDATA[MDR-Ausstieg: Siegmund braucht noch einmal eine Mehrheit]]></title>
         <id>urn:bid:5224689</id>
@@ -900,14 +909,5 @@
         <summary type="html"><![CDATA[Tianwen-2 hat auf dem Asteroiden Kamoʻoalewa Material eingesammelt. Damit ist China das dritte Land, dem das gelingt. Offen ist, woher der Brocken stammt.]]></summary>
         <content type="html"><![CDATA[<section><a href="https://www.telepolis.de/article/Chinesische-Sonde-entnimmt-erstmals-Proben-von-einem-Asteroiden-11554683.html"><img src="https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/1/6/5/6/8/Tianwen-2_Image_of_Kamo__oalewa_from_300_meters-d931bf6dac04bc56.png?height=300&amp;org_if_sml=1&amp;q=75" alt="Komet vor Kosmos"/></a><p>Tianwen-2 hat auf dem Asteroiden Kamoʻoalewa Material eingesammelt. Damit ist China das dritte Land, dem das gelingt. Offen ist, woher der Brocken stammt.</p></section>]]></content>
         <published>2026-12-09T23:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Integrationsbarometer: Wer würde Deutschland mit der Waffe verteidigen?]]></title>
-        <id>urn:bid:5216669</id>
-        <link href="https://www.telepolis.de/article/Integrationsbarometer-Wer-wuerde-Deutschland-mit-der-Waffe-verteidigen-11554879.html"/>
-        <updated>2026-12-09T14:02:00.000Z</updated>
-        <summary type="html"><![CDATA[Viele Befragte mit Wurzeln in der arabischen Welt fühlen sich als Ausländer gesehen. Gerade unter denen ohne deutschen Pass ist die Wehrbereitschaft hoch.]]></summary>
-        <content type="html"><![CDATA[<section><a href="https://www.telepolis.de/article/Integrationsbarometer-Wer-wuerde-Deutschland-mit-der-Waffe-verteidigen-11554879.html"><img src="https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/1/6/6/6/9/master_d-b1a75d32a96d9005.jpeg?height=300&amp;org_if_sml=1&amp;q=75" alt="Menschen vor dem Brandenburger Tor"/></a><p>Viele Befragte mit Wurzeln in der arabischen Welt fühlen sich als Ausländer gesehen. Gerade unter denen ohne deutschen Pass ist die Wehrbereitschaft hoch.</p></section>]]></content>
-        <published>2026-12-09T14:02:00.000Z</published>
     </entry>
 </feed>
