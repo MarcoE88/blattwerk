@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>urn:uuid:5b5c8d6d-a32f-4621-8f96-5caa114f82f7</id>
     <title>Telepolis</title>
-    <updated>2026-12-23T07:00:00.000Z</updated>
+    <updated>2026-12-23T08:00:00.000Z</updated>
     <generator>Heise - Content</generator>
     <author>
         <name>Telepolis</name>
@@ -10,6 +10,15 @@
     </author>
     <link rel="alternate" href="https://www.telepolis.de/feed.xml"/>
     <rights>Copyright (c) Heise Medien</rights>
+    <entry>
+        <title type="html"><![CDATA[Medienjahr 2026: Die Konzerne wachsen, der Tag hat weiter 24 Stunden]]></title>
+        <id>urn:bid:5224064</id>
+        <link href="https://www.telepolis.de/article/Medienjahr-2026-Die-Konzerne-wachsen-der-Tag-hat-weiter-24-Stunden-11569520.html"/>
+        <updated>2026-12-23T08:00:00.000Z</updated>
+        <summary type="html"><![CDATA[Google bedrängt die Verlage, Hollywood greift nach dem Fußball, Druckereien schließen. Stirbt auch das Internet?]]></summary>
+        <content type="html"><![CDATA[<section><a href="https://www.telepolis.de/article/Medienjahr-2026-Die-Konzerne-wachsen-der-Tag-hat-weiter-24-Stunden-11569520.html"><img src="https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/2/4/0/6/4/Master_Bartels-c762c650e4dfa804.png?height=300&amp;org_if_sml=1&amp;q=75" alt="Smartphone mit Symbolen für KI, Kino und Fußball vor einem Stapel gedruckter Zeitungen."/></a><p>Google bedrängt die Verlage, Hollywood greift nach dem Fußball, Druckereien schließen. Stirbt auch das Internet?</p></section>]]></content>
+        <published>2026-12-23T08:00:00.000Z</published>
+    </entry>
     <entry>
         <title type="html"><![CDATA[BMV-Reform: Autonome Busse und Lkw sollen schneller auf die Straße]]></title>
         <id>urn:bid:5223090</id>
@@ -900,14 +909,5 @@
         <summary type="html"><![CDATA[Rund 200 Millionen Vögel sterben angeblich jedes Jahr in Deutschland – durch Glaskollision, Katzen, Stromschlag, Krankheiten und andere Gefahren.]]></summary>
         <content type="html"><![CDATA[<section><a href="https://www.telepolis.de/article/Vogelsterben-in-Deutschland-Was-die-grossen-Zahlen-kaschieren-11553273.html"><img src="https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/1/5/8/5/0/Zwischenablage-1-6e6afec8e9cc0308.jpeg?height=300&amp;org_if_sml=1&amp;q=75" alt="ein fast schwarzer Singvogel mit gelbem Schnabel und gelbem Ring um die Augen steht im Grünen "/></a><p>Rund 200 Millionen Vögel sterben angeblich jedes Jahr in Deutschland – durch Glaskollision, Katzen, Stromschlag, Krankheiten und andere Gefahren.</p></section>]]></content>
         <published>2026-12-09T10:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[„Bloody Tennis“: Wimbledon oder untergehen]]></title>
-        <id>urn:bid:5216316</id>
-        <link href="https://www.telepolis.de/article/Bloody-Tennis-Wimbledon-oder-untergehen-11554183.html"/>
-        <updated>2026-12-09T08:00:00.000Z</updated>
-        <summary type="html"><![CDATA[So einen Film gibt es viel zu selten. Sechs Nachwuchsspielerinnen kämpfen um einen einzigen Startplatz. Der Horror.]]></summary>
-        <content type="html"><![CDATA[<section><a href="https://www.telepolis.de/article/Bloody-Tennis-Wimbledon-oder-untergehen-11554183.html"><img src="https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/1/6/3/1/6/Master_Suchsland-b79baf22876530c8.jpeg?height=300&amp;org_if_sml=1&amp;q=75" alt="Filmbild: Frau mit Loch im Rücken. Darin sieht man ihre Gegenspielerin auf dem Tennisplatz."/></a><p>So einen Film gibt es viel zu selten. Sechs Nachwuchsspielerinnen kämpfen um einen einzigen Startplatz. Der Horror.</p></section>]]></content>
-        <published>2026-12-09T08:00:00.000Z</published>
     </entry>
 </feed>
