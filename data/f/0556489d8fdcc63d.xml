@@ -28,6 +28,30 @@
 	<height>32</height>
 </image> 
 <site xmlns="com-wordpress:feed-additions:1">161910464</site>	<item>
+		<title>The Right to Think for Yourself: America’s Forgotten Freedom</title>
+		<link>https://off-guardian.org/2026/12/07/the-right-to-think-for-yourself-americas-forgotten-freedom/</link>
+					<comments>https://off-guardian.org/2026/12/07/the-right-to-think-for-yourself-americas-forgotten-freedom/#comments</comments>
+		
+		<dc:creator><![CDATA[ADMIN TEAM]]></dc:creator>
+		<pubDate>Mon, 07 Dec 2026 04:00:45 +0000</pubDate>
+				<category><![CDATA[John Whitehead]]></category>
+		<category><![CDATA[latest]]></category>
+		<category><![CDATA[opinion]]></category>
+		<category><![CDATA[United States]]></category>
+		<category><![CDATA[Cancel Culture]]></category>
+		<category><![CDATA[John Wayne]]></category>
+		<category><![CDATA[John Wayne Airport]]></category>
+		<category><![CDATA[Nisha Whitehead]]></category>
+		<guid isPermaLink="false">https://off-guardian.org/?p=104060</guid>
+
+					<description><![CDATA[John Wayne has been canceled. Again. Nearly half a century after the Hollywood icon’s death, California’s Orange County Board of Supervisors has voted to strip Wayne’s name from the airport that has borne his name since 1979. The decision follows a controversy over Wayne’s nomination to the Orange County Hall of Fame and renewed scrutiny &#8230;]]></description>
+		
+					<wfw:commentRss>https://off-guardian.org/2026/12/07/the-right-to-think-for-yourself-americas-forgotten-freedom/feed/</wfw:commentRss>
+			<slash:comments>30</slash:comments>
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">104060</post-id>	</item>
+		<item>
 		<title>No, The Lord of the Rings Has Not Become “Tough to Watch”</title>
 		<link>https://off-guardian.org/2026/12/06/no-the-lord-of-the-rings-has-not-become-tough-to-watch/</link>
 					<comments>https://off-guardian.org/2026/12/06/no-the-lord-of-the-rings-has-not-become-tough-to-watch/#comments</comments>
@@ -219,31 +243,6 @@
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">103962</post-id>	</item>
-		<item>
-		<title>Reality Check Radio &#8211; Kit Knightly &#038; Paul Brennan Talk Cyber Attacks and Russell Brand</title>
-		<link>https://off-guardian.org/2026/12/01/reality-check-radio-kit-knightly-paul-brennan-talk-cyber-attacks-and-russell-brand/</link>
-					<comments>https://off-guardian.org/2026/12/01/reality-check-radio-kit-knightly-paul-brennan-talk-cyber-attacks-and-russell-brand/#comments</comments>
-		
-		<dc:creator><![CDATA[ADMIN TEAM]]></dc:creator>
-		<pubDate>Tue, 01 Dec 2026 19:30:08 +0000</pubDate>
-				<category><![CDATA[Kit Interviews]]></category>
-		<category><![CDATA[latest]]></category>
-		<category><![CDATA[video]]></category>
-		<category><![CDATA[AI]]></category>
-		<category><![CDATA[cyber attacks]]></category>
-		<category><![CDATA[hacking]]></category>
-		<category><![CDATA[interview]]></category>
-		<category><![CDATA[interviews]]></category>
-		<category><![CDATA[Russell Brand]]></category>
-		<guid isPermaLink="false">https://off-guardian.org/?p=103956</guid>
-
-					<description><![CDATA[OffG editor Kit Knightly joins Paul Brennan of Reality Check Radio to discuss some of the biggest news stories from the last month. They talk about the trial and conviction of Russell Brand, as well as the on-going reaction in the media, and what it means for the future of British justice; and break down &#8230;]]></description>
-		
-					<wfw:commentRss>https://off-guardian.org/2026/12/01/reality-check-radio-kit-knightly-paul-brennan-talk-cyber-attacks-and-russell-brand/feed/</wfw:commentRss>
-			<slash:comments>35</slash:comments>
-		
-		
-		<post-id xmlns="com-wordpress:feed-additions:1">103956</post-id>	</item>
 	</channel>
 </rss>
 
@@ -252,5 +251,5 @@ Performance optimized by W3 Total Cache. Learn more: https://www.boldgrid.com/w3
 
 Page Caching using Disk: Enhanced (Requested URI contains query) 
 
-Served from: off-guardian.org @ 2026-12-23 19:45:47 by W3 Total Cache
+Served from: off-guardian.org @ 2026-12-23 20:39:38 by W3 Total Cache
 -->

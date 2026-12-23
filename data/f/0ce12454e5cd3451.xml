@@ -12,7 +12,7 @@
 	<atom:link href="https://off-guardian.org/feed/?paged=2" rel="self" type="application/rss+xml" />
 	<link>https://off-guardian.org</link>
 	<description>because facts really should be sacred</description>
-	<lastBuildDate>Sun, 13 Dec 2026 09:27:04 +0000</lastBuildDate>
+	<lastBuildDate>Sun, 13 Dec 2026 15:00:52 +0000</lastBuildDate>
 	<language>en-US</language>
 	<sy:updatePeriod>
 	hourly	</sy:updatePeriod>
@@ -28,6 +28,28 @@
 	<height>32</height>
 </image> 
 <site xmlns="com-wordpress:feed-additions:1">161910464</site>	<item>
+		<title>AI Hacking &#8220;Cyber Pandemic&#8221;  &#8211; Unplugging the Internet to Make Way for Agenda 2030</title>
+		<link>https://off-guardian.org/2026/12/13/ai-hacking-cyber-pandemic-unplugging-the-internet-to-make-way-for-agenda-2030/</link>
+					<comments>https://off-guardian.org/2026/12/13/ai-hacking-cyber-pandemic-unplugging-the-internet-to-make-way-for-agenda-2030/#comments</comments>
+		
+		<dc:creator><![CDATA[Kit Knightly]]></dc:creator>
+		<pubDate>Sun, 13 Dec 2026 16:00:47 +0000</pubDate>
+				<category><![CDATA[AI]]></category>
+		<category><![CDATA[FP Top 2]]></category>
+		<category><![CDATA[latest]]></category>
+		<category><![CDATA[cyber attacks]]></category>
+		<category><![CDATA[cyber pandemic]]></category>
+		<category><![CDATA[hacking]]></category>
+		<guid isPermaLink="false">https://off-guardian.org/?p=104156</guid>
+
+					<description><![CDATA[Another week over, another batch of so-called &#8220;cyber attacks&#8221;, another dose of contrived panic, and another seven days of anti-internet propaganda. This is indeed &#8220;the new normal&#8221; &#8211; a phrase several outlets have started using, following former NSA chief Gen. Paul Nakasone&#8217;s lead. So what&#8217;s new in the cyber attack  scare porn sphere? Usually I&#8217;d &#8230;]]></description>
+		
+					<wfw:commentRss>https://off-guardian.org/2026/12/13/ai-hacking-cyber-pandemic-unplugging-the-internet-to-make-way-for-agenda-2030/feed/</wfw:commentRss>
+			<slash:comments>81</slash:comments>
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">104156</post-id>	</item>
+		<item>
 		<title>Wild Horse Nine and Heads</title>
 		<link>https://off-guardian.org/2026/12/13/wild-horse-nine-and-heads/</link>
 					<comments>https://off-guardian.org/2026/12/13/wild-horse-nine-and-heads/#comments</comments>
@@ -215,30 +237,6 @@
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">104067</post-id>	</item>
-		<item>
-		<title>The Right to Think for Yourself: America’s Forgotten Freedom</title>
-		<link>https://off-guardian.org/2026/12/07/the-right-to-think-for-yourself-americas-forgotten-freedom/</link>
-					<comments>https://off-guardian.org/2026/12/07/the-right-to-think-for-yourself-americas-forgotten-freedom/#comments</comments>
-		
-		<dc:creator><![CDATA[ADMIN TEAM]]></dc:creator>
-		<pubDate>Mon, 07 Dec 2026 04:00:45 +0000</pubDate>
-				<category><![CDATA[John Whitehead]]></category>
-		<category><![CDATA[latest]]></category>
-		<category><![CDATA[opinion]]></category>
-		<category><![CDATA[United States]]></category>
-		<category><![CDATA[Cancel Culture]]></category>
-		<category><![CDATA[John Wayne]]></category>
-		<category><![CDATA[John Wayne Airport]]></category>
-		<category><![CDATA[Nisha Whitehead]]></category>
-		<guid isPermaLink="false">https://off-guardian.org/?p=104060</guid>
-
-					<description><![CDATA[John Wayne has been canceled. Again. Nearly half a century after the Hollywood icon’s death, California’s Orange County Board of Supervisors has voted to strip Wayne’s name from the airport that has borne his name since 1979. The decision follows a controversy over Wayne’s nomination to the Orange County Hall of Fame and renewed scrutiny &#8230;]]></description>
-		
-					<wfw:commentRss>https://off-guardian.org/2026/12/07/the-right-to-think-for-yourself-americas-forgotten-freedom/feed/</wfw:commentRss>
-			<slash:comments>30</slash:comments>
-		
-		
-		<post-id xmlns="com-wordpress:feed-additions:1">104060</post-id>	</item>
 	</channel>
 </rss>
 
@@ -247,5 +245,5 @@ Performance optimized by W3 Total Cache. Learn more: https://www.boldgrid.com/w3
 
 Page Caching using Disk: Enhanced (Requested URI contains query) 
 
-Served from: off-guardian.org @ 2026-12-23 19:45:46 by W3 Total Cache
+Served from: off-guardian.org @ 2026-12-23 20:39:37 by W3 Total Cache
 -->

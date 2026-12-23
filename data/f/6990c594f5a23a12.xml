@@ -12,7 +12,7 @@
 	<atom:link href="https://off-guardian.org/feed/" rel="self" type="application/rss+xml" />
 	<link>https://off-guardian.org</link>
 	<description>because facts really should be sacred</description>
-	<lastBuildDate>Tue, 22 Dec 2026 07:15:49 +0000</lastBuildDate>
+	<lastBuildDate>Wed, 23 Dec 2026 19:37:59 +0000</lastBuildDate>
 	<language>en-US</language>
 	<sy:updatePeriod>
 	hourly	</sy:updatePeriod>
@@ -28,6 +28,29 @@
 	<height>32</height>
 </image> 
 <site xmlns="com-wordpress:feed-additions:1">161910464</site>	<item>
+		<title>It’s a Wonderful Life, or Is It? Wealth, Power and the American Dream</title>
+		<link>https://off-guardian.org/2026/12/23/its-a-wonderful-life-or-is-it-wealth-power-and-the-american-dream/</link>
+					<comments>https://off-guardian.org/2026/12/23/its-a-wonderful-life-or-is-it-wealth-power-and-the-american-dream/#respond</comments>
+		
+		<dc:creator><![CDATA[ADMIN TEAM]]></dc:creator>
+		<pubDate>Wed, 23 Dec 2026 20:00:37 +0000</pubDate>
+				<category><![CDATA[Christmas]]></category>
+		<category><![CDATA[John Whitehead]]></category>
+		<category><![CDATA[latest]]></category>
+		<category><![CDATA[opinion]]></category>
+		<category><![CDATA[Donald trump]]></category>
+		<category><![CDATA[It's A Wonderful Life]]></category>
+		<category><![CDATA[Ronald Reagan]]></category>
+		<guid isPermaLink="false">https://off-guardian.org/?p=104240</guid>
+
+					<description><![CDATA[“We have become a great nation, but at what cost? Ask the red man, the black man, the immigrant, the elderly, the ill. We have built a railroad across the states, and bridges across rivers, but there is no bridge of brotherhood. Why? Because there is no profit in that bridge. Ask the captains of &#8230;]]></description>
+		
+					<wfw:commentRss>https://off-guardian.org/2026/12/23/its-a-wonderful-life-or-is-it-wealth-power-and-the-american-dream/feed/</wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">104240</post-id>	</item>
+		<item>
 		<title>The Ethno-Nationalist Follies</title>
 		<link>https://off-guardian.org/2026/12/22/the-ethno-nationalist-follies/</link>
 					<comments>https://off-guardian.org/2026/12/22/the-ethno-nationalist-follies/#comments</comments>
@@ -48,7 +71,7 @@
 					<description><![CDATA[Okay, that’s enough of 2026 for me. In addition to all my personal travails—extended illness, major surgery, a conviction for anti-totalitarian tweeting, a new criminal indictment for publishing a book, etc.—now I have to sit here and watch as the German ethno-nationalists reenact the ethno-nationalist extravaganza that MAGA has staged for the past two years. &#8230;]]></description>
 		
 					<wfw:commentRss>https://off-guardian.org/2026/12/22/the-ethno-nationalist-follies/feed/</wfw:commentRss>
-			<slash:comments>60</slash:comments>
+			<slash:comments>64</slash:comments>
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">104229</post-id>	</item>
@@ -218,28 +241,6 @@
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">104120</post-id>	</item>
-		<item>
-		<title>AI Hacking &#8220;Cyber Pandemic&#8221;  &#8211; Unplugging the Internet to Make Way for Agenda 2030</title>
-		<link>https://off-guardian.org/2026/12/13/ai-hacking-cyber-pandemic-unplugging-the-internet-to-make-way-for-agenda-2030/</link>
-					<comments>https://off-guardian.org/2026/12/13/ai-hacking-cyber-pandemic-unplugging-the-internet-to-make-way-for-agenda-2030/#comments</comments>
-		
-		<dc:creator><![CDATA[Kit Knightly]]></dc:creator>
-		<pubDate>Sun, 13 Dec 2026 16:00:47 +0000</pubDate>
-				<category><![CDATA[AI]]></category>
-		<category><![CDATA[FP Top 2]]></category>
-		<category><![CDATA[latest]]></category>
-		<category><![CDATA[cyber attacks]]></category>
-		<category><![CDATA[cyber pandemic]]></category>
-		<category><![CDATA[hacking]]></category>
-		<guid isPermaLink="false">https://off-guardian.org/?p=104156</guid>
-
-					<description><![CDATA[Another week over, another batch of so-called &#8220;cyber attacks&#8221;, another dose of contrived panic, and another seven days of anti-internet propaganda. This is indeed &#8220;the new normal&#8221; &#8211; a phrase several outlets have started using, following former NSA chief Gen. Paul Nakasone&#8217;s lead. So what&#8217;s new in the cyber attack  scare porn sphere? Usually I&#8217;d &#8230;]]></description>
-		
-					<wfw:commentRss>https://off-guardian.org/2026/12/13/ai-hacking-cyber-pandemic-unplugging-the-internet-to-make-way-for-agenda-2030/feed/</wfw:commentRss>
-			<slash:comments>81</slash:comments>
-		
-		
-		<post-id xmlns="com-wordpress:feed-additions:1">104156</post-id>	</item>
 	</channel>
 </rss>
 
@@ -248,5 +249,5 @@ Performance optimized by W3 Total Cache. Learn more: https://www.boldgrid.com/w3
 
 Page Caching using Disk: Enhanced (Response sets a cookie or cart token) 
 
-Served from: off-guardian.org @ 2026-12-23 19:45:43 by W3 Total Cache
+Served from: off-guardian.org @ 2026-12-23 20:39:33 by W3 Total Cache
 -->
