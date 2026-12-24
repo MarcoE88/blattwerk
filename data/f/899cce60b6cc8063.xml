@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>urn:uuid:5b5c8d6d-a32f-4621-8f96-5caa114f82f7</id>
     <title>Telepolis</title>
-    <updated>2026-12-24T09:00:00.000Z</updated>
+    <updated>2026-12-24T11:00:00.000Z</updated>
     <generator>Heise - Content</generator>
     <author>
         <name>Telepolis</name>
@@ -10,6 +10,15 @@
     </author>
     <link rel="alternate" href="https://www.telepolis.de/feed.xml"/>
     <rights>Copyright (c) Heise Medien</rights>
+    <entry>
+        <title type="html"><![CDATA[Weihnachten: Von der Kunst, sich die Welt schöner zu erzählen]]></title>
+        <id>urn:bid:5224144</id>
+        <link href="https://www.telepolis.de/article/Weihnachten-Von-der-Kunst-sich-die-Welt-schoener-zu-erzaehlen-11569677.html"/>
+        <updated>2026-12-24T11:00:00.000Z</updated>
+        <summary type="html"><![CDATA[Die Welt ist nicht heil. Aber die menschliche Vorstellungskraft ist noch intakt. Über eine widerständige Kraft.]]></summary>
+        <content type="html"><![CDATA[<section><a href="https://www.telepolis.de/article/Weihnachten-Von-der-Kunst-sich-die-Welt-schoener-zu-erzaehlen-11569677.html"><img src="https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/2/4/1/4/4/Master_Weihnachten_rathmann-4afc0e43caf411a5.jpeg?height=300&amp;org_if_sml=1&amp;q=75" alt="Großeltern mit Vater und Enkel am Weihnachtstisch im Hintergrund: ein Nikolaus mit Flasche und Essen."/></a><p>Die Welt ist nicht heil. Aber die menschliche Vorstellungskraft ist noch intakt. Über eine widerständige Kraft.</p></section>]]></content>
+        <published>2026-12-24T11:00:00.000Z</published>
+    </entry>
     <entry>
         <title type="html"><![CDATA[Asteroid Bennu: Erstmals DNA-Bausteine in außerirdischem Material entdeckt]]></title>
         <id>urn:bid:5220978</id>
@@ -900,14 +909,5 @@
         <summary type="html"><![CDATA[China erprobt Schiffe mit Waffencontainern. Vor Bengasi griffen ukrainische Seedrohnen ein russisches Kriegsschiff an. Ihr Mutterschiff bleibt unbekannt.]]></summary>
         <content type="html"><![CDATA[<section><a href="https://www.telepolis.de/article/Seekrieg-Wenn-jeder-Frachter-verdaechtig-wird-11555566.html"><img src="https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/1/7/0/1/8/Master_Lange-46b742190d4b9574.jpeg?height=300&amp;org_if_sml=1&amp;q=75" alt="Ein Frachter mit hoch gestapelten gelben und orangefarbenen Containern pflügt durch smaragdgrüne See."/></a><p>China erprobt Schiffe mit Waffencontainern. Vor Bengasi griffen ukrainische Seedrohnen ein russisches Kriegsschiff an. Ihr Mutterschiff bleibt unbekannt.</p></section>]]></content>
         <published>2026-12-10T12:14:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Russland will Ruhe zwischen Pakistan und Afghanistan]]></title>
-        <id>urn:bid:5216565</id>
-        <link href="https://www.telepolis.de/article/Russland-will-Ruhe-zwischen-Pakistan-und-Afghanistan-11554677.html"/>
-        <updated>2026-12-10T10:00:00.000Z</updated>
-        <summary type="html"><![CDATA[Russland bietet sich als Vermittler im Krieg zwischen Pakistan und Afghanistan an und umwirbt beide Seiten. Kann Moskau drei Fliegen mit einer Klappe schlagen?]]></summary>
-        <content type="html"><![CDATA[<section><a href="https://www.telepolis.de/article/Russland-will-Ruhe-zwischen-Pakistan-und-Afghanistan-11554677.html"><img src="https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/1/6/5/6/5/syed.shahan__cropped_-19ead28bb4dfecf0.jpeg?height=300&amp;org_if_sml=1&amp;q=75" alt="wilde, trockene Berglandschaft"/></a><p>Russland bietet sich als Vermittler im Krieg zwischen Pakistan und Afghanistan an und umwirbt beide Seiten. Kann Moskau drei Fliegen mit einer Klappe schlagen?</p></section>]]></content>
-        <published>2026-12-10T10:00:00.000Z</published>
     </entry>
 </feed>
