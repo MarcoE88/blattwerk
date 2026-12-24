@@ -28,6 +28,31 @@
 	<height>32</height>
 </image> 
 <site xmlns="com-wordpress:feed-additions:1">161910464</site>	<item>
+		<title>The Christmas Killer</title>
+		<link>https://off-guardian.org/2026/12/24/the-christmas-killer/</link>
+					<comments>https://off-guardian.org/2026/12/24/the-christmas-killer/#respond</comments>
+		
+		<dc:creator><![CDATA[Kit Knightly]]></dc:creator>
+		<pubDate>Thu, 24 Dec 2026 04:00:32 +0000</pubDate>
+				<category><![CDATA[Arts & Entertainment]]></category>
+		<category><![CDATA[Christmas]]></category>
+		<category><![CDATA[fiction]]></category>
+		<category><![CDATA[latest]]></category>
+		<category><![CDATA[arts and culture]]></category>
+		<category><![CDATA[Crime]]></category>
+		<category><![CDATA[Kit Knightly]]></category>
+		<category><![CDATA[murder]]></category>
+		<category><![CDATA[short stories]]></category>
+		<guid isPermaLink="false">https://off-guardian.org/?p=104224</guid>
+
+					<description><![CDATA[This is a delve into my personal archives for something seasonal, a short story written for a magazine contest, probably close to twenty years ago. The theme was “Christmas Crime”, and the word limit was 4000 words…I don’t remember the magazine. I know I didn’t win. Merry Christmas. * It had never occurred to anybody &#8230;]]></description>
+		
+					<wfw:commentRss>https://off-guardian.org/2026/12/24/the-christmas-killer/feed/</wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">104224</post-id>	</item>
+		<item>
 		<title>It’s a Wonderful Life, or Is It? Wealth, Power and the American Dream</title>
 		<link>https://off-guardian.org/2026/12/23/its-a-wonderful-life-or-is-it-wealth-power-and-the-american-dream/</link>
 					<comments>https://off-guardian.org/2026/12/23/its-a-wonderful-life-or-is-it-wealth-power-and-the-american-dream/#comments</comments>
@@ -47,7 +72,7 @@
 					<description><![CDATA[“We have become a great nation, but at what cost? Ask the red man, the black man, the immigrant, the elderly, the ill. We have built a railroad across the states, and bridges across rivers, but there is no bridge of brotherhood. Why? Because there is no profit in that bridge. Ask the captains of &#8230;]]></description>
 		
 					<wfw:commentRss>https://off-guardian.org/2026/12/23/its-a-wonderful-life-or-is-it-wealth-power-and-the-american-dream/feed/</wfw:commentRss>
-			<slash:comments>6</slash:comments>
+			<slash:comments>7</slash:comments>
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">104240</post-id>	</item>
@@ -216,32 +241,6 @@
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">104179</post-id>	</item>
-		<item>
-		<title>You Better Watch Out: The Government’s Algorithmic Naughty List</title>
-		<link>https://off-guardian.org/2026/12/14/you-better-watch-out-the-governments-algorithmic-naughty-list/</link>
-					<comments>https://off-guardian.org/2026/12/14/you-better-watch-out-the-governments-algorithmic-naughty-list/#comments</comments>
-		
-		<dc:creator><![CDATA[ADMIN TEAM]]></dc:creator>
-		<pubDate>Mon, 14 Dec 2026 04:00:29 +0000</pubDate>
-				<category><![CDATA[John Whitehead]]></category>
-		<category><![CDATA[latest]]></category>
-		<category><![CDATA[Surveillance]]></category>
-		<category><![CDATA[United States]]></category>
-		<category><![CDATA[censorship]]></category>
-		<category><![CDATA[Christmas]]></category>
-		<category><![CDATA[Nisha Whitehead]]></category>
-		<category><![CDATA[opinion]]></category>
-		<category><![CDATA[Social Media]]></category>
-		<category><![CDATA[united states]]></category>
-		<guid isPermaLink="false">https://off-guardian.org/?p=104120</guid>
-
-					<description><![CDATA[“He sees you when you’re sleeping. He knows when you’re awake. He knows if you’ve been bad or good, So be good for goodness’ sake.” “Santa Claus Is Coming to Town” Move over, Santa Claus. The government has its own little helpers, and they’re making a list, checking it twice and figuring out who’s been &#8230;]]></description>
-		
-					<wfw:commentRss>https://off-guardian.org/2026/12/14/you-better-watch-out-the-governments-algorithmic-naughty-list/feed/</wfw:commentRss>
-			<slash:comments>41</slash:comments>
-		
-		
-		<post-id xmlns="com-wordpress:feed-additions:1">104120</post-id>	</item>
 	</channel>
 </rss>
 
@@ -250,5 +249,5 @@ Performance optimized by W3 Total Cache. Learn more: https://www.boldgrid.com/w3
 
 Page Caching using Disk: Enhanced (Response sets a cookie or cart token) 
 
-Served from: off-guardian.org @ 2026-12-24 03:50:31 by W3 Total Cache
+Served from: off-guardian.org @ 2026-12-24 04:53:10 by W3 Total Cache
 -->

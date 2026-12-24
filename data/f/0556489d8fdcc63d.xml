@@ -12,7 +12,7 @@
 	<atom:link href="https://off-guardian.org/feed/?paged=3" rel="self" type="application/rss+xml" />
 	<link>https://off-guardian.org</link>
 	<description>because facts really should be sacred</description>
-	<lastBuildDate>Sun, 06 Dec 2026 21:17:19 +0000</lastBuildDate>
+	<lastBuildDate>Thu, 10 Dec 2026 21:00:38 +0000</lastBuildDate>
 	<language>en-US</language>
 	<sy:updatePeriod>
 	hourly	</sy:updatePeriod>
@@ -28,6 +28,28 @@
 	<height>32</height>
 </image> 
 <site xmlns="com-wordpress:feed-additions:1">161910464</site>	<item>
+		<title>Forming a Universal Truth Movement &#8211; Part 3</title>
+		<link>https://off-guardian.org/2026/12/08/forming-a-universal-truth-movement-part-3/</link>
+					<comments>https://off-guardian.org/2026/12/08/forming-a-universal-truth-movement-part-3/#comments</comments>
+		
+		<dc:creator><![CDATA[ADMIN TEAM]]></dc:creator>
+		<pubDate>Tue, 08 Dec 2026 04:00:51 +0000</pubDate>
+				<category><![CDATA[FP Top 2]]></category>
+		<category><![CDATA[Iain Davis]]></category>
+		<category><![CDATA[latest]]></category>
+		<category><![CDATA[Shinowa]]></category>
+		<category><![CDATA[universal truth movement]]></category>
+		<category><![CDATA[volunteerism]]></category>
+		<guid isPermaLink="false">https://off-guardian.org/?p=104067</guid>
+
+					<description><![CDATA[In Part 1, we noted that there is currently nothing we can identify as a real Truth Movement (TM). There is no corresponding sociopolitical movement that is engaged in any sustained campaigns based upon its members’—T-Mers’—shared appreciation of the “truth.” Indeed, the T-Mers’ unifying “truth” has yet to be agreed. In Part 2, we defined &#8230;]]></description>
+		
+					<wfw:commentRss>https://off-guardian.org/2026/12/08/forming-a-universal-truth-movement-part-3/feed/</wfw:commentRss>
+			<slash:comments>75</slash:comments>
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">104067</post-id>	</item>
+		<item>
 		<title>The Right to Think for Yourself: America’s Forgotten Freedom</title>
 		<link>https://off-guardian.org/2026/12/07/the-right-to-think-for-yourself-americas-forgotten-freedom/</link>
 					<comments>https://off-guardian.org/2026/12/07/the-right-to-think-for-yourself-americas-forgotten-freedom/#comments</comments>
@@ -218,31 +240,6 @@
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">103961</post-id>	</item>
-		<item>
-		<title>An Elegy for Wendell Berry (1934-2026): Agrarian, Decentralist, Ecologist and Man of Letters</title>
-		<link>https://off-guardian.org/2026/12/02/an-elegy-for-wendell-berry-1934-2026-agrarian-decentralist-ecologist-and-man-of-letters/</link>
-					<comments>https://off-guardian.org/2026/12/02/an-elegy-for-wendell-berry-1934-2026-agrarian-decentralist-ecologist-and-man-of-letters/#comments</comments>
-		
-		<dc:creator><![CDATA[ADMIN TEAM]]></dc:creator>
-		<pubDate>Wed, 02 Dec 2026 16:00:32 +0000</pubDate>
-				<category><![CDATA[agriculture]]></category>
-		<category><![CDATA[In Memoriam]]></category>
-		<category><![CDATA[latest]]></category>
-		<category><![CDATA[farming]]></category>
-		<category><![CDATA[Michael Bryant]]></category>
-		<category><![CDATA[obituary]]></category>
-		<category><![CDATA[organic farming]]></category>
-		<category><![CDATA[poetry]]></category>
-		<category><![CDATA[Wendell Berry]]></category>
-		<guid isPermaLink="false">https://off-guardian.org/?p=103962</guid>
-
-					<description><![CDATA[In one of those funny quirks of fate, we had two of our regular authors send us two different elegies for Wendell Berry within a couple of days of each other. We have published them simultaneously, you can read Colin Todhunter&#8217;s piece HERE &#8211; Ed. “Many are the lives of men unwritten, which have nevertheless &#8230;]]></description>
-		
-					<wfw:commentRss>https://off-guardian.org/2026/12/02/an-elegy-for-wendell-berry-1934-2026-agrarian-decentralist-ecologist-and-man-of-letters/feed/</wfw:commentRss>
-			<slash:comments>8</slash:comments>
-		
-		
-		<post-id xmlns="com-wordpress:feed-additions:1">103962</post-id>	</item>
 	</channel>
 </rss>
 
@@ -251,5 +248,5 @@ Performance optimized by W3 Total Cache. Learn more: https://www.boldgrid.com/w3
 
 Page Caching using Disk: Enhanced (Requested URI contains query) 
 
-Served from: off-guardian.org @ 2026-12-24 03:50:35 by W3 Total Cache
+Served from: off-guardian.org @ 2026-12-24 04:53:14 by W3 Total Cache
 -->
