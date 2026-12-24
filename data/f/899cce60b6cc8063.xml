@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>urn:uuid:5b5c8d6d-a32f-4621-8f96-5caa114f82f7</id>
     <title>Telepolis</title>
-    <updated>2026-12-24T11:00:00.000Z</updated>
+    <updated>2026-12-24T13:00:00.000Z</updated>
     <generator>Heise - Content</generator>
     <author>
         <name>Telepolis</name>
@@ -10,6 +10,15 @@
     </author>
     <link rel="alternate" href="https://www.telepolis.de/feed.xml"/>
     <rights>Copyright (c) Heise Medien</rights>
+    <entry>
+        <title type="html"><![CDATA[Ausschuss nach dem Wochenende: Was KI erkennt – und was nur Menschen wissen]]></title>
+        <id>urn:bid:5223316</id>
+        <link href="https://www.telepolis.de/article/Ausschuss-nach-dem-Wochenende-Was-KI-erkennt-und-was-nur-Menschen-wissen-11568054.html"/>
+        <updated>2026-12-24T13:00:00.000Z</updated>
+        <summary type="html"><![CDATA[Eine Schichtleiterin löst, woran KI scheitert: die Ursache für Ausschuss nach dem Wochenende. Doch mit dem Ruhestand droht solches Wissen verloren zu gehen.]]></summary>
+        <content type="html"><![CDATA[<section><a href="https://www.telepolis.de/article/Ausschuss-nach-dem-Wochenende-Was-KI-erkennt-und-was-nur-Menschen-wissen-11568054.html"><img src="https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/2/3/3/1/6/yesno-ada64b66e594a221.gif?height=300&amp;org_if_sml=1&amp;q=75" alt="Hand schiebt Pendel mit KI-Logo von &quot;YES&quot; zu &quot;NO&quot;"/></a><p>Eine Schichtleiterin löst, woran KI scheitert: die Ursache für Ausschuss nach dem Wochenende. Doch mit dem Ruhestand droht solches Wissen verloren zu gehen.</p></section>]]></content>
+        <published>2026-12-24T13:00:00.000Z</published>
+    </entry>
     <entry>
         <title type="html"><![CDATA[Weihnachten: Von der Kunst, sich die Welt schöner zu erzählen]]></title>
         <id>urn:bid:5224144</id>
@@ -900,14 +909,5 @@
         <summary type="html"><![CDATA[Die Wahlerfolge der AfD gelten vielen als Rätsel. Doch Analysen und Gegenstrategien gehen oft am Kern vorbei. Was hilft wirklich? Ein Kommentar.]]></summary>
         <content type="html"><![CDATA[<section><a href="https://www.telepolis.de/article/Was-gegen-die-AfD-helfen-wuerde-11555688.html"><img src="https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/1/7/0/7/9/afdwaage2-48a053fbe4bc9089.jpeg?height=300&amp;org_if_sml=1&amp;q=75" alt="Waagschale mit Menschengruppe drückt roten Pfeil dea AfD-Logo nach unten"/></a><p>Die Wahlerfolge der AfD gelten vielen als Rätsel. Doch Analysen und Gegenstrategien gehen oft am Kern vorbei. Was hilft wirklich? Ein Kommentar.</p></section>]]></content>
         <published>2026-12-10T13:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Seekrieg: Wenn jeder Frachter verdächtig wird]]></title>
-        <id>urn:bid:5217018</id>
-        <link href="https://www.telepolis.de/article/Seekrieg-Wenn-jeder-Frachter-verdaechtig-wird-11555566.html"/>
-        <updated>2026-12-10T12:14:00.000Z</updated>
-        <summary type="html"><![CDATA[China erprobt Schiffe mit Waffencontainern. Vor Bengasi griffen ukrainische Seedrohnen ein russisches Kriegsschiff an. Ihr Mutterschiff bleibt unbekannt.]]></summary>
-        <content type="html"><![CDATA[<section><a href="https://www.telepolis.de/article/Seekrieg-Wenn-jeder-Frachter-verdaechtig-wird-11555566.html"><img src="https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/1/7/0/1/8/Master_Lange-46b742190d4b9574.jpeg?height=300&amp;org_if_sml=1&amp;q=75" alt="Ein Frachter mit hoch gestapelten gelben und orangefarbenen Containern pflügt durch smaragdgrüne See."/></a><p>China erprobt Schiffe mit Waffencontainern. Vor Bengasi griffen ukrainische Seedrohnen ein russisches Kriegsschiff an. Ihr Mutterschiff bleibt unbekannt.</p></section>]]></content>
-        <published>2026-12-10T12:14:00.000Z</published>
     </entry>
 </feed>
