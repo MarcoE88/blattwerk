@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>urn:uuid:5b5c8d6d-a32f-4621-8f96-5caa114f82f7</id>
     <title>Telepolis</title>
-    <updated>2026-12-24T07:00:00.000Z</updated>
+    <updated>2026-12-24T09:00:00.000Z</updated>
     <generator>Heise - Content</generator>
     <author>
         <name>Telepolis</name>
@@ -10,6 +10,15 @@
     </author>
     <link rel="alternate" href="https://www.telepolis.de/feed.xml"/>
     <rights>Copyright (c) Heise Medien</rights>
+    <entry>
+        <title type="html"><![CDATA[Asteroid Bennu: Erstmals DNA-Bausteine in außerirdischem Material entdeckt]]></title>
+        <id>urn:bid:5220978</id>
+        <link href="https://www.telepolis.de/article/Asteroid-Bennu-Erstmals-DNA-Bausteine-in-ausserirdischem-Material-entdeckt-11563409.html"/>
+        <updated>2026-12-24T09:00:00.000Z</updated>
+        <summary type="html"><![CDATA[Ein japanisch-amerikanisches Team weist in Osiris-Rex-Proben erstmals Phosphorsäureester nach – eine Schlüsselverbindung aus DNA, ATP und Zellmembranen.]]></summary>
+        <content type="html"><![CDATA[<section><a href="https://www.telepolis.de/article/Asteroid-Bennu-Erstmals-DNA-Bausteine-in-ausserirdischem-Material-entdeckt-11563409.html"><img src="https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/2/0/9/7/8/shutterstock_1300047958-638d70ef01923cc9.jpeg?height=300&amp;org_if_sml=1&amp;q=75" alt="A,3d,Rendering,Of,A,Double,Helix,In,Crisp,Blue"/></a><p>Ein japanisch-amerikanisches Team weist in Osiris-Rex-Proben erstmals Phosphorsäureester nach – eine Schlüsselverbindung aus DNA, ATP und Zellmembranen.</p></section>]]></content>
+        <published>2026-12-24T09:00:00.000Z</published>
+    </entry>
     <entry>
         <title type="html"><![CDATA[Frontex und die doppelte Logik der EU-Grenzpolitik]]></title>
         <id>urn:bid:5216026</id>
@@ -900,14 +909,5 @@
         <summary type="html"><![CDATA[Russland bietet sich als Vermittler im Krieg zwischen Pakistan und Afghanistan an und umwirbt beide Seiten. Kann Moskau drei Fliegen mit einer Klappe schlagen?]]></summary>
         <content type="html"><![CDATA[<section><a href="https://www.telepolis.de/article/Russland-will-Ruhe-zwischen-Pakistan-und-Afghanistan-11554677.html"><img src="https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/1/6/5/6/5/syed.shahan__cropped_-19ead28bb4dfecf0.jpeg?height=300&amp;org_if_sml=1&amp;q=75" alt="wilde, trockene Berglandschaft"/></a><p>Russland bietet sich als Vermittler im Krieg zwischen Pakistan und Afghanistan an und umwirbt beide Seiten. Kann Moskau drei Fliegen mit einer Klappe schlagen?</p></section>]]></content>
         <published>2026-12-10T10:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Europas Friedensplan: Zwischen Sanktionen und Sicherheitsgarantien]]></title>
-        <id>urn:bid:5217035</id>
-        <link href="https://www.telepolis.de/article/Europas-Friedensplan-Zwischen-Sanktionen-und-Sicherheitsgarantien-11555600.html"/>
-        <updated>2026-12-10T09:00:00.000Z</updated>
-        <summary type="html"><![CDATA[Europa entwickelt Rahmen für Friedensverhandlungen mit Russland und stellt Sanktionenslockerungen in Aussicht. Moskaus Bereitschaft bleibt noch ungewiss.]]></summary>
-        <content type="html"><![CDATA[<section><a href="https://www.telepolis.de/article/Europas-Friedensplan-Zwischen-Sanktionen-und-Sicherheitsgarantien-11555600.html"><img src="https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/1/7/0/3/5/panzer-karte_ho-0f3b77e2e6c30507.png?height=300&amp;org_if_sml=1&amp;q=75" alt="Panzer vor Karte"/></a><p>Europa entwickelt Rahmen für Friedensverhandlungen mit Russland und stellt Sanktionenslockerungen in Aussicht. Moskaus Bereitschaft bleibt noch ungewiss.</p></section>]]></content>
-        <published>2026-12-10T09:00:00.000Z</published>
     </entry>
 </feed>
