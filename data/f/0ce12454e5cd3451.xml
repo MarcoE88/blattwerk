@@ -12,7 +12,7 @@
 	<atom:link href="https://off-guardian.org/feed/?paged=2" rel="self" type="application/rss+xml" />
 	<link>https://off-guardian.org</link>
 	<description>because facts really should be sacred</description>
-	<lastBuildDate>Sun, 13 Dec 2026 15:00:52 +0000</lastBuildDate>
+	<lastBuildDate>Tue, 15 Dec 2026 18:54:23 +0000</lastBuildDate>
 	<language>en-US</language>
 	<sy:updatePeriod>
 	hourly	</sy:updatePeriod>
@@ -28,6 +28,30 @@
 	<height>32</height>
 </image> 
 <site xmlns="com-wordpress:feed-additions:1">161910464</site>	<item>
+		<title>No One Cares About the BBC</title>
+		<link>https://off-guardian.org/2026/12/15/no-one-cares-about-the-bbc/</link>
+					<comments>https://off-guardian.org/2026/12/15/no-one-cares-about-the-bbc/#comments</comments>
+		
+		<dc:creator><![CDATA[ADMIN TEAM]]></dc:creator>
+		<pubDate>Tue, 15 Dec 2026 19:30:00 +0000</pubDate>
+				<category><![CDATA[latest]]></category>
+		<category><![CDATA[Andrew Neil]]></category>
+		<category><![CDATA[bbc]]></category>
+		<category><![CDATA[Iain Davis]]></category>
+		<category><![CDATA[media]]></category>
+		<category><![CDATA[propaganda]]></category>
+		<category><![CDATA[television nes]]></category>
+		<category><![CDATA[UK]]></category>
+		<guid isPermaLink="false">https://off-guardian.org/?p=104179</guid>
+
+					<description><![CDATA[Establishment fantasists apparently imagine that the great British public wants to save the BBC. There is no evidence of this alleged popular desire. Only a small minority care about maintaining the BBC as a publicly funded “public-service.” Most people couldn’t care less and certainly don’t want to be forced to pay for it. It’s only &#8230;]]></description>
+		
+					<wfw:commentRss>https://off-guardian.org/2026/12/15/no-one-cares-about-the-bbc/feed/</wfw:commentRss>
+			<slash:comments>52</slash:comments>
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">104179</post-id>	</item>
+		<item>
 		<title>You Better Watch Out: The Government’s Algorithmic Naughty List</title>
 		<link>https://off-guardian.org/2026/12/14/you-better-watch-out-the-governments-algorithmic-naughty-list/</link>
 					<comments>https://off-guardian.org/2026/12/14/you-better-watch-out-the-governments-algorithmic-naughty-list/#comments</comments>
@@ -215,32 +239,6 @@
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">104107</post-id>	</item>
-		<item>
-		<title>Quick Take&#8230;the UN&#8217;s Water Summit Begins!</title>
-		<link>https://off-guardian.org/2026/12/08/quick-take-the-uns-water-summit-begins/</link>
-					<comments>https://off-guardian.org/2026/12/08/quick-take-the-uns-water-summit-begins/#comments</comments>
-		
-		<dc:creator><![CDATA[Kit Knightly]]></dc:creator>
-		<pubDate>Tue, 08 Dec 2026 16:00:22 +0000</pubDate>
-				<category><![CDATA[FP Top 1]]></category>
-		<category><![CDATA[latest]]></category>
-		<category><![CDATA[Water Bankruptcy]]></category>
-		<category><![CDATA[Faking Water Bankruptcy]]></category>
-		<category><![CDATA[quick takes]]></category>
-		<category><![CDATA[smart meters]]></category>
-		<category><![CDATA[UN]]></category>
-		<category><![CDATA[water]]></category>
-		<category><![CDATA[water bankruptcy]]></category>
-		<category><![CDATA[Water Conference 2026]]></category>
-		<guid isPermaLink="false">https://off-guardian.org/?p=104093</guid>
-
-					<description><![CDATA[A few months ago we started a series on the emerging narrative of &#8220;water bankruptcy&#8221;. In part one we discussed the increasingly hysterical coverages of water consumption by data centres &#8211; sorry, that would be water &#8220;guzzling&#8221;. How those water usage statistics are being misrepresented to spread a generalised panic about the public water supply. &#8230;]]></description>
-		
-					<wfw:commentRss>https://off-guardian.org/2026/12/08/quick-take-the-uns-water-summit-begins/feed/</wfw:commentRss>
-			<slash:comments>47</slash:comments>
-		
-		
-		<post-id xmlns="com-wordpress:feed-additions:1">104093</post-id>	</item>
 	</channel>
 </rss>
 
@@ -249,5 +247,5 @@ Performance optimized by W3 Total Cache. Learn more: https://www.boldgrid.com/w3
 
 Page Caching using Disk: Enhanced (Requested URI contains query) 
 
-Served from: off-guardian.org @ 2026-12-24 15:47:16 by W3 Total Cache
+Served from: off-guardian.org @ 2026-12-24 16:46:35 by W3 Total Cache
 -->

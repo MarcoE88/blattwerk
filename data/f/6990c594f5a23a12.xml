@@ -12,7 +12,7 @@
 	<atom:link href="https://off-guardian.org/feed/" rel="self" type="application/rss+xml" />
 	<link>https://off-guardian.org</link>
 	<description>because facts really should be sacred</description>
-	<lastBuildDate>Thu, 24 Dec 2026 08:37:44 +0000</lastBuildDate>
+	<lastBuildDate>Thu, 24 Dec 2026 15:59:16 +0000</lastBuildDate>
 	<language>en-US</language>
 	<sy:updatePeriod>
 	hourly	</sy:updatePeriod>
@@ -28,6 +28,25 @@
 	<height>32</height>
 </image> 
 <site xmlns="com-wordpress:feed-additions:1">161910464</site>	<item>
+		<title>Merry Christmas from us to all of you</title>
+		<link>https://off-guardian.org/2026/12/24/merry-christmas-from-us-to-all-of-you/</link>
+					<comments>https://off-guardian.org/2026/12/24/merry-christmas-from-us-to-all-of-you/#respond</comments>
+		
+		<dc:creator><![CDATA[Elvira - Admin]]></dc:creator>
+		<pubDate>Thu, 24 Dec 2026 16:15:46 +0000</pubDate>
+				<category><![CDATA[FP Top 1]]></category>
+		<category><![CDATA[latest]]></category>
+		<category><![CDATA[OffG]]></category>
+		<guid isPermaLink="false">https://off-guardian.org/?p=104270</guid>
+
+					<description><![CDATA[2026 is nearly over. It hasn&#8217;t been a great year in most ways &#8211; though there have been a few brighter spots &#8211; and 2027 may well have some less than wonderful surprises for everyone (or at least for those of us not paying attention). But it&#8217;s currently the season of goodwill, or at least &#8230;]]></description>
+		
+					<wfw:commentRss>https://off-guardian.org/2026/12/24/merry-christmas-from-us-to-all-of-you/feed/</wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">104270</post-id>	</item>
+		<item>
 		<title>The Christmas Killer</title>
 		<link>https://off-guardian.org/2026/12/24/the-christmas-killer/</link>
 					<comments>https://off-guardian.org/2026/12/24/the-christmas-killer/#comments</comments>
@@ -218,30 +237,6 @@
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">104178</post-id>	</item>
-		<item>
-		<title>No One Cares About the BBC</title>
-		<link>https://off-guardian.org/2026/12/15/no-one-cares-about-the-bbc/</link>
-					<comments>https://off-guardian.org/2026/12/15/no-one-cares-about-the-bbc/#comments</comments>
-		
-		<dc:creator><![CDATA[ADMIN TEAM]]></dc:creator>
-		<pubDate>Tue, 15 Dec 2026 19:30:00 +0000</pubDate>
-				<category><![CDATA[latest]]></category>
-		<category><![CDATA[Andrew Neil]]></category>
-		<category><![CDATA[bbc]]></category>
-		<category><![CDATA[Iain Davis]]></category>
-		<category><![CDATA[media]]></category>
-		<category><![CDATA[propaganda]]></category>
-		<category><![CDATA[television nes]]></category>
-		<category><![CDATA[UK]]></category>
-		<guid isPermaLink="false">https://off-guardian.org/?p=104179</guid>
-
-					<description><![CDATA[Establishment fantasists apparently imagine that the great British public wants to save the BBC. There is no evidence of this alleged popular desire. Only a small minority care about maintaining the BBC as a publicly funded “public-service.” Most people couldn’t care less and certainly don’t want to be forced to pay for it. It’s only &#8230;]]></description>
-		
-					<wfw:commentRss>https://off-guardian.org/2026/12/15/no-one-cares-about-the-bbc/feed/</wfw:commentRss>
-			<slash:comments>52</slash:comments>
-		
-		
-		<post-id xmlns="com-wordpress:feed-additions:1">104179</post-id>	</item>
 	</channel>
 </rss>
 
@@ -250,5 +245,5 @@ Performance optimized by W3 Total Cache. Learn more: https://www.boldgrid.com/w3
 
 Page Caching using Disk: Enhanced (Response sets a cookie or cart token) 
 
-Served from: off-guardian.org @ 2026-12-24 15:47:12 by W3 Total Cache
+Served from: off-guardian.org @ 2026-12-24 16:46:31 by W3 Total Cache
 -->
