@@ -56,6 +56,30 @@ xmlns:rawvoice="https://blubrry.com/developer/rawvoice-rss/"
 	<podcast:funding url="https://www.mediamonarchy.com/join">Join the Media Monarchy Community!</podcast:funding>
 	<podcast:podping usesPodping="true" />
 <site xmlns="com-wordpress:feed-additions:1">152532594</site>	<item>
+		<title>#NewWorldNextWeek: Albiston Shadow Is Coming For Your Beeb (Video)</title>
+		<link>https://mediamonarchy.com/nwnw638/</link>
+		
+		<dc:creator><![CDATA[James Evan Pilato]]></dc:creator>
+		<pubDate>Fri, 24 Jul 2026 00:18:00 +0000</pubDate>
+				<category><![CDATA[@MediaMonarchy]]></category>
+		<category><![CDATA[#NewWorldNextWeek]]></category>
+		<category><![CDATA[Alternative News]]></category>
+		<category><![CDATA[Corbett Report]]></category>
+		<category><![CDATA[Media Monarchy]]></category>
+		<category><![CDATA[New World Next Week]]></category>
+		<category><![CDATA[Podcast]]></category>
+		<category><![CDATA[Video]]></category>
+		<guid isPermaLink="false">https://mediamonarchy.com/?p=115152</guid>
+
+					<description><![CDATA[Flock vigilante summer is in full swing; Britain braces for Albiston Shadow; and the BBC loses licensees in record numbers.]]></description>
+		
+		
+				<enclosure url="https://mediamonarchy.com/wp-content/uploads/2026/07/20260723_NewWorldNextWeek638.mp4" length="78350067" type="video/mp4" />
+
+				<itunes:episodeType>full</itunes:episodeType>
+		<itunes:explicit>false</itunes:explicit>
+<post-id xmlns="com-wordpress:feed-additions:1">115152</post-id>	</item>
+		<item>
 		<title>#NewWorldNextWeek: Data Center Opponents, Biggest War Simulations, Losing Fee Payers (Audio)</title>
 		<link>https://mediamonarchy.com/nwnw638-audio/</link>
 		
@@ -1514,37 +1538,5 @@ xmlns:rawvoice="https://blubrry.com/developer/rawvoice-rss/"
 				<itunes:episodeType>full</itunes:episodeType>
 		<itunes:explicit>false</itunes:explicit>
 <post-id xmlns="com-wordpress:feed-additions:1">114099</post-id>	</item>
-		<item>
-		<title>No Morning Shows This Memorial Week</title>
-		<link>https://mediamonarchy.com/no-morning-shows-this-memorial-week/</link>
-		
-		<dc:creator><![CDATA[James Evan Pilato]]></dc:creator>
-		<pubDate>Tue, 26 May 2026 02:31:16 +0000</pubDate>
-				<category><![CDATA[@MediaMonarchy]]></category>
-		<category><![CDATA[#CyberSpaceWar]]></category>
-		<category><![CDATA[#FoodWorldOrder]]></category>
-		<category><![CDATA[#Geopolitiks]]></category>
-		<category><![CDATA[#HolyHexes]]></category>
-		<category><![CDATA[#MediaMemes]]></category>
-		<category><![CDATA[#MorningMonarchy]]></category>
-		<category><![CDATA[#NewWorldNextWeek]]></category>
-		<category><![CDATA[#PumpUpThaVolume]]></category>
-		<category><![CDATA[Announcements]]></category>
-		<category><![CDATA[Alternative News]]></category>
-		<category><![CDATA[Media Monarchy]]></category>
-		<category><![CDATA[Morning Monarchy]]></category>
-		<category><![CDATA[MP3]]></category>
-		<category><![CDATA[Music]]></category>
-		<category><![CDATA[Podcast]]></category>
-		<category><![CDATA[Song Of The Day]]></category>
-		<category><![CDATA[This Day In History]]></category>
-		<category><![CDATA[Video]]></category>
-		<guid isPermaLink="false">https://mediamonarchy.com/?p=114070</guid>
-
-					<description><![CDATA[Meanwhile, the Monarchy radio stream has been going non-stop for over two weeks. And now we've got the artist/title data displaying on the stream, too!]]></description>
-		
-		
-		
-		<post-id xmlns="com-wordpress:feed-additions:1">114070</post-id>	</item>
 	</channel>
 </rss>
