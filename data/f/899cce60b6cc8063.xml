@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>urn:uuid:5b5c8d6d-a32f-4621-8f96-5caa114f82f7</id>
     <title>Telepolis</title>
-    <updated>2026-12-25T13:00:00.000Z</updated>
+    <updated>2026-12-25T15:00:00.000Z</updated>
     <generator>Heise - Content</generator>
     <author>
         <name>Telepolis</name>
@@ -10,6 +10,15 @@
     </author>
     <link rel="alternate" href="https://www.telepolis.de/feed.xml"/>
     <rights>Copyright (c) Heise Medien</rights>
+    <entry>
+        <title type="html"><![CDATA[US-Botschafter drängt Belgien: Nehmt unser Gas – oder Risiko mit Russland!]]></title>
+        <id>urn:bid:5225155</id>
+        <link href="https://www.telepolis.de/article/US-Botschafter-draengt-Belgien-Nehmt-unser-Gas-oder-Risiko-mit-Russland-11571739.html"/>
+        <updated>2026-12-25T15:00:00.000Z</updated>
+        <summary type="html"><![CDATA[Novatek muss Belgiens einziges LNG-Terminal räumen. White fordert eine offene Ausschreibung und ruft gleich selbst die Chefs der US-Ölkonzerne an.]]></summary>
+        <content type="html"><![CDATA[<section><a href="https://www.telepolis.de/article/US-Botschafter-draengt-Belgien-Nehmt-unser-Gas-oder-Risiko-mit-Russland-11571739.html"><img src="https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/2/5/1/5/5/shutterstock_2135901935-0a0ddd5aa7902a2e.jpeg?height=300&amp;org_if_sml=1&amp;q=75" alt="Der unter bahamaischer Flagge fahrende Tanker &quot;LNG Fukurokuju&quot; hat am griechischen LNG-Terminal Revithoussa festgemacht."/></a><p>Novatek muss Belgiens einziges LNG-Terminal räumen. White fordert eine offene Ausschreibung und ruft gleich selbst die Chefs der US-Ölkonzerne an.</p></section>]]></content>
+        <published>2026-12-25T15:00:00.000Z</published>
+    </entry>
     <entry>
         <title type="html"><![CDATA[Schmerzgel: Nur 4 bis 6 Prozent gelangen in den Körper – der Rest ins Abwasser]]></title>
         <id>urn:bid:5223423</id>
@@ -900,14 +909,5 @@
         <summary type="html"><![CDATA[Der Bundestag hat die Widerspruchsregelung bei der Organspende beschlossen. Doch wird die Politik mit dem Systemwechsel erreichen, was sie versprochen hat?]]></summary>
         <content type="html"><![CDATA[<section><a href="https://www.telepolis.de/article/Widerspruchsregelung-Warum-zielt-die-Reform-auf-die-Angehoerigen-11556291.html"><img src="https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/1/7/3/8/5/MarcKunze-6c883598b665c76f.jpeg?height=300&amp;org_if_sml=1&amp;q=75" alt="amtliche Organspendeausweise"/></a><p>Der Bundestag hat die Widerspruchsregelung bei der Organspende beschlossen. Doch wird die Politik mit dem Systemwechsel erreichen, was sie versprochen hat?</p></section>]]></content>
         <published>2026-12-11T10:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Der „erste rechtsradikale Ministerpräsident der BRD“ und die Union]]></title>
-        <id>urn:bid:5217903</id>
-        <link href="https://www.telepolis.de/article/Der-erste-rechtsradikale-Ministerpraesident-der-BRD-und-die-Union-11557313.html"/>
-        <updated>2026-12-11T09:00:00.000Z</updated>
-        <summary type="html"><![CDATA[Siegmunds Wahl gilt als Zäsur, doch Nazi-Karrieren in der CDU kennt die Republik seit Jahrzehnten. Wie lang hält Merz seinen Kurs noch durch? Ein Kommentar.]]></summary>
-        <content type="html"><![CDATA[<section><a href="https://www.telepolis.de/article/Der-erste-rechtsradikale-Ministerpraesident-der-BRD-und-die-Union-11557313.html"><img src="https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/1/7/9/0/3/Ministerpraesident_von_Baden-Wuerttemberg_und_CDU-Bundesvorsitzender_Hans_Filbinger_auf_der_Wahlkundgebung_der_CDU_zum_Bundestagswahlkampf_1976__Kiel_68.178_-3bbd6d25b7751f86.jpeg?height=300&amp;org_if_sml=1&amp;q=75" alt="Ein Mann winkt vor einem Bus"/></a><p>Siegmunds Wahl gilt als Zäsur, doch Nazi-Karrieren in der CDU kennt die Republik seit Jahrzehnten. Wie lang hält Merz seinen Kurs noch durch? Ein Kommentar.</p></section>]]></content>
-        <published>2026-12-11T09:00:00.000Z</published>
     </entry>
 </feed>
