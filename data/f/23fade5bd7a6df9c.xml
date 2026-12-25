@@ -14,10 +14,10 @@ xmlns:georss="http://www.georss.org/georss" xmlns:geo="http://www.w3.org/2003/01
 
 <channel>
 	<title>Global Research</title>
-	<atom:link href="https://www.globalresearch.ca/feed" rel="self" type="application/rss+xml" />
+	<atom:link href="https://www.globalresearch.ca/feed?doing_wp_cron=1798239475.9295699596405029296875" rel="self" type="application/rss+xml" />
 	<link>https://www.globalresearch.ca</link>
 	<description></description>
-	<lastBuildDate>Fri, 25 Dec 2026 18:47:34 +0000</lastBuildDate>
+	<lastBuildDate>Fri, 25 Dec 2026 22:14:31 +0000</lastBuildDate>
 	<language>en-US</language>
 	<sy:updatePeriod>hourly</sy:updatePeriod>
 	<sy:updateFrequency>1</sy:updateFrequency>
