@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>urn:uuid:5b5c8d6d-a32f-4621-8f96-5caa114f82f7</id>
     <title>Telepolis</title>
-    <updated>2026-12-24T15:00:00.000Z</updated>
+    <updated>2026-12-25T07:00:00.000Z</updated>
     <generator>Heise - Content</generator>
     <author>
         <name>Telepolis</name>
@@ -10,6 +10,15 @@
     </author>
     <link rel="alternate" href="https://www.telepolis.de/feed.xml"/>
     <rights>Copyright (c) Heise Medien</rights>
+    <entry>
+        <title type="html"><![CDATA[Sudan: Der vergessene Krieg um Macht, Ressourcen und geopolitischen Einfluss]]></title>
+        <id>urn:bid:5216699</id>
+        <link href="https://www.telepolis.de/article/Sudan-Der-vergessene-Krieg-um-Macht-Ressourcen-und-geopolitischen-Einfluss-11554939.html"/>
+        <updated>2026-12-25T07:00:00.000Z</updated>
+        <summary type="html"><![CDATA[Seit April 2023 kämpfen zwei Militärlager um Macht und Rohstoffe, während 33,7 Millionen Menschen Hilfe brauchen. Wer hält die Fäden im Hintergrund in der Hand?]]></summary>
+        <content type="html"><![CDATA[<section><a href="https://www.telepolis.de/article/Sudan-Der-vergessene-Krieg-um-Macht-Ressourcen-und-geopolitischen-Einfluss-11554939.html"><img src="https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/1/6/6/9/9/shutterstock_2716371097-fd61092e8cac79f8.jpeg?height=300&amp;org_if_sml=1&amp;q=75" alt="Plakat auf einer Kundgebung auf dem &quot;Eyes on Sudan&quot; steht"/></a><p>Seit April 2023 kämpfen zwei Militärlager um Macht und Rohstoffe, während 33,7 Millionen Menschen Hilfe brauchen. Wer hält die Fäden im Hintergrund in der Hand?</p></section>]]></content>
+        <published>2026-12-25T07:00:00.000Z</published>
+    </entry>
     <entry>
         <title type="html"><![CDATA[Der Dessertmagen: Ein Keks geht noch immer – mindestens!]]></title>
         <id>urn:bid:5224752</id>
@@ -900,14 +909,5 @@
         <summary type="html"><![CDATA[Sicherheitslücken in Visasystemen mehrerer Länder legten Daten von Millionen Reisenden offen, darunter Bundespräsident Steinmeier und Außenminister Wadephul.]]></summary>
         <content type="html"><![CDATA[<section><a href="https://www.telepolis.de/article/Echtes-Sicherheitsproblem-Passdaten-von-Spitzenpolitikern-geleaked-11555648.html"><img src="https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/1/7/0/5/9/shutterstock_2637053657-14d8b9fbd4a473de.jpeg?height=300&amp;org_if_sml=1&amp;q=75" alt="Johann Wadephul"/></a><p>Sicherheitslücken in Visasystemen mehrerer Länder legten Daten von Millionen Reisenden offen, darunter Bundespräsident Steinmeier und Außenminister Wadephul.</p></section>]]></content>
         <published>2026-12-10T23:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Sachsen-Anhalt: Der MDR kommt unter Druck]]></title>
-        <id>urn:bid:5217341</id>
-        <link href="https://www.telepolis.de/article/Sachsen-Anhalt-Der-MDR-kommt-unter-Druck-11556204.html"/>
-        <updated>2026-12-10T13:48:00.000Z</updated>
-        <summary type="html"><![CDATA[Siegmund will die Rundfunkstaatsverträge kündigen. Die CDU bietet dem BSW Reformgespräche an. Was will das BSW beim MDR ändern?]]></summary>
-        <content type="html"><![CDATA[<section><a href="https://www.telepolis.de/article/Sachsen-Anhalt-Der-MDR-kommt-unter-Druck-11556204.html"><img src="https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/1/7/3/4/1/Master_MDR-c5bf741f2d3e5232.jpeg?height=300&amp;org_if_sml=1&amp;q=75" alt="MDR-Logo auf einem Kleinbus"/></a><p>Siegmund will die Rundfunkstaatsverträge kündigen. Die CDU bietet dem BSW Reformgespräche an. Was will das BSW beim MDR ändern?</p></section>]]></content>
-        <published>2026-12-10T13:48:00.000Z</published>
     </entry>
 </feed>
