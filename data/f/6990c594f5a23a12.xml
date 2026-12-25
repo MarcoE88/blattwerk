@@ -12,7 +12,7 @@
 	<atom:link href="https://off-guardian.org/feed/" rel="self" type="application/rss+xml" />
 	<link>https://off-guardian.org</link>
 	<description>because facts really should be sacred</description>
-	<lastBuildDate>Thu, 24 Dec 2026 15:59:16 +0000</lastBuildDate>
+	<lastBuildDate>Thu, 24 Dec 2026 20:43:47 +0000</lastBuildDate>
 	<language>en-US</language>
 	<sy:updatePeriod>
 	hourly	</sy:updatePeriod>
@@ -28,6 +28,28 @@
 	<height>32</height>
 </image> 
 <site xmlns="com-wordpress:feed-additions:1">161910464</site>	<item>
+		<title>Walking in the Silent Night</title>
+		<link>https://off-guardian.org/2026/12/25/walking-in-the-silent-night/</link>
+					<comments>https://off-guardian.org/2026/12/25/walking-in-the-silent-night/#respond</comments>
+		
+		<dc:creator><![CDATA[ADMIN TEAM]]></dc:creator>
+		<pubDate>Fri, 25 Dec 2026 04:00:09 +0000</pubDate>
+				<category><![CDATA[latest]]></category>
+		<category><![CDATA[Bob Dylan]]></category>
+		<category><![CDATA[Catholicism]]></category>
+		<category><![CDATA[Christmas]]></category>
+		<category><![CDATA[Edward Curtin]]></category>
+		<category><![CDATA[Phil Ochs]]></category>
+		<guid isPermaLink="false">https://off-guardian.org/?p=104280</guid>
+
+					<description><![CDATA[It was long ago, I was all alone, walking slowly in the silent night from home. My family sound asleep behind me when I went. Down deserted streets, through the park, across the overpass with the baseball field below, turning into the empty condom-sprinkled Metro-North train station parking lot, the Bronx New York Botanical Garden’s &#8230;]]></description>
+		
+					<wfw:commentRss>https://off-guardian.org/2026/12/25/walking-in-the-silent-night/feed/</wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">104280</post-id>	</item>
+		<item>
 		<title>Merry Christmas from us to all of you</title>
 		<link>https://off-guardian.org/2026/12/24/merry-christmas-from-us-to-all-of-you/</link>
 					<comments>https://off-guardian.org/2026/12/24/merry-christmas-from-us-to-all-of-you/#comments</comments>
@@ -42,7 +64,7 @@
 					<description><![CDATA[2026 is nearly over. It hasn&#8217;t been a great year in most ways &#8211; though there have been a few brighter spots &#8211; and 2027 may well have some less than wonderful surprises for everyone (or at least for those of us not paying attention). But it&#8217;s currently the season of goodwill, or at least &#8230;]]></description>
 		
 					<wfw:commentRss>https://off-guardian.org/2026/12/24/merry-christmas-from-us-to-all-of-you/feed/</wfw:commentRss>
-			<slash:comments>11</slash:comments>
+			<slash:comments>12</slash:comments>
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">104270</post-id>	</item>
@@ -213,30 +235,6 @@
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">104181</post-id>	</item>
-		<item>
-		<title>A Cattle Tag for Every Russian Schoolchild</title>
-		<link>https://off-guardian.org/2026/12/16/a-cattle-tag-for-every-russian-schoolchild/</link>
-					<comments>https://off-guardian.org/2026/12/16/a-cattle-tag-for-every-russian-schoolchild/#comments</comments>
-		
-		<dc:creator><![CDATA[ADMIN TEAM]]></dc:creator>
-		<pubDate>Wed, 16 Dec 2026 16:30:36 +0000</pubDate>
-				<category><![CDATA[Digital ID]]></category>
-		<category><![CDATA[latest]]></category>
-		<category><![CDATA[Riley Waggaman]]></category>
-		<category><![CDATA[Russia]]></category>
-		<category><![CDATA[biometrics]]></category>
-		<category><![CDATA[digital id]]></category>
-		<category><![CDATA[russia]]></category>
-		<category><![CDATA[Sberbank]]></category>
-		<guid isPermaLink="false">https://off-guardian.org/?p=104178</guid>
-
-					<description><![CDATA[When Russia’s friendliest bank, Sber, launched “Pay with a Smile” in August 2023, I received a touching email from a despondent Duran subscriber. “What about the children?” he asked me. “There is no hope for the multipolar world if Russian children can’t use their smile as a cradle-to-grave ID.” “Please have patience. Putin needs time &#8230;]]></description>
-		
-					<wfw:commentRss>https://off-guardian.org/2026/12/16/a-cattle-tag-for-every-russian-schoolchild/feed/</wfw:commentRss>
-			<slash:comments>88</slash:comments>
-		
-		
-		<post-id xmlns="com-wordpress:feed-additions:1">104178</post-id>	</item>
 	</channel>
 </rss>
 
@@ -245,5 +243,5 @@ Performance optimized by W3 Total Cache. Learn more: https://www.boldgrid.com/w3
 
 Page Caching using Disk: Enhanced (Response sets a cookie or cart token) 
 
-Served from: off-guardian.org @ 2026-12-25 03:50:58 by W3 Total Cache
+Served from: off-guardian.org @ 2026-12-25 04:54:16 by W3 Total Cache
 -->
