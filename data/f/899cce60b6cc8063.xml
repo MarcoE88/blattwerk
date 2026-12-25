@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>urn:uuid:5b5c8d6d-a32f-4621-8f96-5caa114f82f7</id>
     <title>Telepolis</title>
-    <updated>2026-12-25T07:00:00.000Z</updated>
+    <updated>2026-12-25T09:00:00.000Z</updated>
     <generator>Heise - Content</generator>
     <author>
         <name>Telepolis</name>
@@ -10,6 +10,15 @@
     </author>
     <link rel="alternate" href="https://www.telepolis.de/feed.xml"/>
     <rights>Copyright (c) Heise Medien</rights>
+    <entry>
+        <title type="html"><![CDATA[Mindestlohn 14,60 Euro: Alleinerziehenden bleiben von 121 Euro nur vier]]></title>
+        <id>urn:bid:5221066</id>
+        <link href="https://www.telepolis.de/article/Mindestlohn-14-60-Euro-Alleinerziehenden-bleiben-von-121-Euro-nur-vier-11563571.html"/>
+        <updated>2026-12-25T09:00:00.000Z</updated>
+        <summary type="html"><![CDATA[Ein kinderloser Kellner behält im Januar 63 Euro vom Plus. Einer Alleinerziehenden mit Wohngeld und Kinderzuschlag bleiben am Ende null bis vier Euro.]]></summary>
+        <content type="html"><![CDATA[<section><a href="https://www.telepolis.de/article/Mindestlohn-14-60-Euro-Alleinerziehenden-bleiben-von-121-Euro-nur-vier-11563571.html"><img src="https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/2/1/0/6/6/shutterstock_1915407178-367394e66a45e130.jpeg?height=300&amp;org_if_sml=1&amp;q=75" alt="Eine Frau mit Kochmütze sitzt an einem Tisch und hält ein Tablet, während eine stehende Frau in Schürze einen Taschenrechner hält."/></a><p>Ein kinderloser Kellner behält im Januar 63 Euro vom Plus. Einer Alleinerziehenden mit Wohngeld und Kinderzuschlag bleiben am Ende null bis vier Euro.</p></section>]]></content>
+        <published>2026-12-25T09:00:00.000Z</published>
+    </entry>
     <entry>
         <title type="html"><![CDATA[Sudan: Der vergessene Krieg um Macht, Ressourcen und geopolitischen Einfluss]]></title>
         <id>urn:bid:5216699</id>
@@ -900,14 +909,5 @@
         <summary type="html"><![CDATA[Die Leag will Kohleblöcke auf Gas umrüsten, doch in Jänschwalde und Boxberg fehlt die passende Leitung. Zugleich drohen Engpässe bei den LNG-Terminals.]]></summary>
         <content type="html"><![CDATA[<section><a href="https://www.telepolis.de/article/Gasbefeuerte-Backup-Kraftwerke-ohne-Gas-11552626.html"><img src="https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/1/5/5/1/6/dampfkraftwerk-01-74e8ca2574d95d4a.jpeg?height=300&amp;org_if_sml=1&amp;q=75" alt="Schema Gas-Dampfkraftwerk"/></a><p>Die Leag will Kohleblöcke auf Gas umrüsten, doch in Jänschwalde und Boxberg fehlt die passende Leitung. Zugleich drohen Engpässe bei den LNG-Terminals.</p></section>]]></content>
         <published>2026-12-11T07:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[„Echtes Sicherheitsproblem“: Passdaten von Spitzenpolitikern geleaked]]></title>
-        <id>urn:bid:5217059</id>
-        <link href="https://www.telepolis.de/article/Echtes-Sicherheitsproblem-Passdaten-von-Spitzenpolitikern-geleaked-11555648.html"/>
-        <updated>2026-12-10T23:00:00.000Z</updated>
-        <summary type="html"><![CDATA[Sicherheitslücken in Visasystemen mehrerer Länder legten Daten von Millionen Reisenden offen, darunter Bundespräsident Steinmeier und Außenminister Wadephul.]]></summary>
-        <content type="html"><![CDATA[<section><a href="https://www.telepolis.de/article/Echtes-Sicherheitsproblem-Passdaten-von-Spitzenpolitikern-geleaked-11555648.html"><img src="https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/1/7/0/5/9/shutterstock_2637053657-14d8b9fbd4a473de.jpeg?height=300&amp;org_if_sml=1&amp;q=75" alt="Johann Wadephul"/></a><p>Sicherheitslücken in Visasystemen mehrerer Länder legten Daten von Millionen Reisenden offen, darunter Bundespräsident Steinmeier und Außenminister Wadephul.</p></section>]]></content>
-        <published>2026-12-10T23:00:00.000Z</published>
     </entry>
 </feed>
