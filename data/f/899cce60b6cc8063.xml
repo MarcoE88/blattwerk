@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>urn:uuid:5b5c8d6d-a32f-4621-8f96-5caa114f82f7</id>
     <title>Telepolis</title>
-    <updated>2026-12-25T09:00:00.000Z</updated>
+    <updated>2026-12-25T11:00:00.000Z</updated>
     <generator>Heise - Content</generator>
     <author>
         <name>Telepolis</name>
@@ -10,6 +10,15 @@
     </author>
     <link rel="alternate" href="https://www.telepolis.de/feed.xml"/>
     <rights>Copyright (c) Heise Medien</rights>
+    <entry>
+        <title type="html"><![CDATA[„Dune 3“: Die Zukunft gehört den Feudalherren]]></title>
+        <id>urn:bid:5225036</id>
+        <link href="https://www.telepolis.de/article/Dune-3-Die-Zukunft-gehoert-den-Feudalherren-11571505.html"/>
+        <updated>2026-12-25T11:00:00.000Z</updated>
+        <summary type="html"><![CDATA[Wurmspiele im Hollywood-Sandkasten: Macht, Kolonialismus und Sehnsucht nach einem Erlöser – Denis Villeneuve liefert viel Stoff für Debatten. Ein Vergnügen.]]></summary>
+        <content type="html"><![CDATA[<section><a href="https://www.telepolis.de/article/Dune-3-Die-Zukunft-gehoert-den-Feudalherren-11571505.html"><img src="https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/2/5/0/3/6/Master_Dune-214a7b6e317c4d46.jpeg?height=300&amp;org_if_sml=1&amp;q=75" alt="Filmbild"/></a><p>Wurmspiele im Hollywood-Sandkasten: Macht, Kolonialismus und Sehnsucht nach einem Erlöser – Denis Villeneuve liefert viel Stoff für Debatten. Ein Vergnügen.</p></section>]]></content>
+        <published>2026-12-25T11:00:00.000Z</published>
+    </entry>
     <entry>
         <title type="html"><![CDATA[Mindestlohn 14,60 Euro: Alleinerziehenden bleiben von 121 Euro nur vier]]></title>
         <id>urn:bid:5221066</id>
@@ -900,14 +909,5 @@
         <summary type="html"><![CDATA[Aufstand der Redaktionen, gescheiterte Intendantenwahl. Fast 400 Mitarbeiter des DLF rebellieren gegen die Programmreform. Ein Kommentar.]]></summary>
         <content type="html"><![CDATA[<section><a href="https://www.telepolis.de/article/Warum-wird-beim-Deutschlandfunk-nicht-endlich-gestreikt-11557180.html"><img src="https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/1/7/8/3/6/Master_Suchsland-f2f2f6ab3b6b5f7e.jpeg?height=300&amp;org_if_sml=1&amp;q=75" alt="Das Hochhaus des DLF"/></a><p>Aufstand der Redaktionen, gescheiterte Intendantenwahl. Fast 400 Mitarbeiter des DLF rebellieren gegen die Programmreform. Ein Kommentar.</p></section>]]></content>
         <published>2026-12-11T08:15:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Gasbefeuerte Backup-Kraftwerke ohne Gas?]]></title>
-        <id>urn:bid:5215516</id>
-        <link href="https://www.telepolis.de/article/Gasbefeuerte-Backup-Kraftwerke-ohne-Gas-11552626.html"/>
-        <updated>2026-12-11T07:00:00.000Z</updated>
-        <summary type="html"><![CDATA[Die Leag will Kohleblöcke auf Gas umrüsten, doch in Jänschwalde und Boxberg fehlt die passende Leitung. Zugleich drohen Engpässe bei den LNG-Terminals.]]></summary>
-        <content type="html"><![CDATA[<section><a href="https://www.telepolis.de/article/Gasbefeuerte-Backup-Kraftwerke-ohne-Gas-11552626.html"><img src="https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/1/5/5/1/6/dampfkraftwerk-01-74e8ca2574d95d4a.jpeg?height=300&amp;org_if_sml=1&amp;q=75" alt="Schema Gas-Dampfkraftwerk"/></a><p>Die Leag will Kohleblöcke auf Gas umrüsten, doch in Jänschwalde und Boxberg fehlt die passende Leitung. Zugleich drohen Engpässe bei den LNG-Terminals.</p></section>]]></content>
-        <published>2026-12-11T07:00:00.000Z</published>
     </entry>
 </feed>

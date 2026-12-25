@@ -30,7 +30,7 @@
 <site xmlns="com-wordpress:feed-additions:1">161910464</site>	<item>
 		<title>Walking in the Silent Night</title>
 		<link>https://off-guardian.org/2026/12/25/walking-in-the-silent-night/</link>
-					<comments>https://off-guardian.org/2026/12/25/walking-in-the-silent-night/#respond</comments>
+					<comments>https://off-guardian.org/2026/12/25/walking-in-the-silent-night/#comments</comments>
 		
 		<dc:creator><![CDATA[ADMIN TEAM]]></dc:creator>
 		<pubDate>Fri, 25 Dec 2026 04:00:09 +0000</pubDate>
@@ -45,7 +45,7 @@
 					<description><![CDATA[It was long ago, I was all alone, walking slowly in the silent night from home. My family sound asleep behind me when I went. Down deserted streets, through the park, across the overpass with the baseball field below, turning into the empty condom-sprinkled Metro-North train station parking lot, the Bronx New York Botanical Garden’s &#8230;]]></description>
 		
 					<wfw:commentRss>https://off-guardian.org/2026/12/25/walking-in-the-silent-night/feed/</wfw:commentRss>
-			<slash:comments>0</slash:comments>
+			<slash:comments>1</slash:comments>
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">104280</post-id>	</item>
@@ -64,7 +64,7 @@
 					<description><![CDATA[2026 is nearly over. It hasn&#8217;t been a great year in most ways &#8211; though there have been a few brighter spots &#8211; and 2027 may well have some less than wonderful surprises for everyone (or at least for those of us not paying attention). But it&#8217;s currently the season of goodwill, or at least &#8230;]]></description>
 		
 					<wfw:commentRss>https://off-guardian.org/2026/12/24/merry-christmas-from-us-to-all-of-you/feed/</wfw:commentRss>
-			<slash:comments>14</slash:comments>
+			<slash:comments>15</slash:comments>
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">104270</post-id>	</item>
@@ -90,7 +90,7 @@
 					<description><![CDATA[This is a delve into my personal archives for something seasonal, a short story written for a magazine contest, probably close to twenty years ago. The theme was “Christmas Crime”, and the word limit was 4000 words…I don’t remember the magazine. I know I didn’t win. Merry Christmas. * It had never occurred to anybody &#8230;]]></description>
 		
 					<wfw:commentRss>https://off-guardian.org/2026/12/24/the-christmas-killer/feed/</wfw:commentRss>
-			<slash:comments>4</slash:comments>
+			<slash:comments>5</slash:comments>
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">104224</post-id>	</item>
@@ -114,7 +114,7 @@
 					<description><![CDATA[“We have become a great nation, but at what cost? Ask the red man, the black man, the immigrant, the elderly, the ill. We have built a railroad across the states, and bridges across rivers, but there is no bridge of brotherhood. Why? Because there is no profit in that bridge. Ask the captains of &#8230;]]></description>
 		
 					<wfw:commentRss>https://off-guardian.org/2026/12/23/its-a-wonderful-life-or-is-it-wealth-power-and-the-american-dream/feed/</wfw:commentRss>
-			<slash:comments>15</slash:comments>
+			<slash:comments>16</slash:comments>
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">104240</post-id>	</item>
@@ -243,5 +243,5 @@ Performance optimized by W3 Total Cache. Learn more: https://www.boldgrid.com/w3
 
 Page Caching using Disk: Enhanced (Response sets a cookie or cart token) 
 
-Served from: off-guardian.org @ 2026-12-25 10:44:04 by W3 Total Cache
+Served from: off-guardian.org @ 2026-12-25 11:39:19 by W3 Total Cache
 -->
