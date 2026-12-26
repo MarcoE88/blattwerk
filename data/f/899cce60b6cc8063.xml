@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>urn:uuid:5b5c8d6d-a32f-4621-8f96-5caa114f82f7</id>
     <title>Telepolis</title>
-    <updated>2026-12-26T13:00:00.000Z</updated>
+    <updated>2026-12-26T15:00:00.000Z</updated>
     <generator>Heise - Content</generator>
     <author>
         <name>Telepolis</name>
@@ -10,6 +10,15 @@
     </author>
     <link rel="alternate" href="https://www.telepolis.de/feed.xml"/>
     <rights>Copyright (c) Heise Medien</rights>
+    <entry>
+        <title type="html"><![CDATA[Brain Rot oder Brain Growth? Wir haben noch eine Wahl]]></title>
+        <id>urn:bid:5216583</id>
+        <link href="https://www.telepolis.de/article/Brain-Rot-oder-Brain-Growth-Wir-haben-noch-eine-Wahl-11554713.html"/>
+        <updated>2026-12-26T15:00:00.000Z</updated>
+        <summary type="html"><![CDATA[Gedankenverfall ist kein neues Phänomen und kein Schicksal. Schon Sokrates fürchtete die Schrift. Doch was tun wir heute gegen den digitalen Sog?]]></summary>
+        <content type="html"><![CDATA[<section><a href="https://www.telepolis.de/article/Brain-Rot-oder-Brain-Growth-Wir-haben-noch-eine-Wahl-11554713.html"><img src="https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/1/6/5/8/3/audience_ho-c30ae31d9896f14e.jpeg?height=300&amp;org_if_sml=1&amp;q=75" alt="Menschen mit Kopfhörern"/></a><p>Gedankenverfall ist kein neues Phänomen und kein Schicksal. Schon Sokrates fürchtete die Schrift. Doch was tun wir heute gegen den digitalen Sog?</p></section>]]></content>
+        <published>2026-12-26T15:00:00.000Z</published>
+    </entry>
     <entry>
         <title type="html"><![CDATA[BBC kopiert den deutschen Rundfunkbeitrag – während wir ihn abschaffen wollen]]></title>
         <id>urn:bid:5224457</id>
@@ -900,14 +909,5 @@
         <summary type="html"><![CDATA[Seit 500 Jahren schreiben Schlaue über Dummheit, und es werden nur mehr. Von Erasmus bis KI ist alles dabei. Manche Art von Dummheit kann tödlich sein.]]></summary>
         <content type="html"><![CDATA[<section><a href="https://www.telepolis.de/article/Kluge-Buecher-ueber-Dummheit-11558392.html"><img src="https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/1/8/4/4/9/Master_Rathmann-3ab3874bc564c4ea.jpeg?height=300&amp;org_if_sml=1&amp;q=75" alt="Ein dunkelviolettes Buch steht vor einem ovalen Spiegel, in dem sein Spiegelbild eine goldene Krone trägt."/></a><p>Seit 500 Jahren schreiben Schlaue über Dummheit, und es werden nur mehr. Von Erasmus bis KI ist alles dabei. Manche Art von Dummheit kann tödlich sein.</p></section>]]></content>
         <published>2026-12-12T11:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Die Automobilindustrie in Europa beginnt Frieden mit China zu schließen]]></title>
-        <id>urn:bid:5216626</id>
-        <link href="https://www.telepolis.de/article/Die-Automobilindustrie-in-Europa-beginnt-Frieden-mit-China-zu-schliessen-11554799.html"/>
-        <updated>2026-12-12T09:00:00.000Z</updated>
-        <summary type="html"><![CDATA[Vor allem Stellantis sucht Werksschließungen, Lohnkürzungen und Rüstungsproduktion zu vermeiden und öffnet den Konzern für die Zusammenarbeit mit Fernost.]]></summary>
-        <content type="html"><![CDATA[<section><a href="https://www.telepolis.de/article/Die-Automobilindustrie-in-Europa-beginnt-Frieden-mit-China-zu-schliessen-11554799.html"><img src="https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/1/6/6/2/6/eu-china-coop2-01-ab9042d6b5c66a77.gif?height=300&amp;org_if_sml=1&amp;q=75" alt="EU- und chinesische Hand halten gemeinsam Schaubenschlüssel"/></a><p>Vor allem Stellantis sucht Werksschließungen, Lohnkürzungen und Rüstungsproduktion zu vermeiden und öffnet den Konzern für die Zusammenarbeit mit Fernost.</p></section>]]></content>
-        <published>2026-12-12T09:00:00.000Z</published>
     </entry>
 </feed>
