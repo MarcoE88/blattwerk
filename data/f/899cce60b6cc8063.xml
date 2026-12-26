@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>urn:uuid:5b5c8d6d-a32f-4621-8f96-5caa114f82f7</id>
     <title>Telepolis</title>
-    <updated>2026-12-26T07:00:00.000Z</updated>
+    <updated>2026-12-26T09:00:00.000Z</updated>
     <generator>Heise - Content</generator>
     <author>
         <name>Telepolis</name>
@@ -10,6 +10,15 @@
     </author>
     <link rel="alternate" href="https://www.telepolis.de/feed.xml"/>
     <rights>Copyright (c) Heise Medien</rights>
+    <entry>
+        <title type="html"><![CDATA[Krafttraining: Schon 30 Minuten pro Woche senken das Sterberisiko deutlich]]></title>
+        <id>urn:bid:5224734</id>
+        <link href="https://www.telepolis.de/article/Krafttraining-Schon-30-Minuten-pro-Woche-senken-das-Sterberisiko-deutlich-11570895.html"/>
+        <updated>2026-12-26T09:00:00.000Z</updated>
+        <summary type="html"><![CDATA[Die Harvard-Daten zeigen: Wer nur Gewichte stemmt, aber einen Faktor ignoriert, verschenkt fast den gesamten Gesundheitsvorteil.]]></summary>
+        <content type="html"><![CDATA[<section><a href="https://www.telepolis.de/article/Krafttraining-Schon-30-Minuten-pro-Woche-senken-das-Sterberisiko-deutlich-11570895.html"><img src="https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/2/4/7/3/4/shutterstock_2668805781-94ce3201f5c36f96.jpeg?height=300&amp;org_if_sml=1&amp;q=75" alt="Ein älterer Mann betreibt Krafttraining."/></a><p>Die Harvard-Daten zeigen: Wer nur Gewichte stemmt, aber einen Faktor ignoriert, verschenkt fast den gesamten Gesundheitsvorteil.</p></section>]]></content>
+        <published>2026-12-26T09:00:00.000Z</published>
+    </entry>
     <entry>
         <title type="html"><![CDATA[Die Mongolen: Wie aus Temüdschin Dschingis Khan wurde]]></title>
         <id>urn:bid:5215927</id>
@@ -900,14 +909,5 @@
         <summary type="html"><![CDATA[Neue Atomkraftwerke sind in Deutschland ein No-go. In Frankreich verspricht Macron Klimaschutz und günstigen Strom. Und erntet vor Ort Jubel.]]></summary>
         <content type="html"><![CDATA[<section><a href="https://www.telepolis.de/article/Atomkraft-Ja-sagt-Macron-Und-plant-bis-zu-20-neue-Reaktoren-11558024.html"><img src="https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/1/8/2/6/3/master_france-94040d649a442161.jpeg?height=300&amp;org_if_sml=1&amp;q=75" alt="Kühltürme mit französischer Flagge"/></a><p>Neue Atomkraftwerke sind in Deutschland ein No-go. In Frankreich verspricht Macron Klimaschutz und günstigen Strom. Und erntet vor Ort Jubel.</p></section>]]></content>
         <published>2026-12-11T13:34:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[EU-Sanktionen gegen Journalist Doğru: „Ich war nur der Anfang“]]></title>
-        <id>urn:bid:5218012</id>
-        <link href="https://www.telepolis.de/article/EU-Sanktionen-gegen-Journalist-Dogru-Ich-war-nur-der-Anfang-11557527.html"/>
-        <updated>2026-12-11T13:00:00.000Z</updated>
-        <summary type="html"><![CDATA[Hüseyin Doğru über Sanktionen ohne Anklage, eingefrorene Konten, seine Familie und die Frage, wer in Europa noch Journalist sein darf. Ein Interview.]]></summary>
-        <content type="html"><![CDATA[<section><a href="https://www.telepolis.de/article/EU-Sanktionen-gegen-Journalist-Dogru-Ich-war-nur-der-Anfang-11557527.html"><img src="https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/1/8/0/1/2/1c3b6d0c-a202-41f8-98ae-7af213d1282c_1280x960-1460ddeb7dd16d65.jpeg?height=300&amp;org_if_sml=1&amp;q=75" alt="Unser Gesprächspartner Hüseyin Doğru vor Stadt"/></a><p>Hüseyin Doğru über Sanktionen ohne Anklage, eingefrorene Konten, seine Familie und die Frage, wer in Europa noch Journalist sein darf. Ein Interview.</p></section>]]></content>
-        <published>2026-12-11T13:00:00.000Z</published>
     </entry>
 </feed>
