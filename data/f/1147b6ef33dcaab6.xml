@@ -12,7 +12,7 @@
 	<atom:link href="https://news.antiwar.com/feed/?paged=2" rel="self" type="application/rss+xml" />
 	<link>https://news.antiwar.com</link>
 	<description>Original and up-to-date news</description>
-	<lastBuildDate>Tue, 22 Dec 2026 18:46:41 +0000</lastBuildDate>
+	<lastBuildDate>Tue, 22 Dec 2026 18:47:24 +0000</lastBuildDate>
 	<language>en-US</language>
 	<sy:updatePeriod>
 	hourly	</sy:updatePeriod>
@@ -20,6 +20,27 @@
 	1	</sy:updateFrequency>
 	<generator>https://wordpress.org/?v=7.2</generator>
 <site xmlns="com-wordpress:feed-additions:1">63342337</site>	<item>
+		<title>French President Macron Proposes New Post-UNIFIL Mission in Lebanon</title>
+		<link>https://news.antiwar.com/2026/12/22/french-president-macron-proposes-new-post-unifil-mission-in-lebanon/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=french-president-macron-proposes-new-post-unifil-mission-in-lebanon</link>
+					<comments>https://news.antiwar.com/2026/12/22/french-president-macron-proposes-new-post-unifil-mission-in-lebanon/#comments</comments>
+		
+		<dc:creator><![CDATA[Jason Ditz]]></dc:creator>
+		<pubDate>Tue, 22 Dec 2026 18:47:24 +0000</pubDate>
+				<category><![CDATA[News]]></category>
+		<category><![CDATA[France]]></category>
+		<category><![CDATA[Israel]]></category>
+		<category><![CDATA[Lebanon]]></category>
+		<category><![CDATA[UNIFIL]]></category>
+		<guid isPermaLink="false">https://news.antiwar.com/?p=178144</guid>
+
+					<description><![CDATA[Speaking to French peacekeepers with the UNIFIL peacekeepers in southern Lebanon, French President Emmanuel Macron once again proposed to replace UNIFIL with a new multinational mission, something he’s been reported to be floating for months now, but which now would seemingly be too late to cobble together before the end of the UNIFIL mandate. The [&#8230;]]]></description>
+		
+					<wfw:commentRss>https://news.antiwar.com/2026/12/22/french-president-macron-proposes-new-post-unifil-mission-in-lebanon/feed/</wfw:commentRss>
+			<slash:comments>10</slash:comments>
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">178144</post-id>	</item>
+		<item>
 		<title>Israeli Attacks Kill at Least Five Palestinians in Gaza</title>
 		<link>https://news.antiwar.com/2026/12/22/israeli-attacks-kill-at-least-five-palestinians-in-gaza/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=israeli-attacks-kill-at-least-five-palestinians-in-gaza</link>
 					<comments>https://news.antiwar.com/2026/12/22/israeli-attacks-kill-at-least-five-palestinians-in-gaza/#comments</comments>
@@ -190,25 +211,5 @@
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">178110</post-id>	</item>
-		<item>
-		<title>US Executes Seven People in Three Days of Boat Strikes</title>
-		<link>https://news.antiwar.com/2026/12/20/us-executes-seven-people-in-three-days-of-boat-strikes/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=us-executes-seven-people-in-three-days-of-boat-strikes</link>
-					<comments>https://news.antiwar.com/2026/12/20/us-executes-seven-people-in-three-days-of-boat-strikes/#comments</comments>
-		
-		<dc:creator><![CDATA[Dave DeCamp]]></dc:creator>
-		<pubDate>Mon, 21 Dec 2026 01:30:06 +0000</pubDate>
-				<category><![CDATA[News]]></category>
-		<category><![CDATA[Boat Strikes]]></category>
-		<category><![CDATA[Southcom]]></category>
-		<guid isPermaLink="false">https://news.antiwar.com/?p=178102</guid>
-
-					<description><![CDATA[US Southern Command carried out strikes against alleged drug-running boats in the waters of Latin America three days in a row that killed at least seven people, marking an escalation of the Trump administration&#8217;s extrajudicial executions at sea. US Southern Command said in a statement on Saturday, December 19, that its forces bombed a boat [&#8230;]]]></description>
-		
-					<wfw:commentRss>https://news.antiwar.com/2026/12/20/us-executes-seven-people-in-three-days-of-boat-strikes/feed/</wfw:commentRss>
-			<slash:comments>33</slash:comments>
-		
-		<enclosure url="https://news.antiwar.com/wp-content/uploads/2026/12/ssstwitter.com_1797815527297.mp4" length="710542" type="video/mp4" />
-
-		<post-id xmlns="com-wordpress:feed-additions:1">178102</post-id>	</item>
 	</channel>
 </rss>
