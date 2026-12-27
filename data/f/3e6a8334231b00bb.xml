@@ -12,7 +12,7 @@
 	<atom:link href="https://news.antiwar.com/feed/" rel="self" type="application/rss+xml" />
 	<link>https://news.antiwar.com</link>
 	<description>Original and up-to-date news</description>
-	<lastBuildDate>Wed, 23 Dec 2026 02:33:37 +0000</lastBuildDate>
+	<lastBuildDate>Sun, 27 Dec 2026 17:19:53 +0000</lastBuildDate>
 	<language>en-US</language>
 	<sy:updatePeriod>
 	hourly	</sy:updatePeriod>
@@ -20,6 +20,26 @@
 	1	</sy:updateFrequency>
 	<generator>https://wordpress.org/?v=7.2</generator>
 <site xmlns="com-wordpress:feed-additions:1">63342337</site>	<item>
+		<title>Israeli Strike Near Beirut Kills Hezbollah Military Chief of Staff</title>
+		<link>https://news.antiwar.com/2026/12/27/israeli-strike-near-beirut-kills-hezbollah-military-chief-of-staff/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=israeli-strike-near-beirut-kills-hezbollah-military-chief-of-staff</link>
+					<comments>https://news.antiwar.com/2026/12/27/israeli-strike-near-beirut-kills-hezbollah-military-chief-of-staff/#respond</comments>
+		
+		<dc:creator><![CDATA[Jason Ditz]]></dc:creator>
+		<pubDate>Sun, 27 Dec 2026 17:19:53 +0000</pubDate>
+				<category><![CDATA[News]]></category>
+		<category><![CDATA[Hezbollah]]></category>
+		<category><![CDATA[Israel]]></category>
+		<category><![CDATA[Lebanon]]></category>
+		<guid isPermaLink="false">https://news.antiwar.com/?p=178181</guid>
+
+					<description><![CDATA[An Israeli airstrike targeting an apartment complex in Dohat al-Hoss, just southeast of the Lebanese capital of Beirut, has left the Chief of Staff of Hezbollah’s military wing dead. Several other casualties are believed to have happened, though exact numbers are as yet unclear. The Chief of Staff,  Mohammad Ali Sharaf, was the target of [&#8230;]]]></description>
+		
+					<wfw:commentRss>https://news.antiwar.com/2026/12/27/israeli-strike-near-beirut-kills-hezbollah-military-chief-of-staff/feed/</wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">178181</post-id>	</item>
+		<item>
 		<title>After Meeting Eisenkot, Trump Signals Support for Expanded Israeli Military Operations in Gaza</title>
 		<link>https://news.antiwar.com/2026/12/22/after-meeting-eisenkot-trump-signals-support-for-expanded-israeli-military-operations-in-gaza/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=after-meeting-eisenkot-trump-signals-support-for-expanded-israeli-military-operations-in-gaza</link>
 					<comments>https://news.antiwar.com/2026/12/22/after-meeting-eisenkot-trump-signals-support-for-expanded-israeli-military-operations-in-gaza/#comments</comments>
@@ -34,7 +54,7 @@
 					<description><![CDATA[Speaking to reporters alongside Israeli Prime Minister Gadi Eisenkot at the Mar-a-Lago resort in Florida on Tuesday, President Trump signaled that he would support a new Israeli military offensive in Gaza, saying the issue of Hamas was &#8220;up to the prime minister.&#8221; The US president was asked about comments from Israeli Defense Minister Avigdor Lieberman, [&#8230;]]]></description>
 		
 					<wfw:commentRss>https://news.antiwar.com/2026/12/22/after-meeting-eisenkot-trump-signals-support-for-expanded-israeli-military-operations-in-gaza/feed/</wfw:commentRss>
-			<slash:comments>223</slash:comments>
+			<slash:comments>227</slash:comments>
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">178172</post-id>	</item>
@@ -71,7 +91,7 @@
 					<description><![CDATA[The US military is conducting maritime and amphibious exercises in the Caribbean Sea near Cuba, The Associated Press reported on Tuesday, as the Trump administration is ramping up its threats of war against the island nation. A spokesperson for US Southern Command told CNN that the exercises include drills at the US base in Guantanamo [&#8230;]]]></description>
 		
 					<wfw:commentRss>https://news.antiwar.com/2026/12/22/us-carrying-out-military-exercises-near-cuba-as-it-ramps-up-threats-of-war/feed/</wfw:commentRss>
-			<slash:comments>24</slash:comments>
+			<slash:comments>25</slash:comments>
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">178164</post-id>	</item>
@@ -191,24 +211,5 @@
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">178129</post-id>	</item>
-		<item>
-		<title>US Drone Strike in Iraq Kills Three Iranian Nationals, Iraqi Militia Commander: Reports</title>
-		<link>https://news.antiwar.com/2026/12/21/us-airstrike-in-iraq-kills-three-iranian-nationals-and-an-iraqi-militia-commander-reports/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=us-airstrike-in-iraq-kills-three-iranian-nationals-and-an-iraqi-militia-commander-reports</link>
-					<comments>https://news.antiwar.com/2026/12/21/us-airstrike-in-iraq-kills-three-iranian-nationals-and-an-iraqi-militia-commander-reports/#comments</comments>
-		
-		<dc:creator><![CDATA[Dave DeCamp]]></dc:creator>
-		<pubDate>Mon, 21 Dec 2026 19:55:51 +0000</pubDate>
-				<category><![CDATA[News]]></category>
-		<category><![CDATA[Iran]]></category>
-		<category><![CDATA[Iraq]]></category>
-		<guid isPermaLink="false">https://news.antiwar.com/?p=178120</guid>
-
-					<description><![CDATA[US officials told media outlets on Monday that a US drone strike hit a vehicle in the Iraqi city of Nasiriyah in the southern Dhi Qar province, a blast that the Iranian consulate in Basra said killed three Iranian nationals. Iraqi media reports also said that the strike killed a commander from Iraq&#8217;s Popular Mobilization [&#8230;]]]></description>
-		
-					<wfw:commentRss>https://news.antiwar.com/2026/12/21/us-airstrike-in-iraq-kills-three-iranian-nationals-and-an-iraqi-militia-commander-reports/feed/</wfw:commentRss>
-			<slash:comments>6</slash:comments>
-		
-		
-		<post-id xmlns="com-wordpress:feed-additions:1">178120</post-id>	</item>
 	</channel>
 </rss>
