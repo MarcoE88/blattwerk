@@ -12,7 +12,7 @@
 	<atom:link href="https://news.antiwar.com/feed/?paged=2" rel="self" type="application/rss+xml" />
 	<link>https://news.antiwar.com</link>
 	<description>Original and up-to-date news</description>
-	<lastBuildDate>Tue, 22 Dec 2026 18:04:05 +0000</lastBuildDate>
+	<lastBuildDate>Tue, 22 Dec 2026 18:46:41 +0000</lastBuildDate>
 	<language>en-US</language>
 	<sy:updatePeriod>
 	hourly	</sy:updatePeriod>
@@ -20,6 +20,25 @@
 	1	</sy:updateFrequency>
 	<generator>https://wordpress.org/?v=7.2</generator>
 <site xmlns="com-wordpress:feed-additions:1">63342337</site>	<item>
+		<title>Israeli Attacks Kill at Least Five Palestinians in Gaza</title>
+		<link>https://news.antiwar.com/2026/12/22/israeli-attacks-kill-at-least-five-palestinians-in-gaza/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=israeli-attacks-kill-at-least-five-palestinians-in-gaza</link>
+					<comments>https://news.antiwar.com/2026/12/22/israeli-attacks-kill-at-least-five-palestinians-in-gaza/#comments</comments>
+		
+		<dc:creator><![CDATA[Dave DeCamp]]></dc:creator>
+		<pubDate>Tue, 22 Dec 2026 18:46:32 +0000</pubDate>
+				<category><![CDATA[News]]></category>
+		<category><![CDATA[Gaza]]></category>
+		<category><![CDATA[Israel]]></category>
+		<guid isPermaLink="false">https://news.antiwar.com/?p=178151</guid>
+
+					<description><![CDATA[Israeli attacks in Gaza on Tuesday have killed at least five Palestinians, including two women, medical sources and witnesses have told the Anadolu Agency, as the Israeli military continues its constant violations of the US-backed ceasefire deal under new Prime Minister Gadi Eisenkot. A medical source at the Al-Shifa Hospital in Gaza City said that [&#8230;]]]></description>
+		
+					<wfw:commentRss>https://news.antiwar.com/2026/12/22/israeli-attacks-kill-at-least-five-palestinians-in-gaza/feed/</wfw:commentRss>
+			<slash:comments>2</slash:comments>
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">178151</post-id>	</item>
+		<item>
 		<title>Iran Vows &#8216;Painful Revenge&#8217; for Assassinations After US Drone Strike Kills Three Iranians in Iraq</title>
 		<link>https://news.antiwar.com/2026/12/22/iran-vows-painful-revenge-for-assassinations-after-us-drone-strike-kills-three-iranians-in-iraq/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=iran-vows-painful-revenge-for-assassinations-after-us-drone-strike-kills-three-iranians-in-iraq</link>
 					<comments>https://news.antiwar.com/2026/12/22/iran-vows-painful-revenge-for-assassinations-after-us-drone-strike-kills-three-iranians-in-iraq/#comments</comments>
@@ -191,23 +210,5 @@
 		<enclosure url="https://news.antiwar.com/wp-content/uploads/2026/12/ssstwitter.com_1797815527297.mp4" length="710542" type="video/mp4" />
 
 		<post-id xmlns="com-wordpress:feed-additions:1">178102</post-id>	</item>
-		<item>
-		<title>Rubio Says US Will Do Everything It Can To &#8216;Accelerate&#8217; Regime Change in Cuba</title>
-		<link>https://news.antiwar.com/2026/12/20/rubio-says-us-will-do-everything-it-can-to-accelerate-regime-change-in-cuba/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=rubio-says-us-will-do-everything-it-can-to-accelerate-regime-change-in-cuba</link>
-					<comments>https://news.antiwar.com/2026/12/20/rubio-says-us-will-do-everything-it-can-to-accelerate-regime-change-in-cuba/#comments</comments>
-		
-		<dc:creator><![CDATA[Dave DeCamp]]></dc:creator>
-		<pubDate>Mon, 21 Dec 2026 01:01:19 +0000</pubDate>
-				<category><![CDATA[News]]></category>
-		<category><![CDATA[Cuba]]></category>
-		<guid isPermaLink="false">https://news.antiwar.com/?p=178097</guid>
-
-					<description><![CDATA[US Secretary of State Marco Rubio has said that the US will do everything it can to &#8220;accelerate&#8221; regime change in Cuba, comments that come as the US has been ramping up the economic embargo and military planning for a potential attack on the country. &#8220;What I want to remind everybody is, we&#8217;re going on [&#8230;]]]></description>
-		
-					<wfw:commentRss>https://news.antiwar.com/2026/12/20/rubio-says-us-will-do-everything-it-can-to-accelerate-regime-change-in-cuba/feed/</wfw:commentRss>
-			<slash:comments>43</slash:comments>
-		
-		
-		<post-id xmlns="com-wordpress:feed-additions:1">178097</post-id>	</item>
 	</channel>
 </rss>
