@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>urn:uuid:5b5c8d6d-a32f-4621-8f96-5caa114f82f7</id>
     <title>Telepolis</title>
-    <updated>2026-12-27T10:15:00.000Z</updated>
+    <updated>2026-12-27T12:00:00.000Z</updated>
     <generator>Heise - Content</generator>
     <author>
         <name>Telepolis</name>
@@ -10,6 +10,15 @@
     </author>
     <link rel="alternate" href="https://www.telepolis.de/feed.xml"/>
     <rights>Copyright (c) Heise Medien</rights>
+    <entry>
+        <title type="html"><![CDATA[„2027 wird ein absolutes Schicksalsjahr für die Demokratie in Europa“]]></title>
+        <id>urn:bid:5225321</id>
+        <link href="https://www.telepolis.de/article/2027-wird-ein-absolutes-Schicksalsjahr-fuer-die-Demokratie-in-Europa-11572069.html"/>
+        <updated>2026-12-27T12:00:00.000Z</updated>
+        <summary type="html"><![CDATA[Albrecht von Lucke über das Ende der vertrauten Weltordnung, die Selbstschwächung der Demokraten und die Überlebenschancen der Berliner Koalition.]]></summary>
+        <content type="html"><![CDATA[<section><a href="https://www.telepolis.de/article/2027-wird-ein-absolutes-Schicksalsjahr-fuer-die-Demokratie-in-Europa-11572069.html"><img src="https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/2/5/3/2/1/master_suchsland-50da11920a2653d8.jpeg?height=300&amp;org_if_sml=1&amp;q=75" alt="Eine Mural in Brüssel zeigt die Schrift: The Future is Europe"/></a><p>Albrecht von Lucke über das Ende der vertrauten Weltordnung, die Selbstschwächung der Demokraten und die Überlebenschancen der Berliner Koalition.</p></section>]]></content>
+        <published>2026-12-27T12:00:00.000Z</published>
+    </entry>
     <entry>
         <title type="html"><![CDATA[Krankheitsbedingte Kündigung: Erst verschlissen, dann entlassen]]></title>
         <id>urn:bid:5224447</id>
@@ -900,14 +909,5 @@
         <summary type="html"><![CDATA[Am 15. Dezember beraten die Minister der ESA-Mitgliedsstaaten in Rom über einen ersten Schritt zu einer unabhängigen europäischen Astronautenflotte.]]></summary>
         <content type="html"><![CDATA[<section><a href="https://www.telepolis.de/article/Europa-entscheidet-ueber-eigenes-bemanntes-Raumfahrtprogramm-11552175.html"><img src="https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/1/5/2/8/9/shutterstock_2474185333-6514ac6b1996c87e.jpeg?height=300&amp;org_if_sml=1&amp;q=75" alt="Rakete vor blauem Himmel"/></a><p>Am 15. Dezember beraten die Minister der ESA-Mitgliedsstaaten in Rom über einen ersten Schritt zu einer unabhängigen europäischen Astronautenflotte.</p></section>]]></content>
         <published>2026-12-12T15:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Giftanschläge auf Ackerland: Wie Israel seine Nachbarländer unbewohnbar macht]]></title>
-        <id>urn:bid:5217293</id>
-        <link href="https://www.telepolis.de/article/Giftanschlaege-auf-Ackerland-Wie-Israel-seine-Nachbarlaender-unbewohnbar-macht-11556108.html"/>
-        <updated>2026-12-12T13:00:00.000Z</updated>
-        <summary type="html"><![CDATA[Bomben und Raketen vergiften Gaza. Im Libanon und in Syrien versprühen israelische Flugzeuge Chemikalien mit schlimmen Folgen für Menschen und Umwelt.]]></summary>
-        <content type="html"><![CDATA[<section><a href="https://www.telepolis.de/article/Giftanschlaege-auf-Ackerland-Wie-Israel-seine-Nachbarlaender-unbewohnbar-macht-11556108.html"><img src="https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/1/7/2/9/3/israel-landwirt_2-af4b12d20b0a949a.gif?height=300&amp;org_if_sml=1&amp;q=75" alt="Israel-Silhouette, drumrum Warnschilder "/></a><p>Bomben und Raketen vergiften Gaza. Im Libanon und in Syrien versprühen israelische Flugzeuge Chemikalien mit schlimmen Folgen für Menschen und Umwelt.</p></section>]]></content>
-        <published>2026-12-12T13:00:00.000Z</published>
     </entry>
 </feed>
