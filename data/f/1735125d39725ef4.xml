@@ -12,7 +12,7 @@
 	<atom:link href="https://news.antiwar.com/feed/?paged=3" rel="self" type="application/rss+xml" />
 	<link>https://news.antiwar.com</link>
 	<description>Original and up-to-date news</description>
-	<lastBuildDate>Sun, 20 Dec 2026 22:03:11 +0000</lastBuildDate>
+	<lastBuildDate>Sun, 20 Dec 2026 23:47:46 +0000</lastBuildDate>
 	<language>en-US</language>
 	<sy:updatePeriod>
 	hourly	</sy:updatePeriod>
@@ -20,6 +20,25 @@
 	1	</sy:updateFrequency>
 	<generator>https://wordpress.org/?v=7.2</generator>
 <site xmlns="com-wordpress:feed-additions:1">63342337</site>	<item>
+		<title>Senate Passes FISA Section 702 Extension, Fails To Advance NDAA</title>
+		<link>https://news.antiwar.com/2026/12/20/senate-passes-fisa-section-702-extension-fails-to-advance-ndaa/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=senate-passes-fisa-section-702-extension-fails-to-advance-ndaa</link>
+					<comments>https://news.antiwar.com/2026/12/20/senate-passes-fisa-section-702-extension-fails-to-advance-ndaa/#comments</comments>
+		
+		<dc:creator><![CDATA[Dave DeCamp]]></dc:creator>
+		<pubDate>Sun, 20 Dec 2026 23:47:37 +0000</pubDate>
+				<category><![CDATA[News]]></category>
+		<category><![CDATA[ndaa]]></category>
+		<category><![CDATA[Section 702]]></category>
+		<guid isPermaLink="false">https://news.antiwar.com/?p=178094</guid>
+
+					<description><![CDATA[Early Sunday morning, the Senate voted to extend Section 702 of the Foreign Intelligence Surveillance Act (FISA) and failed to advance the 2027 National Defense Authorization Act (NDAA) before adjourning for its holiday recess. The extension of Section 702 of FISA, which gives the federal government the power to conduct warrantless surveillance of Americans, previously [&#8230;]]]></description>
+		
+					<wfw:commentRss>https://news.antiwar.com/2026/12/20/senate-passes-fisa-section-702-extension-fails-to-advance-ndaa/feed/</wfw:commentRss>
+			<slash:comments>4</slash:comments>
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">178094</post-id>	</item>
+		<item>
 		<title>Two People Killed in Suspected Assassination in Iran</title>
 		<link>https://news.antiwar.com/2026/12/20/two-people-killed-in-suspected-assassination-in-iran/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=two-people-killed-in-suspected-assassination-in-iran</link>
 					<comments>https://news.antiwar.com/2026/12/20/two-people-killed-in-suspected-assassination-in-iran/#comments</comments>
@@ -186,23 +205,5 @@
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">178052</post-id>	</item>
-		<item>
-		<title>Somali Media Reports US Special Operations Raid in Northeastern Somalia</title>
-		<link>https://news.antiwar.com/2026/12/17/somalia-media-reports-us-special-operations-raid-in-northeastern-somalia/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=somalia-media-reports-us-special-operations-raid-in-northeastern-somalia</link>
-					<comments>https://news.antiwar.com/2026/12/17/somalia-media-reports-us-special-operations-raid-in-northeastern-somalia/#comments</comments>
-		
-		<dc:creator><![CDATA[Dave DeCamp]]></dc:creator>
-		<pubDate>Thu, 17 Dec 2026 22:18:27 +0000</pubDate>
-				<category><![CDATA[News]]></category>
-		<category><![CDATA[Somalia]]></category>
-		<guid isPermaLink="false">https://news.antiwar.com/?p=178046</guid>
-
-					<description><![CDATA[Somali media reported on Wednesday that US special operations forces conducted a military operation in northeastern Somalia that likely targeted senior members of Somalia&#8217;s ISIS affiliate. Horseed Media reported the operation lasted nearly 10 hours and occurred in the Calmiskaad Mountains east of the Gulf of Aden port city of Bosaso, in Somalia&#8217;s Puntland state, [&#8230;]]]></description>
-		
-					<wfw:commentRss>https://news.antiwar.com/2026/12/17/somalia-media-reports-us-special-operations-raid-in-northeastern-somalia/feed/</wfw:commentRss>
-			<slash:comments>3</slash:comments>
-		
-		
-		<post-id xmlns="com-wordpress:feed-additions:1">178046</post-id>	</item>
 	</channel>
 </rss>
