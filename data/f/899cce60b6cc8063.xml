@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>urn:uuid:5b5c8d6d-a32f-4621-8f96-5caa114f82f7</id>
     <title>Telepolis</title>
-    <updated>2026-12-27T13:00:00.000Z</updated>
+    <updated>2026-12-27T15:00:00.000Z</updated>
     <generator>Heise - Content</generator>
     <author>
         <name>Telepolis</name>
@@ -10,6 +10,15 @@
     </author>
     <link rel="alternate" href="https://www.telepolis.de/feed.xml"/>
     <rights>Copyright (c) Heise Medien</rights>
+    <entry>
+        <title type="html"><![CDATA[Wie das Smartphone Viellesern beim Lesen hilft]]></title>
+        <id>urn:bid:5225365</id>
+        <link href="https://www.telepolis.de/article/Wie-das-Smartphone-Viellesern-beim-Lesen-hilft-11572157.html"/>
+        <updated>2026-12-27T15:00:00.000Z</updated>
+        <summary type="html"><![CDATA[Manche Menschen lesen mehrere Hundert Bücher im Jahr. Was sie von anderen unterscheidet, ist auch ihr Verhältnis zur Zeit – und zum Vergessen.]]></summary>
+        <content type="html"><![CDATA[<section><a href="https://www.telepolis.de/article/Wie-das-Smartphone-Viellesern-beim-Lesen-hilft-11572157.html"><img src="https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/2/5/3/6/5/Master_Lesen-ce0a69c8827aaed6.jpeg?height=300&amp;org_if_sml=1&amp;q=75" alt="Wand voller Bücher."/></a><p>Manche Menschen lesen mehrere Hundert Bücher im Jahr. Was sie von anderen unterscheidet, ist auch ihr Verhältnis zur Zeit – und zum Vergessen.</p></section>]]></content>
+        <published>2026-12-27T15:00:00.000Z</published>
+    </entry>
     <entry>
         <title type="html"><![CDATA[Böllerverbot: Wie lange will Deutschland noch warten?]]></title>
         <id>urn:bid:5224685</id>
@@ -900,14 +909,5 @@
         <summary type="html"><![CDATA[Seit über sechs Tagen sind Hacker im griechischen Staatssystem aktiv. Die Regierung beschwichtigt, die Experten warnen. Was haben die Hacker bereits erbeutet?]]></summary>
         <content type="html"><![CDATA[<section><a href="https://www.telepolis.de/article/Digitaler-Staat-unter-Beschuss-das-Eingestaendnis-der-eigenen-Hilflosigkeit-11555612.html"><img src="https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/1/7/0/4/1/griechenland-pacman-01-279df0503a13030f.gif?height=300&amp;org_if_sml=1&amp;q=75" alt="Pacman auf griechischer Flagge"/></a><p>Seit über sechs Tagen sind Hacker im griechischen Staatssystem aktiv. Die Regierung beschwichtigt, die Experten warnen. Was haben die Hacker bereits erbeutet?</p></section>]]></content>
         <published>2026-12-13T09:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[US-Wähler setzen im Umgang mit China auf Zusammenarbeit]]></title>
-        <id>urn:bid:5215249</id>
-        <link href="https://www.telepolis.de/article/US-Waehler-setzen-im-Umgang-mit-China-auf-Zusammenarbeit-11552100.html"/>
-        <updated>2026-12-13T07:00:00.000Z</updated>
-        <summary type="html"><![CDATA[Nur jeder Zehnte will Chinas Macht schwächen, die Mehrheit setzt auf Diplomatie. Skepsis herrscht auch gegenüber Washingtons Motiven. Ein Gastbeitrag.]]></summary>
-        <content type="html"><![CDATA[<section><a href="https://www.telepolis.de/article/US-Waehler-setzen-im-Umgang-mit-China-auf-Zusammenarbeit-11552100.html"><img src="https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/1/5/2/4/9/shutterstock_2779831963-0913747946c8d0a6.jpeg?height=300&amp;org_if_sml=1&amp;q=75" alt="US und China Flagge"/></a><p>Nur jeder Zehnte will Chinas Macht schwächen, die Mehrheit setzt auf Diplomatie. Skepsis herrscht auch gegenüber Washingtons Motiven. Ein Gastbeitrag.</p></section>]]></content>
-        <published>2026-12-13T07:00:00.000Z</published>
     </entry>
 </feed>
