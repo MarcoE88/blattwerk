@@ -19,6 +19,23 @@ xmlns:content="http://purl.org/rss/1.0/modules/content/">
 	<atom:link href="https://www.corbettreport.com/newinterviewrss.xml" rel="self" type="application/rss+xml" />
 
 	<item>
+		<title>Interview 2049 - 2027 Prediction and Scripted World Events with Christian White</title>
+		<podcast:transcript url="https://www.corbettreport.com/vtt/white-2027predictions.vtt" type="text/vtt" />
+		<description>On this edition of New World Next Year, James and James go through their picks for story of the year and make their predictions for 2027!</description>
+		<link>https://corbettreport.com/interview-2049-2027-prediction-and-scripted-world-events-with-christian-white/</link>
+		<enclosure
+			length="54959294"		
+			type="audio/mpeg"
+ 			url="https://www.corbettreport.com/mp3/2026-12-27_Christian_White.mp3"  
+		/>
+		<guid>https://www.corbettreport.com/mp3/2026-12-27_Christian_White.mp3</guid>
+		<pubDate>Sun, 27 Dec 2026 15:55:01 +0900</pubDate>
+		<itunes:duration>01:02:32</itunes:duration>
+		<itunes:image href="https://corbettreport.com/images/white-2027predictions.jpg" />
+		<itunes:explicit>false</itunes:explicit>
+	</item>
+
+	<item>
 		<title>Interview 2048 - New World Next Year 2027</title>
 		<podcast:transcript url="https://www.corbettreport.com/vtt/nwny2027.vtt" type="text/vtt" />
 		<description>On this edition of New World Next Year, James and James go through their picks for story of the year and make their predictions for 2027!</description>

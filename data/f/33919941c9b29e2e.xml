@@ -15,7 +15,7 @@ xmlns:rawvoice="https://blubrry.com/developer/rawvoice-rss/"
 	<atom:link href="https://corbettreport.com/feed/?paged=2" rel="self" type="application/rss+xml" />
 	<link>https://corbettreport.com</link>
 	<description>Open Source Intelligence News</description>
-	<lastBuildDate>Tue, 01 Dec 2026 07:25:48 +0000</lastBuildDate>
+	<lastBuildDate>Wed, 09 Dec 2026 08:37:30 +0000</lastBuildDate>
 	<language>en-US</language>
 	<sy:updatePeriod>
 	hourly	</sy:updatePeriod>
@@ -48,6 +48,24 @@ xmlns:rawvoice="https://blubrry.com/developer/rawvoice-rss/"
 	</image>
 	<podcast:podping usesPodping="true" />
 	<item>
+		<title>The Economist Tried Its Usual Trick&#8230;Then THIS Happened!</title>
+		<link>https://corbettreport.com/the-economist-tried-its-usual-trick-then-this-happened/</link>
+					<comments>https://corbettreport.com/the-economist-tried-its-usual-trick-then-this-happened/#comments</comments>
+		
+		<dc:creator><![CDATA[Corbett]]></dc:creator>
+		<pubDate>Sun, 29 Nov 2026 10:17:17 +0000</pubDate>
+				<category><![CDATA[Newsletter]]></category>
+		<category><![CDATA[art]]></category>
+		<guid isPermaLink="false">https://corbettreport.com/?p=278479</guid>
+
+					<description><![CDATA[It's November, and The Economist has just published its annual conspira-bait "World Ahead" cover illustration...but this year something very different happened!]]></description>
+		
+					<wfw:commentRss>https://corbettreport.com/the-economist-tried-its-usual-trick-then-this-happened/feed/</wfw:commentRss>
+			<slash:comments>23</slash:comments>
+		
+		
+			</item>
+		<item>
 		<title>Interview 2046 &#8211; Sunday(?) Update Covers Nvidia&#8217;s Huang</title>
 		<link>https://corbettreport.com/sundayupdate6/</link>
 					<comments>https://corbettreport.com/sundayupdate6/#comments</comments>
@@ -244,27 +262,5 @@ xmlns:rawvoice="https://blubrry.com/developer/rawvoice-rss/"
 		
 		
 			</item>
-		<item>
-		<title>Dostoevsky&#8217;s The Brothers Karamazov &#8211; Film, Literature and the New World Order</title>
-		<link>https://corbettreport.com/dostoevskys-the-brothers-karamazov/</link>
-					<comments>https://corbettreport.com/dostoevskys-the-brothers-karamazov/#comments</comments>
-		
-		<dc:creator><![CDATA[Corbett]]></dc:creator>
-		<pubDate>Fri, 06 Nov 2026 12:14:33 +0000</pubDate>
-				<category><![CDATA[Film, Literature & The New World Order]]></category>
-		<category><![CDATA[Videos]]></category>
-		<category><![CDATA[books]]></category>
-		<guid isPermaLink="false">https://corbettreport.com/?p=278188</guid>
-
-					<description><![CDATA[Here to discuss The Brothers Karamazov is Ninel Ganea of ContraMundum.ro, the publisher of the Romanian edition of REPORTAGE (Reportaj).]]></description>
-		
-					<wfw:commentRss>https://corbettreport.com/dostoevskys-the-brothers-karamazov/feed/</wfw:commentRss>
-			<slash:comments>31</slash:comments>
-		
-				<enclosure url="https://www.corbettreport.com/mp3/flnwo-karamazov.mp3" length="76770096" type="audio/mpeg" />
-
-				<itunes:episodeType>full</itunes:episodeType>
-		<itunes:duration>1:30:52</itunes:duration>
-	</item>
 	</channel>
 </rss>

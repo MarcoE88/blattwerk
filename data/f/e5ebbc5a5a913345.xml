@@ -48,6 +48,28 @@ xmlns:rawvoice="https://blubrry.com/developer/rawvoice-rss/"
 	</image>
 	<podcast:podping usesPodping="true" />
 	<item>
+		<title>Dostoevsky&#8217;s The Brothers Karamazov &#8211; Film, Literature and the New World Order</title>
+		<link>https://corbettreport.com/dostoevskys-the-brothers-karamazov/</link>
+					<comments>https://corbettreport.com/dostoevskys-the-brothers-karamazov/#comments</comments>
+		
+		<dc:creator><![CDATA[Corbett]]></dc:creator>
+		<pubDate>Fri, 06 Nov 2026 12:14:33 +0000</pubDate>
+				<category><![CDATA[Film, Literature & The New World Order]]></category>
+		<category><![CDATA[Videos]]></category>
+		<category><![CDATA[books]]></category>
+		<guid isPermaLink="false">https://corbettreport.com/?p=278188</guid>
+
+					<description><![CDATA[Here to discuss The Brothers Karamazov is Ninel Ganea of ContraMundum.ro, the publisher of the Romanian edition of REPORTAGE (Reportaj).]]></description>
+		
+					<wfw:commentRss>https://corbettreport.com/dostoevskys-the-brothers-karamazov/feed/</wfw:commentRss>
+			<slash:comments>31</slash:comments>
+		
+				<enclosure url="https://www.corbettreport.com/mp3/flnwo-karamazov.mp3" length="76770096" type="audio/mpeg" />
+
+				<itunes:episodeType>full</itunes:episodeType>
+		<itunes:duration>1:30:52</itunes:duration>
+	</item>
+		<item>
 		<title>Interview 2043 &#8211; Sunday(?) Update Covers EMERGENCY Warnings Around the World</title>
 		<link>https://corbettreport.com/sundayupdate4/</link>
 					<comments>https://corbettreport.com/sundayupdate4/#comments</comments>
@@ -243,31 +265,5 @@ xmlns:rawvoice="https://blubrry.com/developer/rawvoice-rss/"
 		
 		
 			</item>
-		<item>
-		<title>Interview 2040 &#8211; Sunday(?) Update Covers Operation Epstein Fury</title>
-		<link>https://corbettreport.com/sundayupdate/</link>
-					<comments>https://corbettreport.com/sundayupdate/#comments</comments>
-		
-		<dc:creator><![CDATA[Corbett]]></dc:creator>
-		<pubDate>Thu, 15 Oct 2026 08:37:26 +0000</pubDate>
-				<category><![CDATA[Interviews]]></category>
-		<category><![CDATA[Videos]]></category>
-		<category><![CDATA[iran]]></category>
-		<category><![CDATA[israel]]></category>
-		<category><![CDATA[news]]></category>
-		<category><![CDATA[us]]></category>
-		<category><![CDATA[war]]></category>
-		<guid isPermaLink="false">https://corbettreport.com/?p=278016</guid>
-
-					<description><![CDATA[This week on Sunday(?) Update: it's Mission Un-Accomplished in the Middle East as Operation Epstein Fury continues to spin out of control.]]></description>
-		
-					<wfw:commentRss>https://corbettreport.com/sundayupdate/feed/</wfw:commentRss>
-			<slash:comments>33</slash:comments>
-		
-				<enclosure url="https://www.corbettreport.com/mp3/2026-10-15_Sunday_Update.mp3" length="8930926" type="audio/mpeg" />
-
-				<itunes:episodeType>full</itunes:episodeType>
-		<itunes:duration>9:40</itunes:duration>
-	</item>
 	</channel>
 </rss>

@@ -15,7 +15,7 @@ xmlns:rawvoice="https://blubrry.com/developer/rawvoice-rss/"
 	<atom:link href="https://corbettreport.com/feed/" rel="self" type="application/rss+xml" />
 	<link>https://corbettreport.com</link>
 	<description>Open Source Intelligence News</description>
-	<lastBuildDate>Tue, 22 Dec 2026 06:23:39 +0000</lastBuildDate>
+	<lastBuildDate>Sun, 27 Dec 2026 06:55:12 +0000</lastBuildDate>
 	<language>en-US</language>
 	<sy:updatePeriod>
 	hourly	</sy:updatePeriod>
@@ -48,6 +48,27 @@ xmlns:rawvoice="https://blubrry.com/developer/rawvoice-rss/"
 	</image>
 	<podcast:podping usesPodping="true" />
 	<item>
+		<title>Interview 2049 &#8211; 2027 Prediction and Scripted World Events with Christian White</title>
+		<link>https://corbettreport.com/interview-2049-2027-prediction-and-scripted-world-events-with-christian-white/</link>
+					<comments>https://corbettreport.com/interview-2049-2027-prediction-and-scripted-world-events-with-christian-white/#respond</comments>
+		
+		<dc:creator><![CDATA[Corbett]]></dc:creator>
+		<pubDate>Sun, 27 Dec 2026 06:55:12 +0000</pubDate>
+				<category><![CDATA[Interviews]]></category>
+		<category><![CDATA[predictions]]></category>
+		<guid isPermaLink="false">https://corbettreport.com/?p=278731</guid>
+
+					<description><![CDATA[James joins Christian White to discuss his experience creating The Corbett Report, make predictions for 2027 and explain how world events are staged, scripted and manipulated.]]></description>
+		
+					<wfw:commentRss>https://corbettreport.com/interview-2049-2027-prediction-and-scripted-world-events-with-christian-white/feed/</wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+				<enclosure url="https://www.corbettreport.com/mp3/2026-12-27_Christian_White.mp3" length="54959294" type="audio/mpeg" />
+
+				<itunes:episodeType>full</itunes:episodeType>
+		<itunes:duration>1:02:32</itunes:duration>
+	</item>
+		<item>
 		<title>Interview 2048 &#8211; New World Next Year 2027</title>
 		<link>https://corbettreport.com/nwny2027/</link>
 					<comments>https://corbettreport.com/nwny2027/#comments</comments>
@@ -244,23 +265,5 @@ xmlns:rawvoice="https://blubrry.com/developer/rawvoice-rss/"
 				<itunes:episodeType>full</itunes:episodeType>
 		<itunes:duration>1:40:36</itunes:duration>
 	</item>
-		<item>
-		<title>The Economist Tried Its Usual Trick&#8230;Then THIS Happened!</title>
-		<link>https://corbettreport.com/the-economist-tried-its-usual-trick-then-this-happened/</link>
-					<comments>https://corbettreport.com/the-economist-tried-its-usual-trick-then-this-happened/#comments</comments>
-		
-		<dc:creator><![CDATA[Corbett]]></dc:creator>
-		<pubDate>Sun, 29 Nov 2026 10:17:17 +0000</pubDate>
-				<category><![CDATA[Newsletter]]></category>
-		<category><![CDATA[art]]></category>
-		<guid isPermaLink="false">https://corbettreport.com/?p=278479</guid>
-
-					<description><![CDATA[It's November, and The Economist has just published its annual conspira-bait "World Ahead" cover illustration...but this year something very different happened!]]></description>
-		
-					<wfw:commentRss>https://corbettreport.com/the-economist-tried-its-usual-trick-then-this-happened/feed/</wfw:commentRss>
-			<slash:comments>23</slash:comments>
-		
-		
-			</item>
 	</channel>
 </rss>
