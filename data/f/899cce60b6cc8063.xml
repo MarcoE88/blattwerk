@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>urn:uuid:5b5c8d6d-a32f-4621-8f96-5caa114f82f7</id>
     <title>Telepolis</title>
-    <updated>2026-12-27T12:00:00.000Z</updated>
+    <updated>2026-12-27T13:00:00.000Z</updated>
     <generator>Heise - Content</generator>
     <author>
         <name>Telepolis</name>
@@ -10,6 +10,15 @@
     </author>
     <link rel="alternate" href="https://www.telepolis.de/feed.xml"/>
     <rights>Copyright (c) Heise Medien</rights>
+    <entry>
+        <title type="html"><![CDATA[Böllerverbot: Wie lange will Deutschland noch warten?]]></title>
+        <id>urn:bid:5224685</id>
+        <link href="https://www.telepolis.de/article/Boellerverbot-Wie-lange-will-Deutschland-noch-warten-11570797.html"/>
+        <updated>2026-12-27T13:00:00.000Z</updated>
+        <summary type="html"><![CDATA[Millionen Menschen unterstützen Verbotsforderungen. Niederlande und Schweiz haben Konsequenzen gezogen. Der Bundestag setzt andere Prioritäten. Ein Kommentar.]]></summary>
+        <content type="html"><![CDATA[<section><a href="https://www.telepolis.de/article/Boellerverbot-Wie-lange-will-Deutschland-noch-warten-11570797.html"><img src="https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/2/4/6/8/5/Feuerwerksrakete-dbfd09d674cea555.jpeg?height=300&amp;org_if_sml=1&amp;q=75" alt="Durchgestrichene Feuerwerksrakete"/></a><p>Millionen Menschen unterstützen Verbotsforderungen. Niederlande und Schweiz haben Konsequenzen gezogen. Der Bundestag setzt andere Prioritäten. Ein Kommentar.</p></section>]]></content>
+        <published>2026-12-27T13:00:00.000Z</published>
+    </entry>
     <entry>
         <title type="html"><![CDATA[„2027 wird ein absolutes Schicksalsjahr für die Demokratie in Europa“]]></title>
         <id>urn:bid:5225321</id>
@@ -900,14 +909,5 @@
         <summary type="html"><![CDATA[Nur jeder Zehnte will Chinas Macht schwächen, die Mehrheit setzt auf Diplomatie. Skepsis herrscht auch gegenüber Washingtons Motiven. Ein Gastbeitrag.]]></summary>
         <content type="html"><![CDATA[<section><a href="https://www.telepolis.de/article/US-Waehler-setzen-im-Umgang-mit-China-auf-Zusammenarbeit-11552100.html"><img src="https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/1/5/2/4/9/shutterstock_2779831963-0913747946c8d0a6.jpeg?height=300&amp;org_if_sml=1&amp;q=75" alt="US und China Flagge"/></a><p>Nur jeder Zehnte will Chinas Macht schwächen, die Mehrheit setzt auf Diplomatie. Skepsis herrscht auch gegenüber Washingtons Motiven. Ein Gastbeitrag.</p></section>]]></content>
         <published>2026-12-13T07:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Europa entscheidet über eigenes bemanntes Raumfahrtprogramm]]></title>
-        <id>urn:bid:5215289</id>
-        <link href="https://www.telepolis.de/article/Europa-entscheidet-ueber-eigenes-bemanntes-Raumfahrtprogramm-11552175.html"/>
-        <updated>2026-12-12T15:00:00.000Z</updated>
-        <summary type="html"><![CDATA[Am 15. Dezember beraten die Minister der ESA-Mitgliedsstaaten in Rom über einen ersten Schritt zu einer unabhängigen europäischen Astronautenflotte.]]></summary>
-        <content type="html"><![CDATA[<section><a href="https://www.telepolis.de/article/Europa-entscheidet-ueber-eigenes-bemanntes-Raumfahrtprogramm-11552175.html"><img src="https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/1/5/2/8/9/shutterstock_2474185333-6514ac6b1996c87e.jpeg?height=300&amp;org_if_sml=1&amp;q=75" alt="Rakete vor blauem Himmel"/></a><p>Am 15. Dezember beraten die Minister der ESA-Mitgliedsstaaten in Rom über einen ersten Schritt zu einer unabhängigen europäischen Astronautenflotte.</p></section>]]></content>
-        <published>2026-12-12T15:00:00.000Z</published>
     </entry>
 </feed>
