@@ -12,7 +12,7 @@
 	<atom:link href="https://overton-magazin.de/feed/" rel="self" type="application/rss+xml" />
 	<link>https://overton-magazin.de/</link>
 	<description></description>
-	<lastBuildDate>Sun, 27 Dec 2026 18:39:15 +0000</lastBuildDate>
+	<lastBuildDate>Sun, 27 Dec 2026 19:11:33 +0000</lastBuildDate>
 	<language>de</language>
 	<sy:updatePeriod>
 	hourly	</sy:updatePeriod>
@@ -30,7 +30,7 @@
 	<item>
 		<title>Flog der russische Marschflugkörper absichtlich oder wegen eines Fehlers nach Finnland?</title>
 		<link>https://overton-magazin.de/top-story/flog-der-russische-marschflugkoerper-absichtlich-oder-wegen-eines-fehlers-nach-finnland/?pk_campaign=feed&#038;pk_kwd=flog-der-russische-marschflugkoerper-absichtlich-oder-wegen-eines-fehlers-nach-finnland</link>
-					<comments>https://overton-magazin.de/top-story/flog-der-russische-marschflugkoerper-absichtlich-oder-wegen-eines-fehlers-nach-finnland/?pk_campaign=feed&#038;pk_kwd=flog-der-russische-marschflugkoerper-absichtlich-oder-wegen-eines-fehlers-nach-finnland#respond</comments>
+					<comments>https://overton-magazin.de/top-story/flog-der-russische-marschflugkoerper-absichtlich-oder-wegen-eines-fehlers-nach-finnland/?pk_campaign=feed&#038;pk_kwd=flog-der-russische-marschflugkoerper-absichtlich-oder-wegen-eines-fehlers-nach-finnland#comments</comments>
 		
 		<dc:creator><![CDATA[Florian Rötzer]]></dc:creator>
 		<pubDate>Sun, 27 Dec 2026 18:08:56 +0000</pubDate>
@@ -40,7 +40,9 @@
 		<category><![CDATA[Carlo Masala]]></category>
 		<category><![CDATA[Finnland]]></category>
 		<category><![CDATA[Marschflugkörper]]></category>
+		<category><![CDATA[NATO]]></category>
 		<category><![CDATA[Russland]]></category>
+		<category><![CDATA[Ukrainekrieg]]></category>
 		<guid isPermaLink="false">https://overton-magazin.de/?p=61944</guid>
 
 					<description><![CDATA[<p>In Finnland reagierte man ruhig und vernünftig. Deutsche "Militärexperten" wie Masala wissen aber bereits vor dem Ergebnis der Untersuchungen, dass es sich um Absicht handelte, um die Luftabwehr zu testen. Die Nato wird gerügt, weil sie den Vorfall herunterspiele.<img src="https://overtonmetrics.de/piwik.php?idsite=1&amp;rec=1&amp;url=https%3A%2F%2Foverton-magazin.de%2Ftop-story%2Fflog-der-russische-marschflugkoerper-absichtlich-oder-wegen-eines-fehlers-nach-finnland%2F%3Fpk_campaign%3Dfeed%26pk_kwd%3Dflog-der-russische-marschflugkoerper-absichtlich-oder-wegen-eines-fehlers-nach-finnland&amp;action_name=Flog%20der%20russische%20Marschflugk%C3%B6rper%20absichtlich%20oder%20wegen%20eines%20Fehlers%20nach%20Finnland%3F&amp;urlref=https%3A%2F%2Foverton-magazin.de%2Ffeed%2F" style="border:0;width:0;height:0" width="0" height="0" alt="" /></p>
@@ -48,7 +50,7 @@
 ]]></description>
 		
 					<wfw:commentRss>https://overton-magazin.de/top-story/flog-der-russische-marschflugkoerper-absichtlich-oder-wegen-eines-fehlers-nach-finnland/?pk_campaign=feed&#038;pk_kwd=flog-der-russische-marschflugkoerper-absichtlich-oder-wegen-eines-fehlers-nach-finnland/feed/</wfw:commentRss>
-			<slash:comments>0</slash:comments>
+			<slash:comments>2</slash:comments>
 		
 		
 			</item>
@@ -74,7 +76,7 @@
 ]]></description>
 		
 					<wfw:commentRss>https://overton-magazin.de/hintergrund/gesellschaft/ukrainekrieg-europa-foreign-affairs-russland-kriegspropaganda/?pk_campaign=feed&#038;pk_kwd=ukrainekrieg-europa-foreign-affairs-russland-kriegspropaganda/feed/</wfw:commentRss>
-			<slash:comments>14</slash:comments>
+			<slash:comments>17</slash:comments>
 		
 		
 			</item>
@@ -126,7 +128,7 @@
 ]]></description>
 		
 					<wfw:commentRss>https://overton-magazin.de/hintergrund/kultur/gorbatschow-neues-denken-humanistische-ethik-teil-3/?pk_campaign=feed&#038;pk_kwd=gorbatschow-neues-denken-humanistische-ethik-teil-3/feed/</wfw:commentRss>
-			<slash:comments>7</slash:comments>
+			<slash:comments>8</slash:comments>
 		
 		
 			</item>
@@ -152,7 +154,7 @@
 ]]></description>
 		
 					<wfw:commentRss>https://overton-magazin.de/kommentar/kultur-kommentar/kriegstuechtigkeit-eskalationsphobie-atomkrieg-kurzgeschichte/?pk_campaign=feed&#038;pk_kwd=kriegstuechtigkeit-eskalationsphobie-atomkrieg-kurzgeschichte/feed/</wfw:commentRss>
-			<slash:comments>24</slash:comments>
+			<slash:comments>26</slash:comments>
 		
 		
 			</item>
