@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>urn:uuid:5b5c8d6d-a32f-4621-8f96-5caa114f82f7</id>
     <title>Telepolis</title>
-    <updated>2026-12-28T09:30:00.000Z</updated>
+    <updated>2026-12-28T11:00:00.000Z</updated>
     <generator>Heise - Content</generator>
     <author>
         <name>Telepolis</name>
@@ -10,6 +10,15 @@
     </author>
     <link rel="alternate" href="https://www.telepolis.de/feed.xml"/>
     <rights>Copyright (c) Heise Medien</rights>
+    <entry>
+        <title type="html"><![CDATA[Öffentlich-rechtlicher Rundfunk: Das Los ist unbestechlich]]></title>
+        <id>urn:bid:5224194</id>
+        <link href="https://www.telepolis.de/article/Oeffentlich-rechtlicher-Rundfunk-Das-Los-ist-unbestechlich-11569775.html"/>
+        <updated>2026-12-28T11:00:00.000Z</updated>
+        <summary type="html"><![CDATA[Mehr Vielfalt durch Zufall? Teile des Programms auszulosen, würde das Selbstverständnis der Programmmacher herausfordern. Ein Debattenbeitrag.]]></summary>
+        <content type="html"><![CDATA[<section><a href="https://www.telepolis.de/article/Oeffentlich-rechtlicher-Rundfunk-Das-Los-ist-unbestechlich-11569775.html"><img src="https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/2/4/1/9/4/Master_Rieg-4a9efe81220c142d.png?height=300&amp;org_if_sml=1&amp;q=75" alt="Lostrommel mit Kugeln, die verschiedene Rundfunkangebote symbolisieren."/></a><p>Mehr Vielfalt durch Zufall? Teile des Programms auszulosen, würde das Selbstverständnis der Programmmacher herausfordern. Ein Debattenbeitrag.</p></section>]]></content>
+        <published>2026-12-28T11:00:00.000Z</published>
+    </entry>
     <entry>
         <title type="html"><![CDATA[AfD gegen das Bauhaus: Droht der Welterbe-Stätte in Dessau der „stille Tod“?]]></title>
         <id>urn:bid:5225484</id>
@@ -900,14 +909,5 @@
         <summary type="html"><![CDATA[Seit Jahrzehnten werden Leistungskennzahlen schöngeredet, um die sündhaft teuren Systeme weiterhin beschaffen zu können. Zeit für eine Kosten-Nutzen-Analyse.]]></summary>
         <content type="html"><![CDATA[<section><a href="https://www.telepolis.de/article/Miserable-Abfangquoten-von-THAAD-und-Patriot-ein-schlecht-gehuetetes-Geheimnis-11550914.html"><img src="https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/1/4/6/4/5/Naeblys__cropped_-f0e4c13d98a394e8.jpeg?height=300&amp;org_if_sml=1&amp;q=75" alt="Lkw mit Raketenschächten"/></a><p>Seit Jahrzehnten werden Leistungskennzahlen schöngeredet, um die sündhaft teuren Systeme weiterhin beschaffen zu können. Zeit für eine Kosten-Nutzen-Analyse.</p></section>]]></content>
         <published>2026-12-13T15:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[KI-Steuer: Token zur Rettung des Sozialstaats]]></title>
-        <id>urn:bid:5216333</id>
-        <link href="https://www.telepolis.de/article/KI-Steuer-Token-zur-Rettung-des-Sozialstaats-11554217.html"/>
-        <updated>2026-12-13T13:00:00.000Z</updated>
-        <summary type="html"><![CDATA[Wenn Maschinen Arbeit übernehmen, fehlen Lohnsteuer und Sozialbeiträge. Selbst Bill Gates will gegensteuern. Welche Vorschläge derzeit im Raum stehen.]]></summary>
-        <content type="html"><![CDATA[<section><a href="https://www.telepolis.de/article/KI-Steuer-Token-zur-Rettung-des-Sozialstaats-11554217.html"><img src="https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/1/6/3/3/3/Beisszange-2-F-2-53dc88148d238e1c.jpeg?height=300&amp;org_if_sml=1&amp;q=75" alt="Beißzange mit KI-Münze"/></a><p>Wenn Maschinen Arbeit übernehmen, fehlen Lohnsteuer und Sozialbeiträge. Selbst Bill Gates will gegensteuern. Welche Vorschläge derzeit im Raum stehen.</p></section>]]></content>
-        <published>2026-12-13T13:00:00.000Z</published>
     </entry>
 </feed>
