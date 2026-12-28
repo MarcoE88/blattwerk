@@ -12,7 +12,7 @@
 	<atom:link href="https://news.antiwar.com/feed/?paged=2" rel="self" type="application/rss+xml" />
 	<link>https://news.antiwar.com</link>
 	<description>Original and up-to-date news</description>
-	<lastBuildDate>Sun, 27 Dec 2026 18:12:12 +0000</lastBuildDate>
+	<lastBuildDate>Sun, 27 Dec 2026 18:18:53 +0000</lastBuildDate>
 	<language>en-US</language>
 	<sy:updatePeriod>
 	hourly	</sy:updatePeriod>
@@ -20,6 +20,26 @@
 	1	</sy:updateFrequency>
 	<generator>https://wordpress.org/?v=7.2</generator>
 <site xmlns="com-wordpress:feed-additions:1">63342337</site>	<item>
+		<title>Water Supply for 15,000 Syrians Disabled in Israeli Artillery Strikes</title>
+		<link>https://news.antiwar.com/2026/12/27/water-supply-for-15000-syrians-disabled-in-israeli-artillery-strikes/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=water-supply-for-15000-syrians-disabled-in-israeli-artillery-strikes</link>
+					<comments>https://news.antiwar.com/2026/12/27/water-supply-for-15000-syrians-disabled-in-israeli-artillery-strikes/#comments</comments>
+		
+		<dc:creator><![CDATA[Jason Ditz]]></dc:creator>
+		<pubDate>Sun, 27 Dec 2026 18:18:53 +0000</pubDate>
+				<category><![CDATA[News]]></category>
+		<category><![CDATA[Israel]]></category>
+		<category><![CDATA[Quneitra]]></category>
+		<category><![CDATA[Syria]]></category>
+		<guid isPermaLink="false">https://news.antiwar.com/?p=178186</guid>
+
+					<description><![CDATA[A flurry of Israeli artillery strikes against Syria’s Quneitra Governorate has knocked out the electricity for at least three villages and also knocked out the Asbah water pumping station, cutting off the water supply for at least 15,000 Syrians. Israeli gunfire is preventing Syrian maintenance crews from reaching the effected areas. Israel has similarly advanced [&#8230;]]]></description>
+		
+					<wfw:commentRss>https://news.antiwar.com/2026/12/27/water-supply-for-15000-syrians-disabled-in-israeli-artillery-strikes/feed/</wfw:commentRss>
+			<slash:comments>2</slash:comments>
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">178186</post-id>	</item>
+		<item>
 		<title>Israeli Forces Kill 27 Palestinians in Gaza Over Five Days</title>
 		<link>https://news.antiwar.com/2026/12/27/israeli-forces-kill-27-palestinians-in-gaza-over-five-days/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=israeli-forces-kill-27-palestinians-in-gaza-over-five-days</link>
 					<comments>https://news.antiwar.com/2026/12/27/israeli-forces-kill-27-palestinians-in-gaza-over-five-days/#comments</comments>
@@ -34,7 +54,7 @@
 					<description><![CDATA[At least 27 Palestinians have died in Gaza over the past five days as a result of Israeli attacks, according to numbers from Gaza&#8217;s Health Ministry, as the Israeli military has continued its constant violations of the US-backed ceasefire deal following the December 22 meeting between President Trump and Israel&#8217;s new prime minister, Gadi Eisenkot. [&#8230;]]]></description>
 		
 					<wfw:commentRss>https://news.antiwar.com/2026/12/27/israeli-forces-kill-27-palestinians-in-gaza-over-five-days/feed/</wfw:commentRss>
-			<slash:comments>3</slash:comments>
+			<slash:comments>4</slash:comments>
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">178185</post-id>	</item>
@@ -73,7 +93,7 @@
 					<description><![CDATA[Speaking to reporters alongside Israeli Prime Minister Gadi Eisenkot at the Mar-a-Lago resort in Florida on Tuesday, President Trump signaled that he would support a new Israeli military offensive in Gaza, saying the issue of Hamas was &#8220;up to the prime minister.&#8221; The US president was asked about comments from Israeli Defense Minister Avigdor Lieberman, [&#8230;]]]></description>
 		
 					<wfw:commentRss>https://news.antiwar.com/2026/12/22/after-meeting-eisenkot-trump-signals-support-for-expanded-israeli-military-operations-in-gaza/feed/</wfw:commentRss>
-			<slash:comments>270</slash:comments>
+			<slash:comments>271</slash:comments>
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">178172</post-id>	</item>
@@ -192,24 +212,5 @@
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">178143</post-id>	</item>
-		<item>
-		<title>Iran&#8217;s IRGC Launches New Attack on US Base in Kuwait</title>
-		<link>https://news.antiwar.com/2026/12/21/irans-irgc-launches-new-attack-on-us-base-in-kuwait/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=irans-irgc-launches-new-attack-on-us-base-in-kuwait</link>
-					<comments>https://news.antiwar.com/2026/12/21/irans-irgc-launches-new-attack-on-us-base-in-kuwait/#comments</comments>
-		
-		<dc:creator><![CDATA[Dave DeCamp]]></dc:creator>
-		<pubDate>Tue, 22 Dec 2026 01:02:34 +0000</pubDate>
-				<category><![CDATA[News]]></category>
-		<category><![CDATA[Iran]]></category>
-		<category><![CDATA[Kuwait]]></category>
-		<guid isPermaLink="false">https://news.antiwar.com/?p=178133</guid>
-
-					<description><![CDATA[Iran&#8217;s Islamic Revolutionary Guard Corps (IRGC) announced early Tuesday that its forces launched a missile attack targeting a US Patriot missile defense system at the Ali Al Salem Air Base in Kuwait. The IRGC said that the strike was launched in response to a US violation of Iranian airspace and an &#8220;unsuccessful&#8221; US attack near [&#8230;]]]></description>
-		
-					<wfw:commentRss>https://news.antiwar.com/2026/12/21/irans-irgc-launches-new-attack-on-us-base-in-kuwait/feed/</wfw:commentRss>
-			<slash:comments>2</slash:comments>
-		
-		
-		<post-id xmlns="com-wordpress:feed-additions:1">178133</post-id>	</item>
 	</channel>
 </rss>

@@ -20,6 +20,25 @@
 	1	</sy:updateFrequency>
 	<generator>https://wordpress.org/?v=7.2</generator>
 <site xmlns="com-wordpress:feed-additions:1">63342337</site>	<item>
+		<title>Iran&#8217;s IRGC Launches New Attack on US Base in Kuwait</title>
+		<link>https://news.antiwar.com/2026/12/21/irans-irgc-launches-new-attack-on-us-base-in-kuwait/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=irans-irgc-launches-new-attack-on-us-base-in-kuwait</link>
+					<comments>https://news.antiwar.com/2026/12/21/irans-irgc-launches-new-attack-on-us-base-in-kuwait/#comments</comments>
+		
+		<dc:creator><![CDATA[Dave DeCamp]]></dc:creator>
+		<pubDate>Tue, 22 Dec 2026 01:02:34 +0000</pubDate>
+				<category><![CDATA[News]]></category>
+		<category><![CDATA[Iran]]></category>
+		<category><![CDATA[Kuwait]]></category>
+		<guid isPermaLink="false">https://news.antiwar.com/?p=178133</guid>
+
+					<description><![CDATA[Iran&#8217;s Islamic Revolutionary Guard Corps (IRGC) announced early Tuesday that its forces launched a missile attack targeting a US Patriot missile defense system at the Ali Al Salem Air Base in Kuwait. The IRGC said that the strike was launched in response to a US violation of Iranian airspace and an &#8220;unsuccessful&#8221; US attack near [&#8230;]]]></description>
+		
+					<wfw:commentRss>https://news.antiwar.com/2026/12/21/irans-irgc-launches-new-attack-on-us-base-in-kuwait/feed/</wfw:commentRss>
+			<slash:comments>2</slash:comments>
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">178133</post-id>	</item>
+		<item>
 		<title>Report: Trump&#8217;s &#8216;Board of Peace&#8217; Backs Israel&#8217;s Continued Strikes in Gaza</title>
 		<link>https://news.antiwar.com/2026/12/21/report-trumps-board-of-peace-backs-israels-continued-strikes-in-gaza/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=report-trumps-board-of-peace-backs-israels-continued-strikes-in-gaza</link>
 					<comments>https://news.antiwar.com/2026/12/21/report-trumps-board-of-peace-backs-israels-continued-strikes-in-gaza/#comments</comments>
@@ -190,22 +209,5 @@
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">178094</post-id>	</item>
-		<item>
-		<title>Two People Killed in Suspected Assassination in Iran</title>
-		<link>https://news.antiwar.com/2026/12/20/two-people-killed-in-suspected-assassination-in-iran/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=two-people-killed-in-suspected-assassination-in-iran</link>
-					<comments>https://news.antiwar.com/2026/12/20/two-people-killed-in-suspected-assassination-in-iran/#comments</comments>
-		
-		<dc:creator><![CDATA[Dave DeCamp]]></dc:creator>
-		<pubDate>Sun, 20 Dec 2026 22:03:02 +0000</pubDate>
-				<category><![CDATA[News]]></category>
-		<guid isPermaLink="false">https://news.antiwar.com/?p=178089</guid>
-
-					<description><![CDATA[Iranian media reported on Sunday that at least two people were killed in a car bombing in Malard County in Iran&#8217;s central Tehran province, an attack that&#8217;s been described as a &#8220;targeted assassination.&#8221; At least one of the victims was described by Iranian media as some sort of technology specialist. PressTV said the blast killed [&#8230;]]]></description>
-		
-					<wfw:commentRss>https://news.antiwar.com/2026/12/20/two-people-killed-in-suspected-assassination-in-iran/feed/</wfw:commentRss>
-			<slash:comments>19</slash:comments>
-		
-		
-		<post-id xmlns="com-wordpress:feed-additions:1">178089</post-id>	</item>
 	</channel>
 </rss>
