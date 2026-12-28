@@ -12,7 +12,7 @@
 	<atom:link href="https://news.antiwar.com/feed/?paged=3" rel="self" type="application/rss+xml" />
 	<link>https://news.antiwar.com</link>
 	<description>Original and up-to-date news</description>
-	<lastBuildDate>Tue, 22 Dec 2026 02:28:05 +0000</lastBuildDate>
+	<lastBuildDate>Tue, 22 Dec 2026 18:04:05 +0000</lastBuildDate>
 	<language>en-US</language>
 	<sy:updatePeriod>
 	hourly	</sy:updatePeriod>
@@ -20,6 +20,25 @@
 	1	</sy:updateFrequency>
 	<generator>https://wordpress.org/?v=7.2</generator>
 <site xmlns="com-wordpress:feed-additions:1">63342337</site>	<item>
+		<title>Iran Vows &#8216;Painful Revenge&#8217; for Assassinations After US Drone Strike Kills Three Iranians in Iraq</title>
+		<link>https://news.antiwar.com/2026/12/22/iran-vows-painful-revenge-for-assassinations-after-us-drone-strike-kills-three-iranians-in-iraq/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=iran-vows-painful-revenge-for-assassinations-after-us-drone-strike-kills-three-iranians-in-iraq</link>
+					<comments>https://news.antiwar.com/2026/12/22/iran-vows-painful-revenge-for-assassinations-after-us-drone-strike-kills-three-iranians-in-iraq/#comments</comments>
+		
+		<dc:creator><![CDATA[Dave DeCamp]]></dc:creator>
+		<pubDate>Tue, 22 Dec 2026 18:03:56 +0000</pubDate>
+				<category><![CDATA[News]]></category>
+		<category><![CDATA[Iran]]></category>
+		<category><![CDATA[Iraq]]></category>
+		<guid isPermaLink="false">https://news.antiwar.com/?p=178143</guid>
+
+					<description><![CDATA[Mohsen Rezaei, the head of Iran&#8217;s Supreme National Security Council, vowed on Tuesday that there would be &#8220;painful revenge&#8221; for recent &#8220;assassinations,&#8221; a warning that comes a day after a US drone strike in Iraq killed three Iranians and an Iraqi militia commander. &#8220;The enemies of the great Iranian nation, who have suffered a crushing [&#8230;]]]></description>
+		
+					<wfw:commentRss>https://news.antiwar.com/2026/12/22/iran-vows-painful-revenge-for-assassinations-after-us-drone-strike-kills-three-iranians-in-iraq/feed/</wfw:commentRss>
+			<slash:comments>63</slash:comments>
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">178143</post-id>	</item>
+		<item>
 		<title>Iran&#8217;s IRGC Launches New Attack on US Base in Kuwait</title>
 		<link>https://news.antiwar.com/2026/12/21/irans-irgc-launches-new-attack-on-us-base-in-kuwait/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=irans-irgc-launches-new-attack-on-us-base-in-kuwait</link>
 					<comments>https://news.antiwar.com/2026/12/21/irans-irgc-launches-new-attack-on-us-base-in-kuwait/#comments</comments>
@@ -190,24 +209,5 @@
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">178097</post-id>	</item>
-		<item>
-		<title>Senate Passes FISA Section 702 Extension, Fails To Advance NDAA</title>
-		<link>https://news.antiwar.com/2026/12/20/senate-passes-fisa-section-702-extension-fails-to-advance-ndaa/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=senate-passes-fisa-section-702-extension-fails-to-advance-ndaa</link>
-					<comments>https://news.antiwar.com/2026/12/20/senate-passes-fisa-section-702-extension-fails-to-advance-ndaa/#comments</comments>
-		
-		<dc:creator><![CDATA[Dave DeCamp]]></dc:creator>
-		<pubDate>Sun, 20 Dec 2026 23:47:37 +0000</pubDate>
-				<category><![CDATA[News]]></category>
-		<category><![CDATA[ndaa]]></category>
-		<category><![CDATA[Section 702]]></category>
-		<guid isPermaLink="false">https://news.antiwar.com/?p=178094</guid>
-
-					<description><![CDATA[Early Sunday morning, the Senate voted to extend Section 702 of the Foreign Intelligence Surveillance Act (FISA) and failed to advance the 2027 National Defense Authorization Act (NDAA) before adjourning for its holiday recess. The extension of Section 702 of FISA, which gives the federal government the power to conduct warrantless surveillance of Americans, previously [&#8230;]]]></description>
-		
-					<wfw:commentRss>https://news.antiwar.com/2026/12/20/senate-passes-fisa-section-702-extension-fails-to-advance-ndaa/feed/</wfw:commentRss>
-			<slash:comments>4</slash:comments>
-		
-		
-		<post-id xmlns="com-wordpress:feed-additions:1">178094</post-id>	</item>
 	</channel>
 </rss>
