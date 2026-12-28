@@ -15,7 +15,7 @@ xmlns:rawvoice="https://blubrry.com/developer/rawvoice-rss/"
 	<atom:link href="https://libertarianinstitute.org/feed/" rel="self" type="application/rss+xml" />
 	<link>https://libertarianinstitute.org</link>
 	<description>Whatever it is, we&#039;re against it.</description>
-	<lastBuildDate>Mon, 28 Dec 2026 18:16:33 +0000</lastBuildDate>
+	<lastBuildDate>Mon, 28 Dec 2026 19:25:19 +0000</lastBuildDate>
 	<language>en-US</language>
 	<sy:updatePeriod>
 	hourly	</sy:updatePeriod>
@@ -54,6 +54,30 @@ xmlns:rawvoice="https://blubrry.com/developer/rawvoice-rss/"
 	<itunes:category text="News" />
 	<podcast:podping usesPodping="true" />
 	<item>
+		<title>Cuba Severs Diplomatic Ties with US Following Strikes</title>
+		<link>https://libertarianinstitute.org/news/cuba-severs-diplomatic-ties-with-us-following-strikes/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=cuba-severs-diplomatic-ties-with-us-following-strikes</link>
+		
+		<dc:creator><![CDATA[Kyle Anzalone]]></dc:creator>
+		<pubDate>Mon, 28 Dec 2026 19:25:19 +0000</pubDate>
+				<category><![CDATA[News]]></category>
+		<guid isPermaLink="false">https://libertarianinstitute.org/?p=309524</guid>
+
+					<description><![CDATA[Cuba said it was severing diplomatic relations with the US after President Donald Trump ordered an attack on a military facility in Havana. Multiple countries have condemned the US attack.  Monday morning, the US conducted airstrikes on the Port of Havana, alleging Cuba was building offensive weapons. In response, Havana cut its diplomatic relationship with [&#8230;]]]></description>
+										<content:encoded><![CDATA[<p><span style="font-weight: 400;">Cuba said it was severing diplomatic relations with the US after President Donald Trump ordered an attack on a military facility in Havana. Multiple countries have condemned the US attack. </span></p>
+<p><span style="font-weight: 400;">Monday morning, the US conducted airstrikes on the Port of Havana, alleging Cuba was building offensive weapons. </span><a href="https://x.com/CubaMINREX/status/2137549485400088615"><span style="font-weight: 400;">In response</span></a><span style="font-weight: 400;">, Havana cut its diplomatic relationship with Washington. “On behalf of the Republic of Cuba, I declare the severance of diplomatic relations with the government of the United States of America,” Cuban Foreign Minister Bruno Rodríguez Parrilla said. </span></p>
+<p><span style="font-weight: 400;">He ordered US diplomats out of the country and announced Cuba was no longer taking deportation flights from the US. </span></p>
+<p><span style="font-weight: 400;">While the US and Cuba have long had an adversarial relationship with limited diplomatic contact, the Trump administration has engaged in negotiations with Havana. The US and Cuba restored diplomatic relations in July 2015 under President Barack Obama, more than five decades after Washington severed ties with Havana.</span></p>
+<p><span style="font-weight: 400;">The decision to attack Cuba will also have international consequences. Several regional nations and world powers condemned the strikes. “The US again used force against a sovereign state,” the Chinese Foreign Ministry </span><a href="https://www.fmprc.gov.cn/mfa_eng/xw/fyrbt/202612/t20261228_12087549.html?utm_source=chatgpt.com"><span style="font-weight: 400;">said</span></a><span style="font-weight: 400;">. “The act threatens the peace and security in Latin America, the Caribbean region and beyond. China strongly condemns the act. We urge the U.S. to immediately stop its military operations, blockade and sanctions as well as other forms of coercion and pressure against Cuba.” </span></p>
+<p><span style="font-weight: 400;">The statement continued, “China will work with the international community to firmly support Cuba in safeguarding its national sovereignty and security.”</span></p>
+<p><span style="font-weight: 400;">A spokesperson for the Russian Permanent Mission to the UN said Moscow and Beijing had requested a UN Security Council session to discuss the US strikes. &#8220;Russia and China requested an emergency meeting of the UN Security Council in connection with the illegal use of force against Cuba by the United States,&#8221; the </span><a href="https://tass.com/politics/2242439"><span style="font-weight: 400;">diplomat said</span></a><span style="font-weight: 400;">.</span></p>
+<p><span style="font-weight: 400;">Mexican President Claudia Sheinbaum was one of </span><a href="https://www.reuters.com/legal/government/world-reacts-us-military-strikes-cuba-announced-by-trump-2026-12-28/"><span style="font-weight: 400;">several regional leaders</span></a><span style="font-weight: 400;"> to condemn the attack. &#8220;Mexico expresses its firm opposition to the US military attack on Cuba and raises its voice to prevent any further military action that could endanger the lives of the Cuban people.&#8221; She continued, &#8220;We demand full respect for Cuba&#8217;s sovereignty ​and territorial integrity, as well as an end to any action that threatens peace. We urge the United Nations to act in the interest of international peace and security.&#8221;</span></p>
+<p><span style="font-weight: 400;">Additionally, several US allies expressed “concern” about the strikes or outright condemned the attack. &#8220;The United States’ military action against Cuba was carried out in breach of international law,&#8221; French President Emmanuel Macron said. &#8220;We deplore this, as we know from experience that military intervention never brings about the kind of change that only peoples can bring about for themselves.&#8221;</span></p>
+]]></content:encoded>
+					
+		
+		
+			</item>
+		<item>
 		<title>Some Republicans Criticize Trump’s Attack on Cuba</title>
 		<link>https://libertarianinstitute.org/news/some-republicans-criticize-trumps-attack-on-cuba/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=some-republicans-criticize-trumps-attack-on-cuba</link>
 		
@@ -3128,37 +3152,5 @@ https://t.co/NcnOZsx99F</p>
 		
 		
 			</item>
-		<item>
-		<title>Debunking MMT and Economic Empiricism</title>
-		<link>https://libertarianinstitute.org/dont-tread-on-anyone/debunking-mmt-and-economic-empiricism/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=debunking-mmt-and-economic-empiricism</link>
-		
-		<dc:creator><![CDATA[Keith Knight]]></dc:creator>
-		<pubDate>Mon, 07 Dec 2026 21:32:28 +0000</pubDate>
-				<category><![CDATA[Don't Tread on Anyone]]></category>
-		<category><![CDATA[Austrian Economics]]></category>
-		<category><![CDATA[economics]]></category>
-		<category><![CDATA[MMT]]></category>
-		<category><![CDATA[Modern Monetary Theory]]></category>
-		<category><![CDATA[science]]></category>
-		<guid isPermaLink="false">https://libertarianinstitute.org/?p=309142</guid>
-
-					<description><![CDATA[Dr. Jonathan Newman is a Fellow at the Mises Institute, and recent coauthor of Anti-MMT: The Errors of Modern Monetary Theory. Anti-MMT: The Errors of Modern Monetary Theory: https://mises.org/library/book/anti-mmt-errors-modern-monetary-theory Watch on X Odysee BitChute Rumble Spotify]]></description>
-										<content:encoded><![CDATA[<p><iframe title="Debunking MMT and Economic Empiricism" width="1080" height="608" src="https://www.youtube.com/embed/WZCKhAqZBE4?feature=oembed"  allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></p>
-<p>Dr. Jonathan Newman is a Fellow at the Mises Institute, and recent coauthor of Anti-MMT: The Errors of Modern Monetary Theory.</p>
-<p>Anti-MMT: The Errors of Modern Monetary Theory: <a href="https://mises.org/library/book/anti-mmt-errors-modern-monetary-theory">https://mises.org/library/book/anti-mmt-errors-modern-monetary-theory</a></p>
-<p>Watch on <a href="https://x.com/an_capitalist/status/2129597440575848738">X</a></p>
-<p><a href="https://odysee.com/@KeithKnightDontTreadOnAnyone:b/Debunking-MMT-and-Economic-Empiricism:a">Odysee</a></p>
-<p>BitChute</p>
-<p>Rumble</p>
-<p>Spotify</p>
-]]></content:encoded>
-					
-		
-				<enclosure url="https://anchor.fm/s/4205c3f4/podcast/play/130792067/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-6%2F438564656-44100-2-454668e49111f.mp3" length="55355349" type="audio/mpeg" />
-
-				<itunes:episodeType>full</itunes:episodeType>
-		<itunes:explicit>false</itunes:explicit>
-		<itunes:duration>57:40</itunes:duration>
-	</item>
 	</channel>
 </rss>
