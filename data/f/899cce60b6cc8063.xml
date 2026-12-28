@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>urn:uuid:5b5c8d6d-a32f-4621-8f96-5caa114f82f7</id>
     <title>Telepolis</title>
-    <updated>2026-12-28T15:00:00.000Z</updated>
+    <updated>2026-12-28T16:40:00.000Z</updated>
     <generator>Heise - Content</generator>
     <author>
         <name>Telepolis</name>
@@ -10,6 +10,15 @@
     </author>
     <link rel="alternate" href="https://www.telepolis.de/feed.xml"/>
     <rights>Copyright (c) Heise Medien</rights>
+    <entry>
+        <title type="html"><![CDATA[Krankenhausreform: Durch die Prüfung gefallen und trotzdem dabei]]></title>
+        <id>urn:bid:5225626</id>
+        <link href="https://www.telepolis.de/article/Krankenhausreform-Durch-die-Pruefung-gefallen-und-trotzdem-dabei-11572678.html"/>
+        <updated>2026-12-28T16:40:00.000Z</updated>
+        <summary type="html"><![CDATA[Eine Klinik verfehlt die Qualitätsvorgaben und macht womöglich trotzdem weiter. Wie häufig das passiert, erfasst der Bund nicht gesondert.]]></summary>
+        <content type="html"><![CDATA[<section><a href="https://www.telepolis.de/article/Krankenhausreform-Durch-die-Pruefung-gefallen-und-trotzdem-dabei-11572678.html"><img src="https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/2/5/6/2/6/shutterstock_502044892-4d56e966fa7d699a.jpeg?height=300&amp;org_if_sml=1&amp;q=75" alt="Ärzte im Krankenhaus"/></a><p>Eine Klinik verfehlt die Qualitätsvorgaben und macht womöglich trotzdem weiter. Wie häufig das passiert, erfasst der Bund nicht gesondert.</p></section>]]></content>
+        <published>2026-12-28T16:40:00.000Z</published>
+    </entry>
     <entry>
         <title type="html"><![CDATA[Raumfahrt 2026: Eingefangene Raketen, Proben von Asteroiden und ein Verlust]]></title>
         <id>urn:bid:5225400</id>
@@ -900,14 +909,5 @@
         <summary type="html"><![CDATA[Wir können alles sehen: Der alte Rivale bringt Faber aus der Ruhe. Das wäre ein gutes Duell, würde der Dortmunder „Tatort“ daraus kein Lustspiel machen.]]></summary>
         <content type="html"><![CDATA[<section><a href="https://www.telepolis.de/article/Tatort-aus-Dortmund-Kossik-ist-zurueck-die-Krise-bleibt-11559107.html"><img src="https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/1/8/8/1/0/Master_Suchsland-a540ae6d6eade726.jpeg?height=300&amp;org_if_sml=1&amp;q=75" alt="Filmbild"/></a><p>Wir können alles sehen: Der alte Rivale bringt Faber aus der Ruhe. Das wäre ein gutes Duell, würde der Dortmunder „Tatort“ daraus kein Lustspiel machen.</p></section>]]></content>
         <published>2026-12-14T08:15:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Wehrpflicht-Debatte: Wer arm ist, kann schwerer Nein zur Bundeswehr sagen]]></title>
-        <id>urn:bid:5217947</id>
-        <link href="https://www.telepolis.de/article/Wehrpflicht-Debatte-Wer-arm-ist-kann-schwerer-Nein-zur-Bundeswehr-sagen-11557401.html"/>
-        <updated>2026-12-14T07:00:00.000Z</updated>
-        <summary type="html"><![CDATA[Der frühere BSW-Politiker Juri Kilian unterstützt Kasseler Schulstreiks gegen die Wehrpflicht. Seine These: Wer wenig Geld hat, landet eher beim Militär.]]></summary>
-        <content type="html"><![CDATA[<section><a href="https://www.telepolis.de/article/Wehrpflicht-Debatte-Wer-arm-ist-kann-schwerer-Nein-zur-Bundeswehr-sagen-11557401.html"><img src="https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/1/7/9/4/7/Bundeswehr-jugend_1-7da5fd629898193c.jpeg?height=300&amp;org_if_sml=1&amp;q=75" alt="Jugendlicher auf einer Münze wird von Bundeswehrhelm geschluckt. Jugendlicher auf Münzstapel nicht"/></a><p>Der frühere BSW-Politiker Juri Kilian unterstützt Kasseler Schulstreiks gegen die Wehrpflicht. Seine These: Wer wenig Geld hat, landet eher beim Militär.</p></section>]]></content>
-        <published>2026-12-14T07:00:00.000Z</published>
     </entry>
 </feed>
