@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>urn:uuid:5b5c8d6d-a32f-4621-8f96-5caa114f82f7</id>
     <title>Telepolis</title>
-    <updated>2026-12-27T15:00:00.000Z</updated>
+    <updated>2026-12-28T07:00:00.000Z</updated>
     <generator>Heise - Content</generator>
     <author>
         <name>Telepolis</name>
@@ -10,6 +10,15 @@
     </author>
     <link rel="alternate" href="https://www.telepolis.de/feed.xml"/>
     <rights>Copyright (c) Heise Medien</rights>
+    <entry>
+        <title type="html"><![CDATA[Entrechtet und übersehen: Obdachlosigkeit im Winter]]></title>
+        <id>urn:bid:5219882</id>
+        <link href="https://www.telepolis.de/article/Entrechtet-und-uebersehen-Obdachlosigkeit-im-Winter-11561261.html"/>
+        <updated>2026-12-28T07:00:00.000Z</updated>
+        <summary type="html"><![CDATA[Wer im Winter auf der Straße lebt, riskiert sein Leben. Doch statt Schutz droht manchen EU-Bürgern der Verlust des Aufenthaltsrechts.]]></summary>
+        <content type="html"><![CDATA[<section><a href="https://www.telepolis.de/article/Entrechtet-und-uebersehen-Obdachlosigkeit-im-Winter-11561261.html"><img src="https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/1/9/8/8/2/shutterstock_2612009249_ausschnitt-b473d6001187a0b9.jpeg?height=300&amp;org_if_sml=1&amp;q=75" alt="Ein Mann mit einer Suppe in der Hand"/></a><p>Wer im Winter auf der Straße lebt, riskiert sein Leben. Doch statt Schutz droht manchen EU-Bürgern der Verlust des Aufenthaltsrechts.</p></section>]]></content>
+        <published>2026-12-28T07:00:00.000Z</published>
+    </entry>
     <entry>
         <title type="html"><![CDATA[Wie das Smartphone Viellesern beim Lesen hilft]]></title>
         <id>urn:bid:5225365</id>
@@ -900,14 +909,5 @@
         <summary type="html"><![CDATA[Die Doku von Nathan Fielder und Lance Oppenheim über die Theranos-Gründerin ist ein Kinohit. Und sie löst Streit darüber aus, was man da sieht. Ein Essay.]]></summary>
         <content type="html"><![CDATA[<section><a href="https://www.telepolis.de/article/You-Can-See-Everything-Elizabeth-Holmes-schaut-zurueck-11558681.html"><img src="https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/1/8/5/9/6/Master_Raewel1-ae7ebb9309e9eab8.jpeg?height=300&amp;org_if_sml=1&amp;q=75" alt="Filmbild: Großaufnahme Holmes"/></a><p>Die Doku von Nathan Fielder und Lance Oppenheim über die Theranos-Gründerin ist ein Kinohit. Und sie löst Streit darüber aus, was man da sieht. Ein Essay.</p></section>]]></content>
         <published>2026-12-13T11:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Digitaler Staat unter Beschuss – das Eingeständnis der eigenen Hilflosigkeit]]></title>
-        <id>urn:bid:5217041</id>
-        <link href="https://www.telepolis.de/article/Digitaler-Staat-unter-Beschuss-das-Eingestaendnis-der-eigenen-Hilflosigkeit-11555612.html"/>
-        <updated>2026-12-13T09:00:00.000Z</updated>
-        <summary type="html"><![CDATA[Seit über sechs Tagen sind Hacker im griechischen Staatssystem aktiv. Die Regierung beschwichtigt, die Experten warnen. Was haben die Hacker bereits erbeutet?]]></summary>
-        <content type="html"><![CDATA[<section><a href="https://www.telepolis.de/article/Digitaler-Staat-unter-Beschuss-das-Eingestaendnis-der-eigenen-Hilflosigkeit-11555612.html"><img src="https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/1/7/0/4/1/griechenland-pacman-01-279df0503a13030f.gif?height=300&amp;org_if_sml=1&amp;q=75" alt="Pacman auf griechischer Flagge"/></a><p>Seit über sechs Tagen sind Hacker im griechischen Staatssystem aktiv. Die Regierung beschwichtigt, die Experten warnen. Was haben die Hacker bereits erbeutet?</p></section>]]></content>
-        <published>2026-12-13T09:00:00.000Z</published>
     </entry>
 </feed>
