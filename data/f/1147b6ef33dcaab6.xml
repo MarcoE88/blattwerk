@@ -12,7 +12,7 @@
 	<atom:link href="https://news.antiwar.com/feed/?paged=2" rel="self" type="application/rss+xml" />
 	<link>https://news.antiwar.com</link>
 	<description>Original and up-to-date news</description>
-	<lastBuildDate>Tue, 22 Dec 2026 18:47:24 +0000</lastBuildDate>
+	<lastBuildDate>Tue, 22 Dec 2026 19:20:55 +0000</lastBuildDate>
 	<language>en-US</language>
 	<sy:updatePeriod>
 	hourly	</sy:updatePeriod>
@@ -20,6 +20,25 @@
 	1	</sy:updateFrequency>
 	<generator>https://wordpress.org/?v=7.2</generator>
 <site xmlns="com-wordpress:feed-additions:1">63342337</site>	<item>
+		<title>Saudi Strike on Yemen Displacement Camp Kills 19 Civilians, Including 12 Children: Health Ministry</title>
+		<link>https://news.antiwar.com/2026/12/22/saudi-strike-on-yemen-displacement-camp-kills-19-civilians-including-12-children-health-ministry/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=saudi-strike-on-yemen-displacement-camp-kills-19-civilians-including-12-children-health-ministry</link>
+					<comments>https://news.antiwar.com/2026/12/22/saudi-strike-on-yemen-displacement-camp-kills-19-civilians-including-12-children-health-ministry/#comments</comments>
+		
+		<dc:creator><![CDATA[Dave DeCamp]]></dc:creator>
+		<pubDate>Tue, 22 Dec 2026 19:20:21 +0000</pubDate>
+				<category><![CDATA[News]]></category>
+		<category><![CDATA[Saudi Arabia]]></category>
+		<category><![CDATA[Yemen]]></category>
+		<guid isPermaLink="false">https://news.antiwar.com/?p=178156</guid>
+
+					<description><![CDATA[The Sanaa-based Yemeni Health Ministry, part of the Ansar Allah-led Yemeni government, said on Tuesday that Saudi airstrikes hit the Ahfad Bilal displacement camp in the Bani al-Harith area outside the capital city of Sanaa, massacring a large number of civilians, including children. According to the Health Ministry&#8217;s latest numbers, the attack killed at least [&#8230;]]]></description>
+		
+					<wfw:commentRss>https://news.antiwar.com/2026/12/22/saudi-strike-on-yemen-displacement-camp-kills-19-civilians-including-12-children-health-ministry/feed/</wfw:commentRss>
+			<slash:comments>4</slash:comments>
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">178156</post-id>	</item>
+		<item>
 		<title>French President Macron Proposes New Post-UNIFIL Mission in Lebanon</title>
 		<link>https://news.antiwar.com/2026/12/22/french-president-macron-proposes-new-post-unifil-mission-in-lebanon/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=french-president-macron-proposes-new-post-unifil-mission-in-lebanon</link>
 					<comments>https://news.antiwar.com/2026/12/22/french-president-macron-proposes-new-post-unifil-mission-in-lebanon/#comments</comments>
@@ -192,24 +211,5 @@
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">178113</post-id>	</item>
-		<item>
-		<title>Israeli Strike on UNRWA Building in Gaza Kills Three, Including Five-Year-Old Boy</title>
-		<link>https://news.antiwar.com/2026/12/21/israeli-attacks-across-gaza-kill-seven-palestinians-including-a-five-year-old-boy/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=israeli-attacks-across-gaza-kill-seven-palestinians-including-a-five-year-old-boy</link>
-					<comments>https://news.antiwar.com/2026/12/21/israeli-attacks-across-gaza-kill-seven-palestinians-including-a-five-year-old-boy/#comments</comments>
-		
-		<dc:creator><![CDATA[Dave DeCamp]]></dc:creator>
-		<pubDate>Mon, 21 Dec 2026 17:22:41 +0000</pubDate>
-				<category><![CDATA[News]]></category>
-		<category><![CDATA[Gaza]]></category>
-		<category><![CDATA[Israel]]></category>
-		<guid isPermaLink="false">https://news.antiwar.com/?p=178110</guid>
-
-					<description><![CDATA[An Israeli strike on Monday hit a warehouse in Gaza City that belongs to the UN&#8217;s Palestinian relief agency, UNRWA, killing at least three people, including a five-year-old boy, as the Israeli military continues its constant violations of the US-backed ceasefire deal under Prime Minister Gadi Eisenkot. According to Reuters, Gaza&#8217;s Civil Defense said it [&#8230;]]]></description>
-		
-					<wfw:commentRss>https://news.antiwar.com/2026/12/21/israeli-attacks-across-gaza-kill-seven-palestinians-including-a-five-year-old-boy/feed/</wfw:commentRss>
-			<slash:comments>2</slash:comments>
-		
-		
-		<post-id xmlns="com-wordpress:feed-additions:1">178110</post-id>	</item>
 	</channel>
 </rss>
