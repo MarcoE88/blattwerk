@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>urn:uuid:5b5c8d6d-a32f-4621-8f96-5caa114f82f7</id>
     <title>Telepolis</title>
-    <updated>2026-12-28T11:00:00.000Z</updated>
+    <updated>2026-12-28T12:30:00.000Z</updated>
     <generator>Heise - Content</generator>
     <author>
         <name>Telepolis</name>
@@ -10,6 +10,15 @@
     </author>
     <link rel="alternate" href="https://www.telepolis.de/feed.xml"/>
     <rights>Copyright (c) Heise Medien</rights>
+    <entry>
+        <title type="html"><![CDATA[Angriff auf Kuba: Das Völkerrecht gilt auch für Demokratien]]></title>
+        <id>urn:bid:5225507</id>
+        <link href="https://www.telepolis.de/article/Angriff-auf-Kuba-Das-Voelkerrecht-gilt-auch-fuer-Demokratien-11572441.html"/>
+        <updated>2026-12-28T12:30:00.000Z</updated>
+        <summary type="html"><![CDATA[Trump lässt Havanna bombardieren, und mancher findet das sinnvoll. Berlin hatte die Maßstäbe schon vorher verschoben. Ein Kommentar.]]></summary>
+        <content type="html"><![CDATA[<section><a href="https://www.telepolis.de/article/Angriff-auf-Kuba-Das-Voelkerrecht-gilt-auch-fuer-Demokratien-11572441.html"><img src="https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/2/5/5/0/7/shutterstock_2776036333-59632097f1cd3dad.jpeg?height=300&amp;org_if_sml=1&amp;q=75" alt="Havanna, Kuba - 4. Mai 2026: Das pulsierende Herz der Innenstadt von Havanna, die einzigartige koloniale Architektur der Stadt und nationale Flaggen unter der hellen karibischen Sonne."/></a><p>Trump lässt Havanna bombardieren, und mancher findet das sinnvoll. Berlin hatte die Maßstäbe schon vorher verschoben. Ein Kommentar.</p></section>]]></content>
+        <published>2026-12-28T12:30:00.000Z</published>
+    </entry>
     <entry>
         <title type="html"><![CDATA[Öffentlich-rechtlicher Rundfunk: Das Los ist unbestechlich]]></title>
         <id>urn:bid:5224194</id>
@@ -900,14 +909,5 @@
         <summary type="html"><![CDATA[Ein monumentales Bauwerk aus ptolemäischer Zeit könnte Teil der Sema sein, der königlichen Grabanlage Alexanders des Großen. Ein Überblick.]]></summary>
         <content type="html"><![CDATA[<section><a href="https://www.telepolis.de/article/Haben-Archaeologen-Alexanders-Grab-gefunden-11552146.html"><img src="https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/1/5/2/7/3/Picture_at_the_Shallalat_garden-8e66359863bddbf9.jpeg?height=300&amp;org_if_sml=1&amp;q=75" alt="Ein trockener Garten mit Bäumen"/></a><p>Ein monumentales Bauwerk aus ptolemäischer Zeit könnte Teil der Sema sein, der königlichen Grabanlage Alexanders des Großen. Ein Überblick.</p></section>]]></content>
         <published>2026-12-13T23:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Miserable Abfangquoten von THAAD und Patriot – ein schlecht gehütetes Geheimnis]]></title>
-        <id>urn:bid:5214645</id>
-        <link href="https://www.telepolis.de/article/Miserable-Abfangquoten-von-THAAD-und-Patriot-ein-schlecht-gehuetetes-Geheimnis-11550914.html"/>
-        <updated>2026-12-13T15:00:00.000Z</updated>
-        <summary type="html"><![CDATA[Seit Jahrzehnten werden Leistungskennzahlen schöngeredet, um die sündhaft teuren Systeme weiterhin beschaffen zu können. Zeit für eine Kosten-Nutzen-Analyse.]]></summary>
-        <content type="html"><![CDATA[<section><a href="https://www.telepolis.de/article/Miserable-Abfangquoten-von-THAAD-und-Patriot-ein-schlecht-gehuetetes-Geheimnis-11550914.html"><img src="https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/1/4/6/4/5/Naeblys__cropped_-f0e4c13d98a394e8.jpeg?height=300&amp;org_if_sml=1&amp;q=75" alt="Lkw mit Raketenschächten"/></a><p>Seit Jahrzehnten werden Leistungskennzahlen schöngeredet, um die sündhaft teuren Systeme weiterhin beschaffen zu können. Zeit für eine Kosten-Nutzen-Analyse.</p></section>]]></content>
-        <published>2026-12-13T15:00:00.000Z</published>
     </entry>
 </feed>
