@@ -12,7 +12,7 @@
 	<atom:link href="https://news.antiwar.com/feed/" rel="self" type="application/rss+xml" />
 	<link>https://news.antiwar.com</link>
 	<description>Original and up-to-date news</description>
-	<lastBuildDate>Mon, 28 Dec 2026 17:44:38 +0000</lastBuildDate>
+	<lastBuildDate>Mon, 28 Dec 2026 18:35:38 +0000</lastBuildDate>
 	<language>en-US</language>
 	<sy:updatePeriod>
 	hourly	</sy:updatePeriod>
@@ -20,9 +20,47 @@
 	1	</sy:updateFrequency>
 	<generator>https://wordpress.org/?v=7.2</generator>
 <site xmlns="com-wordpress:feed-additions:1">63342337</site>	<item>
+		<title>Cuba Cuts Diplomatic Ties With US, Suspends Deportation Flights in Response to US Airstrikes</title>
+		<link>https://news.antiwar.com/2026/12/28/cuba-cuts-diplomatic-ties-with-us-suspends-deportation-flights-in-response-to-us-airstrikes/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=cuba-cuts-diplomatic-ties-with-us-suspends-deportation-flights-in-response-to-us-airstrikes</link>
+					<comments>https://news.antiwar.com/2026/12/28/cuba-cuts-diplomatic-ties-with-us-suspends-deportation-flights-in-response-to-us-airstrikes/#respond</comments>
+		
+		<dc:creator><![CDATA[Dave DeCamp]]></dc:creator>
+		<pubDate>Mon, 28 Dec 2026 18:30:14 +0000</pubDate>
+				<category><![CDATA[News]]></category>
+		<category><![CDATA[Cuba]]></category>
+		<guid isPermaLink="false">https://news.antiwar.com/?p=178218</guid>
+
+					<description><![CDATA[Cuban Foreign Minister Bruno Rodríguez Parrilla announced on Monday that Cuba was cutting diplomatic relations with the US and halting cooperation on deportations from the US in response to the US airstrikes against the country. &#8220;On behalf of the Republic of Cuba, I declare the severing of diplomatic relations with the United States of America. [&#8230;]]]></description>
+		
+					<wfw:commentRss>https://news.antiwar.com/2026/12/28/cuba-cuts-diplomatic-ties-with-us-suspends-deportation-flights-in-response-to-us-airstrikes/feed/</wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">178218</post-id>	</item>
+		<item>
+		<title>Israeli Troops Block Syria From Restoring Electricity to Quneitra Villages</title>
+		<link>https://news.antiwar.com/2026/12/28/israeli-troops-block-syria-from-restoring-electricity-to-quneitra-villages/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=israeli-troops-block-syria-from-restoring-electricity-to-quneitra-villages</link>
+					<comments>https://news.antiwar.com/2026/12/28/israeli-troops-block-syria-from-restoring-electricity-to-quneitra-villages/#respond</comments>
+		
+		<dc:creator><![CDATA[Jason Ditz]]></dc:creator>
+		<pubDate>Mon, 28 Dec 2026 18:05:43 +0000</pubDate>
+				<category><![CDATA[News]]></category>
+		<category><![CDATA[Israel]]></category>
+		<category><![CDATA[Quneitra]]></category>
+		<category><![CDATA[Syria]]></category>
+		<guid isPermaLink="false">https://news.antiwar.com/?p=178219</guid>
+
+					<description><![CDATA[Israeli artillery shelling against southwest Syria’s Quneitra Governorate knocked out power to multiple municipalities, and cut off drinking water to some 15,000 people. The infrastructure damage at the time was reported to have left three villages without power. That problem is substantially worse than that, however, with some 14 different localities in the area now [&#8230;]]]></description>
+		
+					<wfw:commentRss>https://news.antiwar.com/2026/12/28/israeli-troops-block-syria-from-restoring-electricity-to-quneitra-villages/feed/</wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">178219</post-id>	</item>
+		<item>
 		<title>Report Claims Syria Proposes Invading Lebanon to Fight Hezbollah</title>
 		<link>https://news.antiwar.com/2026/12/28/report-claims-syria-proposes-invading-lebanon-to-fight-hezbollah/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=report-claims-syria-proposes-invading-lebanon-to-fight-hezbollah</link>
-					<comments>https://news.antiwar.com/2026/12/28/report-claims-syria-proposes-invading-lebanon-to-fight-hezbollah/#respond</comments>
+					<comments>https://news.antiwar.com/2026/12/28/report-claims-syria-proposes-invading-lebanon-to-fight-hezbollah/#comments</comments>
 		
 		<dc:creator><![CDATA[Jason Ditz]]></dc:creator>
 		<pubDate>Mon, 28 Dec 2026 17:44:38 +0000</pubDate>
@@ -35,7 +73,7 @@
 					<description><![CDATA[It has yet to be confirmed by the Syrian government, but reports are emerging that they have floated a proposal to invade neighboring Lebanon with a goal of fighting Hezbollah. Previous such proposals were rejected by the Lebanese government. The proposal originated in the Jerusalem Post, and that would inevitably raise questions about whether it [&#8230;]]]></description>
 		
 					<wfw:commentRss>https://news.antiwar.com/2026/12/28/report-claims-syria-proposes-invading-lebanon-to-fight-hezbollah/feed/</wfw:commentRss>
-			<slash:comments>0</slash:comments>
+			<slash:comments>1</slash:comments>
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">178210</post-id>	</item>
@@ -53,7 +91,7 @@
 					<description><![CDATA[The US on Monday carried out airstrikes against Cuba, an attack President Trump launched without congressional authorization and without providing any real evidence that the country actually posed a threat to the US. Cuban President Miguel Díaz-Canel said that the US strikes hit a facility belonging to the business arm of Cuba&#8217;s Revolutionary Armed Forces. [&#8230;]]]></description>
 		
 					<wfw:commentRss>https://news.antiwar.com/2026/12/28/trump-bombs-cuba-admits-no-evidence-of-imminent-threat/feed/</wfw:commentRss>
-			<slash:comments>1</slash:comments>
+			<slash:comments>10</slash:comments>
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">178209</post-id>	</item>
@@ -90,7 +128,7 @@
 					<description><![CDATA[Russian President Vladimir Putin said on Sunday that he &#8220;trusts&#8221; President Trump and hopes the US leader feels the same way about him, comments that come after the first of three US-brokered holiday ceasefires. &#8220;We have a certain chemistry in our relationship. I trust President Trump, and I hope he trusts me too,&#8221; Putin said, [&#8230;]]]></description>
 		
 					<wfw:commentRss>https://news.antiwar.com/2026/12/27/putin-says-he-trusts-trump-after-first-us-brokered-holiday-ceasefire/feed/</wfw:commentRss>
-			<slash:comments>15</slash:comments>
+			<slash:comments>20</slash:comments>
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">178201</post-id>	</item>
@@ -133,7 +171,7 @@
 		<item>
 		<title>Water Supply for 15,000 Syrians Disabled in Israeli Artillery Strikes</title>
 		<link>https://news.antiwar.com/2026/12/27/water-supply-for-15000-syrians-disabled-in-israeli-artillery-strikes/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=water-supply-for-15000-syrians-disabled-in-israeli-artillery-strikes</link>
-					<comments>https://news.antiwar.com/2026/12/27/water-supply-for-15000-syrians-disabled-in-israeli-artillery-strikes/#respond</comments>
+					<comments>https://news.antiwar.com/2026/12/27/water-supply-for-15000-syrians-disabled-in-israeli-artillery-strikes/#comments</comments>
 		
 		<dc:creator><![CDATA[Jason Ditz]]></dc:creator>
 		<pubDate>Sun, 27 Dec 2026 18:18:53 +0000</pubDate>
@@ -146,7 +184,7 @@
 					<description><![CDATA[A flurry of Israeli artillery strikes against Syria’s Quneitra Governorate has knocked out the electricity for at least three villages and also knocked out the Asbah water pumping station, cutting off the water supply for at least 15,000 Syrians. Israeli gunfire is preventing Syrian maintenance crews from reaching the effected areas. Israel has similarly advanced [&#8230;]]]></description>
 		
 					<wfw:commentRss>https://news.antiwar.com/2026/12/27/water-supply-for-15000-syrians-disabled-in-israeli-artillery-strikes/feed/</wfw:commentRss>
-			<slash:comments>0</slash:comments>
+			<slash:comments>2</slash:comments>
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">178186</post-id>	</item>
@@ -169,44 +207,5 @@
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">178185</post-id>	</item>
-		<item>
-		<title>Israeli Strike Near Beirut Kills Hezbollah Military Chief of Staff</title>
-		<link>https://news.antiwar.com/2026/12/27/israeli-strike-near-beirut-kills-hezbollah-military-chief-of-staff/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=israeli-strike-near-beirut-kills-hezbollah-military-chief-of-staff</link>
-					<comments>https://news.antiwar.com/2026/12/27/israeli-strike-near-beirut-kills-hezbollah-military-chief-of-staff/#respond</comments>
-		
-		<dc:creator><![CDATA[Jason Ditz]]></dc:creator>
-		<pubDate>Sun, 27 Dec 2026 17:19:53 +0000</pubDate>
-				<category><![CDATA[News]]></category>
-		<category><![CDATA[Hezbollah]]></category>
-		<category><![CDATA[Israel]]></category>
-		<category><![CDATA[Lebanon]]></category>
-		<guid isPermaLink="false">https://news.antiwar.com/?p=178181</guid>
-
-					<description><![CDATA[An Israeli airstrike targeting an apartment complex in Dohat al-Hoss, just southeast of the Lebanese capital of Beirut, has left the Chief of Staff of Hezbollah’s military wing dead. Several other casualties are believed to have happened, though exact numbers are as yet unclear. The Chief of Staff,  Mohammad Ali Sharaf, was the target of [&#8230;]]]></description>
-		
-					<wfw:commentRss>https://news.antiwar.com/2026/12/27/israeli-strike-near-beirut-kills-hezbollah-military-chief-of-staff/feed/</wfw:commentRss>
-			<slash:comments>0</slash:comments>
-		
-		
-		<post-id xmlns="com-wordpress:feed-additions:1">178181</post-id>	</item>
-		<item>
-		<title>After Meeting Eisenkot, Trump Signals Support for Expanded Israeli Military Operations in Gaza</title>
-		<link>https://news.antiwar.com/2026/12/22/after-meeting-eisenkot-trump-signals-support-for-expanded-israeli-military-operations-in-gaza/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=after-meeting-eisenkot-trump-signals-support-for-expanded-israeli-military-operations-in-gaza</link>
-					<comments>https://news.antiwar.com/2026/12/22/after-meeting-eisenkot-trump-signals-support-for-expanded-israeli-military-operations-in-gaza/#comments</comments>
-		
-		<dc:creator><![CDATA[Dave DeCamp]]></dc:creator>
-		<pubDate>Wed, 23 Dec 2026 01:30:46 +0000</pubDate>
-				<category><![CDATA[News]]></category>
-		<category><![CDATA[Gaza]]></category>
-		<category><![CDATA[Israel]]></category>
-		<guid isPermaLink="false">https://news.antiwar.com/?p=178172</guid>
-
-					<description><![CDATA[Speaking to reporters alongside Israeli Prime Minister Gadi Eisenkot at the Mar-a-Lago resort in Florida on Tuesday, President Trump signaled that he would support a new Israeli military offensive in Gaza, saying the issue of Hamas was &#8220;up to the prime minister.&#8221; The US president was asked about comments from Israeli Defense Minister Avigdor Lieberman, [&#8230;]]]></description>
-		
-					<wfw:commentRss>https://news.antiwar.com/2026/12/22/after-meeting-eisenkot-trump-signals-support-for-expanded-israeli-military-operations-in-gaza/feed/</wfw:commentRss>
-			<slash:comments>265</slash:comments>
-		
-		
-		<post-id xmlns="com-wordpress:feed-additions:1">178172</post-id>	</item>
 	</channel>
 </rss>
