@@ -12,7 +12,7 @@
 	<atom:link href="https://original.antiwar.com/feed/" rel="self" type="application/rss+xml" />
 	<link>https://original.antiwar.com</link>
 	<description>Antiwar News and Opinions</description>
-	<lastBuildDate>Tue, 22 Dec 2026 18:09:13 +0000</lastBuildDate>
+	<lastBuildDate>Sun, 27 Dec 2026 15:24:41 +0000</lastBuildDate>
 	<language>en-US</language>
 	<sy:updatePeriod>
 	hourly	</sy:updatePeriod>
@@ -20,6 +20,23 @@
 	1	</sy:updateFrequency>
 	
 <site xmlns="com-wordpress:feed-additions:1">35639265</site>	<item>
+		<title>The United States Must Not Attack Cuba</title>
+		<link>https://original.antiwar.com/jeffrey_sachs/2026/12/27/the-united-states-must-not-attack-cuba/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=the-united-states-must-not-attack-cuba</link>
+					<comments>https://original.antiwar.com/jeffrey_sachs/2026/12/27/the-united-states-must-not-attack-cuba/#respond</comments>
+		
+		<dc:creator><![CDATA[Jeffrey D. Sachs]]></dc:creator>
+		<pubDate>Mon, 28 Dec 2026 00:00:39 +0000</pubDate>
+				<category><![CDATA[Uncategorized]]></category>
+		<guid isPermaLink="false">https://original.antiwar.com/?p=2012365543</guid>
+
+					<description><![CDATA[The United States is apparently moving closer to an attack on Cuba. On Monday, the US Southern Command confirmed that US forces have been conducting maritime and amphibious exercises in the Caribbean, including near the US naval base at Guantánamo Bay. Hundreds of Marines and special operations troops are being sent to the base for [&#8230;]]]></description>
+		
+					<wfw:commentRss>https://original.antiwar.com/jeffrey_sachs/2026/12/27/the-united-states-must-not-attack-cuba/feed/</wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">2012365543</post-id>	</item>
+		<item>
 		<title>Will Incoming Democrats Stand for Peace?</title>
 		<link>https://original.antiwar.com/doug-bandow/2026/12/22/will-incoming-democrats-stand-for-peace/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=will-incoming-democrats-stand-for-peace</link>
 					<comments>https://original.antiwar.com/doug-bandow/2026/12/22/will-incoming-democrats-stand-for-peace/#respond</comments>
@@ -172,22 +189,5 @@
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">2012365481</post-id>	</item>
-		<item>
-		<title>Congress&#8217; Christmastime Sneak Attack</title>
-		<link>https://original.antiwar.com/andrew-p-napolitano/2026/12/16/congress-christmastime-sneak-attack/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=congress-christmastime-sneak-attack</link>
-					<comments>https://original.antiwar.com/andrew-p-napolitano/2026/12/16/congress-christmastime-sneak-attack/#respond</comments>
-		
-		<dc:creator><![CDATA[Andrew P. Napolitano]]></dc:creator>
-		<pubDate>Thu, 17 Dec 2026 00:00:14 +0000</pubDate>
-				<category><![CDATA[Uncategorized]]></category>
-		<guid isPermaLink="false">https://original.antiwar.com/?p=2012365478</guid>
-
-					<description><![CDATA[&#8216;Twas the week before Christmas, and all through the Congress, shameless men and women were plotting to spy on the people whose privacy they had sworn to protect; and then attempting an end run around the Constitution, thus undermining the freedoms they promised to uphold. That is precisely what the federal government has been doing [&#8230;]]]></description>
-		
-					<wfw:commentRss>https://original.antiwar.com/andrew-p-napolitano/2026/12/16/congress-christmastime-sneak-attack/feed/</wfw:commentRss>
-			<slash:comments>0</slash:comments>
-		
-		
-		<post-id xmlns="com-wordpress:feed-additions:1">2012365478</post-id>	</item>
 	</channel>
 </rss>
