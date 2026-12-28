@@ -15,7 +15,7 @@ xmlns:rawvoice="https://blubrry.com/developer/rawvoice-rss/"
 	<atom:link href="https://libertarianinstitute.org/feed/" rel="self" type="application/rss+xml" />
 	<link>https://libertarianinstitute.org</link>
 	<description>Whatever it is, we&#039;re against it.</description>
-	<lastBuildDate>Mon, 28 Dec 2026 06:55:20 +0000</lastBuildDate>
+	<lastBuildDate>Mon, 28 Dec 2026 15:03:52 +0000</lastBuildDate>
 	<language>en-US</language>
 	<sy:updatePeriod>
 	hourly	</sy:updatePeriod>
@@ -54,6 +54,43 @@ xmlns:rawvoice="https://blubrry.com/developer/rawvoice-rss/"
 	<itunes:category text="News" />
 	<podcast:podping usesPodping="true" />
 	<item>
+		<title>Pentagon Expands Military Support for ICE Operations</title>
+		<link>https://libertarianinstitute.org/news/pentagon-expands-military-support-for-ice-operations/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=pentagon-expands-military-support-for-ice-operations</link>
+		
+		<dc:creator><![CDATA[Veronika Kyrylenko]]></dc:creator>
+		<pubDate>Mon, 28 Dec 2026 15:03:52 +0000</pubDate>
+				<category><![CDATA[News]]></category>
+		<guid isPermaLink="false">https://libertarianinstitute.org/?p=309518</guid>
+
+					<description><![CDATA[The Pentagon has authorized hundreds of hours of military flights to support President Donald Trump’s deportation campaign and approved the mobilization of up to 5,000 National Guard troops to assist Immigration and Customs Enforcement (ICE). Internal Pentagon memoranda obtained by the Associated Press reveal “a far closer relationship” between the military and federal immigration authorities [&#8230;]]]></description>
+										<content:encoded><![CDATA[<p>The Pentagon has authorized hundreds of hours of military flights to support President Donald Trump’s deportation campaign and approved the mobilization of up to 5,000 National Guard troops to assist Immigration and Customs Enforcement (ICE).</p>
+<p>Internal Pentagon memoranda obtained by the <a href="https://apnews.com/article/military-deportation-flights-dhs-immigrants-c482e9accbfaf6ea2a5d8adc23f3ce18">Associated Press</a> reveal “a far closer relationship” between the military and federal immigration authorities than previously known, the outlet reported Thursday.</p>
+<p>Under an agreement signed last week, the Department of War authorized nine military flights per week to transport immigrants, allocating 800 flight hours through September 2027.</p>
+<p>The Pentagon will cover the costs of up to six weekly domestic flights transporting immigrants and Department of Homeland Security (DHS) personnel. DHS will reimburse the military for international flights.</p>
+<p>According to <a href="https://www.humanrightsfirst.org/library/november-ice-flight-monitor-report-reveals-ongoing-cruelty-and-devastation-of-trump-administration-unlawful-deportation-campaign">Human Rights First</a>, military deportation flights resumed in June following a nine-month hiatus. By the end of November, military aircraft had conducted 73 deportation flights to Honduras alone.</p>
+<p>A separate September memorandum obtained by the AP authorized the mobilization of up to 5,000 National Guard troops to provide “administrative, clerical, logistical and processing support” at ICE detention and processing facilities.</p>
+<p>The agreement also committed the military to making 450 beds available for immigration detainees at the Guantanamo Bay naval base in Cuba.</p>
+<p>On December 18, however, US District Judge Sparkle Sooknanan <a href="https://www.aclu.org/press-releases/federal-judge-rules-trump-administration-must-stop-detaining-immigrants-at-guantanamo-bay">ruled</a> that the administration lacked statutory authority to operate an immigration detention facility outside the United States.</p>
+<p>While declining to comment on the leaked documents, the Pentagon reaffirmed its commitment to assisting federal immigration authorities as part of the administration’s “ongoing whole-of-government efforts to secure the Homeland.”</p>
+<p><strong>Militarizing Immigration Enforcement</strong></p>
+<p>A December 2025 <a href="https://www.warren.senate.gov/wp-content/uploads/media/doc/cost_report_on_diverting_military_resources_for_immigration_enforcement.pdf">congressional report</a> prepared by Democratic lawmakers estimated that the Pentagon had already dedicated more than $2 billion to immigration enforcement, including $420.9 million for detention operations and $40.3 million for military flights.</p>
+<p>The report warned that diverting military resources undermined military readiness and diminished the National Guard’s ability to respond to domestic emergencies.</p>
+<p>Far more troubling than the financial cost is the accelerating militarization of the federal law enforcement and the threat it poses to individual liberty.</p>
+<p>The Posse Comitatus Act of 1878 generally prohibits the use of federal armed forces to enforce domestic laws unless expressly authorized by Congress or the Constitution.</p>
+<p>The Trump administration has effectively circumvented some of those restrictions by designating stretches of the southern border as National Defense Areas, where unauthorized entry constitutes trespassing on military property.</p>
+<p>In an August 14 <a href="https://www.justice.gov/olc/media/1458026/dl">legal opinion</a>, the Justice Department concluded that military personnel could arrest suspected trespassers even immediately outside those designated areas without violating the Posse Comitatus Act.</p>
+<p>More fundamentally, while the Constitution expressly empowers Congress to establish a uniform rule of naturalization, it grants Washington no explicit general authority over immigration.</p>
+<p>The Kentucky Resolutions of 1798, originally drafted by Thomas Jefferson, <a href="https://en.wikisource.org/w/index.php?title=Kentucky_Resolutions_of_1798">maintained</a> that “alien friends are under the jurisdiction and protection of the laws of the state wherein they are,” invoking the Tenth Amendment’s reservation of undelegated powers to the states and the people.</p>
+<p>Washington has since assumed sweeping powers over immigration, with the Supreme Court’s blessing.</p>
+<p>Both DHS and ICE emerged from the massive expansion of the federal national-security apparatus following the September 11 attacks.</p>
+<p>A quarter-century later, Washington is reinforcing that apparatus with the personnel, infrastructure, and resources of the U.S. military, further eroding the distinction between national defense and domestic policing.</p>
+<p>&nbsp;</p>
+]]></content:encoded>
+					
+		
+		
+			</item>
+		<item>
 		<title>Jake Paul, again</title>
 		<link>https://libertarianinstitute.org/blog/jake-paul-again/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=jake-paul-again</link>
 		
@@ -3118,28 +3155,6 @@ https://t.co/NcnOZsx99F</p>
 <p><span style="font-weight: 400;">Fox News reporter Jennifer Griffin </span><a href="https://x.com/JenGriffinFNC/status/2129572380863602757"><span style="font-weight: 400;">reported</span></a><span style="font-weight: 400;"> the American warplanes were likely operating over the Strait of Hormuz, attempting to shoot down Iranian drones, which are frequently used to target American aircraft and vessels transiting the waterway. </span></p>
 <p><span style="font-weight: 400;">Griffin added that there was significant military activity in the Strait when the F-16 was shot down. Around the same time, Iran fired a cruise missile and targeted an American Reaper drone with an anti-aircraft missile. </span></p>
 <p><span style="font-weight: 400;">The downing of the F-16 was not the first friendly-fire event of the war. In March, three American F-15s were downed by Kuwaiti forces in another friendly-fire incident.</span></p>
-]]></content:encoded>
-					
-		
-		
-			</item>
-		<item>
-		<title>US Rejects Proposal to Ramp Up Japanese Production of Patriot Missiles</title>
-		<link>https://libertarianinstitute.org/news/us-rejects-proposal-to-ramp-up-japanese-production-of-patriot-missiles/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=us-rejects-proposal-to-ramp-up-japanese-production-of-patriot-missiles</link>
-		
-		<dc:creator><![CDATA[Kyle Anzalone]]></dc:creator>
-		<pubDate>Mon, 07 Dec 2026 20:53:18 +0000</pubDate>
-				<category><![CDATA[News]]></category>
-		<guid isPermaLink="false">https://libertarianinstitute.org/?p=309136</guid>
-
-					<description><![CDATA[Washington has rejected a proposal from Tokyo to increase Patriot missile interceptor production in Japan. The wars in Ukraine and the Middle East have depleted the stockpiles of advanced interceptors in Western nations.  Bloomberg reports, citing people familiar with the matter, that the White House has rejected the Japanese request to build more Patriot interceptors. [&#8230;]]]></description>
-										<content:encoded><![CDATA[<p><span style="font-weight: 400;">Washington has rejected a proposal from Tokyo to increase Patriot missile interceptor production in Japan. The wars in Ukraine and the Middle East have depleted the stockpiles of advanced interceptors in Western nations. </span></p>
-<p><a href="https://archive.is/6cP4W"><span style="font-weight: 400;">Bloomberg reports</span></a><span style="font-weight: 400;">, citing people familiar with the matter, that the White House has rejected the Japanese request to build more Patriot interceptors. Two sources said the decision was likely made because of the constraints on the supply of seekers, a crucial component of the Patriot interceptor. </span></p>
-<p><span style="font-weight: 400;">Lockheed Martin makes the PAC-3 interceptor for the Patriot system. However, Mitsubishi Heavy Industries produces PAC-3 interceptors under license from Lockheed Martin. </span></p>
-<p><span style="font-weight: 400;">While President Donald Trump has said Ukraine will be licensed to produce Patriot interceptors, Japan is currently the only country outside the US producing the PAC-3 missile. Japan currently produces 30 PAC-3 missiles each year but could increase production to 60 with existing infrastructure, according to </span><a href="https://www.reuters.com/business/aerospace-defense/us-japan-patriot-missile-production-plan-hits-boeing-component-roadblock-2024-07-20/"><span style="font-weight: 400;">Japanese officials</span></a><span style="font-weight: 400;"> in 2024. </span></p>
-<p><span style="font-weight: 400;">Even doubling Japan&#8217;s output of Patriot missiles would do little to boost the global supply of interceptors. Lockheed Martin produces 50 PAC-3 interceptors each month. Lockheed says it is currently working to expand production from 600 to 2,000 interceptors per year. However, it does not plan to reach that level of production until 2030. </span></p>
-<p><span style="font-weight: 400;">At current production levels, it will take years for the US to replenish its stockpile of interceptors used in the war against Iran. Additionally, many European nations and Taiwan are waiting for deliveries of PAC-3 missiles. European nations agreed to send their existing stockpiles to Ukraine in exchange for promises from Washington to receive new missiles. </span></p>
-<p><span style="font-weight: 400;">Japan has also helped get additional Patriot missiles to Ukraine. In 2023, Tokyo relaxed its restrictions on weapons exports, allowing Japan to transfer domestically produced Patriot missiles to the US, allowing Washington to transfer some interceptors to Ukraine from its stockpiles. </span></p>
 ]]></content:encoded>
 					
 		
