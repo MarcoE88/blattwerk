@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>urn:uuid:5b5c8d6d-a32f-4621-8f96-5caa114f82f7</id>
     <title>Telepolis</title>
-    <updated>2026-12-29T10:50:00.000Z</updated>
+    <updated>2026-12-29T11:30:00.000Z</updated>
     <generator>Heise - Content</generator>
     <author>
         <name>Telepolis</name>
@@ -10,6 +10,15 @@
     </author>
     <link rel="alternate" href="https://www.telepolis.de/feed.xml"/>
     <rights>Copyright (c) Heise Medien</rights>
+    <entry>
+        <title type="html"><![CDATA[Künstliche Intelligenz: Die Souveränität der Ungebildeten]]></title>
+        <id>urn:bid:5224228</id>
+        <link href="https://www.telepolis.de/article/Kuenstliche-Intelligenz-Die-Souveraenitaet-der-Ungebildeten-11569843.html"/>
+        <updated>2026-12-29T11:30:00.000Z</updated>
+        <summary type="html"><![CDATA[KI-Agenten verfügen über enorme Wissensbestände, ohne je einen Bildungsprozess durchlaufen zu haben. Was bedeutet das für unsere eigene Urteilskraft?]]></summary>
+        <content type="html"><![CDATA[<section><a href="https://www.telepolis.de/article/Kuenstliche-Intelligenz-Die-Souveraenitaet-der-Ungebildeten-11569843.html"><img src="https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/2/4/2/2/8/Master_Jehle-40233b7d369d9adf.png?height=300&amp;org_if_sml=1&amp;q=75" alt="Bibliothek in Form eines menschlichen Kopfes, deren Bücherregale auffällige Leerstellen aufweisen."/></a><p>KI-Agenten verfügen über enorme Wissensbestände, ohne je einen Bildungsprozess durchlaufen zu haben. Was bedeutet das für unsere eigene Urteilskraft?</p></section>]]></content>
+        <published>2026-12-29T11:30:00.000Z</published>
+    </entry>
     <entry>
         <title type="html"><![CDATA[USA und Kuba: Washington will Kontrolle über Häfen, Bergbau und Tourismus]]></title>
         <id>urn:bid:5225691</id>
@@ -900,14 +909,5 @@
         <summary type="html"><![CDATA[Die Koalition verschiebt die Rentenreform ins nächste Jahr. Eine 35-Jährige zahlt laut Entwurf über 10.000 Euro ein – ohne Beitragsgarantie.]]></summary>
         <content type="html"><![CDATA[<section><a href="https://www.telepolis.de/article/Kapitalrente-ab-2028-Du-zahlst-ein-aber-eine-Garantie-gibt-es-nicht-11559644.html"><img src="https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/1/9/0/8/0/shutterstock_2493182259-bbe84b5928147a8e.jpeg?height=300&amp;org_if_sml=1&amp;q=75" alt="Eine Frau denkt nach, umgeben von Zahlen mit Fragezeichen."/></a><p>Die Koalition verschiebt die Rentenreform ins nächste Jahr. Eine 35-Jährige zahlt laut Entwurf über 10.000 Euro ein – ohne Beitragsgarantie.</p></section>]]></content>
         <published>2026-12-14T11:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Hypergamie: Wie aus einer Heiratspflicht im Punjab ein Incel-Mythos wurde]]></title>
-        <id>urn:bid:5218672</id>
-        <link href="https://www.telepolis.de/article/Hypergamie-Wie-aus-einer-Kastenpflicht-im-Punjab-ein-Incel-Mythos-wurde-11558833.html"/>
-        <updated>2026-12-14T10:00:00.000Z</updated>
-        <summary type="html"><![CDATA[Incels und Männlichkeits-Coaches schwören auf das Hypergamie-Chart. Doch die Geschichte des Begriffs erzählt etwas ganz anderes, als sie glauben. (Teil 1)]]></summary>
-        <content type="html"><![CDATA[<section><a href="https://www.telepolis.de/article/Hypergamie-Wie-aus-einer-Kastenpflicht-im-Punjab-ein-Incel-Mythos-wurde-11558833.html"><img src="https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/1/8/6/7/2/shutterstock_2527133573-7063a9693901283a.jpeg?height=300&amp;org_if_sml=1&amp;q=75" alt="Ein muskulöser Mann, der Erfolg bei Frauen hat, ist das Sinnbild für das Thema Hypergamie."/></a><p>Incels und Männlichkeits-Coaches schwören auf das Hypergamie-Chart. Doch die Geschichte des Begriffs erzählt etwas ganz anderes, als sie glauben. (Teil 1)</p></section>]]></content>
-        <published>2026-12-14T10:00:00.000Z</published>
     </entry>
 </feed>
