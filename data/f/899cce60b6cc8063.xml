@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>urn:uuid:5b5c8d6d-a32f-4621-8f96-5caa114f82f7</id>
     <title>Telepolis</title>
-    <updated>2026-12-28T16:40:00.000Z</updated>
+    <updated>2026-12-29T07:00:00.000Z</updated>
     <generator>Heise - Content</generator>
     <author>
         <name>Telepolis</name>
@@ -10,6 +10,15 @@
     </author>
     <link rel="alternate" href="https://www.telepolis.de/feed.xml"/>
     <rights>Copyright (c) Heise Medien</rights>
+    <entry>
+        <title type="html"><![CDATA[Mesut Bayraktar gibt der Arbeiterklasse eine literarische Stimme]]></title>
+        <id>urn:bid:5223997</id>
+        <link href="https://www.telepolis.de/article/Mesut-Bayraktar-gibt-der-Arbeiterklasse-eine-literarische-Stimme-11569387.html"/>
+        <updated>2026-12-29T07:00:00.000Z</updated>
+        <summary type="html"><![CDATA[Alle reden vom Aufstieg, doch wer von denen, die unten bleiben? Der Schriftsteller Mesut Bayraktar über Hegel, Herkunft und Hoffnung. Ein Telepolis-Interview.]]></summary>
+        <content type="html"><![CDATA[<section><a href="https://www.telepolis.de/article/Mesut-Bayraktar-gibt-der-Arbeiterklasse-eine-literarische-Stimme-11569387.html"><img src="https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/2/3/9/9/7/Portraet_Mesut_Bayraktar__Foto_Svenja_Hauerstein__ausschnitt-340d607c97f26403.jpeg?height=300&amp;org_if_sml=1&amp;q=75" alt="ein Mann mit brille"/></a><p>Alle reden vom Aufstieg, doch wer von denen, die unten bleiben? Der Schriftsteller Mesut Bayraktar über Hegel, Herkunft und Hoffnung. Ein Telepolis-Interview.</p></section>]]></content>
+        <published>2026-12-29T07:00:00.000Z</published>
+    </entry>
     <entry>
         <title type="html"><![CDATA[Krankenhausreform: Durch die Prüfung gefallen und trotzdem dabei]]></title>
         <id>urn:bid:5225626</id>
@@ -900,14 +909,5 @@
         <summary type="html"><![CDATA[Mehr als ein Fünftel der Kinder ist zum zweiten Geburtstag nicht vollständig geimpft. Die WHO-Zielwerte werden deutlich verfehlt.]]></summary>
         <content type="html"><![CDATA[<section><a href="https://www.telepolis.de/article/Masern-Warum-die-Krankheit-gefaehrlicher-ist-als-viele-Eltern-glauben-11556371.html"><img src="https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/1/7/4/2/5/sprize-masern4-c89cc9f7c7d9454f.jpeg?height=300&amp;org_if_sml=1&amp;q=75" alt="Spritze und Mann-Silhouette mit roten Punkten"/></a><p>Mehr als ein Fünftel der Kinder ist zum zweiten Geburtstag nicht vollständig geimpft. Die WHO-Zielwerte werden deutlich verfehlt.</p></section>]]></content>
         <published>2026-12-14T09:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[„Tatort“ aus Dortmund: Kossik ist zurück, die Krise bleibt]]></title>
-        <id>urn:bid:5218810</id>
-        <link href="https://www.telepolis.de/article/Tatort-aus-Dortmund-Kossik-ist-zurueck-die-Krise-bleibt-11559107.html"/>
-        <updated>2026-12-14T08:15:00.000Z</updated>
-        <summary type="html"><![CDATA[Wir können alles sehen: Der alte Rivale bringt Faber aus der Ruhe. Das wäre ein gutes Duell, würde der Dortmunder „Tatort“ daraus kein Lustspiel machen.]]></summary>
-        <content type="html"><![CDATA[<section><a href="https://www.telepolis.de/article/Tatort-aus-Dortmund-Kossik-ist-zurueck-die-Krise-bleibt-11559107.html"><img src="https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/1/8/8/1/0/Master_Suchsland-a540ae6d6eade726.jpeg?height=300&amp;org_if_sml=1&amp;q=75" alt="Filmbild"/></a><p>Wir können alles sehen: Der alte Rivale bringt Faber aus der Ruhe. Das wäre ein gutes Duell, würde der Dortmunder „Tatort“ daraus kein Lustspiel machen.</p></section>]]></content>
-        <published>2026-12-14T08:15:00.000Z</published>
     </entry>
 </feed>
