@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>urn:uuid:5b5c8d6d-a32f-4621-8f96-5caa114f82f7</id>
     <title>Telepolis</title>
-    <updated>2026-12-29T07:00:00.000Z</updated>
+    <updated>2026-12-29T10:50:00.000Z</updated>
     <generator>Heise - Content</generator>
     <author>
         <name>Telepolis</name>
@@ -10,6 +10,15 @@
     </author>
     <link rel="alternate" href="https://www.telepolis.de/feed.xml"/>
     <rights>Copyright (c) Heise Medien</rights>
+    <entry>
+        <title type="html"><![CDATA[USA und Kuba: Washington will Kontrolle über Häfen, Bergbau und Tourismus]]></title>
+        <id>urn:bid:5225691</id>
+        <link href="https://www.telepolis.de/article/USA-und-Kuba-Washington-will-Kontrolle-ueber-Haefen-Bergbau-und-Tourismus-11572808.html"/>
+        <updated>2026-12-29T10:50:00.000Z</updated>
+        <summary type="html"><![CDATA[Laut „USA Today“ drängt Washington auf die Übergabe ganzer Wirtschaftszweige. Havanna lehnt ab – doch beim Nickelabbau in Moa ist ein Deal schon weit gediehen.]]></summary>
+        <content type="html"><![CDATA[<section><a href="https://www.telepolis.de/article/USA-und-Kuba-Washington-will-Kontrolle-ueber-Haefen-Bergbau-und-Tourismus-11572808.html"><img src="https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/2/5/6/9/1/shutterstock_2787361129-1e2daf952ad1a2ee.jpeg?height=300&amp;org_if_sml=1&amp;q=75" alt="Kuba-Flagge mit gebrochener Struktur als Symbol für nationale Krise und Konflikte"/></a><p>Laut „USA Today“ drängt Washington auf die Übergabe ganzer Wirtschaftszweige. Havanna lehnt ab – doch beim Nickelabbau in Moa ist ein Deal schon weit gediehen.</p></section>]]></content>
+        <published>2026-12-29T10:50:00.000Z</published>
+    </entry>
     <entry>
         <title type="html"><![CDATA[Mesut Bayraktar gibt der Arbeiterklasse eine literarische Stimme]]></title>
         <id>urn:bid:5223997</id>
@@ -900,14 +909,5 @@
         <summary type="html"><![CDATA[Incels und Männlichkeits-Coaches schwören auf das Hypergamie-Chart. Doch die Geschichte des Begriffs erzählt etwas ganz anderes, als sie glauben. (Teil 1)]]></summary>
         <content type="html"><![CDATA[<section><a href="https://www.telepolis.de/article/Hypergamie-Wie-aus-einer-Kastenpflicht-im-Punjab-ein-Incel-Mythos-wurde-11558833.html"><img src="https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/1/8/6/7/2/shutterstock_2527133573-7063a9693901283a.jpeg?height=300&amp;org_if_sml=1&amp;q=75" alt="Ein muskulöser Mann, der Erfolg bei Frauen hat, ist das Sinnbild für das Thema Hypergamie."/></a><p>Incels und Männlichkeits-Coaches schwören auf das Hypergamie-Chart. Doch die Geschichte des Begriffs erzählt etwas ganz anderes, als sie glauben. (Teil 1)</p></section>]]></content>
         <published>2026-12-14T10:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Masern: Warum die Krankheit gefährlicher ist, als viele Eltern glauben]]></title>
-        <id>urn:bid:5217425</id>
-        <link href="https://www.telepolis.de/article/Masern-Warum-die-Krankheit-gefaehrlicher-ist-als-viele-Eltern-glauben-11556371.html"/>
-        <updated>2026-12-14T09:00:00.000Z</updated>
-        <summary type="html"><![CDATA[Mehr als ein Fünftel der Kinder ist zum zweiten Geburtstag nicht vollständig geimpft. Die WHO-Zielwerte werden deutlich verfehlt.]]></summary>
-        <content type="html"><![CDATA[<section><a href="https://www.telepolis.de/article/Masern-Warum-die-Krankheit-gefaehrlicher-ist-als-viele-Eltern-glauben-11556371.html"><img src="https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/1/7/4/2/5/sprize-masern4-c89cc9f7c7d9454f.jpeg?height=300&amp;org_if_sml=1&amp;q=75" alt="Spritze und Mann-Silhouette mit roten Punkten"/></a><p>Mehr als ein Fünftel der Kinder ist zum zweiten Geburtstag nicht vollständig geimpft. Die WHO-Zielwerte werden deutlich verfehlt.</p></section>]]></content>
-        <published>2026-12-14T09:00:00.000Z</published>
     </entry>
 </feed>
