@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>urn:uuid:5b5c8d6d-a32f-4621-8f96-5caa114f82f7</id>
     <title>Telepolis</title>
-    <updated>2026-12-29T11:30:00.000Z</updated>
+    <updated>2026-12-29T13:00:00.000Z</updated>
     <generator>Heise - Content</generator>
     <author>
         <name>Telepolis</name>
@@ -10,6 +10,15 @@
     </author>
     <link rel="alternate" href="https://www.telepolis.de/feed.xml"/>
     <rights>Copyright (c) Heise Medien</rights>
+    <entry>
+        <title type="html"><![CDATA[Katherina Reiche bremst Erneuerbare – und ignoriert digitale Netzlösungen]]></title>
+        <id>urn:bid:5225779</id>
+        <link href="https://www.telepolis.de/article/Katherina-Reiche-bremst-Erneuerbare-und-ignoriert-digitale-Netzloesungen-11572985.html"/>
+        <updated>2026-12-29T13:00:00.000Z</updated>
+        <summary type="html"><![CDATA[Alle reden von künstlicher Intelligenz, doch bei den Stromnetzen scheint die digitale Intelligenz unter die Räder gekommen zu sein.]]></summary>
+        <content type="html"><![CDATA[<section><a href="https://www.telepolis.de/article/Katherina-Reiche-bremst-Erneuerbare-und-ignoriert-digitale-Netzloesungen-11572985.html"><img src="https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/2/5/7/7/9/strom1-06609d7bce1f293c.jpeg?height=300&amp;org_if_sml=1&amp;q=75"/></a><p>Alle reden von künstlicher Intelligenz, doch bei den Stromnetzen scheint die digitale Intelligenz unter die Räder gekommen zu sein.</p></section>]]></content>
+        <published>2026-12-29T13:00:00.000Z</published>
+    </entry>
     <entry>
         <title type="html"><![CDATA[Künstliche Intelligenz: Die Souveränität der Ungebildeten]]></title>
         <id>urn:bid:5224228</id>
@@ -900,14 +909,5 @@
         <summary type="html"><![CDATA[Über drei Stunden hielt der Shanghaier Tokamak HH70 stabiles Plasma aufrecht. Offiziell bestätigt ist das noch nicht. Was fehlt noch bis zum Kraftwerk?]]></summary>
         <content type="html"><![CDATA[<section><a href="https://www.telepolis.de/article/Kernfusion-Was-hinter-dem-11-339-Sekunden-Rekord-steckt-11557909.html"><img src="https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/1/8/2/0/6/JavierLizarazo__cropped_-e8ba6d5cc48eb025.jpeg?height=300&amp;org_if_sml=1&amp;q=75" alt="Innenansicht eines Torus mit hell glühender Plasmawolke"/></a><p>Über drei Stunden hielt der Shanghaier Tokamak HH70 stabiles Plasma aufrecht. Offiziell bestätigt ist das noch nicht. Was fehlt noch bis zum Kraftwerk?</p></section>]]></content>
         <published>2026-12-14T12:30:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Kapitalrente ab 2028: Du zahlst ein – aber eine Garantie gibt es nicht]]></title>
-        <id>urn:bid:5219080</id>
-        <link href="https://www.telepolis.de/article/Kapitalrente-ab-2028-Du-zahlst-ein-aber-eine-Garantie-gibt-es-nicht-11559644.html"/>
-        <updated>2026-12-14T11:00:00.000Z</updated>
-        <summary type="html"><![CDATA[Die Koalition verschiebt die Rentenreform ins nächste Jahr. Eine 35-Jährige zahlt laut Entwurf über 10.000 Euro ein – ohne Beitragsgarantie.]]></summary>
-        <content type="html"><![CDATA[<section><a href="https://www.telepolis.de/article/Kapitalrente-ab-2028-Du-zahlst-ein-aber-eine-Garantie-gibt-es-nicht-11559644.html"><img src="https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/1/9/0/8/0/shutterstock_2493182259-bbe84b5928147a8e.jpeg?height=300&amp;org_if_sml=1&amp;q=75" alt="Eine Frau denkt nach, umgeben von Zahlen mit Fragezeichen."/></a><p>Die Koalition verschiebt die Rentenreform ins nächste Jahr. Eine 35-Jährige zahlt laut Entwurf über 10.000 Euro ein – ohne Beitragsgarantie.</p></section>]]></content>
-        <published>2026-12-14T11:00:00.000Z</published>
     </entry>
 </feed>
