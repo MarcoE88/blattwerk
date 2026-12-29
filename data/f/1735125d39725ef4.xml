@@ -12,7 +12,7 @@
 	<atom:link href="https://news.antiwar.com/feed/?paged=3" rel="self" type="application/rss+xml" />
 	<link>https://news.antiwar.com</link>
 	<description>Original and up-to-date news</description>
-	<lastBuildDate>Sun, 27 Dec 2026 17:19:53 +0000</lastBuildDate>
+	<lastBuildDate>Sun, 27 Dec 2026 18:12:12 +0000</lastBuildDate>
 	<language>en-US</language>
 	<sy:updatePeriod>
 	hourly	</sy:updatePeriod>
@@ -20,6 +20,25 @@
 	1	</sy:updateFrequency>
 	<generator>https://wordpress.org/?v=7.2</generator>
 <site xmlns="com-wordpress:feed-additions:1">63342337</site>	<item>
+		<title>Israeli Forces Kill 27 Palestinians in Gaza Over Five Days</title>
+		<link>https://news.antiwar.com/2026/12/27/israeli-forces-kill-27-palestinians-in-gaza-over-five-days/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=israeli-forces-kill-27-palestinians-in-gaza-over-five-days</link>
+					<comments>https://news.antiwar.com/2026/12/27/israeli-forces-kill-27-palestinians-in-gaza-over-five-days/#comments</comments>
+		
+		<dc:creator><![CDATA[Dave DeCamp]]></dc:creator>
+		<pubDate>Sun, 27 Dec 2026 18:10:27 +0000</pubDate>
+				<category><![CDATA[News]]></category>
+		<category><![CDATA[Gaza]]></category>
+		<category><![CDATA[Israel]]></category>
+		<guid isPermaLink="false">https://news.antiwar.com/?p=178185</guid>
+
+					<description><![CDATA[At least 27 Palestinians have died in Gaza over the past five days as a result of Israeli attacks, according to numbers from Gaza&#8217;s Health Ministry, as the Israeli military has continued its constant violations of the US-backed ceasefire deal following the December 22 meeting between President Trump and Israel&#8217;s new prime minister, Gadi Eisenkot. [&#8230;]]]></description>
+		
+					<wfw:commentRss>https://news.antiwar.com/2026/12/27/israeli-forces-kill-27-palestinians-in-gaza-over-five-days/feed/</wfw:commentRss>
+			<slash:comments>6</slash:comments>
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">178185</post-id>	</item>
+		<item>
 		<title>Israeli Strike Near Beirut Kills Hezbollah Military Chief of Staff</title>
 		<link>https://news.antiwar.com/2026/12/27/israeli-strike-near-beirut-kills-hezbollah-military-chief-of-staff/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=israeli-strike-near-beirut-kills-hezbollah-military-chief-of-staff</link>
 					<comments>https://news.antiwar.com/2026/12/27/israeli-strike-near-beirut-kills-hezbollah-military-chief-of-staff/#comments</comments>
@@ -192,24 +211,5 @@
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">178133</post-id>	</item>
-		<item>
-		<title>Report: Trump&#8217;s &#8216;Board of Peace&#8217; Backs Israel&#8217;s Continued Strikes in Gaza</title>
-		<link>https://news.antiwar.com/2026/12/21/report-trumps-board-of-peace-backs-israels-continued-strikes-in-gaza/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=report-trumps-board-of-peace-backs-israels-continued-strikes-in-gaza</link>
-					<comments>https://news.antiwar.com/2026/12/21/report-trumps-board-of-peace-backs-israels-continued-strikes-in-gaza/#comments</comments>
-		
-		<dc:creator><![CDATA[Dave DeCamp]]></dc:creator>
-		<pubDate>Mon, 21 Dec 2026 21:47:28 +0000</pubDate>
-				<category><![CDATA[News]]></category>
-		<category><![CDATA[Gaza]]></category>
-		<category><![CDATA[Israel]]></category>
-		<guid isPermaLink="false">https://news.antiwar.com/?p=178129</guid>
-
-					<description><![CDATA[President Trump&#8217;s so-called &#8220;Board of Peace&#8221; dropped its call for Israel to halt strikes in Gaza in a statement that it released after meeting with members of Israel&#8217;s new government, The Times of Israel has reported. A source told the Times that the Board of Peace hopes Israel&#8217;s continued strikes in Gaza, which frequently kill [&#8230;]]]></description>
-		
-					<wfw:commentRss>https://news.antiwar.com/2026/12/21/report-trumps-board-of-peace-backs-israels-continued-strikes-in-gaza/feed/</wfw:commentRss>
-			<slash:comments>38</slash:comments>
-		
-		
-		<post-id xmlns="com-wordpress:feed-additions:1">178129</post-id>	</item>
 	</channel>
 </rss>

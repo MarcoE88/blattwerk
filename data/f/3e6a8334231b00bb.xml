@@ -12,7 +12,7 @@
 	<atom:link href="https://news.antiwar.com/feed/" rel="self" type="application/rss+xml" />
 	<link>https://news.antiwar.com</link>
 	<description>Original and up-to-date news</description>
-	<lastBuildDate>Tue, 29 Dec 2026 21:35:47 +0000</lastBuildDate>
+	<lastBuildDate>Tue, 29 Dec 2026 23:26:17 +0000</lastBuildDate>
 	<language>en-US</language>
 	<sy:updatePeriod>
 	hourly	</sy:updatePeriod>
@@ -20,6 +20,24 @@
 	1	</sy:updateFrequency>
 	<generator>https://wordpress.org/?v=7.2</generator>
 <site xmlns="com-wordpress:feed-additions:1">63342337</site>	<item>
+		<title>US Military Prepares for Possible Evacuation of Diplomats From Cuba</title>
+		<link>https://news.antiwar.com/2026/12/29/us-military-prepares-for-possible-evacuation-of-diplomats-from-cuba/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=us-military-prepares-for-possible-evacuation-of-diplomats-from-cuba</link>
+					<comments>https://news.antiwar.com/2026/12/29/us-military-prepares-for-possible-evacuation-of-diplomats-from-cuba/#respond</comments>
+		
+		<dc:creator><![CDATA[Dave DeCamp]]></dc:creator>
+		<pubDate>Tue, 29 Dec 2026 23:25:23 +0000</pubDate>
+				<category><![CDATA[News]]></category>
+		<category><![CDATA[Cuba]]></category>
+		<guid isPermaLink="false">https://news.antiwar.com/?p=178264</guid>
+
+					<description><![CDATA[The US military is preparing for the possibility of evacuating US diplomats from Cuba after Havana cut diplomatic ties with Washington in response to the US airstrikes against the country. &#8220;After Cuba cut off diplomatic relations with the United States following the strikes, officials say American diplomats might have 72-96 hours to close the US [&#8230;]]]></description>
+		
+					<wfw:commentRss>https://news.antiwar.com/2026/12/29/us-military-prepares-for-possible-evacuation-of-diplomats-from-cuba/feed/</wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">178264</post-id>	</item>
+		<item>
 		<title>Vance Meets With Israeli National Security Adviser as Trump Considers Restarting Major Airstrikes</title>
 		<link>https://news.antiwar.com/2026/12/29/vance-meets-with-israeli-national-security-adviser-as-trump-considers-restarting-major-airstrikes/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=vance-meets-with-israeli-national-security-adviser-as-trump-considers-restarting-major-airstrikes</link>
 					<comments>https://news.antiwar.com/2026/12/29/vance-meets-with-israeli-national-security-adviser-as-trump-considers-restarting-major-airstrikes/#respond</comments>
@@ -129,7 +147,7 @@
 					<description><![CDATA[US intelligence contradicts President Trump&#8217;s claim that Cuba&#8217;s drones posed a threat to the US, which he used as a pretext to bomb the country on Monday, according to multiple media reports. Two unnamed US officials speaking to Reuters said that recent US intelligence findings on Cuba&#8217;s drones do not indicate that Cuba has the [&#8230;]]]></description>
 		
 					<wfw:commentRss>https://news.antiwar.com/2026/12/29/us-intelligence-contradicts-trumps-claims-about-threat-from-cuba-reports/feed/</wfw:commentRss>
-			<slash:comments>12</slash:comments>
+			<slash:comments>15</slash:comments>
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">178243</post-id>	</item>
@@ -185,24 +203,5 @@
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">178228</post-id>	</item>
-		<item>
-		<title>Israeli Forces Kill Palestinian Nurse in Gaza, Bringing Recorded Death Toll to 75,000</title>
-		<link>https://news.antiwar.com/2026/12/28/israeli-forces-kill-palestinian-nurse-in-gaza-bringing-recorded-death-toll-to-75000/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=israeli-forces-kill-palestinian-nurse-in-gaza-bringing-recorded-death-toll-to-75000</link>
-					<comments>https://news.antiwar.com/2026/12/28/israeli-forces-kill-palestinian-nurse-in-gaza-bringing-recorded-death-toll-to-75000/#comments</comments>
-		
-		<dc:creator><![CDATA[Dave DeCamp]]></dc:creator>
-		<pubDate>Mon, 28 Dec 2026 19:22:49 +0000</pubDate>
-				<category><![CDATA[News]]></category>
-		<category><![CDATA[Gaza]]></category>
-		<category><![CDATA[Israel]]></category>
-		<guid isPermaLink="false">https://news.antiwar.com/?p=178225</guid>
-
-					<description><![CDATA[Israeli forces killed a Palestinian nurse in Gaza on Monday, bringing the number of Palestinians killed in Israel&#8217;s genocidal war since October 7, 2023, to 75,000, according to the Gaza Health Ministry&#8217;s numbers. The Health Ministry said in its daily update, released about midday Gaza time, that over the past 24 hours, three Palestinians were [&#8230;]]]></description>
-		
-					<wfw:commentRss>https://news.antiwar.com/2026/12/28/israeli-forces-kill-palestinian-nurse-in-gaza-bringing-recorded-death-toll-to-75000/feed/</wfw:commentRss>
-			<slash:comments>16</slash:comments>
-		
-		
-		<post-id xmlns="com-wordpress:feed-additions:1">178225</post-id>	</item>
 	</channel>
 </rss>
