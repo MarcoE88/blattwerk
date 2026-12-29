@@ -48,6 +48,29 @@ xmlns:rawvoice="https://blubrry.com/developer/rawvoice-rss/"
 	</image>
 	<podcast:podping usesPodping="true" />
 	<item>
+		<title>Can We Use AI For Freedom? A Debate &#8211; #SolutionsWatch</title>
+		<link>https://corbettreport.com/can-we-use-ai-for-freedom/</link>
+					<comments>https://corbettreport.com/can-we-use-ai-for-freedom/#comments</comments>
+		
+		<dc:creator><![CDATA[Corbett]]></dc:creator>
+		<pubDate>Tue, 01 Dec 2026 07:22:07 +0000</pubDate>
+				<category><![CDATA[Solutions Watch]]></category>
+		<category><![CDATA[Videos]]></category>
+		<category><![CDATA[ai]]></category>
+		<category><![CDATA[debate]]></category>
+		<guid isPermaLink="false">https://corbettreport.com/?p=278550</guid>
+
+					<description><![CDATA[Tune in for an action-packed debate on AI's uses and abuses in this power-packed #SolutionsWatch panel discussion.]]></description>
+		
+					<wfw:commentRss>https://corbettreport.com/can-we-use-ai-for-freedom/feed/</wfw:commentRss>
+			<slash:comments>142</slash:comments>
+		
+				<enclosure url="https://www.corbettreport.com/mp3/solutionswatch-aidebate.mp3" length="87469726" type="audio/mpeg" />
+
+				<itunes:episodeType>full</itunes:episodeType>
+		<itunes:duration>1:40:36</itunes:duration>
+	</item>
+		<item>
 		<title>The Economist Tried Its Usual Trick&#8230;Then THIS Happened!</title>
 		<link>https://corbettreport.com/the-economist-tried-its-usual-trick-then-this-happened/</link>
 					<comments>https://corbettreport.com/the-economist-tried-its-usual-trick-then-this-happened/#comments</comments>
@@ -242,25 +265,5 @@ xmlns:rawvoice="https://blubrry.com/developer/rawvoice-rss/"
 				<itunes:episodeType>full</itunes:episodeType>
 		<itunes:duration>59:18</itunes:duration>
 	</item>
-		<item>
-		<title>It&#8217;s Happening! Coordinated Labour Strikes Target Arms Shipments</title>
-		<link>https://corbettreport.com/its-happening-coordinated-labour-strikes-target-arms-shipments/</link>
-					<comments>https://corbettreport.com/its-happening-coordinated-labour-strikes-target-arms-shipments/#comments</comments>
-		
-		<dc:creator><![CDATA[Corbett]]></dc:creator>
-		<pubDate>Sun, 08 Nov 2026 10:40:38 +0000</pubDate>
-				<category><![CDATA[Newsletter]]></category>
-		<category><![CDATA[military-industrial complex]]></category>
-		<category><![CDATA[solutions]]></category>
-		<category><![CDATA[war]]></category>
-		<guid isPermaLink="false">https://corbettreport.com/?p=278223</guid>
-
-					<description><![CDATA[Recently, I pondered the possibility of  coordinated strikes disrupting the functioning of the military-industrial complex war machine. Well, guess what? It's haaaaaapppening! ...]]></description>
-		
-					<wfw:commentRss>https://corbettreport.com/its-happening-coordinated-labour-strikes-target-arms-shipments/feed/</wfw:commentRss>
-			<slash:comments>41</slash:comments>
-		
-		
-			</item>
 	</channel>
 </rss>

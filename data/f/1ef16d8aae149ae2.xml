@@ -15,7 +15,7 @@ xmlns:rawvoice="https://blubrry.com/developer/rawvoice-rss/"
 	<atom:link href="https://corbettreport.com/feed/" rel="self" type="application/rss+xml" />
 	<link>https://corbettreport.com</link>
 	<description>Open Source Intelligence News</description>
-	<lastBuildDate>Sun, 27 Dec 2026 06:55:12 +0000</lastBuildDate>
+	<lastBuildDate>Tue, 29 Dec 2026 01:28:07 +0000</lastBuildDate>
 	<language>en-US</language>
 	<sy:updatePeriod>
 	hourly	</sy:updatePeriod>
@@ -48,6 +48,28 @@ xmlns:rawvoice="https://blubrry.com/developer/rawvoice-rss/"
 	</image>
 	<podcast:podping usesPodping="true" />
 	<item>
+		<title>2026 Year in Review &#8211; #SolutionsWatch</title>
+		<link>https://corbettreport.com/solutionswatch-2026/</link>
+					<comments>https://corbettreport.com/solutionswatch-2026/#comments</comments>
+		
+		<dc:creator><![CDATA[Corbett]]></dc:creator>
+		<pubDate>Tue, 29 Dec 2026 01:20:54 +0000</pubDate>
+				<category><![CDATA[Solutions Watch]]></category>
+		<category><![CDATA[Videos]]></category>
+		<category><![CDATA[solutions]]></category>
+		<guid isPermaLink="false">https://corbettreport.com/?p=275476</guid>
+
+					<description><![CDATA[Only about one 1 of every 1000 Corbett Report listeners listens to this, the least popular production of the year, so if you're one of them, congratulations! You're the elite of the elite!]]></description>
+		
+					<wfw:commentRss>https://corbettreport.com/solutionswatch-2026/feed/</wfw:commentRss>
+			<slash:comments>1</slash:comments>
+		
+				<enclosure url="https://www.corbettreport.com/mp3/solutionswatch-2026.mp3" length="80279317" type="audio/mpeg" />
+
+				<itunes:episodeType>full</itunes:episodeType>
+		<itunes:duration>1:32:25</itunes:duration>
+	</item>
+		<item>
 		<title>Interview 2049 &#8211; 2027 Prediction and Scripted World Events with Christian White</title>
 		<link>https://corbettreport.com/interview-2049-2027-prediction-and-scripted-world-events-with-christian-white/</link>
 					<comments>https://corbettreport.com/interview-2049-2027-prediction-and-scripted-world-events-with-christian-white/#comments</comments>
@@ -241,29 +263,6 @@ xmlns:rawvoice="https://blubrry.com/developer/rawvoice-rss/"
 
 				<itunes:episodeType>full</itunes:episodeType>
 		<itunes:duration>24:40</itunes:duration>
-	</item>
-		<item>
-		<title>Can We Use AI For Freedom? A Debate &#8211; #SolutionsWatch</title>
-		<link>https://corbettreport.com/can-we-use-ai-for-freedom/</link>
-					<comments>https://corbettreport.com/can-we-use-ai-for-freedom/#comments</comments>
-		
-		<dc:creator><![CDATA[Corbett]]></dc:creator>
-		<pubDate>Tue, 01 Dec 2026 07:22:07 +0000</pubDate>
-				<category><![CDATA[Solutions Watch]]></category>
-		<category><![CDATA[Videos]]></category>
-		<category><![CDATA[ai]]></category>
-		<category><![CDATA[debate]]></category>
-		<guid isPermaLink="false">https://corbettreport.com/?p=278550</guid>
-
-					<description><![CDATA[Tune in for an action-packed debate on AI's uses and abuses in this power-packed #SolutionsWatch panel discussion.]]></description>
-		
-					<wfw:commentRss>https://corbettreport.com/can-we-use-ai-for-freedom/feed/</wfw:commentRss>
-			<slash:comments>142</slash:comments>
-		
-				<enclosure url="https://www.corbettreport.com/mp3/solutionswatch-aidebate.mp3" length="87469726" type="audio/mpeg" />
-
-				<itunes:episodeType>full</itunes:episodeType>
-		<itunes:duration>1:40:36</itunes:duration>
 	</item>
 	</channel>
 </rss>

@@ -18,7 +18,21 @@ xmlns:content="http://purl.org/rss/1.0/modules/content/">
 	<atom:link href="https://www.corbettreport.com/videorss.xml" rel="self" type="application/rss+xml" />
 
 <item>
-		<title> New World Next Year 2027 </title>
+		<title>2026 Year in Review - #SolutionsWatch</title>
+		<itunes:author>The Corbett Report</itunes:author>
+		<description>Warm sweater? Check. Comfortable room? Check. Eggnog? Yuck! Hot chocolate? Better. Are you prepared? It's time for the warmest, most relaxed, most life-affirming Corbett Report episode of the year: the annual #SolutionsWatch year-in-review episode where James reviews every single #SolutionsWatch episode from the last year, provides updates and shares feedback on the podcast. Only about one out of every thousand Corbett Report listeners listens to this, the least popular production of the year, so if you're one of them, congratulations! You're the elite of the elite! Enjoy.</description>
+		<enclosure
+			url="https://www.corbettreport.com/mp4/solutionswatch-2026.mp4"
+ 			length="259921960"
+			type="video/mpeg"/>
+		<guid>https://www.corbettreport.com/mp4/solutionswatch-2026.mp4</guid>
+		<pubDate>Tue, 29 Dec 2026 10:15:00 +0900</pubDate>
+		<itunes:duration>01:32:25</itunes:duration>
+	</item>
+
+
+<item>
+		<title>New World Next Year 2027</title>
 		<itunes:author>The Corbett Report</itunes:author>
 		<description>On this edition of New World Next Year, James and James go through their picks for story of the year and make their predictions for 2027!</description>
 		<enclosure

@@ -48,6 +48,26 @@ xmlns:rawvoice="https://blubrry.com/developer/rawvoice-rss/"
 	</image>
 	<podcast:podping usesPodping="true" />
 	<item>
+		<title>It&#8217;s Happening! Coordinated Labour Strikes Target Arms Shipments</title>
+		<link>https://corbettreport.com/its-happening-coordinated-labour-strikes-target-arms-shipments/</link>
+					<comments>https://corbettreport.com/its-happening-coordinated-labour-strikes-target-arms-shipments/#comments</comments>
+		
+		<dc:creator><![CDATA[Corbett]]></dc:creator>
+		<pubDate>Sun, 08 Nov 2026 10:40:38 +0000</pubDate>
+				<category><![CDATA[Newsletter]]></category>
+		<category><![CDATA[military-industrial complex]]></category>
+		<category><![CDATA[solutions]]></category>
+		<category><![CDATA[war]]></category>
+		<guid isPermaLink="false">https://corbettreport.com/?p=278223</guid>
+
+					<description><![CDATA[Recently, I pondered the possibility of  coordinated strikes disrupting the functioning of the military-industrial complex war machine. Well, guess what? It's haaaaaapppening! ...]]></description>
+		
+					<wfw:commentRss>https://corbettreport.com/its-happening-coordinated-labour-strikes-target-arms-shipments/feed/</wfw:commentRss>
+			<slash:comments>41</slash:comments>
+		
+		
+			</item>
+		<item>
 		<title>Dostoevsky&#8217;s The Brothers Karamazov &#8211; Film, Literature and the New World Order</title>
 		<link>https://corbettreport.com/dostoevskys-the-brothers-karamazov/</link>
 					<comments>https://corbettreport.com/dostoevskys-the-brothers-karamazov/#comments</comments>
@@ -246,24 +266,5 @@ xmlns:rawvoice="https://blubrry.com/developer/rawvoice-rss/"
 				<itunes:episodeType>full</itunes:episodeType>
 		<itunes:duration>54:57</itunes:duration>
 	</item>
-		<item>
-		<title>How Many Ministries of Truth Are There?</title>
-		<link>https://corbettreport.com/how-many-ministries-of-truth-are-there/</link>
-					<comments>https://corbettreport.com/how-many-ministries-of-truth-are-there/#comments</comments>
-		
-		<dc:creator><![CDATA[Corbett]]></dc:creator>
-		<pubDate>Sun, 18 Oct 2026 06:46:31 +0000</pubDate>
-				<category><![CDATA[Newsletter]]></category>
-		<category><![CDATA[censorship]]></category>
-		<category><![CDATA[uk]]></category>
-		<guid isPermaLink="false">https://corbettreport.com/?p=277934</guid>
-
-					<description><![CDATA[A vast bureaucratic infrastructure has been erected over the past 20 years to crack down on free speech in Britain...]]></description>
-		
-					<wfw:commentRss>https://corbettreport.com/how-many-ministries-of-truth-are-there/feed/</wfw:commentRss>
-			<slash:comments>32</slash:comments>
-		
-		
-			</item>
 	</channel>
 </rss>
