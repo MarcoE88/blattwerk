@@ -12,7 +12,7 @@
 	<atom:link href="https://off-guardian.org/feed/?paged=2" rel="self" type="application/rss+xml" />
 	<link>https://off-guardian.org</link>
 	<description>because facts really should be sacred</description>
-	<lastBuildDate>Thu, 24 Dec 2026 07:13:18 +0000</lastBuildDate>
+	<lastBuildDate>Tue, 29 Dec 2026 09:54:16 +0000</lastBuildDate>
 	<language>en-US</language>
 	<sy:updatePeriod>
 	hourly	</sy:updatePeriod>
@@ -81,6 +81,7 @@
 		<dc:creator><![CDATA[ADMIN TEAM]]></dc:creator>
 		<pubDate>Wed, 16 Dec 2026 16:30:36 +0000</pubDate>
 				<category><![CDATA[Digital ID]]></category>
+		<category><![CDATA[FP Top 2]]></category>
 		<category><![CDATA[latest]]></category>
 		<category><![CDATA[Riley Waggaman]]></category>
 		<category><![CDATA[Russia]]></category>
@@ -250,5 +251,5 @@ Performance optimized by W3 Total Cache. Learn more: https://www.boldgrid.com/w3
 
 Page Caching using Disk: Enhanced (Requested URI contains query) 
 
-Served from: off-guardian.org @ 2026-12-29 09:25:44 by W3 Total Cache
+Served from: off-guardian.org @ 2026-12-29 10:23:41 by W3 Total Cache
 -->
