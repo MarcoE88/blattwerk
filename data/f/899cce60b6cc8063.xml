@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>urn:uuid:5b5c8d6d-a32f-4621-8f96-5caa114f82f7</id>
     <title>Telepolis</title>
-    <updated>2026-12-30T07:00:00.000Z</updated>
+    <updated>2026-12-30T09:00:00.000Z</updated>
     <generator>Heise - Content</generator>
     <author>
         <name>Telepolis</name>
@@ -10,6 +10,15 @@
     </author>
     <link rel="alternate" href="https://www.telepolis.de/feed.xml"/>
     <rights>Copyright (c) Heise Medien</rights>
+    <entry>
+        <title type="html"><![CDATA[Silvesterböller: Warum Nachbarländer verbieten, was Deutschland nicht antastet]]></title>
+        <id>urn:bid:5225971</id>
+        <link href="https://www.telepolis.de/article/Silvesterboeller-Warum-Nachbarlaender-verbieten-was-Deutschland-nicht-antastet-11573369.html"/>
+        <updated>2026-12-30T09:00:00.000Z</updated>
+        <summary type="html"><![CDATA[Schweiz stimmt mit 59,8 % für ein Feuerwerksverbot, die Niederlande setzen es bereits um. Nur Deutschland hält an der Böllerei fest.]]></summary>
+        <content type="html"><![CDATA[<section><a href="https://www.telepolis.de/article/Silvesterboeller-Warum-Nachbarlaender-verbieten-was-Deutschland-nicht-antastet-11573369.html"><img src="https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/2/5/9/7/1/shutterstock_4214643537-6f0e5a391b7a0a0e.jpeg?height=300&amp;org_if_sml=1&amp;q=75" alt="Frohes Neues Jahr, Silvester, Silvester, Feier Grußkarte, Neujahrskarte - Goldenes Jahr 2027 Feuerwerk Feuerwerk Pyrotechnik, Dunkelblauer Nachthimmel Hintergrund"/></a><p>Schweiz stimmt mit 59,8 % für ein Feuerwerksverbot, die Niederlande setzen es bereits um. Nur Deutschland hält an der Böllerei fest.</p></section>]]></content>
+        <published>2026-12-30T09:00:00.000Z</published>
+    </entry>
     <entry>
         <title type="html"><![CDATA[Die Mongolen: Batus Westfeldzug schafft die Goldene Horde]]></title>
         <id>urn:bid:5215881</id>
@@ -900,14 +909,5 @@
         <summary type="html"><![CDATA[Ein früherer Nasa-Auftragnehmer hat ein Rad eines Mondfahrzeugs gestohlen und für 2.000 US-Dollar online angeboten. Nun hat er sich schuldig bekannt.]]></summary>
         <content type="html"><![CDATA[<section><a href="https://www.telepolis.de/article/Ex-Nasa-Mitarbeiter-bietet-Mondrover-Rad-bei-Facebook-an-11553221.html"><img src="https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/1/5/8/2/4/shutterstock_2276427601-570edee665250b96.jpeg?height=300&amp;org_if_sml=1&amp;q=75" alt="Illustration eines Rovers"/></a><p>Ein früherer Nasa-Auftragnehmer hat ein Rad eines Mondfahrzeugs gestohlen und für 2.000 US-Dollar online angeboten. Nun hat er sich schuldig bekannt.</p></section>]]></content>
         <published>2026-12-14T23:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Deutschlandticket, Klinik, Rezepte: Was 2027 alles teurer wird]]></title>
-        <id>urn:bid:5219488</id>
-        <link href="https://www.telepolis.de/article/Deutschlandticket-Klinik-Rezepte-Was-2027-alles-teurer-wird-11560445.html"/>
-        <updated>2026-12-14T18:00:00.000Z</updated>
-        <summary type="html"><![CDATA[66,80 Euro fürs Deutschlandticket, 15 Euro pro Kliniktag: Was sich ab Januar ändert und welche Grenze viele Versicherte nicht kennen.]]></summary>
-        <content type="html"><![CDATA[<section><a href="https://www.telepolis.de/article/Deutschlandticket-Klinik-Rezepte-Was-2027-alles-teurer-wird-11560445.html"><img src="https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/1/9/4/8/8/shutterstock_2284892727-97150afdff6b979f.jpeg?height=300&amp;org_if_sml=1&amp;q=75" alt="Germany,-,April,2023:,Mobile,App,For,49,Euro,Ticket,"/></a><p>66,80 Euro fürs Deutschlandticket, 15 Euro pro Kliniktag: Was sich ab Januar ändert und welche Grenze viele Versicherte nicht kennen.</p></section>]]></content>
-        <published>2026-12-14T18:00:00.000Z</published>
     </entry>
 </feed>
