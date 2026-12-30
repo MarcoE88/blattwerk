@@ -12,7 +12,7 @@
 	<atom:link href="https://news.antiwar.com/feed/" rel="self" type="application/rss+xml" />
 	<link>https://news.antiwar.com</link>
 	<description>Original and up-to-date news</description>
-	<lastBuildDate>Wed, 30 Dec 2026 20:08:57 +0000</lastBuildDate>
+	<lastBuildDate>Wed, 30 Dec 2026 22:19:02 +0000</lastBuildDate>
 	<language>en-US</language>
 	<sy:updatePeriod>
 	hourly	</sy:updatePeriod>
@@ -20,6 +20,25 @@
 	1	</sy:updateFrequency>
 	<generator>https://wordpress.org/?v=7.2</generator>
 <site xmlns="com-wordpress:feed-additions:1">63342337</site>	<item>
+		<title>Israeli Helicopter Strike on Home in Central Gaza Kills Two, Wounds Nine</title>
+		<link>https://news.antiwar.com/2026/12/30/israeli-helicopter-strike-on-home-in-central-gaza-kills-two-wounds-nine/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=israeli-helicopter-strike-on-home-in-central-gaza-kills-two-wounds-nine</link>
+					<comments>https://news.antiwar.com/2026/12/30/israeli-helicopter-strike-on-home-in-central-gaza-kills-two-wounds-nine/#respond</comments>
+		
+		<dc:creator><![CDATA[Dave DeCamp]]></dc:creator>
+		<pubDate>Wed, 30 Dec 2026 22:18:54 +0000</pubDate>
+				<category><![CDATA[News]]></category>
+		<category><![CDATA[Gaza]]></category>
+		<category><![CDATA[Israel]]></category>
+		<guid isPermaLink="false">https://news.antiwar.com/?p=178304</guid>
+
+					<description><![CDATA[Israeli helicopters bombed a home in the Bureij refugee camp in central Gaza on Wednesday night, the Palestinian news agency WAFA reported, as the Israeli military continues its constant violations of the US-backed ceasefire deal. Medical sources told WAFA that the attack killed at least two Palestinians and wounded nine others. The two fatalities were [&#8230;]]]></description>
+		
+					<wfw:commentRss>https://news.antiwar.com/2026/12/30/israeli-helicopter-strike-on-home-in-central-gaza-kills-two-wounds-nine/feed/</wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">178304</post-id>	</item>
+		<item>
 		<title>Israeli Airstrike Destroys Bus in Northern Lebanon</title>
 		<link>https://news.antiwar.com/2026/12/30/israeli-airstrike-destroys-bus-in-northern-lebanon/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=israeli-airstrike-destroys-bus-in-northern-lebanon</link>
 					<comments>https://news.antiwar.com/2026/12/30/israeli-airstrike-destroys-bus-in-northern-lebanon/#respond</comments>
@@ -129,7 +148,7 @@
 					<description><![CDATA[President Trump was briefed by members of his administration last year on uncorroborated Israeli intelligence that alleged Cuba had received drones from Iran and could potentially use them against the US, Reuters reported on Tuesday. The meetings took place after the June 2025 US airstrikes on Iranian nuclear facilities and as the government of then-Israeli [&#8230;]]]></description>
 		
 					<wfw:commentRss>https://news.antiwar.com/2026/12/29/trump-was-briefed-on-uncorroborated-israeli-intelligence-about-alleged-iranian-drone-threat-from-cuba/feed/</wfw:commentRss>
-			<slash:comments>38</slash:comments>
+			<slash:comments>39</slash:comments>
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">178270</post-id>	</item>
@@ -189,25 +208,5 @@
 		<enclosure url="https://d27srd8s9736cr.cloudfront.net/video/Gaza_video_12_29.mp4" length="70992024" type="video/mp4" />
 
 		<post-id xmlns="com-wordpress:feed-additions:1">178258</post-id>	</item>
-		<item>
-		<title>Iran&#8217;s Araghchi Says There Are Misunderstandings with Iraq Over Kataib Hezbollah</title>
-		<link>https://news.antiwar.com/2026/12/29/irans-araghchi-says-there-are-misunderstandings-with-iraq-over-kataib-hezbollah/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=irans-araghchi-says-there-are-misunderstandings-with-iraq-over-kataib-hezbollah</link>
-					<comments>https://news.antiwar.com/2026/12/29/irans-araghchi-says-there-are-misunderstandings-with-iraq-over-kataib-hezbollah/#respond</comments>
-		
-		<dc:creator><![CDATA[Jason Ditz]]></dc:creator>
-		<pubDate>Tue, 29 Dec 2026 19:26:31 +0000</pubDate>
-				<category><![CDATA[News]]></category>
-		<category><![CDATA[Iran]]></category>
-		<category><![CDATA[Iraq]]></category>
-		<category><![CDATA[Kataib Hezbollah]]></category>
-		<guid isPermaLink="false">https://news.antiwar.com/?p=178256</guid>
-
-					<description><![CDATA[Iranian Foreign Minister Abbas Araghchi sought to downplay disagreements with the Iraqi government over Kataib Hezbollah in recent comments, saying that there had been some “misunderstandings” but that Iran stands ready to help Iraq resolve the dispute with the paramilitary group. Iraq has been struggling with Kataib Hezbollah for awhile now, and in the past [&#8230;]]]></description>
-		
-					<wfw:commentRss>https://news.antiwar.com/2026/12/29/irans-araghchi-says-there-are-misunderstandings-with-iraq-over-kataib-hezbollah/feed/</wfw:commentRss>
-			<slash:comments>0</slash:comments>
-		
-		
-		<post-id xmlns="com-wordpress:feed-additions:1">178256</post-id>	</item>
 	</channel>
 </rss>
