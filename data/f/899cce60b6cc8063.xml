@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>urn:uuid:5b5c8d6d-a32f-4621-8f96-5caa114f82f7</id>
     <title>Telepolis</title>
-    <updated>2026-12-30T12:45:00.000Z</updated>
+    <updated>2026-12-30T15:00:00.000Z</updated>
     <generator>Heise - Content</generator>
     <author>
         <name>Telepolis</name>
@@ -10,6 +10,15 @@
     </author>
     <link rel="alternate" href="https://www.telepolis.de/feed.xml"/>
     <rights>Copyright (c) Heise Medien</rights>
+    <entry>
+        <title type="html"><![CDATA[Regeln für Mensch-KI-Interaktionen – wer soll sie umsetzen?]]></title>
+        <id>urn:bid:5216606</id>
+        <link href="https://www.telepolis.de/article/Regeln-fuer-Mensch-KI-Interaktionen-wer-soll-sie-umsetzen-11554759.html"/>
+        <updated>2026-12-30T15:00:00.000Z</updated>
+        <summary type="html"><![CDATA[Richtlinien, Normen und Regelwerke für die Arbeit mit KI werden diskutiert. Doch ihre Umsetzung und Einhaltung bedarf politischer Macht. Eine Überlegung.]]></summary>
+        <content type="html"><![CDATA[<section><a href="https://www.telepolis.de/article/Regeln-fuer-Mensch-KI-Interaktionen-wer-soll-sie-umsetzen-11554759.html"><img src="https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/1/6/6/0/6/shutterstock_2805787223-c07546b677812223.jpeg?height=300&amp;org_if_sml=1&amp;q=75" alt="Zerbrochenes beschädigtes Bild eines humanoiden KI-Roboters"/></a><p>Richtlinien, Normen und Regelwerke für die Arbeit mit KI werden diskutiert. Doch ihre Umsetzung und Einhaltung bedarf politischer Macht. Eine Überlegung.</p></section>]]></content>
+        <published>2026-12-30T15:00:00.000Z</published>
+    </entry>
     <entry>
         <title type="html"><![CDATA[Höhere Steuern: Das Portemonnaie der Bürger ist kein Selbstbedienungsladen]]></title>
         <id>urn:bid:5226053</id>
@@ -900,14 +909,5 @@
         <summary type="html"><![CDATA[Die Märkte wirken gelassen, obwohl die Spannungen steigen. Überangebot und Winterbenzin drücken die Preise. Wie lange geht das noch so weiter? Ein Gastbeitrag.]]></summary>
         <content type="html"><![CDATA[<section><a href="https://www.telepolis.de/article/Warum-der-Oelpreis-trotz-neuer-Angriffe-in-Hormus-faellt-11560927.html"><img src="https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/1/9/7/3/0/shutterstock_2732464103-73d0dfbc31393847.jpeg?height=300&amp;org_if_sml=1&amp;q=75" alt="Raffinerie bei Nacht von oben"/></a><p>Die Märkte wirken gelassen, obwohl die Spannungen steigen. Überangebot und Winterbenzin drücken die Preise. Wie lange geht das noch so weiter? Ein Gastbeitrag.</p></section>]]></content>
         <published>2026-12-15T09:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Rundfunk-Ausstieg: Sieben Verträge kündigen, und der MDR sendet weiter?]]></title>
-        <id>urn:bid:5219695</id>
-        <link href="https://www.telepolis.de/article/Rundfunk-Ausstieg-Sieben-Vertraege-kuendigen-und-der-MDR-sendet-weiter-11560857.html"/>
-        <updated>2026-12-15T08:15:00.000Z</updated>
-        <summary type="html"><![CDATA[Das BSW will den AfD-Antrag in Sachsen-Anhalt mittragen. Ein Medienrechtler erklärt, warum selbst nach der Kündigung der Rundfunkbeitrag fällig bliebe.]]></summary>
-        <content type="html"><![CDATA[<section><a href="https://www.telepolis.de/article/Rundfunk-Ausstieg-Sieben-Vertraege-kuendigen-und-der-MDR-sendet-weiter-11560857.html"><img src="https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/1/9/6/9/5/Master_Fess-c4d00c6508aed730.jpeg?height=300&amp;org_if_sml=1&amp;q=75" alt="MDR-Gebäude"/></a><p>Das BSW will den AfD-Antrag in Sachsen-Anhalt mittragen. Ein Medienrechtler erklärt, warum selbst nach der Kündigung der Rundfunkbeitrag fällig bliebe.</p></section>]]></content>
-        <published>2026-12-15T08:15:00.000Z</published>
     </entry>
 </feed>
