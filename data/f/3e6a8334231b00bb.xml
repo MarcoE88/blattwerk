@@ -12,7 +12,7 @@
 	<atom:link href="https://news.antiwar.com/feed/" rel="self" type="application/rss+xml" />
 	<link>https://news.antiwar.com</link>
 	<description>Original and up-to-date news</description>
-	<lastBuildDate>Wed, 30 Dec 2026 03:27:04 +0000</lastBuildDate>
+	<lastBuildDate>Wed, 30 Dec 2026 17:48:55 +0000</lastBuildDate>
 	<language>en-US</language>
 	<sy:updatePeriod>
 	hourly	</sy:updatePeriod>
@@ -20,6 +20,24 @@
 	1	</sy:updateFrequency>
 	<generator>https://wordpress.org/?v=7.2</generator>
 <site xmlns="com-wordpress:feed-additions:1">63342337</site>	<item>
+		<title>Saudi Airstrike in Yemen Massacres Family of 10, Including Eight Children: Health Ministry</title>
+		<link>https://news.antiwar.com/2026/12/30/saudi-airstrike-in-yemen-massacres-family-of-10-including-eight-children-health-ministry/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=saudi-airstrike-in-yemen-massacres-family-of-10-including-eight-children-health-ministry</link>
+					<comments>https://news.antiwar.com/2026/12/30/saudi-airstrike-in-yemen-massacres-family-of-10-including-eight-children-health-ministry/#respond</comments>
+		
+		<dc:creator><![CDATA[Dave DeCamp]]></dc:creator>
+		<pubDate>Wed, 30 Dec 2026 17:48:46 +0000</pubDate>
+				<category><![CDATA[News]]></category>
+		<category><![CDATA[Yemen]]></category>
+		<guid isPermaLink="false">https://news.antiwar.com/?p=178278</guid>
+
+					<description><![CDATA[A Saudi airstrike in Yemen&#8217;s al-Dhale province on Wednesday killed 10 members of the same family, including eight children, according to the Health Ministry within the Sanaa-based Yemeni government. Health Ministry spokesman Dr. Anis al-Asbahi said that the strike hit a car in the Bayt al-Sharji area of Qatabah district, in Al-Dhale province, and killed [&#8230;]]]></description>
+		
+					<wfw:commentRss>https://news.antiwar.com/2026/12/30/saudi-airstrike-in-yemen-massacres-family-of-10-including-eight-children-health-ministry/feed/</wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">178278</post-id>	</item>
+		<item>
 		<title>Trump Was Briefed on Uncorroborated Israeli Intelligence About Alleged Iranian Drone Threat From Cuba</title>
 		<link>https://news.antiwar.com/2026/12/29/trump-was-briefed-on-uncorroborated-israeli-intelligence-about-alleged-iranian-drone-threat-from-cuba/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=trump-was-briefed-on-uncorroborated-israeli-intelligence-about-alleged-iranian-drone-threat-from-cuba</link>
 					<comments>https://news.antiwar.com/2026/12/29/trump-was-briefed-on-uncorroborated-israeli-intelligence-about-alleged-iranian-drone-threat-from-cuba/#comments</comments>
@@ -35,7 +53,7 @@
 					<description><![CDATA[President Trump was briefed by members of his administration last year on uncorroborated Israeli intelligence that alleged Cuba had received drones from Iran and could potentially use them against the US, Reuters reported on Tuesday. The meetings took place after the June 2025 US airstrikes on Iranian nuclear facilities and as the government of then-Israeli [&#8230;]]]></description>
 		
 					<wfw:commentRss>https://news.antiwar.com/2026/12/29/trump-was-briefed-on-uncorroborated-israeli-intelligence-about-alleged-iranian-drone-threat-from-cuba/feed/</wfw:commentRss>
-			<slash:comments>21</slash:comments>
+			<slash:comments>23</slash:comments>
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">178270</post-id>	</item>
@@ -53,7 +71,7 @@
 					<description><![CDATA[The US military is preparing for the possibility of evacuating US diplomats from Cuba after Havana cut diplomatic ties with Washington in response to the US airstrikes against the country. &#8220;After Cuba cut off diplomatic relations with the United States following the strikes, officials say American diplomats might have 72-96 hours to close the US [&#8230;]]]></description>
 		
 					<wfw:commentRss>https://news.antiwar.com/2026/12/29/us-military-prepares-for-possible-evacuation-of-diplomats-from-cuba/feed/</wfw:commentRss>
-			<slash:comments>9</slash:comments>
+			<slash:comments>11</slash:comments>
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">178264</post-id>	</item>
@@ -71,7 +89,7 @@
 					<description><![CDATA[Axios has reported that Vice President JD Vance was set to hold a meeting in Cincinnati on Tuesday with Israeli national security adviser Nitzan Alon to discuss the way forward in the Iran war as the US and Israel are considering restarting major airstrikes. US sources told Axios reporter Barak Ravid that Trump and Israeli [&#8230;]]]></description>
 		
 					<wfw:commentRss>https://news.antiwar.com/2026/12/29/vance-meets-with-israeli-national-security-adviser-as-trump-considers-restarting-major-airstrikes/feed/</wfw:commentRss>
-			<slash:comments>15</slash:comments>
+			<slash:comments>17</slash:comments>
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">178261</post-id>	</item>
@@ -90,7 +108,7 @@
 					<description><![CDATA[A 10-year-old Palestinian girl died in Gaza on Tuesday due to wounds sustained in an Israeli attack a day earlier, as the Israeli military continues its constant violations of the US-backed ceasefire deal under new Prime Minister Gadi Eisenkot. The girl, Rawan al-Marnakh, was shot by Israeli troops near Beit Lahia, northern Gaza, and was [&#8230;]]]></description>
 		
 					<wfw:commentRss>https://news.antiwar.com/2026/12/29/israel-kills-10-year-old-girl-in-gaza-as-idf-continues-constant-ceasefire-violations/feed/</wfw:commentRss>
-			<slash:comments>8</slash:comments>
+			<slash:comments>11</slash:comments>
 		
 		<enclosure url="https://d27srd8s9736cr.cloudfront.net/video/Gaza_video_12_29.mp4" length="70992024" type="video/mp4" />
 
@@ -188,22 +206,5 @@
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">178234</post-id>	</item>
-		<item>
-		<title>Finnish President Says Putin Apologized Over Russian Missile Incursion</title>
-		<link>https://news.antiwar.com/2026/12/28/finnish-president-says-putin-apologized-over-russian-missile-incursion/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=finnish-president-says-putin-apologized-over-russian-missile-incursion</link>
-					<comments>https://news.antiwar.com/2026/12/28/finnish-president-says-putin-apologized-over-russian-missile-incursion/#comments</comments>
-		
-		<dc:creator><![CDATA[Dave DeCamp]]></dc:creator>
-		<pubDate>Mon, 28 Dec 2026 21:37:22 +0000</pubDate>
-				<category><![CDATA[News]]></category>
-		<guid isPermaLink="false">https://news.antiwar.com/?p=178231</guid>
-
-					<description><![CDATA[Finnish President Alexander Stubb said on Monday that he spoke with Russian President Vladimir Putin about a Russian missile incursion into Finland&#8217;s airspace that occurred on December 23 and that the Russian leader apologized for the incident. Finnish authorities said that a Russian Kh-101 air-launched cruise missile had crossed into Finland from its eastern border [&#8230;]]]></description>
-		
-					<wfw:commentRss>https://news.antiwar.com/2026/12/28/finnish-president-says-putin-apologized-over-russian-missile-incursion/feed/</wfw:commentRss>
-			<slash:comments>4</slash:comments>
-		
-		
-		<post-id xmlns="com-wordpress:feed-additions:1">178231</post-id>	</item>
 	</channel>
 </rss>
