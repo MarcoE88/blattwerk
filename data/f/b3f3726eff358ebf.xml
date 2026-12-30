@@ -15,7 +15,7 @@ xmlns:rawvoice="https://blubrry.com/developer/rawvoice-rss/"
 	<atom:link href="https://www.thelastamericanvagabond.com/feed/" rel="self" type="application/rss+xml" />
 	<link>https://www.thelastamericanvagabond.com</link>
 	<description>TRAVELING THE WORLD, WRITING WHAT THE PEOPLE NEED TO KNOW.</description>
-	<lastBuildDate>Tue, 29 Dec 2026 02:45:54 +0000</lastBuildDate>
+	<lastBuildDate>Wed, 30 Dec 2026 17:01:42 +0000</lastBuildDate>
 	<language>en-US</language>
 	<sy:updatePeriod>
 	hourly	</sy:updatePeriod>
@@ -95,8 +95,10 @@ xmlns:rawvoice="https://blubrry.com/developer/rawvoice-rss/"
 					<wfw:commentRss>https://www.thelastamericanvagabond.com/peace-president-bombs-cuba/feed/</wfw:commentRss>
 			<slash:comments>0</slash:comments>
 		
-		
-		<post-id xmlns="com-wordpress:feed-additions:1">76044</post-id>	</item>
+				<enclosure url="https://media.blubrry.com/last_american_vagabond/ins.blubrry.com/last_american_vagabond/TDWU-12-28-26.m4a" length="209423463" type="audio/x-m4a" />
+
+				<itunes:episodeType>full</itunes:episodeType>
+<post-id xmlns="com-wordpress:feed-additions:1">76044</post-id>	</item>
 		<item>
 		<title>Dan Dicks Interview &#8211; Will There Be Another COVID Agenda &#038; Could The Next One Be Real?</title>
 		<link>https://www.thelastamericanvagabond.com/dan-dicks-interview-12-21-26/</link>
@@ -141,8 +143,10 @@ xmlns:rawvoice="https://blubrry.com/developer/rawvoice-rss/"
 					<wfw:commentRss>https://www.thelastamericanvagabond.com/dan-dicks-interview-12-21-26/feed/</wfw:commentRss>
 			<slash:comments>0</slash:comments>
 		
-		
-		<post-id xmlns="com-wordpress:feed-additions:1">76010</post-id>	</item>
+				<enclosure url="https://media.blubrry.com/last_american_vagabond/ins.blubrry.com/last_american_vagabond/Dan_Dicks_Interview-12-21-26.m4a" length="50295200" type="audio/x-m4a" />
+
+				<itunes:episodeType>full</itunes:episodeType>
+<post-id xmlns="com-wordpress:feed-additions:1">76010</post-id>	</item>
 		<item>
 		<title>The Invisible Prison</title>
 		<link>https://www.thelastamericanvagabond.com/invisible-prison/</link>
@@ -196,8 +200,10 @@ xmlns:rawvoice="https://blubrry.com/developer/rawvoice-rss/"
 					<wfw:commentRss>https://www.thelastamericanvagabond.com/invisible-prison/feed/</wfw:commentRss>
 			<slash:comments>4</slash:comments>
 		
-		
-		<post-id xmlns="com-wordpress:feed-additions:1">75942</post-id>	</item>
+				<enclosure url="https://media.blubrry.com/last_american_vagabond/ins.blubrry.com/last_american_vagabond/TDWU-12-18-26.m4a" length="159526292" type="audio/x-m4a" />
+
+				<itunes:episodeType>full</itunes:episodeType>
+<post-id xmlns="com-wordpress:feed-additions:1">75942</post-id>	</item>
 		<item>
 		<title>Epstein Transparency Act II Becomes Law (Despite Trump Veto) &#038; Israel&#8217;s New Gov Carries On Genocide</title>
 		<link>https://www.thelastamericanvagabond.com/epstein-veto-israel-genocide/</link>
@@ -240,8 +246,10 @@ xmlns:rawvoice="https://blubrry.com/developer/rawvoice-rss/"
 					<wfw:commentRss>https://www.thelastamericanvagabond.com/epstein-veto-israel-genocide/feed/</wfw:commentRss>
 			<slash:comments>3</slash:comments>
 		
-		
-		<post-id xmlns="com-wordpress:feed-additions:1">75925</post-id>	</item>
+				<enclosure url="https://media.blubrry.com/last_american_vagabond/ins.blubrry.com/last_american_vagabond/TDWU-12-17-26.m4a" length="179695057" type="audio/x-m4a" />
+
+				<itunes:episodeType>full</itunes:episodeType>
+<post-id xmlns="com-wordpress:feed-additions:1">75925</post-id>	</item>
 		<item>
 		<title>Havana Syndrome, Directed Energy Weapons, Targeted Individuals, and Voice-to-Skull Technology</title>
 		<link>https://www.thelastamericanvagabond.com/havana-dew-ti-v2k/</link>
