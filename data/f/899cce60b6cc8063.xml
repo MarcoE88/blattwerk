@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>urn:uuid:5b5c8d6d-a32f-4621-8f96-5caa114f82f7</id>
     <title>Telepolis</title>
-    <updated>2026-12-29T13:00:00.000Z</updated>
+    <updated>2026-12-30T07:00:00.000Z</updated>
     <generator>Heise - Content</generator>
     <author>
         <name>Telepolis</name>
@@ -10,6 +10,15 @@
     </author>
     <link rel="alternate" href="https://www.telepolis.de/feed.xml"/>
     <rights>Copyright (c) Heise Medien</rights>
+    <entry>
+        <title type="html"><![CDATA[Die Mongolen: Batus Westfeldzug schafft die Goldene Horde]]></title>
+        <id>urn:bid:5215881</id>
+        <link href="https://www.telepolis.de/article/Die-Mongolen-Batus-Westfeldzug-schafft-die-Goldene-Horde-11553335.html"/>
+        <updated>2026-12-30T07:00:00.000Z</updated>
+        <summary type="html"><![CDATA[Ein Heer von 130.000 Mann zieht 1236 gen Westen und löscht das Kiewer Reich aus. Doch dann stirbt der Großkhan. Was kostet Europa dieser Tod? (Teil 2/5).]]></summary>
+        <content type="html"><![CDATA[<section><a href="https://www.telepolis.de/article/Die-Mongolen-Batus-Westfeldzug-schafft-die-Goldene-Horde-11553335.html"><img src="https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/1/5/8/8/1/Batu_Khan_on_the_Throne_by_Rashid_al-Din-18a3869a6b579cb0.jpeg?height=300&amp;org_if_sml=1&amp;q=75" alt="Khan Batu auf dem Thron, ca. 1300"/></a><p>Ein Heer von 130.000 Mann zieht 1236 gen Westen und löscht das Kiewer Reich aus. Doch dann stirbt der Großkhan. Was kostet Europa dieser Tod? (Teil 2/5).</p></section>]]></content>
+        <published>2026-12-30T07:00:00.000Z</published>
+    </entry>
     <entry>
         <title type="html"><![CDATA[Katherina Reiche bremst Erneuerbare – und ignoriert digitale Netzlösungen]]></title>
         <id>urn:bid:5225779</id>
@@ -900,14 +909,5 @@
         <summary type="html"><![CDATA[66,80 Euro fürs Deutschlandticket, 15 Euro pro Kliniktag: Was sich ab Januar ändert und welche Grenze viele Versicherte nicht kennen.]]></summary>
         <content type="html"><![CDATA[<section><a href="https://www.telepolis.de/article/Deutschlandticket-Klinik-Rezepte-Was-2027-alles-teurer-wird-11560445.html"><img src="https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/1/9/4/8/8/shutterstock_2284892727-97150afdff6b979f.jpeg?height=300&amp;org_if_sml=1&amp;q=75" alt="Germany,-,April,2023:,Mobile,App,For,49,Euro,Ticket,"/></a><p>66,80 Euro fürs Deutschlandticket, 15 Euro pro Kliniktag: Was sich ab Januar ändert und welche Grenze viele Versicherte nicht kennen.</p></section>]]></content>
         <published>2026-12-14T18:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Kernfusion: Was hinter dem 11.339-Sekunden-Rekord steckt]]></title>
-        <id>urn:bid:5218206</id>
-        <link href="https://www.telepolis.de/article/Kernfusion-Was-hinter-dem-11-339-Sekunden-Rekord-steckt-11557909.html"/>
-        <updated>2026-12-14T12:30:00.000Z</updated>
-        <summary type="html"><![CDATA[Über drei Stunden hielt der Shanghaier Tokamak HH70 stabiles Plasma aufrecht. Offiziell bestätigt ist das noch nicht. Was fehlt noch bis zum Kraftwerk?]]></summary>
-        <content type="html"><![CDATA[<section><a href="https://www.telepolis.de/article/Kernfusion-Was-hinter-dem-11-339-Sekunden-Rekord-steckt-11557909.html"><img src="https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/1/8/2/0/6/JavierLizarazo__cropped_-e8ba6d5cc48eb025.jpeg?height=300&amp;org_if_sml=1&amp;q=75" alt="Innenansicht eines Torus mit hell glühender Plasmawolke"/></a><p>Über drei Stunden hielt der Shanghaier Tokamak HH70 stabiles Plasma aufrecht. Offiziell bestätigt ist das noch nicht. Was fehlt noch bis zum Kraftwerk?</p></section>]]></content>
-        <published>2026-12-14T12:30:00.000Z</published>
     </entry>
 </feed>
