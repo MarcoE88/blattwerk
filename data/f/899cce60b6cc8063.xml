@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>urn:uuid:5b5c8d6d-a32f-4621-8f96-5caa114f82f7</id>
     <title>Telepolis</title>
-    <updated>2026-12-30T09:00:00.000Z</updated>
+    <updated>2026-12-30T11:00:00.000Z</updated>
     <generator>Heise - Content</generator>
     <author>
         <name>Telepolis</name>
@@ -10,6 +10,15 @@
     </author>
     <link rel="alternate" href="https://www.telepolis.de/feed.xml"/>
     <rights>Copyright (c) Heise Medien</rights>
+    <entry>
+        <title type="html"><![CDATA[Journalismus 2035: Nachrichten allein reichen nicht mehr]]></title>
+        <id>urn:bid:5225705</id>
+        <link href="https://www.telepolis.de/article/Journalismus-2035-Nachrichten-allein-reichen-nicht-mehr-11572836.html"/>
+        <updated>2026-12-30T11:00:00.000Z</updated>
+        <summary type="html"><![CDATA[Zukunftsstudie: Je mächtiger die künstliche Intelligenz wird, desto wichtiger könnte eine alte journalistische Tugend werden. Wie belastbar sind die Aussichten?]]></summary>
+        <content type="html"><![CDATA[<section><a href="https://www.telepolis.de/article/Journalismus-2035-Nachrichten-allein-reichen-nicht-mehr-11572836.html"><img src="https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/2/5/7/0/5/Master_Journalismus-c2da5108d2b39d14.jpeg?height=300&amp;org_if_sml=1&amp;q=75" alt="Mann mit Zeitung vor dem Gesicht."/></a><p>Zukunftsstudie: Je mächtiger die künstliche Intelligenz wird, desto wichtiger könnte eine alte journalistische Tugend werden. Wie belastbar sind die Aussichten?</p></section>]]></content>
+        <published>2026-12-30T11:00:00.000Z</published>
+    </entry>
     <entry>
         <title type="html"><![CDATA[Silvesterböller: Warum Nachbarländer verbieten, was Deutschland nicht antastet]]></title>
         <id>urn:bid:5225971</id>
@@ -900,14 +909,5 @@
         <summary type="html"><![CDATA[Einfache Aufgaben übernimmt die Software, komplexe bleiben beim Menschen. Die kognitive Belastung steigt – mit messbaren gesundheitlichen Folgen.]]></summary>
         <content type="html"><![CDATA[<section><a href="https://www.telepolis.de/article/Wenn-KI-die-Arbeit-steuert-Warum-Beschaeftigte-intensiver-statt-weniger-arbeiten-11557242.html"><img src="https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/1/7/8/6/7/schraubstock-2-illu-F-d20162229f5ece62.jpeg?height=300&amp;org_if_sml=1&amp;q=75" alt="Büroklammer in Schraubstock mit KI-Chip-Aufdruck"/></a><p>Einfache Aufgaben übernimmt die Software, komplexe bleiben beim Menschen. Die kognitive Belastung steigt – mit messbaren gesundheitlichen Folgen.</p></section>]]></content>
         <published>2026-12-15T07:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Ex-Nasa-Mitarbeiter bietet Mondrover-Rad bei Facebook an]]></title>
-        <id>urn:bid:5215824</id>
-        <link href="https://www.telepolis.de/article/Ex-Nasa-Mitarbeiter-bietet-Mondrover-Rad-bei-Facebook-an-11553221.html"/>
-        <updated>2026-12-14T23:00:00.000Z</updated>
-        <summary type="html"><![CDATA[Ein früherer Nasa-Auftragnehmer hat ein Rad eines Mondfahrzeugs gestohlen und für 2.000 US-Dollar online angeboten. Nun hat er sich schuldig bekannt.]]></summary>
-        <content type="html"><![CDATA[<section><a href="https://www.telepolis.de/article/Ex-Nasa-Mitarbeiter-bietet-Mondrover-Rad-bei-Facebook-an-11553221.html"><img src="https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/1/5/8/2/4/shutterstock_2276427601-570edee665250b96.jpeg?height=300&amp;org_if_sml=1&amp;q=75" alt="Illustration eines Rovers"/></a><p>Ein früherer Nasa-Auftragnehmer hat ein Rad eines Mondfahrzeugs gestohlen und für 2.000 US-Dollar online angeboten. Nun hat er sich schuldig bekannt.</p></section>]]></content>
-        <published>2026-12-14T23:00:00.000Z</published>
     </entry>
 </feed>

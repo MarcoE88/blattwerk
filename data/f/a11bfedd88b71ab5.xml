@@ -12,7 +12,7 @@
 	<atom:link href="https://thegrayzone.com/feed/?paged=3" rel="self" type="application/rss+xml" />
 	<link>https://thegrayzone.com</link>
 	<description>News and investigative journalism on empire</description>
-	<lastBuildDate>Thu, 13 Aug 2026 23:28:13 +0000</lastBuildDate>
+	<lastBuildDate>Sun, 16 Aug 2026 19:24:20 +0000</lastBuildDate>
 	<language>en-US</language>
 	<sy:updatePeriod>
 	hourly	</sy:updatePeriod>
@@ -28,6 +28,27 @@
 	<height>32</height>
 </image> 
 <site xmlns="com-wordpress:feed-additions:1">144556534</site>	<item>
+		<title>Exclusive: Palestine Action facing new rigged ‘terrorism’ trials</title>
+		<link>https://thegrayzone.com/2026/08/15/palestine-action-rigged-terrorism-trials/</link>
+		
+		<dc:creator><![CDATA[The Grayzone]]></dc:creator>
+		<pubDate>Sat, 15 Aug 2026 18:59:01 +0000</pubDate>
+				<category><![CDATA[Israel-Palestine]]></category>
+		<category><![CDATA[UK]]></category>
+		<category><![CDATA[Filton Six]]></category>
+		<category><![CDATA[Palestine]]></category>
+		<category><![CDATA[Palestine Action]]></category>
+		<category><![CDATA[Teledyne Three]]></category>
+		<category><![CDATA[terrorism]]></category>
+		<guid isPermaLink="false">https://thegrayzone.com/?p=143138</guid>
+
+					<description><![CDATA[<p>As the British state seeks to destroy Palestine Action, a new trial is underway in which a judge has threatened defendants with a ‘terrorism connection’ if they explain the motives behind their activism.  It is one of three such trials in which the government has muzzled defendants, blinded jurors and banned local media coverage to guarantee convictions. The Grayzone can exclusively reveal that hearings have been underway in the trial of the so-called Teledyne Three. These three defendants damaged the [&#8230;]</p>
+<p>The post <a href="https://thegrayzone.com/2026/08/15/palestine-action-rigged-terrorism-trials/">Exclusive: Palestine Action facing new rigged ‘terrorism’ trials</a> first appeared on <a href="https://thegrayzone.com">The Grayzone</a>.</p>]]></description>
+		
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">143138</post-id>	</item>
+		<item>
 		<title>Iran &#8216;human rights activist&#8217; Masih Alinejad takes credit for ICE abduction of US legal residents</title>
 		<link>https://thegrayzone.com/2026/08/13/iran-activist-masih-alinejad-ice-abduction-legal/</link>
 		
@@ -312,32 +333,5 @@
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">142625</post-id>	</item>
-		<item>
-		<title>Leaked emails reveal British intel instigated riots in occupied Ireland with twisted ploys</title>
-		<link>https://thegrayzone.com/2026/06/24/british-intel-occupied-ireland-leaks/</link>
-		
-		<dc:creator><![CDATA[Kit Klarenberg]]></dc:creator>
-		<pubDate>Wed, 24 Jun 2026 22:46:40 +0000</pubDate>
-				<category><![CDATA[Ireland]]></category>
-		<category><![CDATA[UK]]></category>
-		<category><![CDATA[Belfast]]></category>
-		<category><![CDATA[Bobby Sands]]></category>
-		<category><![CDATA[Christopher Steele]]></category>
-		<category><![CDATA[Hakluyt]]></category>
-		<category><![CDATA[Keith Craig]]></category>
-		<category><![CDATA[MI6]]></category>
-		<category><![CDATA[Northern Ireland]]></category>
-		<category><![CDATA[Pablo Miller]]></category>
-		<category><![CDATA[Sergei Skripal]]></category>
-		<category><![CDATA[Skripal]]></category>
-		<category><![CDATA[Steele Dossier]]></category>
-		<guid isPermaLink="false">https://thegrayzone.com/?p=142435</guid>
-
-					<description><![CDATA[<p>Leaked emails expose how British military-intel officials deliberately provoked riots among occupied Ireland’s Catholic and Protestant communities, which they then exploited to justify repression. In private diatribes, veterans of occupied Ireland who later became MI6 officers still obsess over “keeping Northern Ireland British&#8221; and mock the death of Bobby Sands. Leaked emails reviewed by The Grayzone offer an extraordinary insight into the covert activities of prominent British military and intelligence veterans posted to occupied Ireland during the 1980s. Still possessed [&#8230;]</p>
-<p>The post <a href="https://thegrayzone.com/2026/06/24/british-intel-occupied-ireland-leaks/">Leaked emails reveal British intel instigated riots in occupied Ireland with twisted ploys</a> first appeared on <a href="https://thegrayzone.com">The Grayzone</a>.</p>]]></description>
-		
-		
-		
-		<post-id xmlns="com-wordpress:feed-additions:1">142435</post-id>	</item>
 	</channel>
 </rss>

@@ -12,7 +12,7 @@
 	<atom:link href="https://thegrayzone.com/feed/?paged=2" rel="self" type="application/rss+xml" />
 	<link>https://thegrayzone.com</link>
 	<description>News and investigative journalism on empire</description>
-	<lastBuildDate>Wed, 14 Oct 2026 18:55:21 +0000</lastBuildDate>
+	<lastBuildDate>Mon, 19 Oct 2026 20:28:39 +0000</lastBuildDate>
 	<language>en-US</language>
 	<sy:updatePeriod>
 	hourly	</sy:updatePeriod>
@@ -28,6 +28,34 @@
 	<height>32</height>
 </image> 
 <site xmlns="com-wordpress:feed-additions:1">144556534</site>	<item>
+		<title>Exclusive: FBI subpoenas pro-Palestine activists over Israeli weapons plant disruption</title>
+		<link>https://thegrayzone.com/2026/10/19/palestine-activists-fbi-subpoenas-israeli-weapons/</link>
+		
+		<dc:creator><![CDATA[Wyatt Reed]]></dc:creator>
+		<pubDate>Mon, 19 Oct 2026 20:03:37 +0000</pubDate>
+				<category><![CDATA[Israel-Palestine]]></category>
+		<category><![CDATA[Surveillance]]></category>
+		<category><![CDATA[US Police State]]></category>
+		<category><![CDATA[Aitor Martinez]]></category>
+		<category><![CDATA[Bridget Shergalis]]></category>
+		<category><![CDATA[Calla Walsh]]></category>
+		<category><![CDATA[FBI]]></category>
+		<category><![CDATA[Fergie Chambers]]></category>
+		<category><![CDATA[Jacob Helberg]]></category>
+		<category><![CDATA[Merrimack]]></category>
+		<category><![CDATA[National Lawyers Guild]]></category>
+		<category><![CDATA[Palestine Action]]></category>
+		<category><![CDATA[Palestine Action US]]></category>
+		<category><![CDATA[Sophie Ross]]></category>
+		<guid isPermaLink="false">https://thegrayzone.com/?p=143918</guid>
+
+					<description><![CDATA[<p>Two US-based activists have been ordered by the Department of Justice to testify in mysterious grand jury proceedings, even after they served two months in jail for impeding production of one of Israel&#8217;s biggest arms suppliers. They&#8217;re not the only ones, they say — and are urging anyone slapped with a similar subpoena to seek free legal counsel. The Federal Bureau of Investigation has begun quietly subpoenaing American activists who disrupted operations at an Israeli weapons manufacturing facility in New [&#8230;]</p>
+<p>The post <a href="https://thegrayzone.com/2026/10/19/palestine-activists-fbi-subpoenas-israeli-weapons/">Exclusive: FBI subpoenas pro-Palestine activists over Israeli weapons plant disruption</a> first appeared on <a href="https://thegrayzone.com">The Grayzone</a>.</p>]]></description>
+		
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">143918</post-id>	</item>
+		<item>
 		<title>US corporate media portrays violent Nicaraguan coup plotter as &#8216;political prisoner&#8217;</title>
 		<link>https://thegrayzone.com/2026/10/14/us-corporate-media-nicaraguan-coup-political-prisoner/</link>
 		
@@ -331,26 +359,5 @@
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">143155</post-id>	</item>
-		<item>
-		<title>Exclusive: Palestine Action facing new rigged ‘terrorism’ trials</title>
-		<link>https://thegrayzone.com/2026/08/15/palestine-action-rigged-terrorism-trials/</link>
-		
-		<dc:creator><![CDATA[The Grayzone]]></dc:creator>
-		<pubDate>Sat, 15 Aug 2026 18:59:01 +0000</pubDate>
-				<category><![CDATA[Israel-Palestine]]></category>
-		<category><![CDATA[UK]]></category>
-		<category><![CDATA[Filton Six]]></category>
-		<category><![CDATA[Palestine]]></category>
-		<category><![CDATA[Palestine Action]]></category>
-		<category><![CDATA[Teledyne Three]]></category>
-		<category><![CDATA[terrorism]]></category>
-		<guid isPermaLink="false">https://thegrayzone.com/?p=143138</guid>
-
-					<description><![CDATA[<p>As the British state seeks to destroy Palestine Action, a new trial is underway in which a judge has threatened defendants with a ‘terrorism connection’ if they explain the motives behind their activism.  It is one of three such trials in which the government has muzzled defendants, blinded jurors and banned local media coverage to guarantee convictions. The Grayzone can exclusively reveal that hearings have been underway in the trial of the so-called Teledyne Three. These three defendants damaged the [&#8230;]</p>
-<p>The post <a href="https://thegrayzone.com/2026/08/15/palestine-action-rigged-terrorism-trials/">Exclusive: Palestine Action facing new rigged ‘terrorism’ trials</a> first appeared on <a href="https://thegrayzone.com">The Grayzone</a>.</p>]]></description>
-		
-		
-		
-		<post-id xmlns="com-wordpress:feed-additions:1">143138</post-id>	</item>
 	</channel>
 </rss>

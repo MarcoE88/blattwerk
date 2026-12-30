@@ -12,7 +12,7 @@
 	<atom:link href="https://thegrayzone.com/feed/" rel="self" type="application/rss+xml" />
 	<link>https://thegrayzone.com</link>
 	<description>News and investigative journalism on empire</description>
-	<lastBuildDate>Fri, 25 Dec 2026 17:25:52 +0000</lastBuildDate>
+	<lastBuildDate>Wed, 30 Dec 2026 04:49:36 +0000</lastBuildDate>
 	<language>en-US</language>
 	<sy:updatePeriod>
 	hourly	</sy:updatePeriod>
@@ -28,6 +28,26 @@
 	<height>32</height>
 </image> 
 <site xmlns="com-wordpress:feed-additions:1">144556534</site>	<item>
+		<title>How Marco Rubio&#8217;s &#8216;house organ&#8217; introduced the Cuban drone threat</title>
+		<link>https://thegrayzone.com/2026/12/30/marco-rubios-house-organ-cuban-drone-threat/</link>
+		
+		<dc:creator><![CDATA[Max Blumenthal]]></dc:creator>
+		<pubDate>Wed, 30 Dec 2026 11:00:40 +0000</pubDate>
+				<category><![CDATA[Cuba]]></category>
+		<category><![CDATA[Media]]></category>
+		<category><![CDATA[drones]]></category>
+		<category><![CDATA[John Ratcliffe]]></category>
+		<category><![CDATA[Marc Caputo]]></category>
+		<category><![CDATA[Marco Rubio]]></category>
+		<guid isPermaLink="false">https://thegrayzone.com/?p=144614</guid>
+
+					<description><![CDATA[<p>Axios’ Marc Caputo functions as Rubio’s outsourced PR agent, feeding like a hungry hatchling from the Secretary of State’s hand to shape the political environment in his favor This May, an Axios correspondent and self-described “Florida man” named Marc Caputo published a suspiciously sourced story citing “classified intelligence” to claim that Cuba possessed 300 Shahed-style drones and was “discussing plans” to hit Key West. The story – which arrived three days after CIA Director John Ratcliffe visited Havana to pressure [&#8230;]</p>
+<p>The post <a href="https://thegrayzone.com/2026/12/30/marco-rubios-house-organ-cuban-drone-threat/">How Marco Rubio’s ‘house organ’ introduced the Cuban drone threat</a> first appeared on <a href="https://thegrayzone.com">The Grayzone</a>.</p>]]></description>
+		
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">144614</post-id>	</item>
+		<item>
 		<title>New Douma whistleblower says OPCW blocked visit to key location and endangered inspectors</title>
 		<link>https://thegrayzone.com/2026/12/23/douma-whistleblower-opcw-engangered-inspectors/</link>
 		
@@ -309,33 +329,5 @@
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">143970</post-id>	</item>
-		<item>
-		<title>Exclusive: FBI subpoenas pro-Palestine activists over Israeli weapons plant disruption</title>
-		<link>https://thegrayzone.com/2026/10/19/palestine-activists-fbi-subpoenas-israeli-weapons/</link>
-		
-		<dc:creator><![CDATA[Wyatt Reed]]></dc:creator>
-		<pubDate>Mon, 19 Oct 2026 20:03:37 +0000</pubDate>
-				<category><![CDATA[Israel-Palestine]]></category>
-		<category><![CDATA[Surveillance]]></category>
-		<category><![CDATA[US Police State]]></category>
-		<category><![CDATA[Aitor Martinez]]></category>
-		<category><![CDATA[Bridget Shergalis]]></category>
-		<category><![CDATA[Calla Walsh]]></category>
-		<category><![CDATA[FBI]]></category>
-		<category><![CDATA[Fergie Chambers]]></category>
-		<category><![CDATA[Jacob Helberg]]></category>
-		<category><![CDATA[Merrimack]]></category>
-		<category><![CDATA[National Lawyers Guild]]></category>
-		<category><![CDATA[Palestine Action]]></category>
-		<category><![CDATA[Palestine Action US]]></category>
-		<category><![CDATA[Sophie Ross]]></category>
-		<guid isPermaLink="false">https://thegrayzone.com/?p=143918</guid>
-
-					<description><![CDATA[<p>Two US-based activists have been ordered by the Department of Justice to testify in mysterious grand jury proceedings, even after they served two months in jail for impeding production of one of Israel&#8217;s biggest arms suppliers. They&#8217;re not the only ones, they say — and are urging anyone slapped with a similar subpoena to seek free legal counsel. The Federal Bureau of Investigation has begun quietly subpoenaing American activists who disrupted operations at an Israeli weapons manufacturing facility in New [&#8230;]</p>
-<p>The post <a href="https://thegrayzone.com/2026/10/19/palestine-activists-fbi-subpoenas-israeli-weapons/">Exclusive: FBI subpoenas pro-Palestine activists over Israeli weapons plant disruption</a> first appeared on <a href="https://thegrayzone.com">The Grayzone</a>.</p>]]></description>
-		
-		
-		
-		<post-id xmlns="com-wordpress:feed-additions:1">143918</post-id>	</item>
 	</channel>
 </rss>
