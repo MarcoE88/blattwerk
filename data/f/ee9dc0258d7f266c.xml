@@ -15,7 +15,7 @@ xmlns:rawvoice="https://blubrry.com/developer/rawvoice-rss/"
 	<atom:link href="https://libertarianinstitute.org/feed/" rel="self" type="application/rss+xml" />
 	<link>https://libertarianinstitute.org</link>
 	<description>Whatever it is, we&#039;re against it.</description>
-	<lastBuildDate>Tue, 29 Dec 2026 23:47:25 +0000</lastBuildDate>
+	<lastBuildDate>Wed, 30 Dec 2026 01:23:56 +0000</lastBuildDate>
 	<language>en-US</language>
 	<sy:updatePeriod>
 	hourly	</sy:updatePeriod>
@@ -54,6 +54,32 @@ xmlns:rawvoice="https://blubrry.com/developer/rawvoice-rss/"
 	<itunes:category text="News" />
 	<podcast:podping usesPodping="true" />
 	<item>
+		<title>Vance Meets With Top Israeli Security Official to Discuss War Against Iran</title>
+		<link>https://libertarianinstitute.org/news/vance-meets-with-top-israeli-security-official-to-discuss-war-against-iran/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=vance-meets-with-top-israeli-security-official-to-discuss-war-against-iran</link>
+		
+		<dc:creator><![CDATA[Kyle Anzalone]]></dc:creator>
+		<pubDate>Wed, 30 Dec 2026 01:23:56 +0000</pubDate>
+				<category><![CDATA[News]]></category>
+		<guid isPermaLink="false">https://libertarianinstitute.org/?p=309544</guid>
+
+					<description><![CDATA[Vice President JD Vance met with Israeli National Security Adviser Nitzan Alon to discuss the war against Iran  on Tuesday.  According to Axios, citing two sources familiar with the matter, White House envoy Steve Witkoff, Acting Treasury Undersecretary Gene Lange, and the vice chairman of the Joint Chiefs of Staff, Gen. Christopher Mahoney, participated in [&#8230;]]]></description>
+										<content:encoded><![CDATA[<p><span style="font-weight: 400;">Vice President JD Vance met with Israeli National Security Adviser Nitzan Alon to discuss the war against Iran  on Tuesday. </span></p>
+<p><a href="https://www.axios.com/2026/12/29/vance-iran-war-meeting-israel"><span style="font-weight: 400;">According to Axios</span></a><span style="font-weight: 400;">, citing two sources familiar with the matter, White House envoy Steve Witkoff, Acting Treasury Undersecretary Gene Lange, and the vice chairman of the Joint Chiefs of Staff, Gen. Christopher Mahoney, participated in the three-hour meeting between Vance and Alon. </span></p>
+<p><span style="font-weight: 400;">A source said the discussions were &#8220;in-depth and serious.&#8221; A US official described the meeting as routine and part of ensuring communication between Washington and the new Israeli government. </span></p>
+<p><span style="font-weight: 400;">President Donald Trump met with Israeli Prime Minsiter Gadi Eisenkot for the first time last week. The two leaders agreed to continue to engage on planning for the war against Iran. </span></p>
+<p><span style="font-weight: 400;">The sources also told Axios Trump is considering resuming military operations against Iran in the coming weeks. However, over the past several months, Trump has repeatedly indicated that he is considering escalating the war against Iran, and multiple outlets have reported that the President is weighing new strikes. So far, Trump has held off on ordering a major operation.  </span></p>
+<p><span style="font-weight: 400;">The Vance meeting with Alon follows the reporting that the Vice President and Treasury Secretary Scott Bessent sent Iran a letter earlier this month demanding that Tehran resume direct negotiations with Washington to prevent a major US attack. </span></p>
+<p><span style="font-weight: 400;">On Sunday, </span><a href="https://www.axios.com/2026/12/27/vance-bessent-iran-direct-talks"><span style="font-weight: 400;">Axios first reported</span></a><span style="font-weight: 400;"> that Vance and Bessent sent a letter, dated December 5, to Tehran that called for restarting negotiations &#8220;within days&#8221; in order &#8220;to avoid escalation.&#8221; &#8220;The United States will no longer communicate through mediators. There needs to be direct contact within days if the two sides hope to avoid escalation and move beyond the current status quo of neither peace nor war,&#8221; Vance and Bessent wrote.</span></p>
+<p><span style="font-weight: 400;">It said, &#8220;We are sending this message through multiple channels, but we request that your response make it clear who in your government will represent the unified position of the Islamic Republic of Iran.&#8221;</span></p>
+<p><span style="font-weight: 400;">Iran&#8217;s Foreign Ministry spokesperson Esmaeil Baghaei </span><a href="https://www.reuters.com/world/middle-east/iran-says-no-talks-with-us-unless-sanctions-lifted-naval-blockade-ended-2026-12-28/"><span style="font-weight: 400;">responded on Monday</span></a><span style="font-weight: 400;">, saying Tehran would only engage with Washington once its demands were met. &#8220;For the beginning of any negotiations, sanctions on Iran must be lifted, the naval blockade on Iran must be ended, war on ‌all ⁠fronts must end,&#8221; he said.</span></p>
+<p><span style="font-weight: 400;">In the letter, Vance and Bessent explicitly stated that the blockade and sanctions would remain in place during negotiations. The letter said Iran would not get any “immediate, upfront relief on the sanctions or blockade.&#8221;</span></p>
+<p><span style="font-weight: 400;">Baghaei said Washington’s approach to negotiations demonstrates that the US is not offering genuine diplomacy. &#8220;It was said that we want from now on to have direct talks with you but we will not talk about the naval blockade or sanctions &#8230; Is this ​negotiation? This is not diplomacy,&#8221; he said. </span></p>
+]]></content:encoded>
+					
+		
+		
+			</item>
+		<item>
 		<title>Zelensky Says US Holding Up Delivery of Air Defense Interceptors</title>
 		<link>https://libertarianinstitute.org/news/zelensky-says-us-holding-up-delivery-of-air-defense-interceptors/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=zelensky-says-us-holding-up-delivery-of-air-defense-interceptors</link>
 		
@@ -3083,30 +3109,6 @@ https://t.co/NcnOZsx99F</p>
 <blockquote><p><span style="font-weight: 400;">“USAID’s democracy agenda needs to fit within—be consistent with—other US national interests and sometimes those other interests will eclipse the national interests in the success and expansion of democracy.”</span></p></blockquote>
 <p><span style="font-weight: 400;">Perhaps the most revealing aspect of the newly released USAID files is not what they tell us about the “color revolutions,” but how much of it was already publicly acknowledged by the organization itself. What was once celebrated as an accomplishment of American foreign policy by USAID and American officials would, nearly two decades later, be discussed in the context of Russian talking points.</span></p>
 <p><span style="font-weight: 400;">It may be time to revisit the foreign policy envisioned by President Thomas Jefferson in his</span><a href="https://press-pubs.uchicago.edu/founders/documents/v1ch4s33.html"> <span style="font-weight: 400;">first inaugural address</span></a><span style="font-weight: 400;">: “peace, commerce, and honest friendship with all nations, entangling alliances with none.”</span></p>
-]]></content:encoded>
-					
-		
-		
-			</item>
-		<item>
-		<title>Foreign Minister: Iran Open to Talks With Vice President JD Vance</title>
-		<link>https://libertarianinstitute.org/news/foreign-minister-iran-open-to-talks-with-vice-president-jd-vance/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=foreign-minister-iran-open-to-talks-with-vice-president-jd-vance</link>
-		
-		<dc:creator><![CDATA[Kyle Anzalone]]></dc:creator>
-		<pubDate>Tue, 08 Dec 2026 20:20:31 +0000</pubDate>
-				<category><![CDATA[News]]></category>
-		<guid isPermaLink="false">https://libertarianinstitute.org/?p=309181</guid>
-
-					<description><![CDATA[Foreign Minister Abbas Araghchi said that the US had weaponized negotiations as propaganda against Iran, leading Tehran to cut direct communications with Washington. However, the Iranian diplomat said that Tehran was open to negotiations with Vice President JD Vance and his team.  In an interview published on Monday, Araghchi was asked by Tucker Carlson why [&#8230;]]]></description>
-										<content:encoded><![CDATA[<p><span style="font-weight: 400;">Foreign Minister Abbas Araghchi said that the US had weaponized negotiations as propaganda against Iran, leading Tehran to cut direct communications with Washington. However, the Iranian diplomat said that Tehran was open to negotiations with Vice President JD Vance and his team. </span></p>
-<p><span style="font-weight: 400;">In an </span><a href="https://www.youtube.com/watch?v=ZNk047sMs04"><span style="font-weight: 400;">interview published on Monday</span></a><span style="font-weight: 400;">, Araghchi was asked by Tucker Carlson why Iran is not speaking with Secretary of State Marco Rubio and is only engaged in indirect communication with American negotiators. </span></p>
-<p><span style="font-weight: 400;">“We found it not useful. Every time we communicated, they interpreted [it] in another way. They used it as a kind of propaganda against us,” Araghchi responded. “So we decided to stop communicating with them directly. Everything through the mediators.”</span></p>
-<p><span style="font-weight: 400;">The Iranian foreign minister added that Tehran would be open to speaking with Vance and his team. “And we have worked with Vice President Vance and his team before, and I see every possibility to continue working with them for diplomacy.” He continued, “And we have worked with Vice President Vance in the past, and I believe that we can still work with the same team.”</span></p>
-<p><span style="font-weight: 400;">President Donald Trump announced last month that he had assigned Vance to focus his “complete” attention on domestic corruption issues. “I have asked Vice President Vance to focus his complete and total attention on the Massive Corruption and Crime taking place in Democrat run Cities and States throughout the US,” he wrote on Truth Social. </span></p>
-<p><span style="font-weight: 400;">However, last week, </span><a href="https://www.cbsnews.com/live-updates/iran-war-donald-trump-strait-of-hormuz-israel-strikes-doubles-down-demands/#post-update-7a53df63"><span style="font-weight: 400;">CBS News reported</span></a><span style="font-weight: 400;"> that Vance was still involved in the negotiations. Sources told the outlet that the Vice President met with senior Emirati and Qatari officials at the White House and remains involved in diplomatic outreach to Iran. </span></p>
-<p><span style="font-weight: 400;">The US and Iran appear to remain far apart on a potential agreement. Tehran has offered to reopen the Strait of Hormuz within two days of the US meeting several Iranian demands. Iranian officials have explained that they are unwilling to negotiate a permanent end to the conflict or a new nuclear agreement until those conditions are met. </span></p>
-<p><span style="font-weight: 400;">Iran’s demands include the lifting of the US blockade, the removal of American sanctions and a ceasefire in Lebanon. Araghchi explained to Carlson that Tehran views the war against Iran and the war between Israel and Hezbollah as part of the same conflict. </span></p>
-<p><span style="font-weight: 400;">The fighting between Hezbollah and Israel broke out in 2023 following the Hamas attack on October 7. In November 2024, Hezbollah and Israel agreed to a ceasefire. While the Lebanese group halted attacks on Israel, Israel continued to bomb and occupy Lebanon. Hezbollah broke its truce with Israel in March in response to the US and Israeli war on Iran that killed Supreme Leader Ayatollah Ali Khamenei. </span></p>
 ]]></content:encoded>
 					
 		
