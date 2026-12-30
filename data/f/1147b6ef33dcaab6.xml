@@ -20,6 +20,26 @@
 	1	</sy:updateFrequency>
 	<generator>https://wordpress.org/?v=7.2</generator>
 <site xmlns="com-wordpress:feed-additions:1">63342337</site>	<item>
+		<title>Israel Kills 10-Year-Old Girl in Gaza as IDF Continues Constant Ceasefire Violations</title>
+		<link>https://news.antiwar.com/2026/12/29/israel-kills-10-year-old-girl-in-gaza-as-idf-continues-constant-ceasefire-violations/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=israel-kills-10-year-old-girl-in-gaza-as-idf-continues-constant-ceasefire-violations</link>
+					<comments>https://news.antiwar.com/2026/12/29/israel-kills-10-year-old-girl-in-gaza-as-idf-continues-constant-ceasefire-violations/#comments</comments>
+		
+		<dc:creator><![CDATA[Dave DeCamp]]></dc:creator>
+		<pubDate>Tue, 29 Dec 2026 20:29:05 +0000</pubDate>
+				<category><![CDATA[News]]></category>
+		<category><![CDATA[Gaza]]></category>
+		<category><![CDATA[Israel]]></category>
+		<guid isPermaLink="false">https://news.antiwar.com/?p=178258</guid>
+
+					<description><![CDATA[A 10-year-old Palestinian girl died in Gaza on Tuesday due to wounds sustained in an Israeli attack a day earlier, as the Israeli military continues its constant violations of the US-backed ceasefire deal under new Prime Minister Gadi Eisenkot. The girl, Rawan al-Marnakh, was shot by Israeli troops near Beit Lahia, northern Gaza, and was [&#8230;]]]></description>
+		
+					<wfw:commentRss>https://news.antiwar.com/2026/12/29/israel-kills-10-year-old-girl-in-gaza-as-idf-continues-constant-ceasefire-violations/feed/</wfw:commentRss>
+			<slash:comments>13</slash:comments>
+		
+		<enclosure url="https://d27srd8s9736cr.cloudfront.net/video/Gaza_video_12_29.mp4" length="70992024" type="video/mp4" />
+
+		<post-id xmlns="com-wordpress:feed-additions:1">178258</post-id>	</item>
+		<item>
 		<title>Iran&#8217;s Araghchi Says There Are Misunderstandings with Iraq Over Kataib Hezbollah</title>
 		<link>https://news.antiwar.com/2026/12/29/irans-araghchi-says-there-are-misunderstandings-with-iraq-over-kataib-hezbollah/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=irans-araghchi-says-there-are-misunderstandings-with-iraq-over-kataib-hezbollah</link>
 					<comments>https://news.antiwar.com/2026/12/29/irans-araghchi-says-there-are-misunderstandings-with-iraq-over-kataib-hezbollah/#respond</comments>
@@ -184,25 +204,5 @@
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">178218</post-id>	</item>
-		<item>
-		<title>Israeli Troops Block Syria From Restoring Electricity to Quneitra Villages</title>
-		<link>https://news.antiwar.com/2026/12/28/israeli-troops-block-syria-from-restoring-electricity-to-quneitra-villages/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=israeli-troops-block-syria-from-restoring-electricity-to-quneitra-villages</link>
-					<comments>https://news.antiwar.com/2026/12/28/israeli-troops-block-syria-from-restoring-electricity-to-quneitra-villages/#respond</comments>
-		
-		<dc:creator><![CDATA[Jason Ditz]]></dc:creator>
-		<pubDate>Mon, 28 Dec 2026 18:05:43 +0000</pubDate>
-				<category><![CDATA[News]]></category>
-		<category><![CDATA[Israel]]></category>
-		<category><![CDATA[Quneitra]]></category>
-		<category><![CDATA[Syria]]></category>
-		<guid isPermaLink="false">https://news.antiwar.com/?p=178219</guid>
-
-					<description><![CDATA[Israeli artillery shelling against southwest Syria’s Quneitra Governorate knocked out power to multiple municipalities, and cut off drinking water to some 15,000 people. The infrastructure damage at the time was reported to have left three villages without power. That problem is substantially worse than that, however, with some 14 different localities in the area now [&#8230;]]]></description>
-		
-					<wfw:commentRss>https://news.antiwar.com/2026/12/28/israeli-troops-block-syria-from-restoring-electricity-to-quneitra-villages/feed/</wfw:commentRss>
-			<slash:comments>0</slash:comments>
-		
-		
-		<post-id xmlns="com-wordpress:feed-additions:1">178219</post-id>	</item>
 	</channel>
 </rss>
