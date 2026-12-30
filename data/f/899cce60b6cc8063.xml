@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>urn:uuid:5b5c8d6d-a32f-4621-8f96-5caa114f82f7</id>
     <title>Telepolis</title>
-    <updated>2026-12-30T11:00:00.000Z</updated>
+    <updated>2026-12-30T12:45:00.000Z</updated>
     <generator>Heise - Content</generator>
     <author>
         <name>Telepolis</name>
@@ -10,6 +10,15 @@
     </author>
     <link rel="alternate" href="https://www.telepolis.de/feed.xml"/>
     <rights>Copyright (c) Heise Medien</rights>
+    <entry>
+        <title type="html"><![CDATA[Höhere Steuern: Das Portemonnaie der Bürger ist kein Selbstbedienungsladen]]></title>
+        <id>urn:bid:5226053</id>
+        <link href="https://www.telepolis.de/article/Hoehere-Steuern-Das-Portemonnaie-der-Buerger-ist-kein-Selbstbedienungsladen-11573531.html"/>
+        <updated>2026-12-30T12:45:00.000Z</updated>
+        <summary type="html"><![CDATA[Ein Wirtschaftsweiser fordert höhere Steuern ab 2028. Dabei baut der Bund Tausende neue Stellen auf, statt endlich zu sparen. Ein Kommentar.]]></summary>
+        <content type="html"><![CDATA[<section><a href="https://www.telepolis.de/article/Hoehere-Steuern-Das-Portemonnaie-der-Buerger-ist-kein-Selbstbedienungsladen-11573531.html"><img src="https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/2/6/0/5/3/shutterstock_2627422391-a4c18de8e2c901ee.jpeg?height=300&amp;org_if_sml=1&amp;q=75" alt="ein Formular für die Einkommensteuererklärung für das Finanzamt in Deutschland"/></a><p>Ein Wirtschaftsweiser fordert höhere Steuern ab 2028. Dabei baut der Bund Tausende neue Stellen auf, statt endlich zu sparen. Ein Kommentar.</p></section>]]></content>
+        <published>2026-12-30T12:45:00.000Z</published>
+    </entry>
     <entry>
         <title type="html"><![CDATA[Journalismus 2035: Nachrichten allein reichen nicht mehr]]></title>
         <id>urn:bid:5225705</id>
@@ -900,14 +909,5 @@
         <summary type="html"><![CDATA[Das BSW will den AfD-Antrag in Sachsen-Anhalt mittragen. Ein Medienrechtler erklärt, warum selbst nach der Kündigung der Rundfunkbeitrag fällig bliebe.]]></summary>
         <content type="html"><![CDATA[<section><a href="https://www.telepolis.de/article/Rundfunk-Ausstieg-Sieben-Vertraege-kuendigen-und-der-MDR-sendet-weiter-11560857.html"><img src="https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/1/9/6/9/5/Master_Fess-c4d00c6508aed730.jpeg?height=300&amp;org_if_sml=1&amp;q=75" alt="MDR-Gebäude"/></a><p>Das BSW will den AfD-Antrag in Sachsen-Anhalt mittragen. Ein Medienrechtler erklärt, warum selbst nach der Kündigung der Rundfunkbeitrag fällig bliebe.</p></section>]]></content>
         <published>2026-12-15T08:15:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Wenn KI die Arbeit steuert: Warum Beschäftigte intensiver statt weniger arbeiten]]></title>
-        <id>urn:bid:5217867</id>
-        <link href="https://www.telepolis.de/article/Wenn-KI-die-Arbeit-steuert-Warum-Beschaeftigte-intensiver-statt-weniger-arbeiten-11557242.html"/>
-        <updated>2026-12-15T07:00:00.000Z</updated>
-        <summary type="html"><![CDATA[Einfache Aufgaben übernimmt die Software, komplexe bleiben beim Menschen. Die kognitive Belastung steigt – mit messbaren gesundheitlichen Folgen.]]></summary>
-        <content type="html"><![CDATA[<section><a href="https://www.telepolis.de/article/Wenn-KI-die-Arbeit-steuert-Warum-Beschaeftigte-intensiver-statt-weniger-arbeiten-11557242.html"><img src="https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/1/7/8/6/7/schraubstock-2-illu-F-d20162229f5ece62.jpeg?height=300&amp;org_if_sml=1&amp;q=75" alt="Büroklammer in Schraubstock mit KI-Chip-Aufdruck"/></a><p>Einfache Aufgaben übernimmt die Software, komplexe bleiben beim Menschen. Die kognitive Belastung steigt – mit messbaren gesundheitlichen Folgen.</p></section>]]></content>
-        <published>2026-12-15T07:00:00.000Z</published>
     </entry>
 </feed>
