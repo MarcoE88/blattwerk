@@ -12,7 +12,7 @@
 	<atom:link href="https://off-guardian.org/feed/" rel="self" type="application/rss+xml" />
 	<link>https://off-guardian.org</link>
 	<description>because facts really should be sacred</description>
-	<lastBuildDate>Mon, 28 Dec 2026 14:36:06 +0000</lastBuildDate>
+	<lastBuildDate>Wed, 30 Dec 2026 15:50:01 +0000</lastBuildDate>
 	<language>en-US</language>
 	<sy:updatePeriod>
 	hourly	</sy:updatePeriod>
@@ -28,6 +28,26 @@
 	<height>32</height>
 </image> 
 <site xmlns="com-wordpress:feed-additions:1">161910464</site>	<item>
+		<title>World’s Largest Agri-Companies Announce They Have Fixed Food, Farming, Soil, Climate… and Everything Else</title>
+		<link>https://off-guardian.org/2026/12/30/worlds-largest-agri-companies-announce-they-have-fixed-food-farming-soil-climate-and-everything-else/</link>
+					<comments>https://off-guardian.org/2026/12/30/worlds-largest-agri-companies-announce-they-have-fixed-food-farming-soil-climate-and-everything-else/#respond</comments>
+		
+		<dc:creator><![CDATA[ADMIN TEAM]]></dc:creator>
+		<pubDate>Wed, 30 Dec 2026 16:00:15 +0000</pubDate>
+				<category><![CDATA[Colin Todhunter]]></category>
+		<category><![CDATA[latest]]></category>
+		<category><![CDATA[Satire & Humour]]></category>
+		<category><![CDATA[war on food]]></category>
+		<guid isPermaLink="false">https://off-guardian.org/?p=104301</guid>
+
+					<description><![CDATA[FOR IMMEDIATE RELEASE Fantasy Island, December 2026 — A coalition of agribusiness giants, technology conglomerates and philanthropic foundations has unveiled the ‘Food Transition’, a bold plan to feed the world using precision farming, GMOs, data-driven agriculture and the same chemicals that helped create the problems associated with the food system in the first place. “We &#8230;]]></description>
+		
+					<wfw:commentRss>https://off-guardian.org/2026/12/30/worlds-largest-agri-companies-announce-they-have-fixed-food-farming-soil-climate-and-everything-else/feed/</wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">104301</post-id>	</item>
+		<item>
 		<title>Let&#8217;s talk about&#8230;US&#8217;s &#8220;surgical strikes&#8221; on Cuba</title>
 		<link>https://off-guardian.org/2026/12/28/lets-talk-about-uss-surgical-strikes-on-cuba/</link>
 					<comments>https://off-guardian.org/2026/12/28/lets-talk-about-uss-surgical-strikes-on-cuba/#comments</comments>
@@ -45,7 +65,7 @@
 					<description><![CDATA[War! &#8230;sort of. That&#8217;s the headline. As I&#8217;m currently shivering away the stomach flu my family gave me for Christmas &#8211; swatting at agued visions of feverish regret mostly involving mince pies and turkey sandwiches &#8211; I will be brief After decades of what is often historically referred to as &#8220;prolonged Cold War&#8221; with Cuba, &#8230;]]></description>
 		
 					<wfw:commentRss>https://off-guardian.org/2026/12/28/lets-talk-about-uss-surgical-strikes-on-cuba/feed/</wfw:commentRss>
-			<slash:comments>103</slash:comments>
+			<slash:comments>105</slash:comments>
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">104303</post-id>	</item>
@@ -209,28 +229,6 @@
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">104214</post-id>	</item>
-		<item>
-		<title>Death to AI 2.0!</title>
-		<link>https://off-guardian.org/2026/12/19/death-to-ai-2-0/</link>
-					<comments>https://off-guardian.org/2026/12/19/death-to-ai-2-0/#comments</comments>
-		
-		<dc:creator><![CDATA[ADMIN TEAM]]></dc:creator>
-		<pubDate>Sat, 19 Dec 2026 16:00:50 +0000</pubDate>
-				<category><![CDATA[FP Top 2]]></category>
-		<category><![CDATA[latest]]></category>
-		<category><![CDATA[opinion]]></category>
-		<category><![CDATA[Todd Hayen]]></category>
-		<category><![CDATA[AI]]></category>
-		<category><![CDATA[digital id]]></category>
-		<guid isPermaLink="false">https://off-guardian.org/?p=104222</guid>
-
-					<description><![CDATA[I shudder as I hear the word “AI” uttered by terrified, innocent people on the internet, on the street, or in my neighbourhood. What could be more frightening these days than this dark, ominous figure hanging over us with glowing red eyes, sharp protruding teeth, and giant mechanical hands ready to crush our soft human &#8230;]]></description>
-		
-					<wfw:commentRss>https://off-guardian.org/2026/12/19/death-to-ai-2-0/feed/</wfw:commentRss>
-			<slash:comments>77</slash:comments>
-		
-		
-		<post-id xmlns="com-wordpress:feed-additions:1">104222</post-id>	</item>
 	</channel>
 </rss>
 
@@ -239,5 +237,5 @@ Performance optimized by W3 Total Cache. Learn more: https://www.boldgrid.com/w3
 
 Page Caching using Disk: Enhanced (Response sets a cookie or cart token) 
 
-Served from: off-guardian.org @ 2026-12-30 15:47:52 by W3 Total Cache
+Served from: off-guardian.org @ 2026-12-30 16:45:23 by W3 Total Cache
 -->
