@@ -12,7 +12,7 @@
 	<atom:link href="https://news.antiwar.com/feed/?paged=3" rel="self" type="application/rss+xml" />
 	<link>https://news.antiwar.com</link>
 	<description>Original and up-to-date news</description>
-	<lastBuildDate>Mon, 28 Dec 2026 18:05:43 +0000</lastBuildDate>
+	<lastBuildDate>Mon, 28 Dec 2026 18:35:38 +0000</lastBuildDate>
 	<language>en-US</language>
 	<sy:updatePeriod>
 	hourly	</sy:updatePeriod>
@@ -20,6 +20,24 @@
 	1	</sy:updateFrequency>
 	<generator>https://wordpress.org/?v=7.2</generator>
 <site xmlns="com-wordpress:feed-additions:1">63342337</site>	<item>
+		<title>Cuba Cuts Diplomatic Ties With US, Suspends Deportation Flights in Response to US Airstrikes</title>
+		<link>https://news.antiwar.com/2026/12/28/cuba-cuts-diplomatic-ties-with-us-suspends-deportation-flights-in-response-to-us-airstrikes/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=cuba-cuts-diplomatic-ties-with-us-suspends-deportation-flights-in-response-to-us-airstrikes</link>
+					<comments>https://news.antiwar.com/2026/12/28/cuba-cuts-diplomatic-ties-with-us-suspends-deportation-flights-in-response-to-us-airstrikes/#comments</comments>
+		
+		<dc:creator><![CDATA[Dave DeCamp]]></dc:creator>
+		<pubDate>Mon, 28 Dec 2026 18:30:14 +0000</pubDate>
+				<category><![CDATA[News]]></category>
+		<category><![CDATA[Cuba]]></category>
+		<guid isPermaLink="false">https://news.antiwar.com/?p=178218</guid>
+
+					<description><![CDATA[Cuban Foreign Minister Bruno Rodríguez Parrilla announced on Monday that Cuba was cutting diplomatic relations with the US and halting cooperation on deportations from the US in response to the US airstrikes against the country. &#8220;On behalf of the Republic of Cuba, I declare the severing of diplomatic relations with the United States of America. [&#8230;]]]></description>
+		
+					<wfw:commentRss>https://news.antiwar.com/2026/12/28/cuba-cuts-diplomatic-ties-with-us-suspends-deportation-flights-in-response-to-us-airstrikes/feed/</wfw:commentRss>
+			<slash:comments>17</slash:comments>
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">178218</post-id>	</item>
+		<item>
 		<title>Israeli Troops Block Syria From Restoring Electricity to Quneitra Villages</title>
 		<link>https://news.antiwar.com/2026/12/28/israeli-troops-block-syria-from-restoring-electricity-to-quneitra-villages/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=israeli-troops-block-syria-from-restoring-electricity-to-quneitra-villages</link>
 					<comments>https://news.antiwar.com/2026/12/28/israeli-troops-block-syria-from-restoring-electricity-to-quneitra-villages/#respond</comments>
@@ -189,25 +207,5 @@
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">178185</post-id>	</item>
-		<item>
-		<title>Israeli Strike Near Beirut Kills Hezbollah Military Chief of Staff</title>
-		<link>https://news.antiwar.com/2026/12/27/israeli-strike-near-beirut-kills-hezbollah-military-chief-of-staff/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=israeli-strike-near-beirut-kills-hezbollah-military-chief-of-staff</link>
-					<comments>https://news.antiwar.com/2026/12/27/israeli-strike-near-beirut-kills-hezbollah-military-chief-of-staff/#comments</comments>
-		
-		<dc:creator><![CDATA[Jason Ditz]]></dc:creator>
-		<pubDate>Sun, 27 Dec 2026 17:19:53 +0000</pubDate>
-				<category><![CDATA[News]]></category>
-		<category><![CDATA[Hezbollah]]></category>
-		<category><![CDATA[Israel]]></category>
-		<category><![CDATA[Lebanon]]></category>
-		<guid isPermaLink="false">https://news.antiwar.com/?p=178181</guid>
-
-					<description><![CDATA[An Israeli airstrike targeting an apartment complex in Dohat al-Hoss, just southeast of the Lebanese capital of Beirut, has left the Chief of Staff of Hezbollah’s military wing dead. Several other casualties are believed to have happened, though exact numbers are as yet unclear. The Chief of Staff,  Mohammad Ali Sharaf, was the target of [&#8230;]]]></description>
-		
-					<wfw:commentRss>https://news.antiwar.com/2026/12/27/israeli-strike-near-beirut-kills-hezbollah-military-chief-of-staff/feed/</wfw:commentRss>
-			<slash:comments>1</slash:comments>
-		
-		
-		<post-id xmlns="com-wordpress:feed-additions:1">178181</post-id>	</item>
 	</channel>
 </rss>
