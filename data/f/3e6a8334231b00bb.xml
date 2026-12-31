@@ -12,7 +12,7 @@
 	<atom:link href="https://news.antiwar.com/feed/" rel="self" type="application/rss+xml" />
 	<link>https://news.antiwar.com</link>
 	<description>Original and up-to-date news</description>
-	<lastBuildDate>Thu, 31 Dec 2026 01:45:32 +0000</lastBuildDate>
+	<lastBuildDate>Thu, 31 Dec 2026 18:14:19 +0000</lastBuildDate>
 	<language>en-US</language>
 	<sy:updatePeriod>
 	hourly	</sy:updatePeriod>
@@ -20,6 +20,26 @@
 	1	</sy:updateFrequency>
 	<generator>https://wordpress.org/?v=7.2</generator>
 <site xmlns="com-wordpress:feed-additions:1">63342337</site>	<item>
+		<title>Hezbollah Says Israeli Allegations of Weapons Smuggling on Bus ‘Baseless’</title>
+		<link>https://news.antiwar.com/2026/12/31/hezbollah-says-israeli-allegations-of-weapons-smuggling-on-bus-baseless/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=hezbollah-says-israeli-allegations-of-weapons-smuggling-on-bus-baseless</link>
+					<comments>https://news.antiwar.com/2026/12/31/hezbollah-says-israeli-allegations-of-weapons-smuggling-on-bus-baseless/#respond</comments>
+		
+		<dc:creator><![CDATA[Jason Ditz]]></dc:creator>
+		<pubDate>Thu, 31 Dec 2026 18:14:19 +0000</pubDate>
+				<category><![CDATA[News]]></category>
+		<category><![CDATA[Hezbollah]]></category>
+		<category><![CDATA[Israel]]></category>
+		<category><![CDATA[Lebanon]]></category>
+		<guid isPermaLink="false">https://news.antiwar.com/?p=178322</guid>
+
+					<description><![CDATA[On Wednesday, Israel launched a high-profile attack in northern Lebanon, striking and destroying a civilian bus near the northern city of Tripoli. The IDF claimed that the civilian bus contained Hezbollah weapons being smuggled into the country. Hezbollah has since issued a statement on the matter, declaring the Israeli allegations “false and baseless” and that [&#8230;]]]></description>
+		
+					<wfw:commentRss>https://news.antiwar.com/2026/12/31/hezbollah-says-israeli-allegations-of-weapons-smuggling-on-bus-baseless/feed/</wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">178322</post-id>	</item>
+		<item>
 		<title>Ukrainian Drone Attack in Russia’s Kursk Region Kills 18, Including Four-Year-Old: Russian Officials</title>
 		<link>https://news.antiwar.com/2026/12/30/ukrainian-drone-attack-in-russias-kursk-region-kills-18-including-four-year-old-russian-officials/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=ukrainian-drone-attack-in-russias-kursk-region-kills-18-including-four-year-old-russian-officials</link>
 					<comments>https://news.antiwar.com/2026/12/30/ukrainian-drone-attack-in-russias-kursk-region-kills-18-including-four-year-old-russian-officials/#comments</comments>
@@ -107,7 +127,7 @@
 					<description><![CDATA[Axios has reported that the primary reason President Trump launched airstrikes against Cuba on Monday was &#8220;because he could,&#8221; tying the strikes to his earlier attack on Venezuela to kidnap Venezuelan President Nicolas Maduro. &#8220;The president remembered a year ago when he did Venezuela and wanted that feeling again,&#8221; a source, described as a confidant [&#8230;]]]></description>
 		
 					<wfw:commentRss>https://news.antiwar.com/2026/12/30/he-got-a-taste-for-blood-trump-confidant-shares-reason-for-attack-on-cuba/feed/</wfw:commentRss>
-			<slash:comments>15</slash:comments>
+			<slash:comments>19</slash:comments>
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">178295</post-id>	</item>
@@ -145,7 +165,7 @@
 					<description><![CDATA[Democratic leadership in Congress is planning to hold a vote on a Cuba War Powers Resolution next week that they expect President Trump to veto, while antiwar groups on the Hill are pushing for a better strategy. Rep. Gregory Meeks (D-NY) told MS NOW that he&#8217;s working with the Senate side to introduce a joint [&#8230;]]]></description>
 		
 					<wfw:commentRss>https://news.antiwar.com/2026/12/30/symbolic-opposition-democrats-plan-vote-on-cuba-war-powers-resolution-they-expect-trump-to-veto/feed/</wfw:commentRss>
-			<slash:comments>41</slash:comments>
+			<slash:comments>49</slash:comments>
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">178283</post-id>	</item>
@@ -187,23 +207,5 @@
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">178270</post-id>	</item>
-		<item>
-		<title>US Military Prepares for Possible Evacuation of Diplomats From Cuba</title>
-		<link>https://news.antiwar.com/2026/12/29/us-military-prepares-for-possible-evacuation-of-diplomats-from-cuba/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=us-military-prepares-for-possible-evacuation-of-diplomats-from-cuba</link>
-					<comments>https://news.antiwar.com/2026/12/29/us-military-prepares-for-possible-evacuation-of-diplomats-from-cuba/#comments</comments>
-		
-		<dc:creator><![CDATA[Dave DeCamp]]></dc:creator>
-		<pubDate>Tue, 29 Dec 2026 23:25:23 +0000</pubDate>
-				<category><![CDATA[News]]></category>
-		<category><![CDATA[Cuba]]></category>
-		<guid isPermaLink="false">https://news.antiwar.com/?p=178264</guid>
-
-					<description><![CDATA[The US military is preparing for the possibility of evacuating US diplomats from Cuba after Havana cut diplomatic ties with Washington in response to the US airstrikes against the country. &#8220;After Cuba cut off diplomatic relations with the United States following the strikes, officials say American diplomats might have 72-96 hours to close the US [&#8230;]]]></description>
-		
-					<wfw:commentRss>https://news.antiwar.com/2026/12/29/us-military-prepares-for-possible-evacuation-of-diplomats-from-cuba/feed/</wfw:commentRss>
-			<slash:comments>17</slash:comments>
-		
-		
-		<post-id xmlns="com-wordpress:feed-additions:1">178264</post-id>	</item>
 	</channel>
 </rss>
