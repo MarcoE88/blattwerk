@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>urn:uuid:5b5c8d6d-a32f-4621-8f96-5caa114f82f7</id>
     <title>Telepolis</title>
-    <updated>2026-12-31T11:00:00.000Z</updated>
+    <updated>2026-12-31T13:00:00.000Z</updated>
     <generator>Heise - Content</generator>
     <author>
         <name>Telepolis</name>
@@ -10,6 +10,15 @@
     </author>
     <link rel="alternate" href="https://www.telepolis.de/feed.xml"/>
     <rights>Copyright (c) Heise Medien</rights>
+    <entry>
+        <title type="html"><![CDATA[Kitaplatz vorhanden? Dann dürfen Eltern im Spannungsfall nicht mehr kündigen]]></title>
+        <id>urn:bid:5226279</id>
+        <link href="https://www.telepolis.de/article/Kitaplatz-vorhanden-Dann-duerfen-Eltern-im-Spannungsfall-nicht-mehr-kuendigen-11573983.html"/>
+        <updated>2026-12-31T13:00:00.000Z</updated>
+        <summary type="html"><![CDATA[Bisher durften Mütter mit Kindern unter 15 frei kündigen. Ab 2027 entscheidet die Arbeitsagentur – und ein Kitaplatz wird zum Grund für eine Verpflichtung.]]></summary>
+        <content type="html"><![CDATA[<section><a href="https://www.telepolis.de/article/Kitaplatz-vorhanden-Dann-duerfen-Eltern-im-Spannungsfall-nicht-mehr-kuendigen-11573983.html"><img src="https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/2/6/2/7/9/shutterstock_1702088257-dd845edc952f0fda.jpeg?height=300&amp;org_if_sml=1&amp;q=75" alt="Paramedic,Wearing,Personal,Protective,Equipment,Ppe,Holding,Folder,Standing,In"/></a><p>Bisher durften Mütter mit Kindern unter 15 frei kündigen. Ab 2027 entscheidet die Arbeitsagentur – und ein Kitaplatz wird zum Grund für eine Verpflichtung.</p></section>]]></content>
+        <published>2026-12-31T13:00:00.000Z</published>
+    </entry>
     <entry>
         <title type="html"><![CDATA[Das Pentagon lernt von den Drogenkartellen]]></title>
         <id>urn:bid:5226252</id>
@@ -900,14 +909,5 @@
         <summary type="html"><![CDATA[Jugendliche umgehen das Verbot laut Studie massenhaft. Doch Eltern melden weniger Mobbing und sexuelle Nachrichten – bei kleinen Stichproben.]]></summary>
         <content type="html"><![CDATA[<section><a href="https://www.telepolis.de/article/Australiens-Social-Media-Ban-Teens-scrollen-weiter-trotzdem-sinkt-das-Mobbing-11562191.html"><img src="https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/2/0/3/5/4/shutterstock_2532406609-a25fb84a87f79e83.jpeg?height=300&amp;org_if_sml=1&amp;q=75" alt="Eine Mutter hält ihrer Tochter die Augen zu, während diese am Handy daddelt."/></a><p>Jugendliche umgehen das Verbot laut Studie massenhaft. Doch Eltern melden weniger Mobbing und sexuelle Nachrichten – bei kleinen Stichproben.</p></section>]]></content>
         <published>2026-12-15T20:22:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[EZB-Zinsschritt: Neue Kredite teuer, Sparer gehen fast leer aus]]></title>
-        <id>urn:bid:5220004</id>
-        <link href="https://www.telepolis.de/article/EZB-Zinsschritt-Neue-Kredite-teuer-Sparer-gehen-fast-leer-aus-11561504.html"/>
-        <updated>2026-12-15T14:00:00.000Z</updated>
-        <summary type="html"><![CDATA[Der EZB-Zins steigt am Donnerstag wohl auf 2,75 Prozent. Neue Baukredite kosten fast zwei Punkte mehr als alte, auf dem Konto gibt es 0,54 Prozent.]]></summary>
-        <content type="html"><![CDATA[<section><a href="https://www.telepolis.de/article/EZB-Zinsschritt-Neue-Kredite-teuer-Sparer-gehen-fast-leer-aus-11561504.html"><img src="https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/2/0/0/0/4/shutterstock_2728670467-280f72ca30ac2f36.jpeg?height=300&amp;org_if_sml=1&amp;q=75" alt="Schild der Europäischen Zentralbank vor einem illuminierten Wolkenkratzer."/></a><p>Der EZB-Zins steigt am Donnerstag wohl auf 2,75 Prozent. Neue Baukredite kosten fast zwei Punkte mehr als alte, auf dem Konto gibt es 0,54 Prozent.</p></section>]]></content>
-        <published>2026-12-15T14:00:00.000Z</published>
     </entry>
 </feed>
