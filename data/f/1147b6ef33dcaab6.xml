@@ -12,7 +12,7 @@
 	<atom:link href="https://news.antiwar.com/feed/?paged=2" rel="self" type="application/rss+xml" />
 	<link>https://news.antiwar.com</link>
 	<description>Original and up-to-date news</description>
-	<lastBuildDate>Wed, 30 Dec 2026 17:48:55 +0000</lastBuildDate>
+	<lastBuildDate>Wed, 30 Dec 2026 18:57:33 +0000</lastBuildDate>
 	<language>en-US</language>
 	<sy:updatePeriod>
 	hourly	</sy:updatePeriod>
@@ -20,6 +20,24 @@
 	1	</sy:updateFrequency>
 	<generator>https://wordpress.org/?v=7.2</generator>
 <site xmlns="com-wordpress:feed-additions:1">63342337</site>	<item>
+		<title>&#8216;Symbolic Opposition&#8217;: Democrats Plan Vote on Cuba War Powers Resolution They Expect Trump To Veto</title>
+		<link>https://news.antiwar.com/2026/12/30/symbolic-opposition-democrats-plan-vote-on-cuba-war-powers-resolution-they-expect-trump-to-veto/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=symbolic-opposition-democrats-plan-vote-on-cuba-war-powers-resolution-they-expect-trump-to-veto</link>
+					<comments>https://news.antiwar.com/2026/12/30/symbolic-opposition-democrats-plan-vote-on-cuba-war-powers-resolution-they-expect-trump-to-veto/#comments</comments>
+		
+		<dc:creator><![CDATA[Dave DeCamp]]></dc:creator>
+		<pubDate>Wed, 30 Dec 2026 18:57:25 +0000</pubDate>
+				<category><![CDATA[News]]></category>
+		<category><![CDATA[Cuba]]></category>
+		<guid isPermaLink="false">https://news.antiwar.com/?p=178283</guid>
+
+					<description><![CDATA[Democratic leadership in Congress is planning to hold a vote on a Cuba War Powers Resolution next week that they expect President Trump to veto, while antiwar groups on the Hill are pushing for a better strategy. Rep. Gregory Meeks (D-NY) told MS NOW that he&#8217;s working with the Senate side to introduce a joint [&#8230;]]]></description>
+		
+					<wfw:commentRss>https://news.antiwar.com/2026/12/30/symbolic-opposition-democrats-plan-vote-on-cuba-war-powers-resolution-they-expect-trump-to-veto/feed/</wfw:commentRss>
+			<slash:comments>65</slash:comments>
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">178283</post-id>	</item>
+		<item>
 		<title>Saudi Airstrike in Yemen Massacres Family of 10, Including Eight Children: Health Ministry</title>
 		<link>https://news.antiwar.com/2026/12/30/saudi-airstrike-in-yemen-massacres-family-of-10-including-eight-children-health-ministry/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=saudi-airstrike-in-yemen-massacres-family-of-10-including-eight-children-health-ministry</link>
 					<comments>https://news.antiwar.com/2026/12/30/saudi-airstrike-in-yemen-massacres-family-of-10-including-eight-children-health-ministry/#comments</comments>
@@ -189,22 +207,5 @@
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">178243</post-id>	</item>
-		<item>
-		<title>Poll: Majority of Americans Disapprove of Trump&#8217;s Attack on Cuba</title>
-		<link>https://news.antiwar.com/2026/12/28/poll-majority-of-americans-disapprove-of-trumps-attack-on-cuba/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=poll-majority-of-americans-disapprove-of-trumps-attack-on-cuba</link>
-					<comments>https://news.antiwar.com/2026/12/28/poll-majority-of-americans-disapprove-of-trumps-attack-on-cuba/#comments</comments>
-		
-		<dc:creator><![CDATA[Dave DeCamp]]></dc:creator>
-		<pubDate>Mon, 28 Dec 2026 23:39:54 +0000</pubDate>
-				<category><![CDATA[News]]></category>
-		<guid isPermaLink="false">https://news.antiwar.com/?p=178234</guid>
-
-					<description><![CDATA[A poll conducted by YouGov on Monday found that the majority of US adults disapprove of President Trump&#8217;s decision to bomb Cuba, reflecting polling in the months leading up to the attack. The poll, which involved a survey of 3,891 US adults on the day of the strikes, found that 52% of respondents disapproved of [&#8230;]]]></description>
-		
-					<wfw:commentRss>https://news.antiwar.com/2026/12/28/poll-majority-of-americans-disapprove-of-trumps-attack-on-cuba/feed/</wfw:commentRss>
-			<slash:comments>63</slash:comments>
-		
-		
-		<post-id xmlns="com-wordpress:feed-additions:1">178234</post-id>	</item>
 	</channel>
 </rss>
