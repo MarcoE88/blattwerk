@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>urn:uuid:5b5c8d6d-a32f-4621-8f96-5caa114f82f7</id>
     <title>Telepolis</title>
-    <updated>2026-12-31T07:00:00.000Z</updated>
+    <updated>2026-12-31T09:30:00.000Z</updated>
     <generator>Heise - Content</generator>
     <author>
         <name>Telepolis</name>
@@ -10,6 +10,15 @@
     </author>
     <link rel="alternate" href="https://www.telepolis.de/feed.xml"/>
     <rights>Copyright (c) Heise Medien</rights>
+    <entry>
+        <title type="html"><![CDATA[US-Angriff auf Kuba: Was Washington der Insel seit 1959 nicht verzeiht]]></title>
+        <id>urn:bid:5226267</id>
+        <link href="https://www.telepolis.de/article/US-Angriff-auf-Kuba-Was-Washington-der-Insel-seit-1959-nicht-verzeiht-11573959.html"/>
+        <updated>2026-12-31T09:30:00.000Z</updated>
+        <summary type="html"><![CDATA[Washington spricht von Drohnen. Doch die Feindschaft begann, als Kuba die ihm zugedachte Rolle verweigerte. Ein Kommentar.]]></summary>
+        <content type="html"><![CDATA[<section><a href="https://www.telepolis.de/article/US-Angriff-auf-Kuba-Was-Washington-der-Insel-seit-1959-nicht-verzeiht-11573959.html"><img src="https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/2/6/2/6/7/shutterstock_2777688373-3642b441ca813bec.jpeg?height=300&amp;org_if_sml=1&amp;q=75" alt="Treibstoffblockade und Energiekrise wirken sich auf Kubas Wirtschaft aus."/></a><p>Washington spricht von Drohnen. Doch die Feindschaft begann, als Kuba die ihm zugedachte Rolle verweigerte. Ein Kommentar.</p></section>]]></content>
+        <published>2026-12-31T09:30:00.000Z</published>
+    </entry>
     <entry>
         <title type="html"><![CDATA[Vom Euro bleibt wenig: Die Bilanz des deutschen Rüstungskeynesianismus]]></title>
         <id>urn:bid:5224569</id>
@@ -900,14 +909,5 @@
         <summary type="html"><![CDATA[Die Europäische Zentralbank hat das Siegerdesign für die künftigen Euro-Scheine vorgestellt. Die Entscheidung folgt auf eine Online-Befragung.]]></summary>
         <content type="html"><![CDATA[<section><a href="https://www.telepolis.de/article/EZB-praesentiert-Design-der-neuen-Euro-Banknoten-11561043.html"><img src="https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/1/9/7/8/9/banknote-design-proposal-h-50-front-011973e678250719.jpeg?height=300&amp;org_if_sml=1&amp;q=75" alt="Ein Storch auf einem 50-Euro-Schein"/></a><p>Die Europäische Zentralbank hat das Siegerdesign für die künftigen Euro-Scheine vorgestellt. Die Entscheidung folgt auf eine Online-Befragung.</p></section>]]></content>
         <published>2026-12-15T13:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[„Vom Himmel hoch, da komm‘ ich her“ – zur militärischen Nutzung des Weltraums]]></title>
-        <id>urn:bid:5219859</id>
-        <link href="https://www.telepolis.de/article/Vom-Himmel-hoch-da-komm-ich-her-zur-militaerischen-Nutzung-des-Weltraums-11561215.html"/>
-        <updated>2026-12-15T12:00:00.000Z</updated>
-        <summary type="html"><![CDATA[Staaten rüsten im All auf, Tech-Konzerne planen riesige Satellitennetze. Wer setzt dem Wettlauf Grenzen? Ein Gastbeitrag.]]></summary>
-        <content type="html"><![CDATA[<section><a href="https://www.telepolis.de/article/Vom-Himmel-hoch-da-komm-ich-her-zur-militaerischen-Nutzung-des-Weltraums-11561215.html"><img src="https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/1/9/8/5/9/Master_Moegling-5a74553cb33e27fc.jpeg?height=300&amp;org_if_sml=1&amp;q=75" alt="Ein großer Satellit mit zwei Solarpaneelen zieht über der sonnenbeschienenen Erdkrümmung seine Bahn, dahinter sind mehrere kleinere Satelliten zu sehen."/></a><p>Staaten rüsten im All auf, Tech-Konzerne planen riesige Satellitennetze. Wer setzt dem Wettlauf Grenzen? Ein Gastbeitrag.</p></section>]]></content>
-        <published>2026-12-15T12:00:00.000Z</published>
     </entry>
 </feed>
