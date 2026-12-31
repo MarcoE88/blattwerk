@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>urn:uuid:5b5c8d6d-a32f-4621-8f96-5caa114f82f7</id>
     <title>Telepolis</title>
-    <updated>2026-12-30T16:45:00.000Z</updated>
+    <updated>2026-12-31T07:00:00.000Z</updated>
     <generator>Heise - Content</generator>
     <author>
         <name>Telepolis</name>
@@ -10,6 +10,15 @@
     </author>
     <link rel="alternate" href="https://www.telepolis.de/feed.xml"/>
     <rights>Copyright (c) Heise Medien</rights>
+    <entry>
+        <title type="html"><![CDATA[Vom Euro bleibt wenig: Die Bilanz des deutschen Rüstungskeynesianismus]]></title>
+        <id>urn:bid:5224569</id>
+        <link href="https://www.telepolis.de/article/Vom-Euro-bleibt-wenig-Die-Bilanz-des-deutschen-Ruestungskeynesianismus-11570567.html"/>
+        <updated>2026-12-31T07:00:00.000Z</updated>
+        <summary type="html"><![CDATA[Die Wohlfahrtseffekte der Rüstung tragen ökonomisch nicht. Politisch lebt die Wachstumserzählung dennoch weiter. Eine Debattenrückschau.]]></summary>
+        <content type="html"><![CDATA[<section><a href="https://www.telepolis.de/article/Vom-Euro-bleibt-wenig-Die-Bilanz-des-deutschen-Ruestungskeynesianismus-11570567.html"><img src="https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/2/4/5/6/9/shutterstock_2607608057-f8ce4081adfe2bab.jpeg?height=300&amp;org_if_sml=1&amp;q=75" alt="EU-Flagge, auf der Munition liegt"/></a><p>Die Wohlfahrtseffekte der Rüstung tragen ökonomisch nicht. Politisch lebt die Wachstumserzählung dennoch weiter. Eine Debattenrückschau.</p></section>]]></content>
+        <published>2026-12-31T07:00:00.000Z</published>
+    </entry>
     <entry>
         <title type="html"><![CDATA[Nach dem US-Angriff auf Havanna: Wie geht es jetzt weiter mit Kuba?]]></title>
         <id>urn:bid:5226136</id>
@@ -900,14 +909,5 @@
         <summary type="html"><![CDATA[Staaten rüsten im All auf, Tech-Konzerne planen riesige Satellitennetze. Wer setzt dem Wettlauf Grenzen? Ein Gastbeitrag.]]></summary>
         <content type="html"><![CDATA[<section><a href="https://www.telepolis.de/article/Vom-Himmel-hoch-da-komm-ich-her-zur-militaerischen-Nutzung-des-Weltraums-11561215.html"><img src="https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/1/9/8/5/9/Master_Moegling-5a74553cb33e27fc.jpeg?height=300&amp;org_if_sml=1&amp;q=75" alt="Ein großer Satellit mit zwei Solarpaneelen zieht über der sonnenbeschienenen Erdkrümmung seine Bahn, dahinter sind mehrere kleinere Satelliten zu sehen."/></a><p>Staaten rüsten im All auf, Tech-Konzerne planen riesige Satellitennetze. Wer setzt dem Wettlauf Grenzen? Ein Gastbeitrag.</p></section>]]></content>
         <published>2026-12-15T12:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Wohneigentum: Kinder von Mietern werden kaum noch Eigentümer]]></title>
-        <id>urn:bid:5219907</id>
-        <link href="https://www.telepolis.de/article/Wohneigentum-Kinder-von-Mietern-werden-kaum-noch-Eigentuemer-11561311.html"/>
-        <updated>2026-12-15T10:45:00.000Z</updated>
-        <summary type="html"><![CDATA[Wer zur Miete aufwächst, bleibt meist Mieter. Über die eigene Wohnung entscheidet oft das Elternhaus mit – und das Geld, das es weitergibt.]]></summary>
-        <content type="html"><![CDATA[<section><a href="https://www.telepolis.de/article/Wohneigentum-Kinder-von-Mietern-werden-kaum-noch-Eigentuemer-11561311.html"><img src="https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/1/9/9/0/7/shutterstock_2807960097-4dbd9174e361e78e.jpeg?height=300&amp;org_if_sml=1&amp;q=75" alt="Ein großes Mehrfamilienhaus mit rotem Ziegeldach und weißen Wänden"/></a><p>Wer zur Miete aufwächst, bleibt meist Mieter. Über die eigene Wohnung entscheidet oft das Elternhaus mit – und das Geld, das es weitergibt.</p></section>]]></content>
-        <published>2026-12-15T10:45:00.000Z</published>
     </entry>
 </feed>
