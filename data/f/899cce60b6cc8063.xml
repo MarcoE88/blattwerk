@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>urn:uuid:5b5c8d6d-a32f-4621-8f96-5caa114f82f7</id>
     <title>Telepolis</title>
-    <updated>2026-12-31T09:30:00.000Z</updated>
+    <updated>2026-12-31T11:00:00.000Z</updated>
     <generator>Heise - Content</generator>
     <author>
         <name>Telepolis</name>
@@ -10,6 +10,15 @@
     </author>
     <link rel="alternate" href="https://www.telepolis.de/feed.xml"/>
     <rights>Copyright (c) Heise Medien</rights>
+    <entry>
+        <title type="html"><![CDATA[Das Pentagon lernt von den Drogenkartellen]]></title>
+        <id>urn:bid:5226252</id>
+        <link href="https://www.telepolis.de/article/Das-Pentagon-lernt-von-den-Drogenkartellen-11573929.html"/>
+        <updated>2026-12-31T11:00:00.000Z</updated>
+        <summary type="html"><![CDATA[Was Kokainschmuggler für ihre Geschäfte entwickelt haben, soll künftig amerikanische Truppen im Pazifik versorgen. Dahinter steckt ein strategisches Problem.]]></summary>
+        <content type="html"><![CDATA[<section><a href="https://www.telepolis.de/article/Das-Pentagon-lernt-von-den-Drogenkartellen-11573929.html"><img src="https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/2/6/2/5/2/Master_Lars_Lange-c22382e1fd37e279.jpeg?height=300&amp;org_if_sml=1&amp;q=75" alt="Flach im Wasser liegender Halbtaucher nach Vorbild Kokainschmuggler, Kriegsschiff im Hintergrund."/></a><p>Was Kokainschmuggler für ihre Geschäfte entwickelt haben, soll künftig amerikanische Truppen im Pazifik versorgen. Dahinter steckt ein strategisches Problem.</p></section>]]></content>
+        <published>2026-12-31T11:00:00.000Z</published>
+    </entry>
     <entry>
         <title type="html"><![CDATA[US-Angriff auf Kuba: Was Washington der Insel seit 1959 nicht verzeiht]]></title>
         <id>urn:bid:5226267</id>
@@ -900,14 +909,5 @@
         <summary type="html"><![CDATA[Der EZB-Zins steigt am Donnerstag wohl auf 2,75 Prozent. Neue Baukredite kosten fast zwei Punkte mehr als alte, auf dem Konto gibt es 0,54 Prozent.]]></summary>
         <content type="html"><![CDATA[<section><a href="https://www.telepolis.de/article/EZB-Zinsschritt-Neue-Kredite-teuer-Sparer-gehen-fast-leer-aus-11561504.html"><img src="https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/2/0/0/0/4/shutterstock_2728670467-280f72ca30ac2f36.jpeg?height=300&amp;org_if_sml=1&amp;q=75" alt="Schild der Europäischen Zentralbank vor einem illuminierten Wolkenkratzer."/></a><p>Der EZB-Zins steigt am Donnerstag wohl auf 2,75 Prozent. Neue Baukredite kosten fast zwei Punkte mehr als alte, auf dem Konto gibt es 0,54 Prozent.</p></section>]]></content>
         <published>2026-12-15T14:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[EZB präsentiert Design der neuen Euro-Banknoten]]></title>
-        <id>urn:bid:5219789</id>
-        <link href="https://www.telepolis.de/article/EZB-praesentiert-Design-der-neuen-Euro-Banknoten-11561043.html"/>
-        <updated>2026-12-15T13:00:00.000Z</updated>
-        <summary type="html"><![CDATA[Die Europäische Zentralbank hat das Siegerdesign für die künftigen Euro-Scheine vorgestellt. Die Entscheidung folgt auf eine Online-Befragung.]]></summary>
-        <content type="html"><![CDATA[<section><a href="https://www.telepolis.de/article/EZB-praesentiert-Design-der-neuen-Euro-Banknoten-11561043.html"><img src="https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/1/9/7/8/9/banknote-design-proposal-h-50-front-011973e678250719.jpeg?height=300&amp;org_if_sml=1&amp;q=75" alt="Ein Storch auf einem 50-Euro-Schein"/></a><p>Die Europäische Zentralbank hat das Siegerdesign für die künftigen Euro-Scheine vorgestellt. Die Entscheidung folgt auf eine Online-Befragung.</p></section>]]></content>
-        <published>2026-12-15T13:00:00.000Z</published>
     </entry>
 </feed>
