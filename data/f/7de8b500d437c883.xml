@@ -12,7 +12,7 @@
 	<atom:link href="https://overton-magazin.de/feed/" rel="self" type="application/rss+xml" />
 	<link>https://overton-magazin.de/</link>
 	<description></description>
-	<lastBuildDate>Thu, 31 Dec 2026 10:20:58 +0000</lastBuildDate>
+	<lastBuildDate>Thu, 31 Dec 2026 15:43:30 +0000</lastBuildDate>
 	<language>de</language>
 	<sy:updatePeriod>
 	hourly	</sy:updatePeriod>
@@ -30,16 +30,18 @@
 	<item>
 		<title>Hat Putin das angeblich geheime Verbot, Selenskij zu töten, aufgehoben?</title>
 		<link>https://overton-magazin.de/top-story/hat-putin-das-angeblich-geheime-verbot-selenskij-zu-toeten-aufgehoben/?pk_campaign=feed&#038;pk_kwd=hat-putin-das-angeblich-geheime-verbot-selenskij-zu-toeten-aufgehoben</link>
-					<comments>https://overton-magazin.de/top-story/hat-putin-das-angeblich-geheime-verbot-selenskij-zu-toeten-aufgehoben/?pk_campaign=feed&#038;pk_kwd=hat-putin-das-angeblich-geheime-verbot-selenskij-zu-toeten-aufgehoben#respond</comments>
+					<comments>https://overton-magazin.de/top-story/hat-putin-das-angeblich-geheime-verbot-selenskij-zu-toeten-aufgehoben/?pk_campaign=feed&#038;pk_kwd=hat-putin-das-angeblich-geheime-verbot-selenskij-zu-toeten-aufgehoben#comments</comments>
 		
 		<dc:creator><![CDATA[Florian Rötzer]]></dc:creator>
 		<pubDate>Thu, 31 Dec 2026 14:40:55 +0000</pubDate>
 				<category><![CDATA[Krass & Konkret]]></category>
 		<category><![CDATA[Politik]]></category>
 		<category><![CDATA[Top Story Startseite]]></category>
-		<category><![CDATA[Bennett]]></category>
-		<category><![CDATA[Budanow]]></category>
-		<category><![CDATA[Dimitri Medwedew]]></category>
+		<category><![CDATA[Dmitri Medwedew]]></category>
+		<category><![CDATA[Kyrylo Budanow]]></category>
+		<category><![CDATA[Naftali Bennett]]></category>
+		<category><![CDATA[Ukraine-Krieg]]></category>
+		<category><![CDATA[Wladimir Putin]]></category>
 		<category><![CDATA[Wolodymyr Selenskij]]></category>
 		<guid isPermaLink="false">https://overton-magazin.de/?p=62019</guid>
 
@@ -48,14 +50,14 @@
 ]]></description>
 		
 					<wfw:commentRss>https://overton-magazin.de/top-story/hat-putin-das-angeblich-geheime-verbot-selenskij-zu-toeten-aufgehoben/?pk_campaign=feed&#038;pk_kwd=hat-putin-das-angeblich-geheime-verbot-selenskij-zu-toeten-aufgehoben/feed/</wfw:commentRss>
-			<slash:comments>0</slash:comments>
+			<slash:comments>4</slash:comments>
 		
 		
 			</item>
 		<item>
 		<title>Das war 2026: So war es im Dezember &#8230;</title>
 		<link>https://overton-magazin.de/allgemein/jahresrueckblick-2026-dezember/?pk_campaign=feed&#038;pk_kwd=jahresrueckblick-2026-dezember</link>
-					<comments>https://overton-magazin.de/allgemein/jahresrueckblick-2026-dezember/?pk_campaign=feed&#038;pk_kwd=jahresrueckblick-2026-dezember#respond</comments>
+					<comments>https://overton-magazin.de/allgemein/jahresrueckblick-2026-dezember/?pk_campaign=feed&#038;pk_kwd=jahresrueckblick-2026-dezember#comments</comments>
 		
 		<dc:creator><![CDATA[Redaktion]]></dc:creator>
 		<pubDate>Thu, 31 Dec 2026 12:45:37 +0000</pubDate>
@@ -74,7 +76,7 @@
 ]]></description>
 		
 					<wfw:commentRss>https://overton-magazin.de/allgemein/jahresrueckblick-2026-dezember/?pk_campaign=feed&#038;pk_kwd=jahresrueckblick-2026-dezember/feed/</wfw:commentRss>
-			<slash:comments>0</slash:comments>
+			<slash:comments>1</slash:comments>
 		
 		
 			</item>
@@ -100,7 +102,7 @@
 ]]></description>
 		
 					<wfw:commentRss>https://overton-magazin.de/kommentar/politik-kommentar/us-angriff-kuba-jeffrey-sachs-un-sicherheitsrat/?pk_campaign=feed&#038;pk_kwd=us-angriff-kuba-jeffrey-sachs-un-sicherheitsrat/feed/</wfw:commentRss>
-			<slash:comments>8</slash:comments>
+			<slash:comments>9</slash:comments>
 		
 		
 			</item>
@@ -154,7 +156,7 @@
 ]]></description>
 		
 					<wfw:commentRss>https://overton-magazin.de/top-story/drohnenkrieg-ukraine-entmenschlichung-kriegspropaganda-medien/?pk_campaign=feed&#038;pk_kwd=drohnenkrieg-ukraine-entmenschlichung-kriegspropaganda-medien/feed/</wfw:commentRss>
-			<slash:comments>53</slash:comments>
+			<slash:comments>60</slash:comments>
 		
 		<enclosure url="https://videos.cnscdn.com/1/d/8/5/1d8538d90e3b4aaa8d125d2f8a4afa8d/original.mp4" length="9063995" type="video/mp4" />
 
@@ -233,7 +235,7 @@
 ]]></description>
 		
 					<wfw:commentRss>https://overton-magazin.de/dialog/im-gespraech/heiner-flassbeck-jahresrueckblick-2026-wirtschaftspolitik/?pk_campaign=feed&#038;pk_kwd=heiner-flassbeck-jahresrueckblick-2026-wirtschaftspolitik/feed/</wfw:commentRss>
-			<slash:comments>15</slash:comments>
+			<slash:comments>16</slash:comments>
 		
 		
 			</item>
@@ -391,7 +393,7 @@
 ]]></description>
 		
 					<wfw:commentRss>https://overton-magazin.de/hintergrund/wissenschaft/alpha-school-ki-unterricht-digitalisierung-schulen/?pk_campaign=feed&#038;pk_kwd=alpha-school-ki-unterricht-digitalisierung-schulen/feed/</wfw:commentRss>
-			<slash:comments>15</slash:comments>
+			<slash:comments>17</slash:comments>
 		
 		
 			</item>
