@@ -17,7 +17,7 @@ xmlns:georss="http://www.georss.org/georss" xmlns:geo="http://www.w3.org/2003/01
 	<atom:link href="https://www.globalresearch.ca/feed" rel="self" type="application/rss+xml" />
 	<link>https://www.globalresearch.ca</link>
 	<description></description>
-	<lastBuildDate>Thu, 31 Dec 2026 08:25:54 +0000</lastBuildDate>
+	<lastBuildDate>Thu, 31 Dec 2026 13:01:00 +0000</lastBuildDate>
 	<language>en-US</language>
 	<sy:updatePeriod>hourly</sy:updatePeriod>
 	<sy:updateFrequency>1</sy:updateFrequency>
@@ -42,6 +42,25 @@ xmlns:georss="http://www.georss.org/georss" xmlns:geo="http://www.w3.org/2003/01
 		<link>https://www.globalresearch.ca</link>
 	</image>
 <site xmlns="com-wordpress:feed-additions:1">37090175</site>	<item>
+		<title>The Empire of Lies, Cuba Edition</title>
+		<link>https://www.globalresearch.ca/empire-lies-cuba-edition/5949492</link>
+		<comments>https://www.globalresearch.ca/empire-lies-cuba-edition/5949492#respond</comments>
+		<pubDate>Thu, 31 Dec 2026 13:01:00 +0000</pubDate>
+		<dc:creator><![CDATA[Kurt Nimmo]]></dc:creator>
+				<category><![CDATA[English]]></category>
+		<category><![CDATA[Mobile]]></category>
+		<category><![CDATA[Cuba]]></category>
+		<category><![CDATA[USA]]></category>
+
+		<guid isPermaLink="false">https://www.globalresearch.ca/?p=5949492</guid>
+		<description><![CDATA[<p style="text-align: justify;"><span style="font-family: arial, helvetica, sans-serif;"><em>In the wake of Trump’s illegal bombing raid on toy drones in Havana, Fox News and MAGA on X have shifted into overdrive to characterize Cuba as a national security threat to the United States.</em></span></p>
+<p style="text-align: justify;"><span style="font-family: arial, helvetica, sans-serif;">Let’s begin with <strong><a href="https://x.com/Acyn/status/2137947086612296185?wN=VFXcWXO663DOufU3IFc&#38;s=20">Mike Waltz</a></strong></span>&#8230;</p>
+<p>The post <a rel="nofollow" href="https://www.globalresearch.ca/empire-lies-cuba-edition/5949492">The Empire of Lies, Cuba Edition</a> appeared first on <a rel="nofollow" href="https://www.globalresearch.ca">Global Research</a>.</p>
+]]></description>
+		<wfw:commentRss>https://www.globalresearch.ca/empire-lies-cuba-edition/5949492/feed</wfw:commentRss>
+		<slash:comments>0</slash:comments>
+	<post-id xmlns="com-wordpress:feed-additions:1">5949492</post-id>	</item>
+		<item>
 		<title>Most Popular Articles on Global Research in 2026</title>
 		<link>https://www.globalresearch.ca/most-popular-articles-global-research-2026/5949530</link>
 		<comments>https://www.globalresearch.ca/most-popular-articles-global-research-2026/5949530#respond</comments>
@@ -487,21 +506,5 @@ xmlns:georss="http://www.georss.org/georss" xmlns:geo="http://www.w3.org/2003/01
 		<wfw:commentRss>https://www.globalresearch.ca/economic-coercion-limits-liberty-us-sanctions-cuba-tourism-sector/5939814/feed</wfw:commentRss>
 		<slash:comments>0</slash:comments>
 	<post-id xmlns="com-wordpress:feed-additions:1">5939814</post-id>	</item>
-		<item>
-		<title>Confronting the “Ugly Sounds” of Corrupt Politicians. Beethoven’s Ninth Symphony. First Performed in Vienna 200 Years Ago</title>
-		<link>https://michelchossudovsky.substack.com/p/confronting-the-ugly-sounds-of-corrupt</link>
-		<comments>https://michelchossudovsky.substack.com/p/confronting-the-ugly-sounds-of-corrupt#respond</comments>
-		<pubDate>Tue, 29 Dec 2026 14:26:20 +0000</pubDate>
-		<dc:creator><![CDATA[Prof Michel Chossudovsky]]></dc:creator>
-				<category><![CDATA[English]]></category>
-		<category><![CDATA[Mobile]]></category>
-
-		<guid isPermaLink="false">https://www.globalresearch.ca/?p=5949364</guid>
-		<description><![CDATA[<p>&#8230;</p>
-<p>The post <a rel="nofollow" href="https://michelchossudovsky.substack.com/p/confronting-the-ugly-sounds-of-corrupt">Confronting the “Ugly Sounds” of Corrupt Politicians. Beethoven’s Ninth Symphony. First Performed in Vienna 200 Years Ago</a> appeared first on <a rel="nofollow" href="https://www.globalresearch.ca">Global Research</a>.</p>
-]]></description>
-		<wfw:commentRss>https://michelchossudovsky.substack.com/p/confronting-the-ugly-sounds-of-corrupt/feed</wfw:commentRss>
-		<slash:comments>0</slash:comments>
-	<post-id xmlns="com-wordpress:feed-additions:1">5949364</post-id>	</item>
 	</channel>
 </rss>
