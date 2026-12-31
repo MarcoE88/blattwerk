@@ -12,7 +12,7 @@
 	<atom:link href="https://news.antiwar.com/feed/" rel="self" type="application/rss+xml" />
 	<link>https://news.antiwar.com</link>
 	<description>Original and up-to-date news</description>
-	<lastBuildDate>Thu, 31 Dec 2026 22:05:21 +0000</lastBuildDate>
+	<lastBuildDate>Thu, 31 Dec 2026 22:56:28 +0000</lastBuildDate>
 	<language>en-US</language>
 	<sy:updatePeriod>
 	hourly	</sy:updatePeriod>
@@ -20,6 +20,24 @@
 	1	</sy:updateFrequency>
 	<generator>https://wordpress.org/?v=7.2</generator>
 <site xmlns="com-wordpress:feed-additions:1">63342337</site>	<item>
+		<title>Trump Acknowledges Failure of His Somalia Bombing Campaign in Order Banning Remittances</title>
+		<link>https://news.antiwar.com/2026/12/31/trump-acknowledges-failure-of-his-somalia-bombing-campaign-in-order-banning-remittances/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=trump-acknowledges-failure-of-his-somalia-bombing-campaign-in-order-banning-remittances</link>
+					<comments>https://news.antiwar.com/2026/12/31/trump-acknowledges-failure-of-his-somalia-bombing-campaign-in-order-banning-remittances/#comments</comments>
+		
+		<dc:creator><![CDATA[Dave DeCamp]]></dc:creator>
+		<pubDate>Thu, 31 Dec 2026 22:46:25 +0000</pubDate>
+				<category><![CDATA[News]]></category>
+		<category><![CDATA[Somalia]]></category>
+		<guid isPermaLink="false">https://news.antiwar.com/?p=178342</guid>
+
+					<description><![CDATA[President Trump has acknowledged the failure of the US war in Somalia and his dramatic escalation of the US bombing campaign in the country in an Executive Order he signed banning remittances and other money transfers to the country. The order states that even though the US &#8220;has engaged in counterterrorism actions against al-Shabaab and [&#8230;]]]></description>
+		
+					<wfw:commentRss>https://news.antiwar.com/2026/12/31/trump-acknowledges-failure-of-his-somalia-bombing-campaign-in-order-banning-remittances/feed/</wfw:commentRss>
+			<slash:comments>1</slash:comments>
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">178342</post-id>	</item>
+		<item>
 		<title>Trump Says He Hasn&#8217;t Made a Decision on Restarting Major Strikes Against Iran</title>
 		<link>https://news.antiwar.com/2026/12/31/trump-says-he-hasnt-made-a-decision-on-restarting-major-strikes-against-iran/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=trump-says-he-hasnt-made-a-decision-on-restarting-major-strikes-against-iran</link>
 					<comments>https://news.antiwar.com/2026/12/31/trump-says-he-hasnt-made-a-decision-on-restarting-major-strikes-against-iran/#respond</comments>
@@ -71,7 +89,7 @@
 					<description><![CDATA[Ukrainian soldiers participated in the 2025 battle around the Sudanese city of El Fasher on the side of the Rapid Support Forces (RSF), which slaughtered thousands of civilians after its fighters entered the city, The Wall Street Journal has reported. The report said Ukrainian soldiers were conducting drone attacks during the siege of El Fasher [&#8230;]]]></description>
 		
 					<wfw:commentRss>https://news.antiwar.com/2026/12/31/ukrainian-soldiers-helped-sudans-rsf-capture-el-fasher-before-massacre-of-thousands-of-civilians-report/feed/</wfw:commentRss>
-			<slash:comments>2</slash:comments>
+			<slash:comments>3</slash:comments>
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">178324</post-id>	</item>
@@ -126,7 +144,7 @@
 					<description><![CDATA[President Trump could restart major attacks against Iran in the coming days, according to media reports on Wednesday. Axios reported that Trump was convening a meeting of his top officials at his Mar-a-Lago resort in Florida to discuss the issue on Wednesday evening that will include Vice President JD Vance, Secretary of State Marco Rubio, [&#8230;]]]></description>
 		
 					<wfw:commentRss>https://news.antiwar.com/2026/12/30/trump-could-restart-major-strikes-against-iran-within-days-reports/feed/</wfw:commentRss>
-			<slash:comments>19</slash:comments>
+			<slash:comments>21</slash:comments>
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">178310</post-id>	</item>
@@ -187,25 +205,5 @@
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">178295</post-id>	</item>
-		<item>
-		<title>Israel&#8217;s Eisenkot Denies Willingness to Partially Withdraw From Syria</title>
-		<link>https://news.antiwar.com/2026/12/30/israels-eisenkot-denies-willingness-to-partially-withdraw-from-syria/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=israels-eisenkot-denies-willingness-to-partially-withdraw-from-syria</link>
-					<comments>https://news.antiwar.com/2026/12/30/israels-eisenkot-denies-willingness-to-partially-withdraw-from-syria/#comments</comments>
-		
-		<dc:creator><![CDATA[Jason Ditz]]></dc:creator>
-		<pubDate>Wed, 30 Dec 2026 19:12:05 +0000</pubDate>
-				<category><![CDATA[News]]></category>
-		<category><![CDATA[Israel]]></category>
-		<category><![CDATA[Quneitra]]></category>
-		<category><![CDATA[Syria]]></category>
-		<guid isPermaLink="false">https://news.antiwar.com/?p=178296</guid>
-
-					<description><![CDATA[Israeli Prime Minister Gadi Eisenkot issued a statement today denying various media reports that Israel had shown any willingness to partially withdraw military forces from Syria during ongoing dialogue with the Syrian government. The statement said Eisenkot was only continuing the talks with Syria at the behest of President Trump, and even then he’d made [&#8230;]]]></description>
-		
-					<wfw:commentRss>https://news.antiwar.com/2026/12/30/israels-eisenkot-denies-willingness-to-partially-withdraw-from-syria/feed/</wfw:commentRss>
-			<slash:comments>5</slash:comments>
-		
-		
-		<post-id xmlns="com-wordpress:feed-additions:1">178296</post-id>	</item>
 	</channel>
 </rss>

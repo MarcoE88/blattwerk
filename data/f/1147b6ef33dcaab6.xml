@@ -12,7 +12,7 @@
 	<atom:link href="https://news.antiwar.com/feed/?paged=2" rel="self" type="application/rss+xml" />
 	<link>https://news.antiwar.com</link>
 	<description>Original and up-to-date news</description>
-	<lastBuildDate>Wed, 30 Dec 2026 18:57:33 +0000</lastBuildDate>
+	<lastBuildDate>Wed, 30 Dec 2026 19:12:05 +0000</lastBuildDate>
 	<language>en-US</language>
 	<sy:updatePeriod>
 	hourly	</sy:updatePeriod>
@@ -20,6 +20,26 @@
 	1	</sy:updateFrequency>
 	<generator>https://wordpress.org/?v=7.2</generator>
 <site xmlns="com-wordpress:feed-additions:1">63342337</site>	<item>
+		<title>Israel&#8217;s Eisenkot Denies Willingness to Partially Withdraw From Syria</title>
+		<link>https://news.antiwar.com/2026/12/30/israels-eisenkot-denies-willingness-to-partially-withdraw-from-syria/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=israels-eisenkot-denies-willingness-to-partially-withdraw-from-syria</link>
+					<comments>https://news.antiwar.com/2026/12/30/israels-eisenkot-denies-willingness-to-partially-withdraw-from-syria/#comments</comments>
+		
+		<dc:creator><![CDATA[Jason Ditz]]></dc:creator>
+		<pubDate>Wed, 30 Dec 2026 19:12:05 +0000</pubDate>
+				<category><![CDATA[News]]></category>
+		<category><![CDATA[Israel]]></category>
+		<category><![CDATA[Quneitra]]></category>
+		<category><![CDATA[Syria]]></category>
+		<guid isPermaLink="false">https://news.antiwar.com/?p=178296</guid>
+
+					<description><![CDATA[Israeli Prime Minister Gadi Eisenkot issued a statement today denying various media reports that Israel had shown any willingness to partially withdraw military forces from Syria during ongoing dialogue with the Syrian government. The statement said Eisenkot was only continuing the talks with Syria at the behest of President Trump, and even then he’d made [&#8230;]]]></description>
+		
+					<wfw:commentRss>https://news.antiwar.com/2026/12/30/israels-eisenkot-denies-willingness-to-partially-withdraw-from-syria/feed/</wfw:commentRss>
+			<slash:comments>5</slash:comments>
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">178296</post-id>	</item>
+		<item>
 		<title>&#8216;Symbolic Opposition&#8217;: Democrats Plan Vote on Cuba War Powers Resolution They Expect Trump To Veto</title>
 		<link>https://news.antiwar.com/2026/12/30/symbolic-opposition-democrats-plan-vote-on-cuba-war-powers-resolution-they-expect-trump-to-veto/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=symbolic-opposition-democrats-plan-vote-on-cuba-war-powers-resolution-they-expect-trump-to-veto</link>
 					<comments>https://news.antiwar.com/2026/12/30/symbolic-opposition-democrats-plan-vote-on-cuba-war-powers-resolution-they-expect-trump-to-veto/#comments</comments>
@@ -33,7 +53,7 @@
 					<description><![CDATA[Democratic leadership in Congress is planning to hold a vote on a Cuba War Powers Resolution next week that they expect President Trump to veto, while antiwar groups on the Hill are pushing for a better strategy. Rep. Gregory Meeks (D-NY) told MS NOW that he&#8217;s working with the Senate side to introduce a joint [&#8230;]]]></description>
 		
 					<wfw:commentRss>https://news.antiwar.com/2026/12/30/symbolic-opposition-democrats-plan-vote-on-cuba-war-powers-resolution-they-expect-trump-to-veto/feed/</wfw:commentRss>
-			<slash:comments>65</slash:comments>
+			<slash:comments>66</slash:comments>
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">178283</post-id>	</item>
@@ -189,23 +209,5 @@
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">178244</post-id>	</item>
-		<item>
-		<title>US Intelligence Contradicts Trump&#8217;s Claims About &#8216;Threat&#8217; From Cuba: Reports</title>
-		<link>https://news.antiwar.com/2026/12/29/us-intelligence-contradicts-trumps-claims-about-threat-from-cuba-reports/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=us-intelligence-contradicts-trumps-claims-about-threat-from-cuba-reports</link>
-					<comments>https://news.antiwar.com/2026/12/29/us-intelligence-contradicts-trumps-claims-about-threat-from-cuba-reports/#comments</comments>
-		
-		<dc:creator><![CDATA[Dave DeCamp]]></dc:creator>
-		<pubDate>Tue, 29 Dec 2026 18:11:57 +0000</pubDate>
-				<category><![CDATA[News]]></category>
-		<category><![CDATA[Cuba]]></category>
-		<guid isPermaLink="false">https://news.antiwar.com/?p=178243</guid>
-
-					<description><![CDATA[US intelligence contradicts President Trump&#8217;s claim that Cuba&#8217;s drones posed a threat to the US, which he used as a pretext to bomb the country on Monday, according to multiple media reports. Two unnamed US officials speaking to Reuters said that recent US intelligence findings on Cuba&#8217;s drones do not indicate that Cuba has the [&#8230;]]]></description>
-		
-					<wfw:commentRss>https://news.antiwar.com/2026/12/29/us-intelligence-contradicts-trumps-claims-about-threat-from-cuba-reports/feed/</wfw:commentRss>
-			<slash:comments>87</slash:comments>
-		
-		
-		<post-id xmlns="com-wordpress:feed-additions:1">178243</post-id>	</item>
 	</channel>
 </rss>
