@@ -12,7 +12,7 @@
 	<atom:link href="https://news.antiwar.com/feed/?paged=3" rel="self" type="application/rss+xml" />
 	<link>https://news.antiwar.com</link>
 	<description>Original and up-to-date news</description>
-	<lastBuildDate>Mon, 28 Dec 2026 19:48:36 +0000</lastBuildDate>
+	<lastBuildDate>Mon, 28 Dec 2026 21:37:36 +0000</lastBuildDate>
 	<language>en-US</language>
 	<sy:updatePeriod>
 	hourly	</sy:updatePeriod>
@@ -20,6 +20,23 @@
 	1	</sy:updateFrequency>
 	<generator>https://wordpress.org/?v=7.2</generator>
 <site xmlns="com-wordpress:feed-additions:1">63342337</site>	<item>
+		<title>Finnish President Says Putin Apologized Over Russian Missile Incursion</title>
+		<link>https://news.antiwar.com/2026/12/28/finnish-president-says-putin-apologized-over-russian-missile-incursion/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=finnish-president-says-putin-apologized-over-russian-missile-incursion</link>
+					<comments>https://news.antiwar.com/2026/12/28/finnish-president-says-putin-apologized-over-russian-missile-incursion/#comments</comments>
+		
+		<dc:creator><![CDATA[Dave DeCamp]]></dc:creator>
+		<pubDate>Mon, 28 Dec 2026 21:37:22 +0000</pubDate>
+				<category><![CDATA[News]]></category>
+		<guid isPermaLink="false">https://news.antiwar.com/?p=178231</guid>
+
+					<description><![CDATA[Finnish President Alexander Stubb said on Monday that he spoke with Russian President Vladimir Putin about a Russian missile incursion into Finland&#8217;s airspace that occurred on December 23 and that the Russian leader apologized for the incident. Finnish authorities said that a Russian Kh-101 air-launched cruise missile had crossed into Finland from its eastern border [&#8230;]]]></description>
+		
+					<wfw:commentRss>https://news.antiwar.com/2026/12/28/finnish-president-says-putin-apologized-over-russian-missile-incursion/feed/</wfw:commentRss>
+			<slash:comments>4</slash:comments>
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">178231</post-id>	</item>
+		<item>
 		<title>Iran Says No Direct Talks Until US Ends Blockade, Lifts Sanctions</title>
 		<link>https://news.antiwar.com/2026/12/28/iran-says-no-direct-talks-until-us-ends-blockade-lifts-sanctions/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=iran-says-no-direct-talks-until-us-ends-blockade-lifts-sanctions</link>
 					<comments>https://news.antiwar.com/2026/12/28/iran-says-no-direct-talks-until-us-ends-blockade-lifts-sanctions/#comments</comments>
@@ -187,23 +204,5 @@
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">178196</post-id>	</item>
-		<item>
-		<title>Kataib Hezbollah Orders Stand Down Amid Tensions in Iraq Following US Drone Strike</title>
-		<link>https://news.antiwar.com/2026/12/27/kataib-hezbollah-orders-stand-down-amid-tensions-in-iraq-following-us-drone-strike/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=kataib-hezbollah-orders-stand-down-amid-tensions-in-iraq-following-us-drone-strike</link>
-					<comments>https://news.antiwar.com/2026/12/27/kataib-hezbollah-orders-stand-down-amid-tensions-in-iraq-following-us-drone-strike/#respond</comments>
-		
-		<dc:creator><![CDATA[Dave DeCamp]]></dc:creator>
-		<pubDate>Sun, 27 Dec 2026 19:39:04 +0000</pubDate>
-				<category><![CDATA[News]]></category>
-		<category><![CDATA[Iraq]]></category>
-		<guid isPermaLink="false">https://news.antiwar.com/?p=178192</guid>
-
-					<description><![CDATA[The Iraqi militia Kataib Hezbollah on Sunday ordered its fighters to stand down after senior members of the group were arrested by the Iraqi government as tensions between the two sides have been exacerbated following a December 21 US drone strike that killed a Kataib Hezbollah commander. On December 24, Iraqi militia officials told The [&#8230;]]]></description>
-		
-					<wfw:commentRss>https://news.antiwar.com/2026/12/27/kataib-hezbollah-orders-stand-down-amid-tensions-in-iraq-following-us-drone-strike/feed/</wfw:commentRss>
-			<slash:comments>0</slash:comments>
-		
-		
-		<post-id xmlns="com-wordpress:feed-additions:1">178192</post-id>	</item>
 	</channel>
 </rss>
