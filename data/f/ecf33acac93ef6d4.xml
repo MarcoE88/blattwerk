@@ -13,7 +13,7 @@
 	<atom:link href="https://caitlinjohnstone.com.au/feed/" rel="self" type="application/rss+xml" />
 	<link>https://caitlinjohnstone.com.au</link>
 	<description>Daily writings about the end of illusions.</description>
-	<lastBuildDate>Thu, 31 Dec 2026 03:34:16 +0000</lastBuildDate>
+	<lastBuildDate>Fri, 01 Jan 2027 12:08:35 +0000</lastBuildDate>
 	<language>en</language>
 	<sy:updatePeriod>
 	hourly	</sy:updatePeriod>
@@ -33,6 +33,104 @@
 <atom:link rel="search" type="application/opensearchdescription+xml" href="https://caitlinjohnstone.com.au/osd.xml" title="Caitlin Johnstone" />
 	<atom:link rel='hub' href='https://caitlinjohnstone.com.au/?pushpress=hub'/>
 	<item>
+		<title>“Why Go On When Everything Seems Hopeless?”</title>
+		<link>https://caitlinjohnstone.com.au/2027/01/01/why-go-on-when-everything-seems-hopeless/</link>
+		
+		<dc:creator><![CDATA[Caitlin Johnstone]]></dc:creator>
+		<pubDate>Fri, 01 Jan 2027 12:08:35 +0000</pubDate>
+				<category><![CDATA[Article]]></category>
+		<category><![CDATA[hope]]></category>
+		<category><![CDATA[life]]></category>
+		<guid isPermaLink="false">http://caitlinjohnstone.com.au/?p=7639</guid>
+
+					<description><![CDATA[Life is worth living for reasons which long predate human political ideologies. You were born on a thunderously beautiful planet whose breathtaking majesty will reveal itself to you if you look for it. You are part of an ancient dance which knows nothing of the madness of men.]]></description>
+										<content:encoded><![CDATA[
+<p class="wp-block-paragraph"><a href="https://www.instagram.com/p/DhpwdsOBt-3/" target="_blank"><em>Video reading by Tim Foley</em></a>:</p>
+
+
+
+<figure class="wp-block-embed is-type-rich is-provider-instagram wp-block-embed-instagram"><div class="wp-block-embed__wrapper">
+<div class="embed-instagram"><blockquote class="instagram-media" data-instgrm-captioned data-instgrm-permalink="https://www.instagram.com/reel/DhpwdsOBt-3/?utm_source=ig_embed&amp;utm_campaign=loading" data-instgrm-version="14" style=" background:#FFF; border:0; border-radius:3px; box-shadow:0 0 1px 0 rgba(0,0,0,0.5),0 1px 10px 0 rgba(0,0,0,0.15); margin: 1px; max-width:500px; min-width:326px; padding:0; width:99.375%; width:-webkit-calc(100% - 2px); width:calc(100% - 2px);"><div style="padding:16px;"> <a href="https://www.instagram.com/reel/DhpwdsOBt-3/?utm_source=ig_embed&amp;utm_campaign=loading" style=" background:#FFFFFF; line-height:0; padding:0 0; text-align:center; text-decoration:none; width:100%;" target="_blank"> <div style=" display: flex; flex-direction: row; align-items: center;"> <div style="background-color: #F4F4F4; border-radius: 50%; flex-grow: 0; height: 40px; margin-right: 14px; width: 40px;"></div> <div style="display: flex; flex-direction: column; flex-grow: 1; justify-content: center;"> <div style=" background-color: #F4F4F4; border-radius: 4px; flex-grow: 0; height: 14px; margin-bottom: 6px; width: 100px;"></div> <div style=" background-color: #F4F4F4; border-radius: 4px; flex-grow: 0; height: 14px; width: 60px;"></div></div></div><div style="padding: 19% 0;"></div> <div style="display:block; height:50px; margin:0 auto 12px; width:50px;"><svg width="50px" height="50px" viewBox="0 0 60 60" version="1.1" xmlns="https://www.w3.org/2000/svg" xmlns:xlink="https://www.w3.org/1999/xlink"><g stroke="none" stroke-width="1" fill="none" fill-rule="evenodd"><g transform="translate(-511.000000, -20.000000)" fill="#000000"><g><path d="M556.869,30.41 C554.814,30.41 553.148,32.076 553.148,34.131 C553.148,36.186 554.814,37.852 556.869,37.852 C558.924,37.852 560.59,36.186 560.59,34.131 C560.59,32.076 558.924,30.41 556.869,30.41 M541,60.657 C535.114,60.657 530.342,55.887 530.342,50 C530.342,44.114 535.114,39.342 541,39.342 C546.887,39.342 551.658,44.114 551.658,50 C551.658,55.887 546.887,60.657 541,60.657 M541,33.886 C532.1,33.886 524.886,41.1 524.886,50 C524.886,58.899 532.1,66.113 541,66.113 C549.9,66.113 557.115,58.899 557.115,50 C557.115,41.1 549.9,33.886 541,33.886 M565.378,62.101 C565.244,65.022 564.756,66.606 564.346,67.663 C563.803,69.06 563.154,70.057 562.106,71.106 C561.058,72.155 560.06,72.803 558.662,73.347 C557.607,73.757 556.021,74.244 553.102,74.378 C549.944,74.521 548.997,74.552 541,74.552 C533.003,74.552 532.056,74.521 528.898,74.378 C525.979,74.244 524.393,73.757 523.338,73.347 C521.94,72.803 520.942,72.155 519.894,71.106 C518.846,70.057 518.197,69.06 517.654,67.663 C517.244,66.606 516.755,65.022 516.623,62.101 C516.479,58.943 516.448,57.996 516.448,50 C516.448,42.003 516.479,41.056 516.623,37.899 C516.755,34.978 517.244,33.391 517.654,32.338 C518.197,30.938 518.846,29.942 519.894,28.894 C520.942,27.846 521.94,27.196 523.338,26.654 C524.393,26.244 525.979,25.756 528.898,25.623 C532.057,25.479 533.004,25.448 541,25.448 C548.997,25.448 549.943,25.479 553.102,25.623 C556.021,25.756 557.607,26.244 558.662,26.654 C560.06,27.196 561.058,27.846 562.106,28.894 C563.154,29.942 563.803,30.938 564.346,32.338 C564.756,33.391 565.244,34.978 565.378,37.899 C565.522,41.056 565.552,42.003 565.552,50 C565.552,57.996 565.522,58.943 565.378,62.101 M570.82,37.631 C570.674,34.438 570.167,32.258 569.425,30.349 C568.659,28.377 567.633,26.702 565.965,25.035 C564.297,23.368 562.623,22.342 560.652,21.575 C558.743,20.834 556.562,20.326 553.369,20.18 C550.169,20.033 549.148,20 541,20 C532.853,20 531.831,20.033 528.631,20.18 C525.438,20.326 523.257,20.834 521.349,21.575 C519.376,22.342 517.703,23.368 516.035,25.035 C514.368,26.702 513.342,28.377 512.574,30.349 C511.834,32.258 511.326,34.438 511.181,37.631 C511.035,40.831 511,41.851 511,50 C511,58.147 511.035,59.17 511.181,62.369 C511.326,65.562 511.834,67.743 512.574,69.651 C513.342,71.625 514.368,73.296 516.035,74.965 C517.703,76.634 519.376,77.658 521.349,78.425 C523.257,79.167 525.438,79.673 528.631,79.82 C531.831,79.965 532.853,80.001 541,80.001 C549.148,80.001 550.169,79.965 553.369,79.82 C556.562,79.673 558.743,79.167 560.652,78.425 C562.623,77.658 564.297,76.634 565.965,74.965 C567.633,73.296 568.659,71.625 569.425,69.651 C570.167,67.743 570.674,65.562 570.82,62.369 C570.966,59.17 571,58.147 571,50 C571,41.851 570.966,40.831 570.82,37.631"></path></g></g></g></svg></div><div style="padding-top: 8px;"> <div style=" color:#3897f0; font-family:Arial,sans-serif; font-size:14px; font-style:normal; font-weight:550; line-height:18px;">View this post on Instagram</div></div><div style="padding: 12.5% 0;"></div> <div style="display: flex; flex-direction: row; margin-bottom: 14px; align-items: center;"><div> <div style="background-color: #F4F4F4; border-radius: 50%; height: 12.5px; width: 12.5px; transform: translateX(0px) translateY(7px);"></div> <div style="background-color: #F4F4F4; height: 12.5px; transform: rotate(-45deg) translateX(3px) translateY(1px); width: 12.5px; flex-grow: 0; margin-right: 14px; margin-left: 2px;"></div> <div style="background-color: #F4F4F4; border-radius: 50%; height: 12.5px; width: 12.5px; transform: translateX(9px) translateY(-18px);"></div></div><div style="margin-left: 8px;"> <div style=" background-color: #F4F4F4; border-radius: 50%; flex-grow: 0; height: 20px; width: 20px;"></div> <div style=" width: 0; height: 0; border-top: 2px solid transparent; border-left: 6px solid #f4f4f4; border-bottom: 2px solid transparent; transform: translateX(16px) translateY(-4px) rotate(30deg)"></div></div><div style="margin-left: auto;"> <div style=" width: 0px; border-top: 8px solid #F4F4F4; border-right: 8px solid transparent; transform: translateY(16px);"></div> <div style=" background-color: #F4F4F4; flex-grow: 0; height: 12px; width: 16px; transform: translateY(-4px);"></div> <div style=" width: 0; height: 0; border-top: 8px solid #F4F4F4; border-left: 8px solid transparent; transform: translateY(-4px) translateX(8px);"></div></div></div> <div style="display: flex; flex-direction: column; flex-grow: 1; justify-content: center; margin-bottom: 24px;"> <div style=" background-color: #F4F4F4; border-radius: 4px; flex-grow: 0; height: 14px; margin-bottom: 6px; width: 224px;"></div> <div style=" background-color: #F4F4F4; border-radius: 4px; flex-grow: 0; height: 14px; width: 144px;"></div></div></a></div></blockquote><script async src="//platform.instagram.com/en_US/embeds.js"></script></div>
+</div></figure>
+
+
+
+<p class="wp-block-paragraph"><strong><em>Doubtfully writes on Twitter, “how do i, as a marxist, stop myself from wanting to commit suicide. like genuinely what is the point of doing anything anymore. everyday i wake up and feel like we’ve already lost and that it’s hopeless.”</em></strong></p>
+
+
+
+<p class="wp-block-paragraph">Dear Doubtfully,</p>
+
+
+
+<p class="wp-block-paragraph">Life is worth living for reasons which long predate human political ideologies. You were born on a thunderously beautiful planet whose breathtaking majesty will reveal itself to you if you look for it. You are part of an ancient dance which knows nothing of the madness of men.</p>
+
+
+
+<p class="wp-block-paragraph">If you seek only political reasons to stay alive, you won’t be long for this world. Politically, things are looking pretty dark right now; anyone who tells you otherwise has immoral politics. The wins are few, the defeats are many, and our civilization is ruled by psychopaths who are driving us to our doom on multiple fronts.</p>
+
+
+
+<p class="wp-block-paragraph">But in no way does this mean that life is not worth living. No matter how crazy the human species happens to be acting in this particular slice of spacetime, we still live in a world of birdsong and rain smell and crickets and endless wonder. It is a great privilege to be able to spend even a single day walking around in this exhilarating paradise.</p>
+
+
+
+<p class="wp-block-paragraph">It is true that there are terrible things happening in our world. But it is also true that if you could experience your surroundings through fresh eyes like you just got here, the awe would bring you to your knees.</p>
+
+
+
+<p class="wp-block-paragraph">(And indeed, you DID just get here. The past doesn’t exist in your experience except as a mental story in your head. Science tells us that on a quantum level everything is in a constant state of flux, so even in the story of time neither you nor your surroundings are ever the same thing they were in the preceding instant. Every moment LITERALLY IS brand new for you. Only thought tells you otherwise.)</p>
+
+
+
+<p class="wp-block-paragraph">Have you ever watched the way babies look around at the world? The way they marvel at things grown ups take for granted, like water from the faucet or tree branches swaying in the wind? It is possible to learn to appreciate life like that as an adult. The belief that we would need political wins and successful revolutions in order to revel in the five senses is an invention of a stagnant mind who lost the freshness of each moment to the dullness of habit. It’s a perceptual error which can be unlearned.</p>
+
+
+
+<p class="wp-block-paragraph">Nobody benefits from you being gloomy about imperialism and ecocide (if anything this only helps the empire). You can and should take whatever action you can take to fight the imperial machine as best you can from day to day, but there’s no reason it needs to be a miserable slog with no appreciation for the stunning miracle we’re all walking around in.</p>
+
+
+
+<p class="wp-block-paragraph">Learn to appreciate your experience of this amazing blue planet, because it’s a blessing to be here, and because we don’t know how much longer it will last. Finding political reasons to be unhappy is just depriving the world of that much happiness.</p>
+
+
+
+<p class="wp-block-paragraph">Do not waste your life on ingratitude. You owe it to this planet to learn how to be awed by its splendor.</p>
+
+
+
+<p class="wp-block-paragraph">This biosphere existed long before homo sapiens and its inventions like capitalism and Marxism. It’s so much older than that. So much bigger. So much more profound. There are deep forces at work here which far surpass the understanding of our noisy primate brains. We have no way of knowing how this adventure will unfold. Who knows? Maybe things get a whole lot better somehow.</p>
+
+
+
+<p class="wp-block-paragraph">In the meantime we should try to have some humility about our tiny place in this primordial dance, and some reverence for the vast explosion of beauty all around us.</p>
+
+
+
+<p class="wp-block-paragraph">_____________</p>
+
+
+
+<p class="wp-block-paragraph"><em>My work is</em> <em>entirely reader-supported, so if you enjoyed this piece</em> <a href="https://www.caitlinjohnst.one/about" target="_blank"><em>here are some options</em></a> <em>where you can toss some money into my tip jar if you feel inspired. All my work is</em> <em>free to bootleg and use</em> <em>in any way, shape or form; republish it, translate it, use it on merchandise; whatever you want. All works co-authored with my husband Tim Foley. No generative AI used in any works.</em></p>
+
+
+
+<p class="wp-block-paragraph">Feature image via Adobe Stock.</p>
+]]></content:encoded>
+					
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">7639</post-id>
+		<media:thumbnail url="https://caitlinjohnstone.com.au/wp-content/uploads/2027/01/adobestock_230559841.jpeg" />
+		<media:content url="https://caitlinjohnstone.com.au/wp-content/uploads/2027/01/adobestock_230559841.jpeg" medium="image">
+			<media:title type="html">Silhouette of depressed person head. Concept image of depression and anxiety. Waste paper and head silhouette.</media:title>
+		</media:content>
+
+		<media:content url="https://0.gravatar.com/avatar/91b152d4b915622ba5075d7e27e851eeb9f1bb1a30a3760e3af00a01940c8624?s=96&#38;d=identicon&#38;r=G" medium="image">
+			<media:title type="html">dissentersunite</media:title>
+		</media:content>
+	</item>
+		<item>
 		<title>Year-End Reflections:</title>
 		<link>https://caitlinjohnstone.com.au/2026/12/31/year-end-reflections/</link>
 		
@@ -942,102 +1040,6 @@
 		<media:thumbnail url="https://caitlinjohnstone.com.au/wp-content/uploads/2026/12/adobestock_2156304775_editorial_use_only.jpeg" />
 		<media:content url="https://caitlinjohnstone.com.au/wp-content/uploads/2026/12/adobestock_2156304775_editorial_use_only.jpeg" medium="image">
 			<media:title type="html">Quebec, Canada, 15 May 2026 : Various brands of potato chips, tortilla chips, and snack foods are displayed on supermarket shelves.</media:title>
-		</media:content>
-
-		<media:content url="https://0.gravatar.com/avatar/91b152d4b915622ba5075d7e27e851eeb9f1bb1a30a3760e3af00a01940c8624?s=96&#38;d=identicon&#38;r=G" medium="image">
-			<media:title type="html">dissentersunite</media:title>
-		</media:content>
-	</item>
-		<item>
-		<title>Trump’s Role Is To Do The Evil Things No Other President Would</title>
-		<link>https://caitlinjohnstone.com.au/2026/12/14/trumps-role-is-to-do-the-evil-things-no-other-president-would/</link>
-		
-		<dc:creator><![CDATA[Caitlin Johnstone]]></dc:creator>
-		<pubDate>Mon, 14 Dec 2026 03:11:25 +0000</pubDate>
-				<category><![CDATA[Article]]></category>
-		<category><![CDATA[cuba]]></category>
-		<category><![CDATA[news]]></category>
-		<category><![CDATA[trump]]></category>
-		<category><![CDATA[war]]></category>
-		<guid isPermaLink="false">http://caitlinjohnstone.com.au/?p=7601</guid>
-
-					<description><![CDATA[The plan, obviously, is to do the same thing with Trump that the empire is currently doing with Benjamin Netanyahu: have him commit every evil act on the warmongers' wish list, then when he leaves office act like he was a historical aberration for an otherwise lovely country.]]></description>
-										<content:encoded><![CDATA[
-<p class="wp-block-paragraph"><a href="https://www.youtube.com/watch?v=Uc1_Q4KwNdM" target="_blank"><em>Video reading by Tim Foley</em></a>:</p>
-
-
-
-<figure class="wp-block-embed is-type-video is-provider-youtube wp-block-embed-youtube wp-embed-aspect-16-9 wp-has-aspect-ratio"><div class="wp-block-embed__wrapper">
-<iframe loading="lazy" class="youtube-player" title="YouTube video player" width="640" height="360" src="https://www.youtube.com/embed/Uc1_Q4KwNdM?version=3&#038;rel=1&#038;showsearch=0&#038;showinfo=1&#038;iv_load_policy=1&#038;fs=1&#038;hl=en&#038;autohide=2&#038;wmode=transparent" allowfullscreen="true" style="border:0;" sandbox="allow-scripts allow-same-origin allow-popups allow-presentation allow-popups-to-escape-sandbox"></iframe>
-</div></figure>
-
-
-
-<p class="wp-block-paragraph">We’re getting more reports that the Trump administration is preparing to attack Cuba, an agenda that’s been on the Christmas wish list of every war hawk in Washington since the 1950s.</p>
-
-
-
-<p class="wp-block-paragraph">In an article titled “<a href="https://archive.is/5OX37" target="_blank">A Cuban Coup for the Holidays</a>”, The Atlantic joyfully reports that according to numerous anonymous insiders, the attack may come before the new year.</p>
-
-
-
-<p class="wp-block-paragraph">In an article titled “<a href="https://archive.is/u2l9D" target="_blank">U.S. Escalates Pressure on Cuban Leadership: Accept Exile or Risk Invasion</a>,” The New York Times reports that the Trump White House has been pressuring top Cuban officials to either flee to Turkey or suffer the consequences of a full-scale regime change war to absorb the socialist island nation into the capitalist empire.</p>
-
-
-
-<figure class="wp-block-embed is-type-rich is-provider-x wp-block-embed-x"><div class="wp-block-embed__wrapper">
-<div class="embed-x"><blockquote class="twitter-tweet" data-width="500" data-dnt="true"><p lang="en" dir="ltr">Trump Could Launch War With Cuba Before New Congress Is Sworn In: Report<br>The administration is reportedly pressing Cuban leadership to live in exile or face a potential attack<a href="https://x.com/hashtag/Cuba?src=hash&amp;ref_src=twsrc%5Etfw">#Cuba</a> <a href="https://x.com/hashtag/Trump?src=hash&amp;ref_src=twsrc%5Etfw">#Trump</a> <a href="https://t.co/uca37MCsY9">https://t.co/uca37MCsY9</a></p>&mdash; Antiwar.com (@Antiwarcom) <a href="https://x.com/Antiwarcom/status/2132285987392794687?ref_src=twsrc%5Etfw">December 14, 2026</a></blockquote><script async src="https://platform.x.com/widgets.js" charset="utf-8"></script></div>
-</div></figure>
-
-
-
-<p class="wp-block-paragraph">Neither of these imperial propaganda outlets make mention of the fact that such an onslaught would be brazenly illegal under international law. The Atlantic even goes out of its way to excuse Trump’s kidnapping of Venezuelan president Nicolas Maduro earlier this year by saying that “Maduro’s capture on January 3 was, technically, a law-enforcement operation,” calling the abduction a “dry run” for operations in Cuba.</p>
-
-
-
-<p class="wp-block-paragraph">The US is the most tyrannical regime on earth, and it’s not even close. No other country views it as its sovereign right to change the leaders of any nation anywhere on earth if they don’t advance the interests of the US empire. Only the US views the entire world as its property and conducts its foreign policy accordingly.</p>
-
-
-
-<p class="wp-block-paragraph">The plan, obviously, is to do the same thing with Trump that the empire is <a href="https://www.caitlinjohnst.one/p/the-problem-was-never-netanyahu-the" target="_blank">currently doing with Benjamin Netanyahu</a>: have him commit every evil act on the warmongers’ wish list, then when he leaves office act like he was a historical aberration for an otherwise lovely country.</p>
-
-
-
-<figure class="wp-block-embed is-type-video is-provider-youtube wp-block-embed-youtube wp-embed-aspect-16-9 wp-has-aspect-ratio"><div class="wp-block-embed__wrapper">
-<iframe loading="lazy" class="youtube-player" title="YouTube video player" width="640" height="360" src="https://www.youtube.com/embed/6EIEeK1MOB8?version=3&#038;rel=1&#038;showsearch=0&#038;showinfo=1&#038;iv_load_policy=1&#038;fs=1&#038;hl=en&#038;autohide=2&#038;wmode=transparent" allowfullscreen="true" style="border:0;" sandbox="allow-scripts allow-same-origin allow-popups allow-presentation allow-popups-to-escape-sandbox"></iframe>
-</div></figure>
-
-
-
-<p class="wp-block-paragraph">We can all see it coming, right? Have Trump do all the dirty deeds in Cuba, Venezuela, Palestine and Iran that prior presidents have been too protective of their legacy to attempt, and then once he’s out of office have all the imperial spinmeisters go “Well, thank goodness we got rid of the one single person who was responsible for all those atrocities! Now we’re back to America being a kind and beneficent force on the world stage!”</p>
-
-
-
-<p class="wp-block-paragraph">And this framing will be just as false of the United States as it is of Israel. The US will still be the hub of a globe-spanning empire that is propelled by endless tyranny and bloodshed, just as Israel will still be a genocidal apartheid state which cannot exist without nonstop violence and abuse.</p>
-
-
-
-<p class="wp-block-paragraph">Trump and Netanyahu didn’t give rise to the abuses of the empire. It’s precisely the opposite: the abusive nature of the empire gave rise to Trump and Netanyahu. If the US and Israel were normal countries, neither of these monsters would ever have had a political career.</p>
-
-
-
-<p class="wp-block-paragraph">_________________</p>
-
-
-
-<p class="wp-block-paragraph"><em>My work is</em> <em>entirely reader-supported, so if you enjoyed this piece</em> <a href="https://www.caitlinjohnst.one/about" target="_blank"><em>here are some options</em></a> <em>where you can toss some money into my tip jar if you feel inspired. All my work is</em> <em>free to bootleg and use</em> <em>in any way, shape or form; republish it, translate it, use it on merchandise; whatever you want. All works co-authored with my husband Tim Foley. No generative AI used in any works.</em></p>
-
-
-
-<p class="wp-block-paragraph"><a href="https://flickr.com/photos/46886434@N04/34665636642" target="_blank">Feature image via US Embassy Jerusalem (public domain)</a>.</p>
-]]></content:encoded>
-					
-		
-		
-		<post-id xmlns="com-wordpress:feed-additions:1">7601</post-id>
-		<media:thumbnail url="https://caitlinjohnstone.com.au/wp-content/uploads/2026/12/34665636642_d1e44ebae8_o.jpg" />
-		<media:content url="https://caitlinjohnstone.com.au/wp-content/uploads/2026/12/34665636642_d1e44ebae8_o.jpg" medium="image">
-			<media:title type="html">34665636642_d1e44ebae8_o</media:title>
 		</media:content>
 
 		<media:content url="https://0.gravatar.com/avatar/91b152d4b915622ba5075d7e27e851eeb9f1bb1a30a3760e3af00a01940c8624?s=96&#38;d=identicon&#38;r=G" medium="image">
