@@ -12,7 +12,7 @@
 	<atom:link href="https://news.antiwar.com/feed/?paged=2" rel="self" type="application/rss+xml" />
 	<link>https://news.antiwar.com</link>
 	<description>Original and up-to-date news</description>
-	<lastBuildDate>Wed, 30 Dec 2026 19:12:05 +0000</lastBuildDate>
+	<lastBuildDate>Wed, 30 Dec 2026 20:04:12 +0000</lastBuildDate>
 	<language>en-US</language>
 	<sy:updatePeriod>
 	hourly	</sy:updatePeriod>
@@ -20,6 +20,24 @@
 	1	</sy:updateFrequency>
 	<generator>https://wordpress.org/?v=7.2</generator>
 <site xmlns="com-wordpress:feed-additions:1">63342337</site>	<item>
+		<title>&#8216;He Got a Taste for Blood&#8217;: Trump Confidant Shares Reason for Attack on Cuba</title>
+		<link>https://news.antiwar.com/2026/12/30/he-got-a-taste-for-blood-trump-confidant-shares-reason-for-attack-on-cuba/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=he-got-a-taste-for-blood-trump-confidant-shares-reason-for-attack-on-cuba</link>
+					<comments>https://news.antiwar.com/2026/12/30/he-got-a-taste-for-blood-trump-confidant-shares-reason-for-attack-on-cuba/#comments</comments>
+		
+		<dc:creator><![CDATA[Dave DeCamp]]></dc:creator>
+		<pubDate>Wed, 30 Dec 2026 20:00:29 +0000</pubDate>
+				<category><![CDATA[News]]></category>
+		<category><![CDATA[Cuba]]></category>
+		<guid isPermaLink="false">https://news.antiwar.com/?p=178295</guid>
+
+					<description><![CDATA[Axios has reported that the primary reason President Trump launched airstrikes against Cuba on Monday was &#8220;because he could,&#8221; tying the strikes to his earlier attack on Venezuela to kidnap Venezuelan President Nicolas Maduro. &#8220;The president remembered a year ago when he did Venezuela and wanted that feeling again,&#8221; a source, described as a confidant [&#8230;]]]></description>
+		
+					<wfw:commentRss>https://news.antiwar.com/2026/12/30/he-got-a-taste-for-blood-trump-confidant-shares-reason-for-attack-on-cuba/feed/</wfw:commentRss>
+			<slash:comments>25</slash:comments>
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">178295</post-id>	</item>
+		<item>
 		<title>Israel&#8217;s Eisenkot Denies Willingness to Partially Withdraw From Syria</title>
 		<link>https://news.antiwar.com/2026/12/30/israels-eisenkot-denies-willingness-to-partially-withdraw-from-syria/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=israels-eisenkot-denies-willingness-to-partially-withdraw-from-syria</link>
 					<comments>https://news.antiwar.com/2026/12/30/israels-eisenkot-denies-willingness-to-partially-withdraw-from-syria/#comments</comments>
@@ -53,7 +71,7 @@
 					<description><![CDATA[Democratic leadership in Congress is planning to hold a vote on a Cuba War Powers Resolution next week that they expect President Trump to veto, while antiwar groups on the Hill are pushing for a better strategy. Rep. Gregory Meeks (D-NY) told MS NOW that he&#8217;s working with the Senate side to introduce a joint [&#8230;]]]></description>
 		
 					<wfw:commentRss>https://news.antiwar.com/2026/12/30/symbolic-opposition-democrats-plan-vote-on-cuba-war-powers-resolution-they-expect-trump-to-veto/feed/</wfw:commentRss>
-			<slash:comments>66</slash:comments>
+			<slash:comments>68</slash:comments>
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">178283</post-id>	</item>
@@ -190,24 +208,5 @@
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">178251</post-id>	</item>
-		<item>
-		<title>Flurry of Israeli Airstrikes Pounds Southern Lebanon After Brief Lull</title>
-		<link>https://news.antiwar.com/2026/12/29/flurry-of-israeli-airstrikes-pounds-southern-lebanon-after-brief-lull/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=flurry-of-israeli-airstrikes-pounds-southern-lebanon-after-brief-lull</link>
-					<comments>https://news.antiwar.com/2026/12/29/flurry-of-israeli-airstrikes-pounds-southern-lebanon-after-brief-lull/#respond</comments>
-		
-		<dc:creator><![CDATA[Jason Ditz]]></dc:creator>
-		<pubDate>Tue, 29 Dec 2026 18:18:10 +0000</pubDate>
-				<category><![CDATA[News]]></category>
-		<category><![CDATA[Israel]]></category>
-		<category><![CDATA[Lebanon]]></category>
-		<guid isPermaLink="false">https://news.antiwar.com/?p=178244</guid>
-
-					<description><![CDATA[Over the holiday weekend, Israeli forces attacked an apartment complex near the Lebanese capital of Beirut, killing a high ranking Hezbollah military figure and several others. Then, for about 53 hours, no additional Israeli strikes were reported, a rare lull in attacks. Whatever caused that lull, it was over by Tuesday, with multiple new Israeli [&#8230;]]]></description>
-		
-					<wfw:commentRss>https://news.antiwar.com/2026/12/29/flurry-of-israeli-airstrikes-pounds-southern-lebanon-after-brief-lull/feed/</wfw:commentRss>
-			<slash:comments>0</slash:comments>
-		
-		
-		<post-id xmlns="com-wordpress:feed-additions:1">178244</post-id>	</item>
 	</channel>
 </rss>
