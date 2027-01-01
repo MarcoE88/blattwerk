@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>urn:uuid:5b5c8d6d-a32f-4621-8f96-5caa114f82f7</id>
     <title>Telepolis</title>
-    <updated>2027-01-01T07:00:00.000Z</updated>
+    <updated>2027-01-01T09:00:00.000Z</updated>
     <generator>Heise - Content</generator>
     <author>
         <name>Telepolis</name>
@@ -10,6 +10,15 @@
     </author>
     <link rel="alternate" href="https://www.telepolis.de/feed.xml"/>
     <rights>Copyright (c) Heise Medien</rights>
+    <entry>
+        <title type="html"><![CDATA[Meta-Brillen: Gericht stoppt Verkauf, Sehbehinderte bangen um Alltag]]></title>
+        <id>urn:bid:5226292</id>
+        <link href="https://www.telepolis.de/article/Meta-Brillen-Gericht-stoppt-Verkauf-Sehbehinderte-bangen-um-Alltag-11574009.html"/>
+        <updated>2027-01-01T09:00:00.000Z</updated>
+        <summary type="html"><![CDATA[Ein Amsterdamer Gericht untersagt Metas KI-Brillen wegen Datenschutz. Blindenverbände warnen: Für sie sind die Brillen ein unverzichtbares Hilfsmittel.]]></summary>
+        <content type="html"><![CDATA[<section><a href="https://www.telepolis.de/article/Meta-Brillen-Gericht-stoppt-Verkauf-Sehbehinderte-bangen-um-Alltag-11574009.html"><img src="https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/2/6/2/9/2/shutterstock_2523732323-a792f19e28ec096c.jpeg?height=300&amp;org_if_sml=1&amp;q=75" alt="Nahaufnahme einer schwarzen Ray-Ban-Meta-Smart-Brille mit integrierter Kamera am Brillenscharnier."/></a><p>Ein Amsterdamer Gericht untersagt Metas KI-Brillen wegen Datenschutz. Blindenverbände warnen: Für sie sind die Brillen ein unverzichtbares Hilfsmittel.</p></section>]]></content>
+        <published>2027-01-01T09:00:00.000Z</published>
+    </entry>
     <entry>
         <title type="html"><![CDATA[Science-Fiction in der DDR: Sterne über dem Sozialismus]]></title>
         <id>urn:bid:5224680</id>
@@ -900,14 +909,5 @@
         <summary type="html"><![CDATA[Es bestehen ernsthafte Fragen zu den Zielen, der Zusammensetzung und der grundsätzlichen Tragfähigkeit der künftigen Internationalen Stabilisierungstruppe.]]></summary>
         <content type="html"><![CDATA[<section><a href="https://www.telepolis.de/article/Auslaendische-Truppen-sollen-in-Gaza-einruecken-Ist-das-eine-gute-Nachricht-11558570.html"><img src="https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/1/8/5/3/8/Anas-Mohammed__cropped_-f8f8e8ddcebe7303.jpeg?height=300&amp;org_if_sml=1&amp;q=75" alt="Frau vor Zelten. Im Vordergrund eine Pfütze, im Hintergrund zerstörte Häuser."/></a><p>Es bestehen ernsthafte Fragen zu den Zielen, der Zusammensetzung und der grundsätzlichen Tragfähigkeit der künftigen Internationalen Stabilisierungstruppe.</p></section>]]></content>
         <published>2026-12-16T08:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Russisches LNG fällt weg: Warum Europas Gaspreise trotzdem stabil bleiben]]></title>
-        <id>urn:bid:5220364</id>
-        <link href="https://www.telepolis.de/article/Russisches-LNG-faellt-weg-Warum-Europas-Gaspreise-trotzdem-stabil-bleiben-11562211.html"/>
-        <updated>2026-12-16T07:00:00.000Z</updated>
-        <summary type="html"><![CDATA[Russisches LNG soll nach Asien umgeleitet werden, was Europa entlasten könnte. Doch Speicherstände sind so niedrig wie seit 2011 nicht mehr.]]></summary>
-        <content type="html"><![CDATA[<section><a href="https://www.telepolis.de/article/Russisches-LNG-faellt-weg-Warum-Europas-Gaspreise-trotzdem-stabil-bleiben-11562211.html"><img src="https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/2/0/3/6/4/shutterstock_1707820648-8922067c197ae92e.jpeg?height=300&amp;org_if_sml=1&amp;q=75" alt="Ein LNG-Tanker in Nahaufnahme"/></a><p>Russisches LNG soll nach Asien umgeleitet werden, was Europa entlasten könnte. Doch Speicherstände sind so niedrig wie seit 2011 nicht mehr.</p></section>]]></content>
-        <published>2026-12-16T07:00:00.000Z</published>
     </entry>
 </feed>
