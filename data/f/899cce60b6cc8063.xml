@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>urn:uuid:5b5c8d6d-a32f-4621-8f96-5caa114f82f7</id>
     <title>Telepolis</title>
-    <updated>2026-12-31T15:30:00.000Z</updated>
+    <updated>2027-01-01T07:00:00.000Z</updated>
     <generator>Heise - Content</generator>
     <author>
         <name>Telepolis</name>
@@ -10,6 +10,15 @@
     </author>
     <link rel="alternate" href="https://www.telepolis.de/feed.xml"/>
     <rights>Copyright (c) Heise Medien</rights>
+    <entry>
+        <title type="html"><![CDATA[Science-Fiction in der DDR: Sterne über dem Sozialismus]]></title>
+        <id>urn:bid:5224680</id>
+        <link href="https://www.telepolis.de/article/Science-Fiction-in-der-DDR-Sterne-ueber-dem-Sozialismus-11570787.html"/>
+        <updated>2027-01-01T07:00:00.000Z</updated>
+        <summary type="html"><![CDATA[Kooperation statt Kanonendonner, Kontakt statt Krieg der Welten: Wie die Defa friedliche Delegationen ins All sandte – und was man vom Ost-Sci-Fi lernen kann.]]></summary>
+        <content type="html"><![CDATA[<section><a href="https://www.telepolis.de/article/Science-Fiction-in-der-DDR-Sterne-ueber-dem-Sozialismus-11570787.html"><img src="https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/2/4/6/8/0/Signale_-_Ein_Weltraumabenteuer_-_DEFA-Filmausschnitt_0-33_screenshot-119a6ca9eeb9dd7a.png?height=300&amp;org_if_sml=1&amp;q=75" alt="Raumschiff im All"/></a><p>Kooperation statt Kanonendonner, Kontakt statt Krieg der Welten: Wie die Defa friedliche Delegationen ins All sandte – und was man vom Ost-Sci-Fi lernen kann.</p></section>]]></content>
+        <published>2027-01-01T07:00:00.000Z</published>
+    </entry>
     <entry>
         <title type="html"><![CDATA[KI und die deutsche Kunst, keine Fehler zu machen]]></title>
         <id>urn:bid:5226327</id>
@@ -900,14 +909,5 @@
         <summary type="html"><![CDATA[Russisches LNG soll nach Asien umgeleitet werden, was Europa entlasten könnte. Doch Speicherstände sind so niedrig wie seit 2011 nicht mehr.]]></summary>
         <content type="html"><![CDATA[<section><a href="https://www.telepolis.de/article/Russisches-LNG-faellt-weg-Warum-Europas-Gaspreise-trotzdem-stabil-bleiben-11562211.html"><img src="https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/2/0/3/6/4/shutterstock_1707820648-8922067c197ae92e.jpeg?height=300&amp;org_if_sml=1&amp;q=75" alt="Ein LNG-Tanker in Nahaufnahme"/></a><p>Russisches LNG soll nach Asien umgeleitet werden, was Europa entlasten könnte. Doch Speicherstände sind so niedrig wie seit 2011 nicht mehr.</p></section>]]></content>
         <published>2026-12-16T07:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Kuba unter US-Invasionsdrohung: Berlin setzt auf „Dialog“]]></title>
-        <id>urn:bid:5219830</id>
-        <link href="https://www.telepolis.de/article/Kuba-unter-US-Invasionsdrohnung-Berlin-setzt-auf-Dialog-11561149.html"/>
-        <updated>2026-12-15T23:00:00.000Z</updated>
-        <summary type="html"><![CDATA[Washington soll Kubas Führung ein Exil angeboten und andernfalls mit einem Militäreinsatz gedroht haben. Die Bundesregierung hält sich zurück. Ein Überblick.]]></summary>
-        <content type="html"><![CDATA[<section><a href="https://www.telepolis.de/article/Kuba-unter-US-Invasionsdrohnung-Berlin-setzt-auf-Dialog-11561149.html"><img src="https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/1/9/8/3/0/shutterstock_2737218063-41aae5e3aa197e8b.jpeg?height=300&amp;org_if_sml=1&amp;q=75" alt="Eine verwaiste Tankstelle"/></a><p>Washington soll Kubas Führung ein Exil angeboten und andernfalls mit einem Militäreinsatz gedroht haben. Die Bundesregierung hält sich zurück. Ein Überblick.</p></section>]]></content>
-        <published>2026-12-15T23:00:00.000Z</published>
     </entry>
 </feed>
