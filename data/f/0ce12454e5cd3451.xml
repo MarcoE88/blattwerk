@@ -28,6 +28,31 @@
 	<height>32</height>
 </image> 
 <site xmlns="com-wordpress:feed-additions:1">161910464</site>	<item>
+		<title>The Ethno-Nationalist Follies</title>
+		<link>https://off-guardian.org/2026/12/22/the-ethno-nationalist-follies/</link>
+					<comments>https://off-guardian.org/2026/12/22/the-ethno-nationalist-follies/#comments</comments>
+		
+		<dc:creator><![CDATA[ADMIN TEAM]]></dc:creator>
+		<pubDate>Tue, 22 Dec 2026 04:00:09 +0000</pubDate>
+				<category><![CDATA[CJ Hopkins]]></category>
+		<category><![CDATA[FP Top 2]]></category>
+		<category><![CDATA[Germany]]></category>
+		<category><![CDATA[latest]]></category>
+		<category><![CDATA[AfD]]></category>
+		<category><![CDATA[ethnonationalists]]></category>
+		<category><![CDATA[G20]]></category>
+		<category><![CDATA[Neo-nazis]]></category>
+		<category><![CDATA[opinion]]></category>
+		<guid isPermaLink="false">https://off-guardian.org/?p=104229</guid>
+
+					<description><![CDATA[Okay, that’s enough of 2026 for me. In addition to all my personal travails—extended illness, major surgery, a conviction for anti-totalitarian tweeting, a new criminal indictment for publishing a book, etc.—now I have to sit here and watch as the German ethno-nationalists reenact the ethno-nationalist extravaganza that MAGA has staged for the past two years. &#8230;]]></description>
+		
+					<wfw:commentRss>https://off-guardian.org/2026/12/22/the-ethno-nationalist-follies/feed/</wfw:commentRss>
+			<slash:comments>85</slash:comments>
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">104229</post-id>	</item>
+		<item>
 		<title>REVIEW: Understanding Special Operations, Interview with L. Fletcher Prouty</title>
 		<link>https://off-guardian.org/2026/12/20/review-understanding-special-operations-interview-with-l-fletcher-prouty/</link>
 					<comments>https://off-guardian.org/2026/12/20/review-understanding-special-operations-interview-with-l-fletcher-prouty/#comments</comments>
@@ -216,36 +241,6 @@
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">104156</post-id>	</item>
-		<item>
-		<title>Wild Horse Nine and Heads</title>
-		<link>https://off-guardian.org/2026/12/13/wild-horse-nine-and-heads/</link>
-					<comments>https://off-guardian.org/2026/12/13/wild-horse-nine-and-heads/#comments</comments>
-		
-		<dc:creator><![CDATA[ADMIN TEAM]]></dc:creator>
-		<pubDate>Sun, 13 Dec 2026 04:00:07 +0000</pubDate>
-				<category><![CDATA[Arts & Entertainment]]></category>
-		<category><![CDATA[Film & Television]]></category>
-		<category><![CDATA[FP Top 2]]></category>
-		<category><![CDATA[JFK]]></category>
-		<category><![CDATA[latest]]></category>
-		<category><![CDATA[Reviews]]></category>
-		<category><![CDATA[film and television]]></category>
-		<category><![CDATA[John Malkovich]]></category>
-		<category><![CDATA[Martin McDonaugh]]></category>
-		<category><![CDATA[New York Times]]></category>
-		<category><![CDATA[reviews]]></category>
-		<category><![CDATA[Sam Rockwell]]></category>
-		<category><![CDATA[Tim Wiener]]></category>
-		<category><![CDATA[Wild Horse Nine]]></category>
-		<guid isPermaLink="false">https://off-guardian.org/?p=104144</guid>
-
-					<description><![CDATA[Martin McDonagh’s fascinating and important new film, Wild Horse Nine, is widely called a “dark or black comedy.” It is not that. It is comedic tragedy. It is the story of two CIA agents on assignment in Santiago, Chile in 1973, played brilliantly by John Malkovich (Chris) and Sam Rockwell (Lee) – such resonant names! &#8230;]]></description>
-		
-					<wfw:commentRss>https://off-guardian.org/2026/12/13/wild-horse-nine-and-heads/feed/</wfw:commentRss>
-			<slash:comments>26</slash:comments>
-		
-		
-		<post-id xmlns="com-wordpress:feed-additions:1">104144</post-id>	</item>
 	</channel>
 </rss>
 
@@ -254,5 +249,5 @@ Performance optimized by W3 Total Cache. Learn more: https://www.boldgrid.com/w3
 
 Page Caching using Disk: Enhanced (Requested URI contains query) 
 
-Served from: off-guardian.org @ 2027-01-01 18:06:12 by W3 Total Cache
+Served from: off-guardian.org @ 2027-01-01 18:49:07 by W3 Total Cache
 -->

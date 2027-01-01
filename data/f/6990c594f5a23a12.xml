@@ -12,7 +12,7 @@
 	<atom:link href="https://off-guardian.org/feed/" rel="self" type="application/rss+xml" />
 	<link>https://off-guardian.org</link>
 	<description>because facts really should be sacred</description>
-	<lastBuildDate>Thu, 31 Dec 2026 14:19:54 +0000</lastBuildDate>
+	<lastBuildDate>Fri, 01 Jan 2027 17:55:34 +0000</lastBuildDate>
 	<language>en-US</language>
 	<sy:updatePeriod>
 	hourly	</sy:updatePeriod>
@@ -28,6 +28,25 @@
 	<height>32</height>
 </image> 
 <site xmlns="com-wordpress:feed-additions:1">161910464</site>	<item>
+		<title>A Very Happy New Year From OffG!</title>
+		<link>https://off-guardian.org/2027/01/01/a-very-happy-new-year-from-offg/</link>
+					<comments>https://off-guardian.org/2027/01/01/a-very-happy-new-year-from-offg/#respond</comments>
+		
+		<dc:creator><![CDATA[ADMIN TEAM]]></dc:creator>
+		<pubDate>Fri, 01 Jan 2027 18:30:52 +0000</pubDate>
+				<category><![CDATA[FP Top 2]]></category>
+		<category><![CDATA[latest]]></category>
+		<category><![CDATA[happy new year]]></category>
+		<guid isPermaLink="false">https://off-guardian.org/?p=104328</guid>
+
+					<description><![CDATA[New Years Eve ticks over into New Years Day. 2026 dies, 2027 is born. It&#8217;s still cold, but the days are lengthening not shortening. It is the time of Janus, looking both back and forward at once. As we discussed in our end of year review, 2026 was the year of digital panic &#8211;  but &#8230;]]></description>
+		
+					<wfw:commentRss>https://off-guardian.org/2027/01/01/a-very-happy-new-year-from-offg/feed/</wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">104328</post-id>	</item>
+		<item>
 		<title>2026 in Review &#8211; The Year Globalism Declared War on the Internet</title>
 		<link>https://off-guardian.org/2026/12/31/2026-in-review-the-year-globalism-declared-war-on-the-internet/</link>
 					<comments>https://off-guardian.org/2026/12/31/2026-in-review-the-year-globalism-declared-war-on-the-internet/#comments</comments>
@@ -50,7 +69,7 @@
 					<description><![CDATA[So, 2026 Anno Domini &#8211; or, in the absurd modern parlance of academia, &#8220;the common era&#8221; &#8211; draws to a close, with many events in motion but one clear agenda seemingly foremost: Breaking the internet. This has been the year of digital fear. First, we were told we needed to ban children from social media. &#8230;]]></description>
 		
 					<wfw:commentRss>https://off-guardian.org/2026/12/31/2026-in-review-the-year-globalism-declared-war-on-the-internet/feed/</wfw:commentRss>
-			<slash:comments>43</slash:comments>
+			<slash:comments>44</slash:comments>
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">103975</post-id>	</item>
@@ -207,31 +226,6 @@
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">104240</post-id>	</item>
-		<item>
-		<title>The Ethno-Nationalist Follies</title>
-		<link>https://off-guardian.org/2026/12/22/the-ethno-nationalist-follies/</link>
-					<comments>https://off-guardian.org/2026/12/22/the-ethno-nationalist-follies/#comments</comments>
-		
-		<dc:creator><![CDATA[ADMIN TEAM]]></dc:creator>
-		<pubDate>Tue, 22 Dec 2026 04:00:09 +0000</pubDate>
-				<category><![CDATA[CJ Hopkins]]></category>
-		<category><![CDATA[FP Top 2]]></category>
-		<category><![CDATA[Germany]]></category>
-		<category><![CDATA[latest]]></category>
-		<category><![CDATA[AfD]]></category>
-		<category><![CDATA[ethnonationalists]]></category>
-		<category><![CDATA[G20]]></category>
-		<category><![CDATA[Neo-nazis]]></category>
-		<category><![CDATA[opinion]]></category>
-		<guid isPermaLink="false">https://off-guardian.org/?p=104229</guid>
-
-					<description><![CDATA[Okay, that’s enough of 2026 for me. In addition to all my personal travails—extended illness, major surgery, a conviction for anti-totalitarian tweeting, a new criminal indictment for publishing a book, etc.—now I have to sit here and watch as the German ethno-nationalists reenact the ethno-nationalist extravaganza that MAGA has staged for the past two years. &#8230;]]></description>
-		
-					<wfw:commentRss>https://off-guardian.org/2026/12/22/the-ethno-nationalist-follies/feed/</wfw:commentRss>
-			<slash:comments>85</slash:comments>
-		
-		
-		<post-id xmlns="com-wordpress:feed-additions:1">104229</post-id>	</item>
 	</channel>
 </rss>
 
@@ -240,5 +234,5 @@ Performance optimized by W3 Total Cache. Learn more: https://www.boldgrid.com/w3
 
 Page Caching using Disk: Enhanced (Response sets a cookie or cart token) 
 
-Served from: off-guardian.org @ 2027-01-01 18:06:09 by W3 Total Cache
+Served from: off-guardian.org @ 2027-01-01 18:49:04 by W3 Total Cache
 -->
