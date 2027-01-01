@@ -62,7 +62,7 @@ xmlns:rawvoice="https://blubrry.com/developer/rawvoice-rss/"
 					<description><![CDATA[Only about one 1 of every 1000 Corbett Report listeners listens to this, the least popular production of the year, so if you're one of them, congratulations! You're the elite of the elite!]]></description>
 		
 					<wfw:commentRss>https://corbettreport.com/solutionswatch-2026/feed/</wfw:commentRss>
-			<slash:comments>40</slash:comments>
+			<slash:comments>41</slash:comments>
 		
 				<enclosure url="https://www.corbettreport.com/mp3/solutionswatch-2026.mp3" length="80279317" type="audio/mpeg" />
 
