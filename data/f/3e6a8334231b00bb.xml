@@ -12,7 +12,7 @@
 	<atom:link href="https://news.antiwar.com/feed/" rel="self" type="application/rss+xml" />
 	<link>https://news.antiwar.com</link>
 	<description>Original and up-to-date news</description>
-	<lastBuildDate>Thu, 31 Dec 2026 23:44:27 +0000</lastBuildDate>
+	<lastBuildDate>Fri, 01 Jan 2027 00:54:24 +0000</lastBuildDate>
 	<language>en-US</language>
 	<sy:updatePeriod>
 	hourly	</sy:updatePeriod>
@@ -20,6 +20,25 @@
 	1	</sy:updateFrequency>
 	<generator>https://wordpress.org/?v=7.2</generator>
 <site xmlns="com-wordpress:feed-additions:1">63342337</site>	<item>
+		<title>Ukraine Training Al-Qaeda-Linked Separatist Militants Fighting Russians In Mali</title>
+		<link>https://news.antiwar.com/2026/12/31/ukraine-training-al-qaeda-linked-separatist-militants-fighting-russians-in-mali/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=ukraine-training-al-qaeda-linked-separatist-militants-fighting-russians-in-mali</link>
+					<comments>https://news.antiwar.com/2026/12/31/ukraine-training-al-qaeda-linked-separatist-militants-fighting-russians-in-mali/#respond</comments>
+		
+		<dc:creator><![CDATA[John Weeks]]></dc:creator>
+		<pubDate>Fri, 01 Jan 2027 00:54:15 +0000</pubDate>
+				<category><![CDATA[News]]></category>
+		<category><![CDATA[Mali]]></category>
+		<category><![CDATA[Ukraine]]></category>
+		<guid isPermaLink="false">https://news.antiwar.com/?p=178351</guid>
+
+					<description><![CDATA[Last week, The Washington Post reported that Ukraine has been supplying and training separatist rebels for drone warfare as they wage an insurgency against the national government of Mali and Russian forces deployed to assist with the state&#8217;s counterinsurgency. The Front de Libération de l&#8217;Azawad (FLA), or Azawad Liberation Front when translated from the French, [&#8230;]]]></description>
+		
+					<wfw:commentRss>https://news.antiwar.com/2026/12/31/ukraine-training-al-qaeda-linked-separatist-militants-fighting-russians-in-mali/feed/</wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">178351</post-id>	</item>
+		<item>
 		<title>US Intel Assessments Find No Evidence Cuba Was Developing Drones or Missiles To Strike US</title>
 		<link>https://news.antiwar.com/2026/12/31/us-intel-assessments-find-no-evidence-cuba-was-developing-drones-or-missiles-to-strike-us/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=us-intel-assessments-find-no-evidence-cuba-was-developing-drones-or-missiles-to-strike-us</link>
 					<comments>https://news.antiwar.com/2026/12/31/us-intel-assessments-find-no-evidence-cuba-was-developing-drones-or-missiles-to-strike-us/#respond</comments>
@@ -185,25 +204,5 @@
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">178304</post-id>	</item>
-		<item>
-		<title>Israeli Airstrike Destroys Bus in Northern Lebanon</title>
-		<link>https://news.antiwar.com/2026/12/30/israeli-airstrike-destroys-bus-in-northern-lebanon/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=israeli-airstrike-destroys-bus-in-northern-lebanon</link>
-					<comments>https://news.antiwar.com/2026/12/30/israeli-airstrike-destroys-bus-in-northern-lebanon/#respond</comments>
-		
-		<dc:creator><![CDATA[Jason Ditz]]></dc:creator>
-		<pubDate>Wed, 30 Dec 2026 20:08:57 +0000</pubDate>
-				<category><![CDATA[News]]></category>
-		<category><![CDATA[Hezbollah]]></category>
-		<category><![CDATA[Israel]]></category>
-		<category><![CDATA[Lebanon]]></category>
-		<guid isPermaLink="false">https://news.antiwar.com/?p=178284</guid>
-
-					<description><![CDATA[Last updated 12/30/26 5:42 PM EST  In one of the furthest north attacks yet in the ongoing Israeli war on Lebanon, an IDF drone attacked and destroyed a bus on the highway near the major northern city of Tripoli. The IDF claimed it was being used for smuggling Hezbollah weapons. Details are still emerging over [&#8230;]]]></description>
-		
-					<wfw:commentRss>https://news.antiwar.com/2026/12/30/israeli-airstrike-destroys-bus-in-northern-lebanon/feed/</wfw:commentRss>
-			<slash:comments>0</slash:comments>
-		
-		
-		<post-id xmlns="com-wordpress:feed-additions:1">178284</post-id>	</item>
 	</channel>
 </rss>

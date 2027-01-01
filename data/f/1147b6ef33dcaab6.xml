@@ -12,7 +12,7 @@
 	<atom:link href="https://news.antiwar.com/feed/?paged=2" rel="self" type="application/rss+xml" />
 	<link>https://news.antiwar.com</link>
 	<description>Original and up-to-date news</description>
-	<lastBuildDate>Wed, 30 Dec 2026 20:04:12 +0000</lastBuildDate>
+	<lastBuildDate>Wed, 30 Dec 2026 23:36:48 +0000</lastBuildDate>
 	<language>en-US</language>
 	<sy:updatePeriod>
 	hourly	</sy:updatePeriod>
@@ -20,6 +20,26 @@
 	1	</sy:updateFrequency>
 	<generator>https://wordpress.org/?v=7.2</generator>
 <site xmlns="com-wordpress:feed-additions:1">63342337</site>	<item>
+		<title>Israeli Airstrike Destroys Bus in Northern Lebanon</title>
+		<link>https://news.antiwar.com/2026/12/30/israeli-airstrike-destroys-bus-in-northern-lebanon/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=israeli-airstrike-destroys-bus-in-northern-lebanon</link>
+					<comments>https://news.antiwar.com/2026/12/30/israeli-airstrike-destroys-bus-in-northern-lebanon/#respond</comments>
+		
+		<dc:creator><![CDATA[Jason Ditz]]></dc:creator>
+		<pubDate>Wed, 30 Dec 2026 20:08:57 +0000</pubDate>
+				<category><![CDATA[News]]></category>
+		<category><![CDATA[Hezbollah]]></category>
+		<category><![CDATA[Israel]]></category>
+		<category><![CDATA[Lebanon]]></category>
+		<guid isPermaLink="false">https://news.antiwar.com/?p=178284</guid>
+
+					<description><![CDATA[Last updated 12/30/26 5:42 PM EST  In one of the furthest north attacks yet in the ongoing Israeli war on Lebanon, an IDF drone attacked and destroyed a bus on the highway near the major northern city of Tripoli. The IDF claimed it was being used for smuggling Hezbollah weapons. Details are still emerging over [&#8230;]]]></description>
+		
+					<wfw:commentRss>https://news.antiwar.com/2026/12/30/israeli-airstrike-destroys-bus-in-northern-lebanon/feed/</wfw:commentRss>
+			<slash:comments>0</slash:comments>
+		
+		
+		<post-id xmlns="com-wordpress:feed-additions:1">178284</post-id>	</item>
+		<item>
 		<title>&#8216;He Got a Taste for Blood&#8217;: Trump Confidant Shares Reason for Attack on Cuba</title>
 		<link>https://news.antiwar.com/2026/12/30/he-got-a-taste-for-blood-trump-confidant-shares-reason-for-attack-on-cuba/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=he-got-a-taste-for-blood-trump-confidant-shares-reason-for-attack-on-cuba</link>
 					<comments>https://news.antiwar.com/2026/12/30/he-got-a-taste-for-blood-trump-confidant-shares-reason-for-attack-on-cuba/#comments</comments>
@@ -33,7 +53,7 @@
 					<description><![CDATA[Axios has reported that the primary reason President Trump launched airstrikes against Cuba on Monday was &#8220;because he could,&#8221; tying the strikes to his earlier attack on Venezuela to kidnap Venezuelan President Nicolas Maduro. &#8220;The president remembered a year ago when he did Venezuela and wanted that feeling again,&#8221; a source, described as a confidant [&#8230;]]]></description>
 		
 					<wfw:commentRss>https://news.antiwar.com/2026/12/30/he-got-a-taste-for-blood-trump-confidant-shares-reason-for-attack-on-cuba/feed/</wfw:commentRss>
-			<slash:comments>25</slash:comments>
+			<slash:comments>28</slash:comments>
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">178295</post-id>	</item>
@@ -189,24 +209,5 @@
 		
 		
 		<post-id xmlns="com-wordpress:feed-additions:1">178256</post-id>	</item>
-		<item>
-		<title>Saudi Airstrikes on Yemen&#8217;s Red Sea Port of Mocha Kill 35 People: Health Ministry</title>
-		<link>https://news.antiwar.com/2026/12/29/saudi-airstrikes-on-yemens-red-sea-port-of-mocha-kill-35-people-health-ministry/?utm_source=rss&#038;utm_medium=rss&#038;utm_campaign=saudi-airstrikes-on-yemens-red-sea-port-of-mocha-kill-35-people-health-ministry</link>
-					<comments>https://news.antiwar.com/2026/12/29/saudi-airstrikes-on-yemens-red-sea-port-of-mocha-kill-35-people-health-ministry/#respond</comments>
-		
-		<dc:creator><![CDATA[Dave DeCamp]]></dc:creator>
-		<pubDate>Tue, 29 Dec 2026 18:52:41 +0000</pubDate>
-				<category><![CDATA[News]]></category>
-		<category><![CDATA[Saudi Arabia]]></category>
-		<category><![CDATA[Yemen]]></category>
-		<guid isPermaLink="false">https://news.antiwar.com/?p=178251</guid>
-
-					<description><![CDATA[Saudi airstrikes that hit the coast of the Yemeni Red Sea port city of Mocha on Tuesday killed at least 35 people, including fishermen, workers, and paramedics, according to the Sanaa-based Yemeni Health Ministry and Yemeni media reports. Sources told Yemen&#8217;s Al Masirah TV that the initial strike was carried out by an armed Chinese-made [&#8230;]]]></description>
-		
-					<wfw:commentRss>https://news.antiwar.com/2026/12/29/saudi-airstrikes-on-yemens-red-sea-port-of-mocha-kill-35-people-health-ministry/feed/</wfw:commentRss>
-			<slash:comments>0</slash:comments>
-		
-		
-		<post-id xmlns="com-wordpress:feed-additions:1">178251</post-id>	</item>
 	</channel>
 </rss>
