@@ -15,7 +15,7 @@ xmlns:rawvoice="https://blubrry.com/developer/rawvoice-rss/"
 	<atom:link href="https://mediamonarchy.com/feed/?paged=2" rel="self" type="application/rss+xml" />
 	<link>https://mediamonarchy.com</link>
 	<description>Since 2005</description>
-	<lastBuildDate>Fri, 09 Oct 2026 18:17:01 +0000</lastBuildDate>
+	<lastBuildDate>Fri, 01 Jan 2027 23:45:57 +0000</lastBuildDate>
 	<language>en-US</language>
 	<sy:updatePeriod>
 	hourly	</sy:updatePeriod>
@@ -634,6 +634,7 @@ xmlns:rawvoice="https://blubrry.com/developer/rawvoice-rss/"
 		<category><![CDATA[Alternative News]]></category>
 		<category><![CDATA[media memes]]></category>
 		<category><![CDATA[Media Monarchy]]></category>
+		<category><![CDATA[MediaMemes]]></category>
 		<category><![CDATA[Morning Monarchy]]></category>
 		<category><![CDATA[MP3]]></category>
 		<category><![CDATA[newspapers]]></category>
@@ -910,6 +911,7 @@ xmlns:rawvoice="https://blubrry.com/developer/rawvoice-rss/"
 		<category><![CDATA[Maria Bartiromo]]></category>
 		<category><![CDATA[media memes]]></category>
 		<category><![CDATA[Media Monarchy]]></category>
+		<category><![CDATA[MediaMemes]]></category>
 		<category><![CDATA[Minneapolis]]></category>
 		<category><![CDATA[mistrial]]></category>
 		<category><![CDATA[Morning Monarchy]]></category>
@@ -1193,6 +1195,7 @@ xmlns:rawvoice="https://blubrry.com/developer/rawvoice-rss/"
 		<category><![CDATA[Lindsay Clancy]]></category>
 		<category><![CDATA[media memes]]></category>
 		<category><![CDATA[Media Monarchy]]></category>
+		<category><![CDATA[MediaMemes]]></category>
 		<category><![CDATA[Morning Monarchy]]></category>
 		<category><![CDATA[MP3]]></category>
 		<category><![CDATA[obituary]]></category>
@@ -1547,6 +1550,7 @@ xmlns:rawvoice="https://blubrry.com/developer/rawvoice-rss/"
 		<category><![CDATA[Lindsay Clancy]]></category>
 		<category><![CDATA[media memes]]></category>
 		<category><![CDATA[Media Monarchy]]></category>
+		<category><![CDATA[MediaMemes]]></category>
 		<category><![CDATA[Meghan Markle]]></category>
 		<category><![CDATA[Miguel]]></category>
 		<category><![CDATA[Morning Monarchy]]></category>
@@ -1891,6 +1895,7 @@ xmlns:rawvoice="https://blubrry.com/developer/rawvoice-rss/"
 		<category><![CDATA[magazines]]></category>
 		<category><![CDATA[media memes]]></category>
 		<category><![CDATA[Media Monarchy]]></category>
+		<category><![CDATA[MediaMemes]]></category>
 		<category><![CDATA[MLB]]></category>
 		<category><![CDATA[Moderna]]></category>
 		<category><![CDATA[Morning Monarchy]]></category>
@@ -2220,6 +2225,7 @@ xmlns:rawvoice="https://blubrry.com/developer/rawvoice-rss/"
 		<category><![CDATA[Ladytron]]></category>
 		<category><![CDATA[media memes]]></category>
 		<category><![CDATA[Media Monarchy]]></category>
+		<category><![CDATA[MediaMemes]]></category>
 		<category><![CDATA[Morning Monarchy]]></category>
 		<category><![CDATA[MP3]]></category>
 		<category><![CDATA[patrick fitzgerald]]></category>
@@ -2351,6 +2357,7 @@ xmlns:rawvoice="https://blubrry.com/developer/rawvoice-rss/"
 		<category><![CDATA[Gil Scott-Heron]]></category>
 		<category><![CDATA[media memes]]></category>
 		<category><![CDATA[Media Monarchy]]></category>
+		<category><![CDATA[MediaMemes]]></category>
 		<category><![CDATA[Morning Monarchy]]></category>
 		<category><![CDATA[MP3]]></category>
 		<category><![CDATA[Podcast]]></category>

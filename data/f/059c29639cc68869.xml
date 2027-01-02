@@ -15,7 +15,7 @@ xmlns:rawvoice="https://blubrry.com/developer/rawvoice-rss/"
 	<atom:link href="https://mediamonarchy.com/feed/?paged=3" rel="self" type="application/rss+xml" />
 	<link>https://mediamonarchy.com</link>
 	<description>Since 2005</description>
-	<lastBuildDate>Mon, 17 Aug 2026 03:28:44 +0000</lastBuildDate>
+	<lastBuildDate>Fri, 01 Jan 2027 23:46:29 +0000</lastBuildDate>
 	<language>en-US</language>
 	<sy:updatePeriod>
 	hourly	</sy:updatePeriod>
@@ -248,6 +248,7 @@ xmlns:rawvoice="https://blubrry.com/developer/rawvoice-rss/"
 		<category><![CDATA[Massive Attack]]></category>
 		<category><![CDATA[media memes]]></category>
 		<category><![CDATA[Media Monarchy]]></category>
+		<category><![CDATA[MediaMemes]]></category>
 		<category><![CDATA[Morning Monarchy]]></category>
 		<category><![CDATA[mos def]]></category>
 		<category><![CDATA[MP3]]></category>
@@ -465,6 +466,7 @@ xmlns:rawvoice="https://blubrry.com/developer/rawvoice-rss/"
 		<category><![CDATA[Dr. Phoxotic]]></category>
 		<category><![CDATA[media memes]]></category>
 		<category><![CDATA[Media Monarchy]]></category>
+		<category><![CDATA[MediaMemes]]></category>
 		<category><![CDATA[Morning Monarchy]]></category>
 		<category><![CDATA[Morrissey]]></category>
 		<category><![CDATA[MP3]]></category>
@@ -700,6 +702,7 @@ xmlns:rawvoice="https://blubrry.com/developer/rawvoice-rss/"
 		<category><![CDATA[Johnny Marr]]></category>
 		<category><![CDATA[media memes]]></category>
 		<category><![CDATA[Media Monarchy]]></category>
+		<category><![CDATA[MediaMemes]]></category>
 		<category><![CDATA[Morning Monarchy]]></category>
 		<category><![CDATA[MP3]]></category>
 		<category><![CDATA[Podcast]]></category>
@@ -931,6 +934,7 @@ xmlns:rawvoice="https://blubrry.com/developer/rawvoice-rss/"
 		<category><![CDATA[BookSmarts]]></category>
 		<category><![CDATA[media memes]]></category>
 		<category><![CDATA[Media Monarchy]]></category>
+		<category><![CDATA[MediaMemes]]></category>
 		<category><![CDATA[Michael Jackson]]></category>
 		<category><![CDATA[Morning Monarchy]]></category>
 		<category><![CDATA[MP3]]></category>
@@ -1142,6 +1146,7 @@ xmlns:rawvoice="https://blubrry.com/developer/rawvoice-rss/"
 		<category><![CDATA[Deep Focus]]></category>
 		<category><![CDATA[media memes]]></category>
 		<category><![CDATA[Media Monarchy]]></category>
+		<category><![CDATA[MediaMemes]]></category>
 		<category><![CDATA[Morning Monarchy]]></category>
 		<category><![CDATA[MP3]]></category>
 		<category><![CDATA[paul mccartney]]></category>
@@ -1347,6 +1352,7 @@ xmlns:rawvoice="https://blubrry.com/developer/rawvoice-rss/"
 		<category><![CDATA[Alternative News]]></category>
 		<category><![CDATA[media memes]]></category>
 		<category><![CDATA[Media Monarchy]]></category>
+		<category><![CDATA[MediaMemes]]></category>
 		<category><![CDATA[Modest Mouse]]></category>
 		<category><![CDATA[Morning Monarchy]]></category>
 		<category><![CDATA[MP3]]></category>
