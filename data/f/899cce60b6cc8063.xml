@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>urn:uuid:5b5c8d6d-a32f-4621-8f96-5caa114f82f7</id>
     <title>Telepolis</title>
-    <updated>2027-01-02T07:00:00.000Z</updated>
+    <updated>2027-01-02T11:00:00.000Z</updated>
     <generator>Heise - Content</generator>
     <author>
         <name>Telepolis</name>
@@ -10,6 +10,24 @@
     </author>
     <link rel="alternate" href="https://www.telepolis.de/feed.xml"/>
     <rights>Copyright (c) Heise Medien</rights>
+    <entry>
+        <title type="html"><![CDATA[Amorbach: Wo Weltgeschichte im Odenwald geschrieben wurde]]></title>
+        <id>urn:bid:5226435</id>
+        <link href="https://www.telepolis.de/article/Amorbach-Wo-Weltgeschichte-im-Odenwald-geschrieben-wurde-11574287.html"/>
+        <updated>2027-01-02T11:00:00.000Z</updated>
+        <summary type="html"><![CDATA[In Amorbach im Odenwald weilte der bekannteste deutsche Nachkriegs-Philosoph am liebsten. Auch die mächtigste Frau des 19. Jahrhunderts wurde dort gezeugt.]]></summary>
+        <content type="html"><![CDATA[<section><a href="https://www.telepolis.de/article/Amorbach-Wo-Weltgeschichte-im-Odenwald-geschrieben-wurde-11574287.html"><img src="https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/2/6/4/3/5/Master_Amorbach-3f4e86f0c34dcb21.jpeg?height=300&amp;org_if_sml=1&amp;q=75" alt="Aufnahme von Amorbach"/></a><p>In Amorbach im Odenwald weilte der bekannteste deutsche Nachkriegs-Philosoph am liebsten. Auch die mächtigste Frau des 19. Jahrhunderts wurde dort gezeugt.</p></section>]]></content>
+        <published>2027-01-02T11:00:00.000Z</published>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Ölpreis schon über 90 Dollar – jetzt verbietet Iran Tankern am Golf das Anlegen]]></title>
+        <id>urn:bid:5226465</id>
+        <link href="https://www.telepolis.de/article/Oelpreis-schon-ueber-90-Dollar-jetzt-verbietet-Iran-Tankern-am-Golf-das-Anlegen-11574338.html"/>
+        <updated>2027-01-02T10:18:00.000Z</updated>
+        <summary type="html"><![CDATA[Nach US-israelischen Angriffen sperrt Iran die Ölterminals am Persischen Golf. Auch Ausweichhäfen in den Emiraten und Oman setzen die Ölverladung aus.]]></summary>
+        <content type="html"><![CDATA[<section><a href="https://www.telepolis.de/article/Oelpreis-schon-ueber-90-Dollar-jetzt-verbietet-Iran-Tankern-am-Golf-das-Anlegen-11574338.html"><img src="https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/2/6/4/6/5/shutterstock_2623655207-93e5cfa55e4cba60.jpeg?height=300&amp;org_if_sml=1&amp;q=75" alt="Ein Öltanker"/></a><p>Nach US-israelischen Angriffen sperrt Iran die Ölterminals am Persischen Golf. Auch Ausweichhäfen in den Emiraten und Oman setzen die Ölverladung aus.</p></section>]]></content>
+        <published>2027-01-02T10:18:00.000Z</published>
+    </entry>
     <entry>
         <title type="html"><![CDATA[Herrschaft als Auftrag: Wie Johannes von Salisbury den Staat neu dachte]]></title>
         <id>urn:bid:5215991</id>
@@ -891,23 +909,5 @@
         <summary type="html"><![CDATA[Brüssel will weitere 45 Milliarden Euro leihen. Die Zinsen lägen außerhalb der EU-Ausgabengrenzen, um die Kanzler Merz gerade feilscht.]]></summary>
         <content type="html"><![CDATA[<section><a href="https://www.telepolis.de/article/Ukraine-Kredit-Deutschland-drohen-480-bis-625-Millionen-Euro-Zinsen-im-Jahr-11563164.html"><img src="https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/2/0/8/5/5/merz-3332ebb17fcf063b.jpeg?height=300&amp;org_if_sml=1&amp;q=75" alt="Flensburg,,Germany,,Jan.,20,,2025,Cdu,Federal,Election,Campaign,With"/></a><p>Brüssel will weitere 45 Milliarden Euro leihen. Die Zinsen lägen außerhalb der EU-Ausgabengrenzen, um die Kanzler Merz gerade feilscht.</p></section>]]></content>
         <published>2026-12-16T14:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[ESA will bis 2036 eigene Astronauten ins All bringen]]></title>
-        <id>urn:bid:5220677</id>
-        <link href="https://www.telepolis.de/article/ESA-will-bis-2036-eigene-Astronauten-ins-All-bringen-11562823.html"/>
-        <updated>2026-12-16T13:00:00.000Z</updated>
-        <summary type="html"><![CDATA[In Rom haben 23 ESA-Staaten den Grundstein für eigene Raumflüge gelegt. Bisher fliegt man mit den USA mit. Wohin aber soll – bald ohne ISS – die Reise gehen?]]></summary>
-        <content type="html"><![CDATA[<section><a href="https://www.telepolis.de/article/ESA-will-bis-2036-eigene-Astronauten-ins-All-bringen-11562823.html"><img src="https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/2/0/6/7/7/Ariane_6_upper_stage_on_DLR_P5.2_test_stand_03-53002d169356e511.jpeg?height=300&amp;org_if_sml=1&amp;q=75" alt="Teile der Ariane-6-Rakete in einer Montagehalle"/></a><p>In Rom haben 23 ESA-Staaten den Grundstein für eigene Raumflüge gelegt. Bisher fliegt man mit den USA mit. Wohin aber soll – bald ohne ISS – die Reise gehen?</p></section>]]></content>
-        <published>2026-12-16T13:00:00.000Z</published>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Wohngeld-Nullrunde: Was sie Mieter kostet und was der Staat spart]]></title>
-        <id>urn:bid:5220666</id>
-        <link href="https://www.telepolis.de/article/Wohngeld-Nullrunde-Was-sie-Mieter-kostet-und-was-der-Staat-spart-11562801.html"/>
-        <updated>2026-12-16T11:00:00.000Z</updated>
-        <summary type="html"><![CDATA[Mit dem nächsten Bescheid könnte eine Rentnerin ihr Wohngeld verlieren, obwohl sie kaum mehr Geld als bisher hat. Drei Haushalte im Rechentest.]]></summary>
-        <content type="html"><![CDATA[<section><a href="https://www.telepolis.de/article/Wohngeld-Nullrunde-Was-sie-Mieter-kostet-und-was-der-Staat-spart-11562801.html"><img src="https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/2/0/6/6/6/wohngeld-2027-rentnerin-bescheid-a4de72e9d8b694ae.jpeg?height=300&amp;org_if_sml=1&amp;q=75" alt="Illustration einer älteren Frau mit einem Wohngeldbescheid vor Wohnhäusern und aufwärts gerichteten roten Pfeilen."/></a><p>Mit dem nächsten Bescheid könnte eine Rentnerin ihr Wohngeld verlieren, obwohl sie kaum mehr Geld als bisher hat. Drei Haushalte im Rechentest.</p></section>]]></content>
-        <published>2026-12-16T11:00:00.000Z</published>
     </entry>
 </feed>
